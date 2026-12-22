@@ -93,26 +93,25 @@ const DEALER_MODELS = [
  {
   "id": "honda-wave100-autocare",
   "brand": "Honda",
-  "name": "Wave 100 (Auto Care numbers)",
-  "market": "?",
+  "name": "Wave 100",
+  "market": "ASEAN",
   "generation": "?",
   "years": "?",
   "cc": 100,
   "seg": "manual",
-  "catalogue_code": "KRS/KTL",
+  "catalogue_code": "NF100MDM5",
   "family_codes": [
    "KRS",
    "KTL"
   ],
-  "catalogue_url": "https://autocare.mv",
-  "note": "Only Auto Care retailer numbers; no fiche checked.",
-  "pop": 1,
-  "status": "dealers-2026-11 draft: verify"
+  "note": "Service numbers from the Honda Wave 100 parts catalogue (NF100MDM5); the piston and oil bolt numbers are retail-listing numbers still to be confirmed.",
+  "pop": 5,
+  "status": "rti-12438-2026 preview: sourced"
  },
  {
   "id": "honda-dream-autocare",
   "brand": "Honda",
-  "name": "Dream (Auto Care numbers)",
+  "name": "Dream 100",
   "market": "?",
   "generation": "?",
   "years": "?",
@@ -130,7 +129,7 @@ const DEALER_MODELS = [
  {
   "id": "honda-click-autocare",
   "brand": "Honda",
-  "name": "Click 110i (Auto Care numbers)",
+  "name": "Click 110i",
   "market": "TH/VN",
   "generation": "?",
   "years": "?",
@@ -148,21 +147,54 @@ const DEALER_MODELS = [
  {
   "id": "honda-moove-autocare",
   "brand": "Honda",
-  "name": "Moove (Auto Care numbers)",
-  "market": "TH",
+  "name": "Moove 110",
+  "market": "TH (ASEAN)",
   "generation": "?",
   "years": "?",
   "cc": 110,
   "seg": "auto",
-  "catalogue_code": "K44",
+  "catalogue_code": "NFC110CBTF",
   "family_codes": [
    "K44",
-   "GGC"
+   "GGC",
+   "K16"
   ],
-  "catalogue_url": "https://autocare.mv",
-  "note": "Only Auto Care retailer numbers.",
-  "pop": 1,
-  "status": "dealers-2026-11 draft: verify"
+  "note": "Service numbers from the Honda Moove 110 parts catalogue (NFC110CBTF).",
+  "pop": 5,
+  "status": "rti-12438-2026 preview: sourced"
+ },
+ {
+  "id": "honda-airblade150",
+  "brand": "Honda",
+  "name": "Air Blade 150",
+  "market": "VN (ASEAN)",
+  "generation": "2020-2022 K1F",
+  "years": "2020–2022",
+  "cc": 150,
+  "seg": "auto",
+  "catalogue_code": "ACA150CAFM",
+  "family_codes": [
+   "K1F"
+  ],
+  "note": "Numbers from the Honda Air Blade 150 parts catalogue (ACA150CAFM).",
+  "pop": 3,
+  "status": "rti-12438-2026 preview: sourced"
+ },
+ {
+  "id": "suzuki-gn125",
+  "brand": "Suzuki",
+  "name": "GN125",
+  "market": "?",
+  "generation": "GN125E / GN125H",
+  "years": "?",
+  "cc": 125,
+  "seg": "manual",
+  "catalogue_code": "GN125E",
+  "family_codes": [],
+  "note": "Numbers from the Suzuki GN125E (1997) parts catalogue; most GN125s in the Maldives are the GN125H, so every number is to be checked.",
+  "pop": 3,
+  "status": "rti-12438-2026 preview: verify",
+  "notice": "These part numbers come from the GN125E catalogue. Most GN125s here are the GN125H, which may take different parts: send your frame number and we will check before ordering."
  },
  {
   "id": "yamaha-nmax-turbo155-gpd155d",
@@ -1565,7 +1597,7 @@ const DEALER_PARTS = [
   "stock": null,
   "bin": null,
   "rop": null,
-  "note": "VERIFY: Auto Care (Maldives) retail price and stock \"In Stock\" on 22 Nov 2026; number as published by retailer, not checked against a Honda fiche; ref price 250.00 MVR; catalogue: autocare.mv retailer listing",
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Auto Care (Maldives) retail price and stock \"In Stock\" on 22 Nov 2026; ref price 250.00 MVR; catalogue: autocare.mv retailer listing",
   "catalogue_name": "",
   "priority": "B",
   "source_url": "https://autocare.mv/product/piston-mooveno13101-k44-v00",
@@ -1573,7 +1605,7 @@ const DEALER_PARTS = [
    "https://autocare.mv/product/piston-mooveno13101-k44-v00"
   ],
   "askPrice": true,
-  "confirmed": "verify",
+  "confirmed": "yes",
   "added_by": "dealers-2026-11"
  },
  {
@@ -1592,7 +1624,7 @@ const DEALER_PARTS = [
   "stock": null,
   "bin": null,
   "rop": null,
-  "note": "VERIFY: Auto Care (Maldives) retail price and stock \"In Stock\" on 22 Nov 2026; number as published by retailer, not checked against a Honda fiche; ref price 185.00 MVR; catalogue: autocare.mv retailer listing",
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Auto Care (Maldives) retail price and stock \"In Stock\" on 22 Nov 2026; ref price 185.00 MVR; catalogue: autocare.mv retailer listing",
   "catalogue_name": "",
   "priority": "B",
   "source_url": "https://autocare.mv/product/ringset-mooveno13011-k44-v00",
@@ -1600,7 +1632,7 @@ const DEALER_PARTS = [
    "https://autocare.mv/product/ringset-mooveno13011-k44-v00"
   ],
   "askPrice": true,
-  "confirmed": "verify",
+  "confirmed": "yes",
   "added_by": "dealers-2026-11"
  },
  {
@@ -1619,7 +1651,7 @@ const DEALER_PARTS = [
   "stock": null,
   "bin": null,
   "rop": null,
-  "note": "VERIFY: Auto Care (Maldives) retail price and stock \"Low Stock\" on 22 Nov 2026; number as published by retailer, not checked against a Honda fiche; ref price 160.00 MVR; catalogue: autocare.mv retailer listing",
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Auto Care (Maldives) retail price and stock \"Low Stock\" on 22 Nov 2026; ref price 160.00 MVR; catalogue: autocare.mv retailer listing",
   "catalogue_name": "",
   "priority": "B",
   "source_url": "https://autocare.mv/product/shaft-drive-moove-scoopy-i-zoomer-xno23411-kzl-930",
@@ -1627,7 +1659,7 @@ const DEALER_PARTS = [
    "https://autocare.mv/product/shaft-drive-moove-scoopy-i-zoomer-xno23411-kzl-930"
   ],
   "askPrice": true,
-  "confirmed": "verify",
+  "confirmed": "yes",
   "added_by": "dealers-2026-11"
  },
  {
@@ -1673,7 +1705,7 @@ const DEALER_PARTS = [
   "stock": null,
   "bin": null,
   "rop": null,
-  "note": "VERIFY: Auto Care (Maldives) retail price and stock \"In Stock\" on 22 Nov 2026; number as published by retailer, not checked against a Honda fiche; ref price 240.00 MVR; catalogue: autocare.mv retailer listing",
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Auto Care (Maldives) retail price and stock \"In Stock\" on 22 Nov 2026; ref price 240.00 MVR; catalogue: autocare.mv retailer listing",
   "catalogue_name": "",
   "priority": "B",
   "source_url": "https://autocare.mv/product/front-shock-pipe-wave-100-no51410-krs-971",
@@ -1681,7 +1713,7 @@ const DEALER_PARTS = [
    "https://autocare.mv/product/front-shock-pipe-wave-100-no51410-krs-971"
   ],
   "askPrice": true,
-  "confirmed": "verify",
+  "confirmed": "yes",
   "added_by": "dealers-2026-11"
  },
  {
@@ -2983,6 +3015,1129 @@ const DEALER_PARTS = [
   "added_by": "dealers-2026-11"
  },
  {
+  "id": "d0201",
+  "cat": "engine",
+  "name": "Spark plug (NGK MR8C-9N)",
+  "oem": "31918-K44-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0202",
+  "cat": "cvt",
+  "name": "Drive belt",
+  "oem": "23100-K44-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0203",
+  "cat": "engine",
+  "name": "Air filter element",
+  "oem": "17210-K16-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0204",
+  "cat": "cvt",
+  "name": "Variator weight rollers (set)",
+  "oem": "22123-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0205",
+  "cat": "cvt",
+  "name": "Clutch weight set",
+  "oem": "22535-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0206",
+  "cat": "engine",
+  "name": "Oil filter screen",
+  "oem": "15421-107-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0207",
+  "cat": "brake",
+  "name": "Front brake pads",
+  "oem": "06455-KVB-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0208",
+  "cat": "brake",
+  "name": "Rear brake shoes",
+  "oem": "06430-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0209",
+  "cat": "elec",
+  "name": "Battery (YTZ6V)",
+  "oem": "31500-KWN-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0210",
+  "cat": "tyre",
+  "name": "Front tyre (100/90-12 59J)",
+  "oem": "44711-K16-943",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0211",
+  "cat": "tyre",
+  "name": "Rear tyre (110/90-12 64J)",
+  "oem": "42711-K16-943",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0212",
+  "cat": "engine",
+  "name": "Fuel filter set",
+  "oem": "16707-KVB-S51",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0213",
+  "cat": "engine",
+  "name": "Spark plug (NGK C6HSA)",
+  "oem": "98056-56713",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0214",
+  "cat": "engine",
+  "name": "Air filter element",
+  "oem": "17205-GN5-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0215",
+  "cat": "engine",
+  "name": "Oil filter screen",
+  "oem": "15421-035-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0216",
+  "cat": "brake",
+  "name": "Brake shoes, front / rear",
+  "oem": "06430-KPH-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Wave 100 (NF100MDM5): same shoes front and rear",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0217",
+  "cat": "drive",
+  "name": "Drive chain 428-100L",
+  "oem": "40530-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0218",
+  "cat": "drive",
+  "name": "Front sprocket 14T",
+  "oem": "23801-GF6-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0219",
+  "cat": "drive",
+  "name": "Rear sprocket 36T",
+  "oem": "41201-KRS-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0220",
+  "cat": "elec",
+  "name": "Battery (6N2A-2C-4)",
+  "oem": "31500-GBG-970",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0221",
+  "cat": "control",
+  "name": "Throttle cable",
+  "oem": "17910-KRS-970",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0222",
+  "cat": "control",
+  "name": "Front brake cable",
+  "oem": "45450-KRS-690",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0223",
+  "cat": "engine",
+  "name": "Spark plug (NGK CPR7EA-9)",
+  "oem": "31917-KPH-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0224",
+  "cat": "cvt",
+  "name": "Drive belt",
+  "oem": "23100-K36-J01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0225",
+  "cat": "engine",
+  "name": "Air filter element",
+  "oem": "17210-K29-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0226",
+  "cat": "cvt",
+  "name": "Variator weight rollers (set)",
+  "oem": "22123-K36-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0227",
+  "cat": "cvt",
+  "name": "Clutch weight set",
+  "oem": "22535-KTF-980",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0228",
+  "cat": "engine",
+  "name": "Oil filter screen",
+  "oem": "15421-KPL-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0229",
+  "cat": "brake",
+  "name": "Front brake pads (PH type)",
+  "oem": "06455-K46-N21",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Air Blade 150 (ACA150): PH-type caliper; the 2PH type takes 06455-KVB-T01",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0230",
+  "cat": "brake",
+  "name": "Rear brake shoes",
+  "oem": "06430-K44-V80",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Air Blade 150 (ACA150): the catalogue also lists 06430-KWN-900",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0231",
+  "cat": "elec",
+  "name": "Battery (WTZ6V)",
+  "oem": "31500-K66-V04",
+  "v": 1,
+  "alts": [
+   "31500-K66-V03"
+  ],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Air Blade 150 (ACA150): the parts catalogue PDF shows 31500-K66-V03",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0232",
+  "cat": "tyre",
+  "name": "Front tyre (90/80-14M/C 43P)",
+  "oem": "44711-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0233",
+  "cat": "tyre",
+  "name": "Rear tyre (100/80-14M/C 48P)",
+  "oem": "42711-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0234",
+  "cat": "engine",
+  "name": "Fuel filter set",
+  "oem": "16707-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0235",
+  "cat": "engine",
+  "name": "Oil filter",
+  "oem": "16510-05240",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0236",
+  "cat": "engine",
+  "name": "Air filter element",
+  "oem": "13780-38301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0237",
+  "cat": "engine",
+  "name": "Spark plug (NGK D8EA)",
+  "oem": "09482-00144",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0238",
+  "cat": "brake",
+  "name": "Front brake pads",
+  "oem": "59300-04831",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0239",
+  "cat": "brake",
+  "name": "Rear brake shoes",
+  "oem": "54400-07870",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0240",
+  "cat": "drive",
+  "name": "Drive chain 428, 124 links",
+  "oem": "27600-29B20-124",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue, 428 chain with 124 links; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0241",
+  "cat": "drive",
+  "name": "Front sprocket 14T",
+  "oem": "27511-41310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0242",
+  "cat": "drive",
+  "name": "Rear sprocket 42T",
+  "oem": "64511-12B02",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0243",
+  "cat": "elec",
+  "name": "Battery 12V 8Ah",
+  "oem": "33610-10360",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0244",
+  "cat": "control",
+  "name": "Clutch cable",
+  "oem": "58200-05391",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0245",
+  "cat": "tyre",
+  "name": "Front tyre 2.75-18",
+  "oem": "55100-12B00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue size 2.75-18; some local GN125s run a 110/90 front, so check",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0246",
+  "cat": "tyre",
+  "name": "Rear tyre 3.50-16",
+  "oem": "65100-05320",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue size 3.50-16; some local GN125s run a 90/90 rear, so check",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0247",
+  "cat": "engine",
+  "name": "Spark plug NGK CR6HSA",
+  "oem": "CR6HSA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "oem-alt",
+  "price": null,
+  "note": "Yamaha Fino 125 (BB9) owner's manual",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0248",
+  "cat": "elec",
+  "name": "Battery YTZ4V",
+  "oem": "YTZ4V",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "oem-alt",
+  "price": null,
+  "note": "Yamaha Fino 125 (BB9) owner's manual",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0249",
+  "cat": "tyre",
+  "name": "Tyre 70/90-14M/C 34P, front",
+  "oem": "70/90-14",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "oem-alt",
+  "price": null,
+  "note": "Yamaha Fino 125 (BB9) owner's manual",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0250",
+  "cat": "tyre",
+  "name": "Tyre 80/90-14M/C 40P, rear",
+  "oem": "80/90-14",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "oem-alt",
+  "price": null,
+  "note": "Yamaha Fino 125 (BB9) owner's manual",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0251",
+  "cat": "cvt",
+  "name": "V-belt, drive (Fino 125)",
+  "oem": "BB9-E7641-00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: number seen on public Yamaha parts listings titled for BB9 Fino 125; confirm against the frame number",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0252",
+  "cat": "engine",
+  "name": "Air filter element (Fino 125)",
+  "oem": "BB9-E4450-00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: number seen on public Yamaha parts listings titled for BB9; confirm against the frame number",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0253",
+  "cat": "cvt",
+  "name": "Roller weights 11 g (Fino 125)",
+  "oem": "BB9-E7632-01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: number seen on public Yamaha parts listings; confirm against the frame number",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0254",
+  "cat": "brake",
+  "name": "Front brake pads",
+  "oem": "2BM-F5805-00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: number seen on public Yamaha parts listings for Fino FI 125; confirm against the frame number",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0255",
+  "cat": "brake",
+  "name": "Rear brake shoes",
+  "oem": "5MX-F530K-00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: public listings mention the Fino 125; fitment not confirmed, check the frame number",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0256",
+  "cat": "cvt",
+  "name": "V-belt, drive (Fino 115)",
+  "oem": "54P-E7641-00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Fino 115 belt; Fino 125 uses BB9-E7641-00. Number seen on public Yamaha parts listings for the Fino FI 115 / Mio J 115",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0257",
+  "cat": "brake",
+  "name": "Front brake pads (2PH type)",
+  "oem": "06455-KVB-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Air Blade 150 (ACA150): 2PH-type caliper; the PH type takes 06455-K46-N21",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0258",
+  "cat": "brake",
+  "name": "Rear brake shoes",
+  "oem": "06430-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Air Blade 150 (ACA150): listed in the catalogue alongside 06430-K44-V80",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0259",
+  "cat": "engine",
+  "name": "Cylinder head gasket",
+  "oem": "12251-GGC-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
   "id": "d0101",
   "cat": "cvt",
   "name": "V-belt, drive",
@@ -3524,6 +4679,38 @@ const DEALER_MARINE_MODELS = [
   "status": "dealers-2026-11 draft",
   "catalogue_url": "https://www.parsunparts.com/",
   "note": "MotoX MVR 201,784; generated from dealers-2026-11/parts/parsun-f115-efi.csv"
+ },
+ {
+  "id": "yanmar-3tm",
+  "vertical": "marine_diesel",
+  "brand": "Yanmar",
+  "name": "Yanmar 3TM / 3TMG",
+  "market": "?",
+  "status": "rti-12438-2026 preview"
+ },
+ {
+  "id": "yanmar-4ch",
+  "vertical": "marine_diesel",
+  "brand": "Yanmar",
+  "name": "Yanmar 4CH series",
+  "market": "?",
+  "status": "rti-12438-2026 preview"
+ },
+ {
+  "id": "yanmar-sb12",
+  "vertical": "marine_diesel",
+  "brand": "Yanmar",
+  "name": "Yanmar SB12 / SP12",
+  "market": "?",
+  "status": "rti-12438-2026 preview"
+ },
+ {
+  "id": "yanmar-2t",
+  "vertical": "marine_diesel",
+  "brand": "Yanmar",
+  "name": "Yanmar 2T",
+  "market": "?",
+  "status": "rti-12438-2026 preview"
  },
  {
   "id": "yamaha-waverunner-vx-cruiser-1050",
@@ -6038,6 +7225,606 @@ const DEALER_MARINE_PARTS = [
   "askPrice": true,
   "confirmed": "yes",
   "added_by": "dealers-2026-11"
+ },
+ {
+  "id": "md0201",
+  "vertical": "marine_diesel",
+  "cat": "m_service",
+  "name": "Oil strainer assembly",
+  "oem": "723240-35520",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-3tm"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (3TM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0202",
+  "vertical": "marine_diesel",
+  "cat": "m_service",
+  "name": "Fuel strainer",
+  "oem": "41650-550310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-3tm"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (3TM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0203",
+  "vertical": "marine_diesel",
+  "cat": "m_service",
+  "name": "Fuel filter element D90",
+  "oem": "41650-502330",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-3tm"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (3TM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0204",
+  "vertical": "marine_diesel",
+  "cat": "m_anode",
+  "name": "Zinc anode (anti-corrosive)",
+  "oem": "123210-09300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-3tm"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (3TM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0205",
+  "vertical": "marine_diesel",
+  "cat": "m_anode",
+  "name": "Zinc screw 20x30",
+  "oem": "27210-200300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-3tm"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (3TM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0206",
+  "vertical": "marine_diesel",
+  "cat": "m_ctrl",
+  "name": "V-belt A43",
+  "oem": "25132-004300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-3tm"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (3TM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0207",
+  "vertical": "marine_diesel",
+  "cat": "m_pump",
+  "name": "Cooling water pump plunger rubber",
+  "oem": "123210-41210",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-3tm"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (3TM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0208",
+  "vertical": "marine_diesel",
+  "cat": "m_pump",
+  "name": "Cooling water pump rubber ring",
+  "oem": "123210-41360",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-3tm"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (3TM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0209",
+  "vertical": "marine_diesel",
+  "cat": "m_gasket",
+  "name": "Gasket set",
+  "oem": "723343-92600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-3tm"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (3TM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0210",
+  "vertical": "marine_diesel",
+  "cat": "m_service",
+  "name": "Oil filter",
+  "oem": "127695-35150",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-4ch"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (4CHE3; 4CH-ST checked too)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0211",
+  "vertical": "marine_diesel",
+  "cat": "m_service",
+  "name": "Fuel filter element D90",
+  "oem": "41650-502330",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-4ch"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (4CHE3; 4CH-ST checked too)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0212",
+  "vertical": "marine_diesel",
+  "cat": "m_service",
+  "name": "Fuel strainer",
+  "oem": "41650-550310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-4ch"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (4CHE3; 4CH-ST checked too)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0213",
+  "vertical": "marine_diesel",
+  "cat": "m_pump",
+  "name": "Sea water pump impeller",
+  "oem": "127610-42270",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-4ch"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (4CHE3; 4CH-ST checked too)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0214",
+  "vertical": "marine_diesel",
+  "cat": "m_anode",
+  "name": "Zinc screw 20x37",
+  "oem": "27210-200370",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-4ch"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (4CHE3; 4CH-ST checked too)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0215",
+  "vertical": "marine_diesel",
+  "cat": "m_ctrl",
+  "name": "V-belt A40",
+  "oem": "25132-004000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-4ch"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (4CHE3; 4CH-ST checked too)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0216",
+  "vertical": "marine_diesel",
+  "cat": "m_pump",
+  "name": "Thermostat",
+  "oem": "123682-48601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-4ch"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Yanmar parts catalogue (4CHE3; 4CH-ST checked too)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0217",
+  "vertical": "marine_diesel",
+  "cat": "m_service",
+  "name": "Fuel filter",
+  "oem": "104500-55710",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-sb12"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (SB12 / SP12): number from public parts listings, not checked against a Yanmar catalogue",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0218",
+  "vertical": "marine_diesel",
+  "cat": "m_pump",
+  "name": "Sea water pump impeller",
+  "oem": "104211-42071",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-sb12"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (SB12 / SP12): number from public parts listings, not checked against a Yanmar catalogue",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0219",
+  "vertical": "marine_diesel",
+  "cat": "m_anode",
+  "name": "Zinc anode",
+  "oem": "104211-41300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-sb12"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (SB12 / SP12): number from public parts listings, not checked against a Yanmar catalogue",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0220",
+  "vertical": "marine_diesel",
+  "cat": "m_ctrl",
+  "name": "V-belt M31",
+  "oem": "105582-77790",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-sb12"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (SB12 / SP12): number from public parts listings, not checked against a Yanmar catalogue",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0221",
+  "vertical": "marine_diesel",
+  "cat": "m_pump",
+  "name": "Impeller gasket",
+  "oem": "104211-42090",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-sb12"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (SB12 / SP12): number from public parts listings, not checked against a Yanmar catalogue",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0222",
+  "vertical": "marine_diesel",
+  "cat": "m_gasket",
+  "name": "Zinc gasket",
+  "oem": "123210-09310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-sb12"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (SB12 / SP12): number from public parts listings, not checked against a Yanmar catalogue",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0223",
+  "vertical": "marine_diesel",
+  "cat": "m_service",
+  "name": "Oil strainer assembly",
+  "oem": "723240-35520",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-2t"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (2T / 2TG): number from the Yanmar catalogue for the 2TD, the later model in the same 2T family",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0224",
+  "vertical": "marine_diesel",
+  "cat": "m_service",
+  "name": "Fuel strainer assembly",
+  "oem": "123240-55700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-2t"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (2T / 2TG): number from the Yanmar catalogue for the 2TD, the later model in the same 2T family",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0225",
+  "vertical": "marine_diesel",
+  "cat": "m_service",
+  "name": "Fuel element",
+  "oem": "123240-55750",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-2t"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (2T / 2TG): number from the Yanmar catalogue for the 2TD, the later model in the same 2T family",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0226",
+  "vertical": "marine_diesel",
+  "cat": "m_anode",
+  "name": "Zinc anode (anti-corrosive)",
+  "oem": "123210-09300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-2t"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (2T / 2TG): number from the Yanmar catalogue for the 2TD, the later model in the same 2T family",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0227",
+  "vertical": "marine_diesel",
+  "cat": "m_anode",
+  "name": "Zinc screw 20x30",
+  "oem": "27210-200300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-2t"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (2T / 2TG): number from the Yanmar catalogue for the 2TD, the later model in the same 2T family",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0228",
+  "vertical": "marine_diesel",
+  "cat": "m_ctrl",
+  "name": "V-belt A43",
+  "oem": "25132-004300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-2t"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (2T / 2TG): number from the Yanmar catalogue for the 2TD, the later model in the same 2T family",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0229",
+  "vertical": "marine_diesel",
+  "cat": "m_pump",
+  "name": "Cooling water pump plunger rubber",
+  "oem": "123210-41210",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-2t"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (2T / 2TG): number from the Yanmar catalogue for the 2TD, the later model in the same 2T family",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "md0230",
+  "vertical": "marine_diesel",
+  "cat": "m_gasket",
+  "name": "Gasket set",
+  "oem": "723240-92600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "yanmar-2t"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY (2T / 2TG): number from the Yanmar catalogue for the 2TD, the later model in the same 2T family",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
  }
 ];
 if (typeof module !== 'undefined') module.exports = {DEALER_NEW_BRANDS, DEALER_NEW_MARINE_BRANDS, DEALER_MODELS, DEALER_PARTS, DEALER_MARINE_MODELS, DEALER_MARINE_PARTS};

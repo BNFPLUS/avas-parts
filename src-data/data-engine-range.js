@@ -7,8 +7,10 @@
                 Every model in these four verticals must have an entry; the
                 builder stops if one is missing.
    RANGE_MODELS engines sold or common in the Maldives that have no confirmed
-                public parts list yet. They ship with zero parts; the site asks
-                for a price and the engine serial. No part numbers are invented.
+                public parts list. Their parts are researched service numbers in
+                src-data/data-zero-parts.js (all "verify by engine serial"); a
+                range model with no rows there ships as an empty entry and the
+                site asks for a price and the engine serial.
 
    size   numeric sort key: hp (outboards, lower bound of a range), litres
           (marine diesel, diesel generator sets), kVA (Honda inverter
@@ -62,6 +64,13 @@ const MODEL_META = {
   "cummins-marine-qsc8-3": ["QSC8.3 8.3L", 8.3, "L", 0, ["Marine"]],
   "cummins-marine-qsl":    ["QSL9 8.9L", 8.9, "L", 0, ["Marine", "QSL"]],
   "cummins-marine-qsm":    ["QSM11 10.8L", 10.8, "L", 0, ["Marine", "QSM"]],
+  /* Small Yanmar diesels (RTI 12438). Their size is an approximate
+     displacement, used only so Step 2 lists them smallest first (SB12 12 hp,
+     2T ~22 hp, 3TM ~39 hp, 4CH; the 4CH is the 6CH block with 4 cylinders). */
+  "yanmar-sb12":       ["SB12 / SP12", 0.5, "L", 0, ["SB12", "SP12"]],
+  "yanmar-2t":         ["2T", 1.0, "L", 0, ["2TG"]],
+  "yanmar-3tm":        ["3TM / 3TMG", 1.5, "L", 0, ["3TMG"]],
+  "yanmar-4ch":        ["4CH series", 3.9, "L", 0, ["4CHE", "4CHE3", "4CH-ST"]],
   "yanmar-6ch-hte3":   ["6CH-HTE3", 5.8, "L", 0],
   "yanmar-6ha2m-wdt":  ["6HA2M-WDT", 11.1, "L", 0],
   "yanmar-6ha2m-wht":  ["6HA2M-WHT", 11.1, "L", 0],
@@ -141,8 +150,9 @@ const MODEL_META = {
 
 /* [id, vertical, brand, name, size, unit, family, search aliases?] — empty model entries. */
 const RANGE_MODELS = [
-  /* Mercury, Hassan Marine range (SeaPro, Verado V10, Avator). SeaPro 115 stays
-     empty: the 115 stock list is confirmed for the FourStroke 2.1L 115 only. */
+  /* Mercury, Hassan Marine range (SeaPro, Verado V10, Avator). The 115 stock
+     list is confirmed for the FourStroke 2.1L 115 only; SeaPro 115 shares just
+     the researched numbers from src-data/data-zero-parts.js, to verify. */
   ["mercury-seapro-15",      "outboards", "Mercury", "SeaPro 15 hp",            15, "hp", 2],
   ["mercury-seapro-25",      "outboards", "Mercury", "SeaPro 25 hp",            25, "hp", 2],
   ["mercury-seapro-60",      "outboards", "Mercury", "SeaPro 60 hp",            60, "hp", 2],
@@ -201,6 +211,12 @@ const RANGE_MODELS = [
   ["caterpillar-c12-marine", "marine_diesel", "Caterpillar", "C12 12.0L", 12,   "L", 0],
   ["caterpillar-c18-marine", "marine_diesel", "Caterpillar", "C18 18.1L", 18.1, "L", 0],
   ["caterpillar-c32-marine", "marine_diesel", "Caterpillar", "C32 32.1L", 32.1, "L", 0],
+
+  /* Small Yanmar diesels common in the Maldives fleet (RTI 12438) with no
+     published parts list found; size is an approximate displacement (sort only). */
+  ["yanmar-2te", "marine_diesel", "Yanmar", "2TE", 1.0, "L", 0],
+  ["yanmar-2sm", "marine_diesel", "Yanmar", "2SM", 1.3, "L", 0],
+  ["yanmar-3sm", "marine_diesel", "Yanmar", "3SM", 1.9, "L", 0],
 
   /* Yamaha WaveRunners on Alia with a 1.9L engine; the 1.8L parts are not
      re-pointed to them. */
