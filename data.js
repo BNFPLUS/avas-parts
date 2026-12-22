@@ -34,7 +34,10 @@ const FAMILY = {
  "1S7": "Yamaha LC135",
  "P99": "Honda genuine oils & chemicals",
  "M99": "Honda genuine gear oil",
- "B8R": "Yamaha Aerox Alpha 155"
+ "B8R": "Yamaha Aerox Alpha 155",
+ "BB9": "Yamaha Fino 125 (BB9)",
+ "2BM": "Yamaha 125 scooter front brake",
+ "5MX": "Yamaha Mio / Fino 115"
 };
 const GROUP = {
  "12191": "Cylinder gasket",
@@ -672,14 +675,14 @@ const MODELS = [
  {
   "id": "mio125",
   "brand": "Yamaha",
-  "name": "Mio / Fino 125",
+  "name": "Fino 115 / 125",
   "cc": 125,
   "years": "2016–2026",
   "seg": "auto",
   "pop": 2,
   "market": "?",
   "generation": "?",
-  "status": "legacy_unverified: needs Alia parts catalogue"
+  "status": "rti-12438-2026 preview: Fino 125 (BB9) owner's manual + public listings"
  },
  {
   "id": "exciter150",
@@ -926,21 +929,20 @@ const MODELS = [
  {
   "id": "honda-wave100-autocare",
   "brand": "Honda",
-  "name": "Wave 100 (Auto Care numbers)",
-  "market": "?",
+  "name": "Wave 100",
+  "market": "ASEAN",
   "generation": "?",
   "years": "?",
   "cc": 100,
   "seg": "manual",
-  "catalogue_code": "KRS/KTL",
+  "catalogue_code": "NF100MDM5",
   "family_codes": [
    "KRS",
    "KTL"
   ],
-  "catalogue_url": "https://autocare.mv",
-  "note": "Only Auto Care retailer numbers; no fiche checked.",
-  "pop": 1,
-  "status": "dealers-2026-11 draft: verify"
+  "note": "Service numbers from the Honda Wave 100 parts catalogue (NF100MDM5); the piston and oil bolt numbers are retail-listing numbers still to be confirmed.",
+  "pop": 3,
+  "status": "rti-12438-2026 preview: sourced"
  },
  {
   "id": "honda-dream-autocare",
@@ -981,21 +983,54 @@ const MODELS = [
  {
   "id": "honda-moove-autocare",
   "brand": "Honda",
-  "name": "Moove (Auto Care numbers)",
-  "market": "TH",
+  "name": "Moove 110",
+  "market": "TH (ASEAN)",
   "generation": "?",
   "years": "?",
   "cc": 110,
   "seg": "auto",
-  "catalogue_code": "K44",
+  "catalogue_code": "NFC110CBTF",
   "family_codes": [
    "K44",
-   "GGC"
+   "GGC",
+   "K16"
   ],
-  "catalogue_url": "https://autocare.mv",
-  "note": "Only Auto Care retailer numbers.",
-  "pop": 1,
-  "status": "dealers-2026-11 draft: verify"
+  "note": "Service numbers from the Honda Moove 110 parts catalogue (NFC110CBTF).",
+  "pop": 4,
+  "status": "rti-12438-2026 preview: sourced"
+ },
+ {
+  "id": "honda-airblade150",
+  "brand": "Honda",
+  "name": "Air Blade 150",
+  "market": "VN (ASEAN)",
+  "generation": "2020-2022 K1F",
+  "years": "2020–2022",
+  "cc": 150,
+  "seg": "auto",
+  "catalogue_code": "ACA150CAFM",
+  "family_codes": [
+   "K1F"
+  ],
+  "note": "Numbers from the Honda Air Blade 150 parts catalogue (ACA150CAFM).",
+  "pop": 3,
+  "status": "rti-12438-2026 preview: sourced"
+ },
+ {
+  "id": "suzuki-gn125",
+  "brand": "Suzuki",
+  "name": "GN125",
+  "market": "?",
+  "generation": "GN125E / GN125H",
+  "years": "?",
+  "cc": 125,
+  "seg": "manual",
+  "catalogue_code": "GN125E",
+  "family_codes": [],
+  "note": "Numbers from the Suzuki GN125E (1997) parts catalogue; most GN125s in the Maldives are the GN125H, so every number is to be checked.",
+  "pop": 3,
+  "status": "rti-12438-2026 preview: verify",
+  "notice": "These part numbers come from the GN125E catalogue. Most GN125s here are the GN125H, which may take different parts: send your frame number and we will check before ordering."
  }
 ];
 const PARTS = [
@@ -2334,11 +2369,12 @@ const PARTS = [
   "fits": [
    "honda-airblade125-ad-2023",
    "honda-airblade160-2022-2025",
-   "honda-scoopy110-th-2017-2020"
+   "honda-scoopy110-th-2017-2020",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "",
+  "note": "Air Blade 150 (ACA150): PH-type caliper; the 2PH type takes 06455-KVB-T01",
   "catalogue_name": "SHOE SET, BRAKE",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2023/ACA125CBFP_AD/Frame/FRONT-BRAKE-CALIPER/108067/F18/2/45722",
@@ -2347,7 +2383,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2024/ACA160CAFP/Frame/FRONT-BRAKE-CALIPER/108069/F18/2/49941",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Frame/FRONT-BRAKE-CALIPER/108349/F18/2/39115"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0229"
+  ]
  },
  {
   "id": "n0059",
@@ -2412,11 +2451,13 @@ const PARTS = [
    "honda-airblade125-vn-2013-2015",
    "honda-lead125-th-2022-k2t",
    "honda-scoopy110-th-2012-2016",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-moove-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "06455-KVB-912 = front pad for earlier Air Blade 110 (ANC110A 2008) / Click 110; ACA110B uses -T01. Check caliper.",
+  "note": "06455-KVB-912 = front pad for earlier Air Blade 110 (ANC110A 2008) / Click 110; ACA110B uses -T01. Check caliper.; Honda Moove 110 catalogue (NFC110CBTF); Air Blade 150 (ACA150): 2PH-type caliper; the PH type takes 06455-K46-N21",
   "catalogue_name": "PAD SET, FR. BRAKE",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2014/ACA125CBFE_V/Frame/FRONT-BRAKE-CALIPER/109074/F18/2/20741",
@@ -2428,7 +2469,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/WAVE/2008/ANC110ACT8/Frame/FRONT-BRAKE-CALIPER/107183/F12/2/49808",
    "https://autocare.mv/"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0207",
+   "d0257"
+  ]
  },
  {
   "id": "n0062",
@@ -2916,11 +2961,12 @@ const PARTS = [
    "honda-lead125-th-2022-k2t",
    "honda-scoopy110-th-2021-k2f",
    "honda-scoopy110-th-2024-cbtr",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "3 numbers in catalogue for this part (variant/supplier/colour): check frame no.",
+  "note": "3 numbers in catalogue for this part (variant/supplier/colour): check frame no.; Air Blade 150 (ACA150): the catalogue also lists 06430-KWN-900",
   "catalogue_name": "SHOE SET, BRAKE (NK)",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2023/ACA125CBFP_AD/Frame/REAR-WHEEL/108067/F2210/2/45722",
@@ -2932,7 +2978,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2024/ACF110CBTR_TH/Frame/REAR-WHEEL/108429/F2230/2/46880",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/REAR-WHEEL/108905/F2210/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0230"
+  ]
  },
  {
   "id": "n0082",
@@ -2949,11 +2998,12 @@ const PARTS = [
    "honda-wave125i-th-2012-2017-kyz",
    "honda-wave125i-th-2018-2022-k73",
    "honda-wave125i-th-2023-k1m",
-   "honda-wave125i-th-2024-k3f"
+   "honda-wave125i-th-2024-k3f",
+   "honda-wave100-autocare"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.",
+  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.; Wave 100 (NF100MDM5): same shoes front and rear",
   "catalogue_name": "SHOE SET, BRAKE (NISSIN)",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-MOTO/WAVE/2019/AFS110MDK/Frame/REAR-BRAKE-PANEL--SHOES/99798/F_18/2/38408",
@@ -2967,7 +3017,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2023/AFS125MSFP/Frame/REAR-BRAKE-PANEL--SHOES/108353/F18/2/48804",
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2024/AFS125MSFR/Frame/REAR-BRAKE-PANEL--SHOES/108352/F18/2/49545"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0216"
+  ]
  },
  {
   "id": "n0083",
@@ -3033,12 +3086,14 @@ const PARTS = [
    "honda-scoopy110-th-2017-2020",
    "honda-scoopy110-th-2021-k2f",
    "honda-zoomerx-2016-2017",
-   "honda-scoopy110-th-2024-cbtr"
+   "honda-scoopy110-th-2024-cbtr",
+   "honda-moove-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": 275,
   "stock": 1,
-  "note": "3 numbers in catalogue for this part (variant/supplier/colour): check frame no.; old note: Click 125/150, Beat, PCX150 and Air Blade 150.",
+  "note": "3 numbers in catalogue for this part (variant/supplier/colour): check frame no.; old note: Click 125/150, Beat, PCX150 and Air Blade 150.; Honda Moove 110 catalogue (NFC110CBTF); Air Blade 150 (ACA150): listed in the catalogue alongside 06430-K44-V80",
   "catalogue_name": "SHOE SET, BRAKE (JB)",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2014/ACA125CBFE_V/Frame/REAR-WHEEL/109074/F2210/2/20741",
@@ -3053,7 +3108,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2024/ACF110CBTR_TH/Frame/REAR-WHEEL/108429/F2230/2/46880"
   ],
   "old_id": "p026",
-  "price_flag": "kept_from_p026"
+  "price_flag": "kept_from_p026",
+  "merged_from": [
+   "d0208",
+   "d0258"
+  ]
  },
  {
   "id": "n0086",
@@ -6869,15 +6928,18 @@ const PARTS = [
   "name": "Battery (WTZ6V)",
   "oem": "31500-K66-V04",
   "v": 1,
-  "alts": [],
+  "alts": [
+   "31500-K66-V03"
+  ],
   "fits": [
    "honda-airblade125-ad-2023",
    "honda-airblade160-2022-2025",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.",
+  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.; Air Blade 150 (ACA150): the parts catalogue PDF shows 31500-K66-V03",
   "catalogue_name": "BATTERY (WTZ6V) (LE LONG VIETNAM)",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2023/ACA125CBFP_AD/Frame/BATTERY/108067/F40/2/45722",
@@ -6886,7 +6948,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2024/ACA160CAFP/Frame/BATTERY/108069/F40/2/49941",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/BATTERY/108905/F40/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0231"
+  ]
  },
  {
   "id": "n0233",
@@ -7023,11 +7088,12 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-pcx150-th-2014-2017",
-   "honda-zoomerx-2016-2017"
+   "honda-zoomerx-2016-2017",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.; 3 numbers in catalogue for this part (variant/supplier/colour): check frame no.",
+  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.; 3 numbers in catalogue for this part (variant/supplier/colour): check frame no.; Honda Moove 110 catalogue (NFC110CBTF)",
   "catalogue_name": "BATTERY YTZ6V",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/150-SCOOTER/PCX/2015/WW150F_TH/Frame/BATTERY/108562/F40/2/47723",
@@ -7035,7 +7101,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/150-SCOOTER/PCX/2015/WW150F_TH/Frame/BATTERY/108562/F40/2/47723",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Frame/TOOLS--BATTERY-BOX/99723/F_40/2/36684"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0209"
+  ]
  },
  {
   "id": "n0238",
@@ -9268,11 +9337,12 @@ const PARTS = [
    "honda-scoopy110-th-2012-2016",
    "honda-scoopy110-th-2017-2020",
    "honda-zoomerx-2016-2017",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "",
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
   "catalogue_name": "ELEMENT COMP, AIR/",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2014/ACF110SFE_TH/Frame/AIR-FILTER/101328/F_28/2/39404",
@@ -9282,7 +9352,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Frame/FRONT-COVER--AIR-CLEANER/99723/F_28/2/36684",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Frame/AIR-CLEANER/103320/F_28/2/39209"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0203"
+  ]
  },
  {
   "id": "n0331",
@@ -10141,7 +10214,7 @@ const PARTS = [
   ],
   "tier": "genuine",
   "price": null,
-  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.; VERIFY: Maldives retail listing; number as published by retailer, not checked against a Honda fiche; catalogue: Maldives retailer listing",
+  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.; Honda Moove 110 catalogue (NFC110CBTF)",
   "catalogue_name": "GASKET, CYLINDER HEAD",
   "priority": "B",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2014/ACF110SFE_TH/Engine/CYLINDER-HEAD/101328/E_03/1/39404",
@@ -10154,7 +10227,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0047"
+   "d0047",
+   "d0259"
   ]
  },
  {
@@ -10597,12 +10671,13 @@ const PARTS = [
    "Bando K36"
   ],
   "fits": [
-   "honda-pcx150-th-2014-2017"
+   "honda-pcx150-th-2014-2017",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": 645,
   "stock": 1,
-  "note": "old note: Also fits Vario 150, Click 150 and Air Blade 150.",
+  "note": "old note: Also fits Vario 150, Click 150 and Air Blade 150.; Honda Air Blade 150 catalogue (ACA150CAFM)",
   "catalogue_name": "BELT, DRIVE",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/150-SCOOTER/PCX/2015/WW150F_TH/Engine/CLUTCH/108562/E17/1/47723",
@@ -10610,7 +10685,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/150-SCOOTER/PCX/2015/WW150F_TH/Engine/CLUTCH/108562/E17/1/47723"
   ],
   "old_id": "p005",
-  "price_flag": "kept_from_p005"
+  "price_flag": "kept_from_p005",
+  "merged_from": [
+   "d0224"
+  ]
  },
  {
   "id": "n0388",
@@ -10645,12 +10723,13 @@ const PARTS = [
   ],
   "fits": [
    "honda-scoopy110-th-2017-2020",
-   "honda-zoomerx-2016-2017"
+   "honda-zoomerx-2016-2017",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": 485,
   "stock": 1,
-  "note": "old note: Beat FI and Wave 110i automatic.",
+  "note": "old note: Beat FI and Wave 110i automatic.; Honda Moove 110 catalogue (NFC110CBTF)",
   "catalogue_name": "BELT, DRIVE",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Engine/CLUTCH/108349/E17/1/39115",
@@ -10659,7 +10738,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Engine/CLUTCH/99723/E_17/1/36684"
   ],
   "old_id": "p002",
-  "price_flag": "kept_from_p002"
+  "price_flag": "kept_from_p002",
+  "merged_from": [
+   "d0202"
+  ]
  },
  {
   "id": "n0390",
@@ -11152,11 +11234,12 @@ const PARTS = [
   "fits": [
    "honda-airblade125-ad-2023",
    "honda-airblade160-2022-2025",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "",
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
   "catalogue_name": "FILTER SET",
   "priority": "C",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2023/ACA125CBFP_AD/Frame/FUEL-TANK/108067/F26/2/45722",
@@ -11165,7 +11248,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2024/ACA160CAFP/Frame/FUEL-TANK/108069/F26/2/49941",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/FUEL-TANK/108905/F26/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0234"
+  ]
  },
  {
   "id": "n0412",
@@ -11218,11 +11304,12 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-scoopy110-th-2012-2016",
-   "honda-winnerr150-vn-2024"
+   "honda-winnerr150-vn-2024",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "",
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
   "catalogue_name": "FILTER SET",
   "priority": "C",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2014/ACF110SFE_TH/Frame/FUEL-TANK/101328/F_26/2/39404",
@@ -11230,7 +11317,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2014/ACF110SFE_TH/Frame/FUEL-TANK/101328/F_26/2/39404",
    "https://www.bike-parts-honda.com/honda-motorcycle/150-MOTO/WINNER/2024/FS150FAR/Frame/FUEL-TANK/108996/F21/2/50263"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0212"
+  ]
  },
  {
   "id": "n0415",
@@ -11716,18 +11806,22 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-wave-alpha110-2017-2022"
+   "honda-wave-alpha110-2017-2022",
+   "honda-wave100-autocare"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "",
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
   "catalogue_name": "SCREEN, OIL FILTER",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-MOTO/WAVE/2019/AFS110MDK/Engine/OIL-FILTER--OIL-PAN--OIL-PUMP/99798/E_14/1/38408",
   "sources": [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-MOTO/WAVE/2019/AFS110MDK/Engine/OIL-FILTER--OIL-PAN--OIL-PUMP/99798/E_14/1/38408"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0215"
+  ]
  },
  {
   "id": "n0434",
@@ -11741,11 +11835,12 @@ const PARTS = [
    "honda-scoopy110-th-2012-2016",
    "honda-scoopy110-th-2017-2020",
    "honda-zoomerx-2016-2017",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.",
+  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.; Honda Moove 110 catalogue (NFC110CBTF)",
   "catalogue_name": "SCREEN, OIL FILTER",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2014/ACA125CBFE_V/Engine/--LEFT-CRANKCASE/109074/E1920/1/20741",
@@ -11756,7 +11851,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Engine/LEFT-CRANKCASE/99723/E_19_20/1/36684",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Engine/LEFT-CRANKCASE/103320/E_19_20/1/39209"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0206"
+  ]
  },
  {
   "id": "n0435",
@@ -11827,11 +11925,12 @@ const PARTS = [
    "honda-airblade125-vn-2013-2015",
    "honda-pcx150-th-2014-2017",
    "honda-scoopy110-th-2012-2016",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.",
+  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.; Honda Air Blade 150 catalogue (ACA150CAFM)",
   "catalogue_name": "SCREEN, OIL FILTER",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2014/ACA125CBFE_V/Engine/--LEFT-CRANKCASE/109074/E1920/1/20741",
@@ -11841,7 +11940,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2014/ACF110SFE_TH/Engine/LEFT-CRANKCASE/101328/E_19_20/1/39404",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Engine/LEFT-CRANKCASE/103320/E_19_20/1/39209"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0228"
+  ]
  },
  {
   "id": "n0438",
@@ -12161,11 +12263,12 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-airblade125-vn-2013-2015",
-   "honda-pcx150-th-2014-2017"
+   "honda-pcx150-th-2014-2017",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.; catalogue name truncated at 25 chars; catalogue name truncated at 25 chars",
+  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.; catalogue name truncated at 25 chars; catalogue name truncated at 25 chars; Honda Air Blade 150 catalogue (ACA150CAFM)",
   "catalogue_name": "PLUG, SPARK (CPR7EA-9) (N",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2014/ACA125CBFE_V/Engine/CYLINDER-HEAD/109074/E3/1/20741",
@@ -12173,7 +12276,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2014/ACA125CBFE_V/Engine/CYLINDER-HEAD/109074/E3/1/20741",
    "https://www.bike-parts-honda.com/honda-motorcycle/150-SCOOTER/PCX/2015/WW150F_TH/Engine/CYLINDER-HEAD/108562/E3/1/47723"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0223"
+  ]
  },
  {
   "id": "n0450",
@@ -12230,11 +12336,12 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-scoopy110-th-2017-2020",
-   "honda-zoomerx-2016-2017"
+   "honda-zoomerx-2016-2017",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.; catalogue name truncated at 25 chars; catalogue name truncated at 25 chars",
+  "note": "2 numbers in catalogue for this part (variant/supplier/colour): check frame no.; catalogue name truncated at 25 chars; catalogue name truncated at 25 chars; Honda Moove 110 catalogue (NFC110CBTF)",
   "catalogue_name": "PLUG, SPARK (MR8C-9N) (NG",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Engine/CYLINDER-HEAD/108349/E3/1/39115",
@@ -12242,7 +12349,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Engine/CYLINDER-HEAD/108349/E3/1/39115",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Engine/CYLINDER-HEAD-COVER/99723/E_03/1/36684"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0201"
+  ]
  },
  {
   "id": "n0453",
@@ -13305,18 +13415,22 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-pcx150-th-2014-2017"
+   "honda-pcx150-th-2014-2017",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "",
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
   "catalogue_name": "ROLLER SET, WEIGHT",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/150-SCOOTER/PCX/2015/WW150F_TH/Engine/VARIATOR/108562/E16/1/47723",
   "sources": [
    "https://www.bike-parts-honda.com/honda-motorcycle/150-SCOOTER/PCX/2015/WW150F_TH/Engine/VARIATOR/108562/E16/1/47723"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0226"
+  ]
  },
  {
   "id": "n0501",
@@ -13327,11 +13441,12 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-scoopy110-th-2017-2020",
-   "honda-zoomerx-2016-2017"
+   "honda-zoomerx-2016-2017",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "",
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
   "catalogue_name": "ROLLER SET, WEIGHT",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Engine/VARIATOR/108349/E16/1/39115",
@@ -13339,7 +13454,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Engine/VARIATOR/108349/E16/1/39115",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Engine/VARIATOR--KICK-STARTER-SPINDLE/99723/E_16/1/36684"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0204"
+  ]
  },
  {
   "id": "n0502",
@@ -13559,11 +13677,12 @@ const PARTS = [
   "fits": [
    "honda-scoopy110-th-2017-2020",
    "honda-scoopy110-th-2021-k2f",
-   "honda-scoopy110-th-2024-cbtr"
+   "honda-scoopy110-th-2024-cbtr",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "",
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
   "catalogue_name": "TIRE, FR. (DUNLOP) (100/90-12 59J)",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Frame/FRONT-WHEEL/108349/F2040/2/39115",
@@ -13572,7 +13691,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2023/ACF110CBTP_TH/Frame/FRONT-WHEEL/108406/F2040/2/46877",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2024/ACF110CBTR_TH/Frame/FRONT-WHEEL/108429/F2040/2/46880"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0210"
+  ]
  },
  {
   "id": "n0512",
@@ -14006,11 +14128,12 @@ const PARTS = [
   "fits": [
    "honda-scoopy110-th-2017-2020",
    "honda-scoopy110-th-2021-k2f",
-   "honda-scoopy110-th-2024-cbtr"
+   "honda-scoopy110-th-2024-cbtr",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
-  "note": "",
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
   "catalogue_name": "TIRE, RR. (DUNLOP) (110/90-12 64J)",
   "priority": "A",
   "source_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Frame/REAR-WHEEL/108349/F2230/2/39115",
@@ -14019,7 +14142,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2023/ACF110CBTP_TH/Frame/REAR-WHEEL/108406/F2230/2/46877",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2024/ACF110CBTR_TH/Frame/REAR-WHEEL/108429/F2230/2/46880"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "d0211"
+  ]
  },
  {
   "id": "n0531",
@@ -17627,7 +17753,7 @@ const PARTS = [
   ],
   "tier": "genuine",
   "price": null,
-  "note": "VERIFY: Maldives retail listing; number as published by retailer, not checked against a Honda fiche; catalogue: Maldives retailer listing",
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Maldives retail listing; catalogue: Maldives retailer listing",
   "catalogue_name": "",
   "priority": "B",
   "source_url": "https://autocare.mv/product/piston-mooveno13101-k44-v00",
@@ -17635,7 +17761,7 @@ const PARTS = [
    "https://autocare.mv/product/piston-mooveno13101-k44-v00"
   ],
   "askPrice": true,
-  "confirmed": "verify",
+  "confirmed": "yes",
   "added_by": "dealers-2026-11"
  },
  {
@@ -17650,7 +17776,7 @@ const PARTS = [
   ],
   "tier": "genuine",
   "price": null,
-  "note": "VERIFY: Maldives retail listing; number as published by retailer, not checked against a Honda fiche; catalogue: Maldives retailer listing",
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Maldives retail listing; catalogue: Maldives retailer listing",
   "catalogue_name": "",
   "priority": "B",
   "source_url": "https://autocare.mv/product/ringset-mooveno13011-k44-v00",
@@ -17658,7 +17784,7 @@ const PARTS = [
    "https://autocare.mv/product/ringset-mooveno13011-k44-v00"
   ],
   "askPrice": true,
-  "confirmed": "verify",
+  "confirmed": "yes",
   "added_by": "dealers-2026-11"
  },
  {
@@ -17673,7 +17799,7 @@ const PARTS = [
   ],
   "tier": "genuine",
   "price": null,
-  "note": "VERIFY: Maldives retail listing; number as published by retailer, not checked against a Honda fiche; catalogue: Maldives retailer listing",
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Maldives retail listing; catalogue: Maldives retailer listing",
   "catalogue_name": "",
   "priority": "B",
   "source_url": "https://autocare.mv/product/shaft-drive-moove-scoopy-i-zoomer-xno23411-kzl-930",
@@ -17681,7 +17807,7 @@ const PARTS = [
    "https://autocare.mv/product/shaft-drive-moove-scoopy-i-zoomer-xno23411-kzl-930"
   ],
   "askPrice": true,
-  "confirmed": "verify",
+  "confirmed": "yes",
   "added_by": "dealers-2026-11"
  },
  {
@@ -17719,7 +17845,7 @@ const PARTS = [
   ],
   "tier": "genuine",
   "price": null,
-  "note": "VERIFY: Maldives retail listing; number as published by retailer, not checked against a Honda fiche; catalogue: Maldives retailer listing",
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Maldives retail listing; catalogue: Maldives retailer listing",
   "catalogue_name": "",
   "priority": "B",
   "source_url": "https://autocare.mv/product/front-shock-pipe-wave-100-no51410-krs-971",
@@ -17727,7 +17853,7 @@ const PARTS = [
    "https://autocare.mv/product/front-shock-pipe-wave-100-no51410-krs-971"
   ],
   "askPrice": true,
-  "confirmed": "verify",
+  "confirmed": "yes",
   "added_by": "dealers-2026-11"
  },
  {
@@ -18718,6 +18844,686 @@ const PARTS = [
   "askPrice": true,
   "confirmed": "yes",
   "added_by": "dealers-2026-11"
+ },
+ {
+  "id": "d0205",
+  "cat": "cvt",
+  "name": "Clutch weight set",
+  "oem": "22535-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0213",
+  "cat": "engine",
+  "name": "Spark plug (NGK C6HSA)",
+  "oem": "98056-56713",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0214",
+  "cat": "engine",
+  "name": "Air filter element",
+  "oem": "17205-GN5-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0217",
+  "cat": "drive",
+  "name": "Drive chain 428-100L",
+  "oem": "40530-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0218",
+  "cat": "drive",
+  "name": "Front sprocket 14T",
+  "oem": "23801-GF6-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0219",
+  "cat": "drive",
+  "name": "Rear sprocket 36T",
+  "oem": "41201-KRS-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0220",
+  "cat": "elec",
+  "name": "Battery (6N2A-2C-4)",
+  "oem": "31500-GBG-970",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0221",
+  "cat": "control",
+  "name": "Throttle cable",
+  "oem": "17910-KRS-970",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0222",
+  "cat": "control",
+  "name": "Front brake cable",
+  "oem": "45450-KRS-690",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0225",
+  "cat": "engine",
+  "name": "Air filter element",
+  "oem": "17210-K29-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0227",
+  "cat": "cvt",
+  "name": "Clutch weight set",
+  "oem": "22535-KTF-980",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0232",
+  "cat": "tyre",
+  "name": "Front tyre (90/80-14M/C 43P)",
+  "oem": "44711-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0233",
+  "cat": "tyre",
+  "name": "Rear tyre (100/80-14M/C 48P)",
+  "oem": "42711-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150CAFM)",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0235",
+  "cat": "engine",
+  "name": "Oil filter",
+  "oem": "16510-05240",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026",
+  "bnf": {
+   "kind": "filter_exact",
+   "sku": "FIL1598",
+   "brand": "OSK",
+   "pn": "16510-05240",
+   "avail": "low",
+   "matches": [
+    {
+     "sku": "FIL1598",
+     "brand": "OSK",
+     "pn": "16510-05240",
+     "avail": "low"
+    }
+   ]
+  }
+ },
+ {
+  "id": "d0236",
+  "cat": "engine",
+  "name": "Air filter element",
+  "oem": "13780-38301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0237",
+  "cat": "engine",
+  "name": "Spark plug (NGK D8EA)",
+  "oem": "09482-00144",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0238",
+  "cat": "brake",
+  "name": "Front brake pads",
+  "oem": "59300-04831",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0239",
+  "cat": "brake",
+  "name": "Rear brake shoes",
+  "oem": "54400-07870",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0240",
+  "cat": "drive",
+  "name": "Drive chain 428, 124 links",
+  "oem": "27600-29B20-124",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue, 428 chain with 124 links; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0241",
+  "cat": "drive",
+  "name": "Front sprocket 14T",
+  "oem": "27511-41310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0242",
+  "cat": "drive",
+  "name": "Rear sprocket 42T",
+  "oem": "64511-12B02",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0243",
+  "cat": "elec",
+  "name": "Battery 12V 8Ah",
+  "oem": "33610-10360",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0244",
+  "cat": "control",
+  "name": "Clutch cable",
+  "oem": "58200-05391",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0245",
+  "cat": "tyre",
+  "name": "Front tyre 2.75-18",
+  "oem": "55100-12B00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue size 2.75-18; some local GN125s run a 110/90 front, so check",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0246",
+  "cat": "tyre",
+  "name": "Rear tyre 3.50-16",
+  "oem": "65100-05320",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue size 3.50-16; some local GN125s run a 90/90 rear, so check",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0247",
+  "cat": "engine",
+  "name": "Spark plug NGK CR6HSA",
+  "oem": "CR6HSA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "oem-alt",
+  "price": null,
+  "note": "Yamaha Fino 125 (BB9) owner's manual",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0248",
+  "cat": "elec",
+  "name": "Battery YTZ4V",
+  "oem": "YTZ4V",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "oem-alt",
+  "price": null,
+  "note": "Yamaha Fino 125 (BB9) owner's manual",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0249",
+  "cat": "tyre",
+  "name": "Tyre 70/90-14M/C 34P, front",
+  "oem": "70/90-14",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "oem-alt",
+  "price": null,
+  "note": "Yamaha Fino 125 (BB9) owner's manual",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0250",
+  "cat": "tyre",
+  "name": "Tyre 80/90-14M/C 40P, rear",
+  "oem": "80/90-14",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "oem-alt",
+  "price": null,
+  "note": "Yamaha Fino 125 (BB9) owner's manual",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0251",
+  "cat": "cvt",
+  "name": "V-belt, drive (Fino 125)",
+  "oem": "BB9-E7641-00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: number seen on public Yamaha parts listings titled for BB9 Fino 125; confirm against the frame number",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0252",
+  "cat": "engine",
+  "name": "Air filter element (Fino 125)",
+  "oem": "BB9-E4450-00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: number seen on public Yamaha parts listings titled for BB9; confirm against the frame number",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0253",
+  "cat": "cvt",
+  "name": "Roller weights 11 g (Fino 125)",
+  "oem": "BB9-E7632-01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: number seen on public Yamaha parts listings; confirm against the frame number",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0254",
+  "cat": "brake",
+  "name": "Front brake pads",
+  "oem": "2BM-F5805-00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: number seen on public Yamaha parts listings for Fino FI 125; confirm against the frame number",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0255",
+  "cat": "brake",
+  "name": "Rear brake shoes",
+  "oem": "5MX-F530K-00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: public listings mention the Fino 125; fitment not confirmed, check the frame number",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "d0256",
+  "cat": "cvt",
+  "name": "V-belt, drive (Fino 115)",
+  "oem": "54P-E7641-00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "mio125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Fino 115 belt; Fino 125 uses BB9-E7641-00. Number seen on public Yamaha parts listings for the Fino FI 115 / Mio J 115",
+  "catalogue_name": "",
+  "priority": "A",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-2026"
  }
 ];
 const ZONES = [

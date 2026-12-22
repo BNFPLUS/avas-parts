@@ -42,6 +42,20 @@ BNF PLUS stock tag that links to the impeller. Ported BNF stock tags (22 equipme
 filters, 2 bike bearings) come from `src-data/bnf/bnf-tags.json`. Every belt and
 impeller is ask-for-price, with no photo and no source link.
 
+### RTI 12438 catalogue gaps (preview)
+
+Rows `d0201`–`d0259` and `md0201`–`md0230` in `src-data/data-dealers-next.js`
+(`added_by: "rti-12438-2026"`) fill the biggest gaps in the registered fleet:
+Honda Moove 110 and Wave 100 (renamed from the Auto Care stubs), a new Air Blade 150,
+the Suzuki GN125 (all numbers verify: GN125E catalogue, fleet mostly GN125H), and Fino 115 / 125
+on the old `mio125` id. Marine diesel adds the small Yanmars: 3TM, 4CH, SB12 / SP12 and
+2T with parts, and 2TE, 2SM and 3SM as empty ask-for-price engines. A number already on the
+site merges onto that part. New rows ask for a price and carry no source link and no photo.
+`merge-dealers.js` now keeps existing dealer models and rows in step with the dealer
+file, so renames and catalogue confirmations reach `data.js`. BNF PLUS tags for the
+Yanmar filters and V-belts and the GN125 oil filter are in `src-data/bnf/bnf-tags.json`.
+The SB12 impeller links to IMP1008 through the xref matcher.
+
 ---
 
 ## 1. The market

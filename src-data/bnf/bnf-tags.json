@@ -242,6 +242,25 @@
      }
     ]
    }
+  },
+  {
+   "id": "d0235",
+   "oem": "16510-05240",
+   "bnf": {
+    "kind": "filter_exact",
+    "sku": "FIL1598",
+    "brand": "OSK",
+    "pn": "16510-05240",
+    "avail": "low",
+    "matches": [
+     {
+      "sku": "FIL1598",
+      "brand": "OSK",
+      "pn": "16510-05240",
+      "avail": "low"
+     }
+    ]
+   }
   }
  ],
  "equipment": [
@@ -700,6 +719,126 @@
       "sku": "FIL1397",
       "brand": "FLEETGUARD",
       "pn": "LF3345",
+      "avail": "indent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m01199",
+   "oem": "127695-35150",
+   "bnf": {
+    "kind": "filter_exact",
+    "sku": "FIL1259",
+    "brand": "OSK",
+    "pn": "O-3139",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1259",
+      "brand": "OSK",
+      "pn": "O-3139",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "md0203",
+   "oem": "41650-502330",
+   "bnf": {
+    "kind": "filter_exact",
+    "sku": "FIL1137",
+    "brand": "OSK",
+    "pn": "F-5254",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1137",
+      "brand": "OSK",
+      "pn": "F-5254",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "md0225",
+   "oem": "123240-55750",
+   "bnf": {
+    "kind": "filter_exact",
+    "sku": "FIL1142",
+    "brand": "OSK",
+    "pn": "F-6233",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1142",
+      "brand": "OSK",
+      "pn": "F-6233",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "md0217",
+   "oem": "104500-55710",
+   "bnf": {
+    "kind": "filter_exact",
+    "sku": "FIL1551",
+    "brand": "OSK",
+    "pn": "F-Y67",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1551",
+      "brand": "OSK",
+      "pn": "F-Y67",
+      "avail": "stock"
+     },
+     {
+      "sku": "FIL1992",
+      "brand": "OSK",
+      "pn": "F-Y68",
+      "avail": "indent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "md0206",
+   "oem": "25132-004300",
+   "bnf": {
+    "kind": "belt_exact",
+    "sku": "BLT078",
+    "brand": "MITSUSMI",
+    "pn": "A43",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "BLT078",
+      "brand": "MITSUSMI",
+      "pn": "A43",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m01165",
+   "oem": "25132-004000",
+   "bnf": {
+    "kind": "belt_exact",
+    "sku": "BLT075",
+    "brand": "MITSUSMI",
+    "pn": "A40",
+    "avail": "indent",
+    "matches": [
+     {
+      "sku": "BLT075",
+      "brand": "MITSUSMI",
+      "pn": "A40",
       "avail": "indent"
      }
     ]

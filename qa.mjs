@@ -447,8 +447,18 @@ const cfIds = await page.evaluate(() => MODELS.filter(m => m.brand === "CFMoto")
 const cfN = await page.locator(".card").count();
 ok(cfN > 0 && (await fitCheck(cfIds)).length === 0, `CFMoto make shows CFMoto parts (${cfN})`);
 ok(await page.locator('#brandChips [data-brand="Keeway"]').count() === 1, "Keeway make chip shown");
-ok(await page.locator('#brandChips [data-brand="Suzuki"]').count() === 0, "makes with no models still hidden (Suzuki)");
+/* Suzuki had no bike models until the GN125 (RTI 12438 preview); a make chip
+   shows only when the make has models. */
+ok(await page.locator('#brandChips [data-brand="Suzuki"]').count() === 1, "Suzuki make chip shown now that the GN125 is listed");
+ok(await page.evaluate(() => BRANDS.filter(b => MODELS.some(m => m.brand === b)).length) === await page.locator('#brandChips [data-brand]').count(),
+   "one make chip per make with models, none for makes without");
 const BIKES = [
+  /* RTI 12438 preview models first: the Aerox Alpha check below reads the last page. */
+  ["Suzuki", "suzuki-gn125", "GN125"],
+  ["Honda", "honda-airblade150", "Air Blade 150"],
+  ["Honda", "honda-moove-autocare", "Moove 110"],
+  ["Honda", "honda-wave100-autocare", "Wave 100"],
+  ["Yamaha", "mio125", "Fino 115 / 125"],
   ["CFMoto", "cfmoto-300sr-cf300-3-my22", "300SR"],
   ["Keeway", "keeway-vieste-300-xdv-e5", "Vieste 300 XDV"],
   ["Yamaha", "yamaha-exciter155-vva-b5v", "Exciter 155 VVA"],
@@ -706,10 +716,50 @@ console.log("\nBelt and impeller search from the default page");
   await finds("A68", ["BLT504"]);
   await finds("B87", ["BLT518"]);
   await finds("IMP1036", ["IMP1036"]);
+  await finds("16510-05240", ["d0235"]);
+  await finds("104211-42071", ["md0218", "IMP1008"]);
   await finds("125613-42762", ["IMP1043", "IMP1002", "m01249"]);
   await finds("3897337", ["IMP1036", "m00020"]);
   await finds("8PK1440", ["BLT443"]);
   await pg.screenshot({ path: path.join(shots, "15-search-8pk1440.png") });
+  await pg.close();
+}
+
+console.log("\nRTI 12438 gaps: small Yanmar diesels and BNF tags");
+{
+  const pg = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  pg.on("pageerror", e => errors.push("pageerror(rti): " + e.message));
+  await pg.goto(url + "?v=marine_diesel&m=yanmar-sb12");
+  await pg.waitForSelector(".eqcard", { timeout: 8000 });
+  const yChips = await pg.locator("#modelChips [data-model]").evaluateAll(els => els.map(e => e.dataset.model));
+  ok(yChips.slice(0, 8).join() === "yanmar-sb12,yanmar-2t,yanmar-2te,yanmar-2sm,yanmar-3tm,yanmar-3sm,yanmar-4ch,yanmar-6ch-hte3",
+     `Yanmar Step 2: small diesels first, smallest first (${yChips.slice(0, 8).join(", ")})`);
+  await pg.waitForFunction(() => PART_BY_ID.md0218 && PART_BY_ID.md0218.bnfImp, null, { timeout: 8000 });
+  await pg.evaluate(() => renderResults());
+  ok(await pg.locator(".card").count() === 6, "SB12 / SP12 lists 6 parts");
+  ok(/IMP1008 · in stock/.test(await pg.locator(".eqcard", { has: pg.locator('[data-detail="md0218"]') }).locator(".refs").innerText()), "SB12 impeller 104211-42071 links to IMP1008 (in stock)");
+  ok(/FIL1551/.test(await pg.locator(".eqcard", { has: pg.locator('[data-detail="md0217"]') }).locator(".refs").innerText()), "SB12 fuel filter shows FIL1551");
+  await pg.click('#modelChips [data-model="yanmar-3tm"]');
+  await pg.waitForTimeout(250);
+  const tmText = await pg.locator("#grid").innerText();
+  ok(await pg.locator(".card").count() === 9 && !/sea water pump impeller/i.test(tmText), `3TM lists 9 parts and no impeller (${await pg.locator(".card").count()})`);
+  await pg.click('#modelChips [data-model="yanmar-4ch"]');
+  await pg.waitForTimeout(250);
+  ok(await pg.locator(".card").count() === 7, "4CH series lists 7 parts");
+  await pg.click('#modelChips [data-model="yanmar-2te"]');
+  await pg.waitForTimeout(250);
+  const ask = await pg.locator("#askEngine").getAttribute("href");
+  ok(await pg.locator(".card").count() === 0 && await pg.locator(".emptymodel h3").textContent() === "Ask for a price" &&
+     ask.startsWith("https://wa.me/9609600000?text=") && decodeURIComponent(ask).includes("Yanmar 2TE"), "Yanmar 2TE is empty and asks for a price on WhatsApp");
+  ok((await outsideLinks(pg, "main")).length === 0, "no outside link on the Yanmar pages");
+  await pg.goto(url);
+  await pg.waitForTimeout(300);
+  await pg.click('#brandChips [data-brand="Suzuki"]');
+  await pg.waitForTimeout(150);
+  await pg.click('#modelChips [data-model="suzuki-gn125"]');
+  await pg.waitForTimeout(250);
+  ok(/FIL1598/.test(await pg.locator(".card", { has: pg.locator('[data-detail="d0235"]') }).locator(".refs").innerText()), "GN125 oil filter shows FIL1598");
+  ok(await pg.locator('#grid img').count() === 0, "GN125 parts carry no photo");
   await pg.close();
 }
 
