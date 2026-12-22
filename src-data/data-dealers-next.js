@@ -105,13 +105,13 @@ const DEALER_MODELS = [
    "KTL"
   ],
   "note": "Service numbers from the Honda Wave 100 parts catalogue (NF100MDM5); the piston and oil bolt numbers are retail-listing numbers still to be confirmed.",
-  "pop": 3,
+  "pop": 5,
   "status": "rti-12438-2026 preview: sourced"
  },
  {
   "id": "honda-dream-autocare",
   "brand": "Honda",
-  "name": "Dream (Auto Care numbers)",
+  "name": "Dream 100",
   "market": "?",
   "generation": "?",
   "years": "?",
@@ -129,7 +129,7 @@ const DEALER_MODELS = [
  {
   "id": "honda-click-autocare",
   "brand": "Honda",
-  "name": "Click 110i (Auto Care numbers)",
+  "name": "Click 110i",
   "market": "TH/VN",
   "generation": "?",
   "years": "?",
@@ -160,7 +160,7 @@ const DEALER_MODELS = [
    "K16"
   ],
   "note": "Service numbers from the Honda Moove 110 parts catalogue (NFC110CBTF).",
-  "pop": 4,
+  "pop": 5,
   "status": "rti-12438-2026 preview: sourced"
  },
  {

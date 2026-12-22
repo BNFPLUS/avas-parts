@@ -12,18 +12,25 @@ const PART_BY_ID  = Object.fromEntries(PARTS.map(p => [p.id, p]));
 /* ---------- Verticals: bikes live in data.js; everything else (outboards,
    marine diesel, jet skis, generators, pumps, machinery) is in data-equip.js,
    which is only fetched when someone asks for it. Belts and impellers (BNF PLUS
-   stock, bnf: true) are in data-bnf.js, fetched the same way. ---------- */
+   stock, bnf: true) are in data-bnf.js, fetched the same way.
+   row: the picker row the button sits in. "fix" (What are you fixing?) is for
+   vehicles and machines; "product" (Browse by product) is for part types. A new
+   product category is one more line with row: "product". ---------- */
 const VERTICALS_UI = [
-  { id: "bikes",         name: "Bikes",                  unit: "bike",    pick: "model" },
-  { id: "outboards",     name: "Outboards",              unit: "engine",  pick: "engine" },
-  { id: "marine_diesel", name: "Marine diesel",          unit: "engine",  pick: "engine" },
-  { id: "jetski",        name: "Jet skis",               unit: "ski",     pick: "ski" },
-  { id: "generators",    name: "Generators",             unit: "set",     pick: "generator set" },
-  { id: "pumps",         name: "Pumps & power products", unit: "machine", pick: "pump or engine" },
-  { id: "machinery",     name: "Heavy machinery",        unit: "machine", pick: "machine" },
-  { id: "belts",         name: "Belts",                  unit: "belt",    pick: "size", bnf: true },
-  { id: "impellers",     name: "Impellers",              unit: "impeller", pick: "engine", bnf: true },
+  { id: "bikes",         name: "Bikes",                  unit: "bike",    pick: "model",          row: "fix" },
+  { id: "outboards",     name: "Outboards",              unit: "engine",  pick: "engine",         row: "fix" },
+  { id: "marine_diesel", name: "Marine diesel",          unit: "engine",  pick: "engine",         row: "fix" },
+  { id: "jetski",        name: "Jet skis",               unit: "ski",     pick: "ski",            row: "fix" },
+  { id: "generators",    name: "Generators",             unit: "set",     pick: "generator set",  row: "fix" },
+  { id: "pumps",         name: "Pumps & power products", unit: "machine", pick: "pump or engine", row: "fix" },
+  { id: "machinery",     name: "Heavy machinery",        unit: "machine", pick: "machine",        row: "fix" },
+  { id: "belts",         name: "Belts",                  unit: "belt",    pick: "size",           row: "product", bnf: true },
+  { id: "impellers",     name: "Impellers",              unit: "impeller", pick: "engine",        row: "product", bnf: true },
 ];
+const VERT_ROWS = { fix: "#vertChips", product: "#prodChips" };
+/* Bike models with pop 5 are marked "● common here" and listed first. pop is set
+   from the Maldives registration counts by model family (RTI 12438). */
+const COMMON_POP = 5;
 const VERT_BY_ID = Object.fromEntries(VERTICALS_UI.map(v => [v.id, v]));
 const EQ = { loaded: false, loading: null, failed: false, parts: [], models: [], cats: [] };
 const BN = { loaded: false, loading: null, failed: false, parts: [], groups: [], cats: [] };
@@ -225,7 +232,7 @@ function sameJob(part) {
    A <script> tag, not fetch(): it has to work from file:// too. */
 function integrateEquip() {
   const E = EQUIP;
-  E.verticals.forEach(v => { if (VERT_BY_ID[v.id]) Object.assign(VERT_BY_ID[v.id], { name: v.name, unit: v.unit }); });
+  E.verticals.forEach(v => { if (VERT_BY_ID[v.id]) Object.assign(VERT_BY_ID[v.id], { name: v.name, unit: v.unit, types: v.types }); });
   E.models.forEach(m => { MODEL_BY_ID[m.id] = m; });
   E.cats.forEach(c => { CAT_BY_ID[c.id] = c; });
   E.parts.forEach(p => { p._h = eqHaystack(p); PART_BY_ID[p.id] = p; });
@@ -305,10 +312,17 @@ const BNF_COPY = {
   },
 };
 
+/* The category buttons are built once; after that only aria-pressed changes.
+   Rebuilding them on every render dropped keyboard focus to the page body, so the next
+   Tab put the focus ring on Bikes. One state.vertical drives both rows, so
+   exactly one button across them is pressed. */
 function renderVerticals() {
-  $("#vertChips").innerHTML = VERTICALS_UI.map(v =>
-    `<button class="chip vchip" data-vertical="${v.id}" aria-pressed="${state.vertical === v.id}">${esc(v.name)}</button>`
-  ).join("");
+  for (const [row, sel] of Object.entries(VERT_ROWS)) {
+    const el = $(sel);
+    if (!el.childElementCount) el.innerHTML = VERTICALS_UI.filter(v => v.row === row).map(v =>
+      `<button type="button" class="chip vchip" data-vertical="${v.id}" aria-pressed="false">${esc(v.name)}</button>`).join("");
+  }
+  for (const b of $$(".vchip")) b.setAttribute("aria-pressed", String(b.dataset.vertical === state.vertical));
 }
 
 function renderHero() {
@@ -333,6 +347,7 @@ function renderHero() {
     `and what to check before you order. ` +
     (onlineCheckoutOn() ? `We confirm every price before you pay.` : `Every price is confirmed on WhatsApp.`);
   $("#step2Label").textContent = `Step 2 — pick the ${v.pick}`;
+  if (v.types) $("#step2Label").insertAdjacentHTML("beforeend", ` <span style="color:var(--hot)">●</span> = common here`);
 }
 
 /* Step 2 entries for a vertical: engines / machines, belt groups, or the
@@ -367,10 +382,15 @@ function renderEqPickers() {
   const count = {};
   st.parts.forEach(p => { if (p.vertical === state.vertical) partModels(p).forEach(id => { count[id] = (count[id] || 0) + 1; }); });
   const noun = (n) => bnf ? (n === 1 ? VERT_BY_ID[state.vertical].unit : VERT_BY_ID[state.vertical].unit + "s") : "parts";
-  $("#modelChips").innerHTML = list
-    .sort(byEngineSize)
-    .map(m => `<button class="chip" data-model="${esc(m.id)}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${count[m.id] || 0} ${noun(count[m.id] || 0)}</span></button>`)
-    .join("");
+  const types = VERT_BY_ID[state.vertical].types;
+  const chip = (m) => `<button class="chip${types && m.common ? " hotpick" : ""}" data-model="${esc(m.id)}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${count[m.id] || 0} ${noun(count[m.id] || 0)}</span></button>`;
+  if (!types) { $("#modelChips").innerHTML = list.sort(byEngineSize).map(chip).join(""); return; }
+  /* Heavy machinery: the make's machines under machine-type headings, in the
+     vertical's type order; "common here" machines first within each type. */
+  $("#modelChips").innerHTML = types.map(t => {
+    const ms = list.filter(m => m.machine_type === t).sort((a, b) => (b.common ? 1 : 0) - (a.common ? 1 : 0) || byEngineSize(a, b));
+    return ms.length ? `<div class="mtype">${esc(t)}</div>${ms.map(chip).join("")}` : "";
+  }).join("");
 }
 
 /* Step 2 engines: smallest first (hp, litres, kVA or cc from m.size), then
@@ -394,7 +414,7 @@ function renderPickers() {
   wrap.hidden = false;
   $("#modelChips").innerHTML = list
     .sort((a, b) => b.pop - a.pop || a.name.localeCompare(b.name))
-    .map(m => `<button class="chip${m.pop >= 5 ? " hotpick" : ""}" data-model="${m.id}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${m.cc}cc</span></button>`)
+    .map(m => `<button class="chip${m.pop >= COMMON_POP ? " hotpick" : ""}" data-model="${m.id}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${m.cc}cc</span></button>`)
     .join("");
 }
 
@@ -425,7 +445,10 @@ function stockLine(p) {
 /* Notes that say the fit depends on a serial, frame, hull or engine code. */
 const SERIAL_HINT = /serial|frame no|engine code|variant|\bhull\b|type range|verify engine/i;
 const needsSerial = (p) => SERIAL_HINT.test(p.note || "");
-const unverified = (p) => p.tier === "genuine-unverified";
+/* verifyFits: machines a merged number is still to be confirmed on, though it is
+   confirmed on others. Flagged only while one of those machines is selected. */
+const unverified = (p) => p.tier === "genuine-unverified" ||
+  !!(state.model && p.verifyFits && p.verifyFits.includes(state.model));
 const eqModelName = (m) => `${m.brand} ${m.name}`;
 
 function eqPlateHTML(oem) {
@@ -476,9 +499,13 @@ function refsDetailHTML(p) {
     const i = PART_BY_ID[sku.toLowerCase()];
     return `<div class="altrow"><span>${impRef(sku).replace(/ · [^<]*$/, "")}${i ? ` · ${esc(i.brand)} ${esc(i.oem)}` : ""}</span><span class="tag">${i ? esc(partAvail(i)) : ""}</span></div>`;
   }).join("");
+  /* filter_equiv: BNF PLUS lists the item against this number as a cross-
+     reference, not under the same number. More than one item: list them all. */
+  const skuLabel = p.bnf && p.bnf.kind === "filter_equiv" ? "Cross-reference:" : "Same number:";
+  const showRows = p.bnf && (!p.bnf.sku || ms.length > 1);
   return `<div class="dsec"><h4>BNF PLUS stock</h4>
-    ${p.bnf ? `<p class="hint"><b>${p.bnf.sku ? "Same number:" : `For ${esc(p.bnf.designation || "")}:`}</b> ${p.bnf.sku ? bnfSummary(p.bnf) : `${ms.length} matching item${ms.length === 1 ? "" : "s"}`}</p>
-      ${p.bnf.sku ? "" : `<div class="altlist">${rows}</div>${ms.length > 8 ? `<p class="hint">+${ms.length - 8} more matching items</p>` : ""}`}` : ""}
+    ${p.bnf ? `<p class="hint"><b>${p.bnf.sku ? skuLabel : `For ${esc(p.bnf.designation || "")}:`}</b> ${p.bnf.sku ? bnfSummary(p.bnf) : `${ms.length} matching item${ms.length === 1 ? "" : "s"}`}</p>
+      ${showRows ? `<div class="altlist">${rows}</div>${ms.length > 8 ? `<p class="hint">+${ms.length - 8} more matching items</p>` : ""}` : ""}` : ""}
     ${imps ? `<p class="hint"><b>Impellers that cross-reference this number:</b></p><div class="altlist">${imps}</div>` : ""}
     <p class="hint">BNF PLUS prices are not public. ${askPriceHint()}.</p>
   </div>`;

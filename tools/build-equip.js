@@ -13,6 +13,10 @@
      src-data/data-engine-range.js MODEL_META (Step 2 names + numeric sort size for outboards,
                                    marine diesel, jet skis, generators), RANGE_MODELS (engines
                                    sold in the Maldives with no public parts list; zero parts)
+     src-data/data-machinery-next.js MACHINERY_MODELS / MACHINERY_PARTS (Heavy machinery from
+                                   RTI 12438; same schema as the marine rows, no source links),
+                                   MACHINERY_META (type / RTI count / common flag for the
+                                   machines already listed), MACHINE_TYPES (Step 2 group order)
 
    Output: data-equip.js — one global, `var EQUIP = {verticals, cats, models, parts}`.
    The site loads it lazily; data.js (bikes) is untouched.
@@ -43,20 +47,25 @@ vm.runInContext(
   fs.readFileSync(path.join(root, "src-data/data-power-next.js"), "utf8") + "\n" +
   fs.readFileSync(path.join(root, "src-data/data-dealers-next.js"), "utf8") + "\n" +
   fs.readFileSync(path.join(root, "src-data/data-engine-range.js"), "utf8") + "\n" +
-  fs.readFileSync(path.join(root, "src-data/data-rti-full.js"), "utf8") +
+  fs.readFileSync(path.join(root, "src-data/data-rti-full.js"), "utf8") + "\n" +
+  fs.readFileSync(path.join(root, "src-data/data-machinery-next.js"), "utf8") +
   "\n;globalThis.__X = {VERTICALS, MARINE_CATS, MARINE_MODELS, MARINE_PARTS, POWER_MODELS, POWER_PARTS," +
-  " DEALER_MARINE_MODELS, DEALER_MARINE_PARTS, MODEL_META, RANGE_MODELS, RTI_FULL_MARINE_PARTS};",
+  " DEALER_MARINE_MODELS, DEALER_MARINE_PARTS, MODEL_META, RANGE_MODELS, RTI_FULL_MARINE_PARTS," +
+  " MACHINE_TYPES, MACHINERY_MODELS, MACHINERY_META, MACHINERY_PARTS, MACHINERY_NOTES};",
   ctx);
 const { VERTICALS, MARINE_CATS, POWER_MODELS, POWER_PARTS, DEALER_MARINE_MODELS, DEALER_MARINE_PARTS,
-  MODEL_META, RANGE_MODELS } = ctx.__X;
+  MODEL_META, RANGE_MODELS, MACHINE_TYPES, MACHINERY_MODELS, MACHINERY_META, MACHINERY_PARTS, MACHINERY_NOTES } = ctx.__X;
 /* Dealer marine rows (Parsun) share the marine schema, so they go through the
    same path as the scraped marine catalogue. Their notes lose reference prices
-   and dated stock remarks first (tools/dealer-notes.js). */
+   and dated stock remarks first (tools/dealer-notes.js). Heavy machinery rows
+   from RTI 12438 share it too; they come last, so an existing part's name wins
+   when a number merges. */
 for (const p of DEALER_MARINE_PARTS) p.note = cleanNote(p.note);
-const MARINE_MODELS = [...ctx.__X.MARINE_MODELS, ...DEALER_MARINE_MODELS];
-/* RTI 12438 complete Yanmar catalogues (src-data/data-rti-full.js) come last, so a
-   number already on the site keeps its row and the catalogue row merges onto it. */
-const MARINE_PARTS = [...ctx.__X.MARINE_PARTS, ...DEALER_MARINE_PARTS, ...ctx.__X.RTI_FULL_MARINE_PARTS];
+const MARINE_MODELS = [...ctx.__X.MARINE_MODELS, ...DEALER_MARINE_MODELS, ...MACHINERY_MODELS];
+/* RTI 12438 complete Yanmar catalogues (src-data/data-rti-full.js) come after the
+   dealer rows, so a number already on the site keeps its row and the catalogue row
+   merges onto it. */
+const MARINE_PARTS = [...ctx.__X.MARINE_PARTS, ...DEALER_MARINE_PARTS, ...ctx.__X.RTI_FULL_MARINE_PARTS, ...MACHINERY_PARTS];
 
 /* ---------- Verticals ---------- */
 const UNIT = {
@@ -73,6 +82,8 @@ const verticals = VERTICALS.map(v => ({
   name: v.id === "pumps" ? "Pumps & power products" : v.name,
   unit: UNIT[v.id][0],
   units: UNIT[v.id][1],
+  /* Heavy machinery Step 2 groups its machines under these headings, in order. */
+  ...(v.id === "machinery" ? { types: [...MACHINE_TYPES] } : {}),
 }));
 
 /* ---------- Categories ---------- */
@@ -139,6 +150,7 @@ for (const m of MARINE_MODELS) {
     /* "generated from x.csv" is build provenance, not a customer note. Dealer
        model notes are research (a competitor's retail price), never shown. */
     note: DEALER_MARINE_MODELS.includes(m) || /^generated from /.test(m.note) ? null : m.note,
+    ...(m.empty ? { empty: true } : {}),
   }));
 }
 /* Empty engine entries: no parts, no catalogue or source link, no note. */
@@ -148,6 +160,17 @@ for (const [id, vertical, brand, name, size, unit, fam] of RANGE_MODELS) {
 }
 const unusedMeta = Object.keys(MODEL_META).filter(id => !models.some(m => m.id === id));
 if (unusedMeta.length) throw new Error("MODEL_META entries with no model: " + unusedMeta.join(", "));
+/* Heavy machinery: machine type (Step 2 heading), RTI 12438 family count (data
+   only, never rendered) and the "common here" flag. Every machine needs a type. */
+for (const m of models.filter(m => m.vertical === "machinery")) {
+  const src = MACHINERY_MODELS.find(x => x.id === m.id);
+  const [machine_type, rti, common] = src ? [src.machine_type, src.rti, src.common] : (MACHINERY_META[m.id] || []);
+  if (!MACHINE_TYPES.includes(machine_type)) throw new Error(`machinery model ${m.id}: machine type "${machine_type}" not in MACHINE_TYPES`);
+  Object.assign(m, { machine_type, rti: rti ?? null });
+  if (common) m.common = true;
+}
+const unusedMachMeta = Object.keys(MACHINERY_META).filter(id => !models.some(m => m.id === id && m.vertical === "machinery"));
+if (unusedMachMeta.length) throw new Error("MACHINERY_META entries with no machinery model: " + unusedMachMeta.join(", "));
 const MODEL = Object.fromEntries(models.map(m => [m.id, m]));
 
 /* ---------- Parts ---------- */
@@ -208,6 +231,10 @@ for (const p of MARINE_PARTS) {
     catalogue_name: p.catalogue_name, priority: p.priority,
     sources: [...new Set([p.source_url, ...(p.sources || [])].filter(Boolean))],
     stock: typeof p.stock === "number" ? p.stock : null,
+    /* Per-model status, kept so a merge can tell which machines a number is
+       still to be confirmed on (machinery only; see verifyFits below). */
+    ...(() => { const ok = p.confirmed !== "verify" && p.tier === "genuine";
+      return { okFits: ok ? [...fits] : [], unvFits: ok ? [] : [...fits] }; })(),
   });
 }
 
@@ -227,6 +254,15 @@ for (const r of rows) {
   if (r.tier === "genuine") prev.tier = "genuine";
   if (typeof r.stock === "number") prev.stock = Math.max(prev.stock ?? 0, r.stock);
   prev.v = Math.max(prev.v, r.v);
+  if (prev.okFits && r.okFits) { prev.okFits = uniq([...prev.okFits, ...r.okFits]); prev.unvFits = uniq([...prev.unvFits, ...r.unvFits]); }
+}
+
+/* A merged machinery part's whole note, replacing the row notes it came from
+   (src-data/data-machinery-next.js). */
+for (const [oem, note] of Object.entries(MACHINERY_NOTES)) {
+  const r = byKey.get("machinery|" + oem);
+  if (!r) throw new Error("MACHINERY_NOTES names a number with no machinery part: " + oem);
+  r.note = note;
 }
 
 const urls = [], URL_IX = new Map();
@@ -238,6 +274,13 @@ const parts = [...byKey.values()].map(r => {
     v: r.v, alts: r.alts, fits, tier: r.tier,
     price: null, askPrice: true,
   };
+  /* A merged machinery number confirmed on one machine but marked "verify" on
+     another ships as genuine with verifyFits: the app shows "to be confirmed"
+     only when one of those machines is selected. */
+  if (r.vertical === "machinery" && r.tier === "genuine" && r.unvFits) {
+    const vf = r.unvFits.filter(f => !r.okFits.includes(f));
+    if (vf.length) out.verifyFits = vf.sort();
+  }
   if (r.note) out.note = r.note;
   if (r.catalogue_name && r.catalogue_name.toLowerCase() !== r.name.toLowerCase()) out.catalogue_name = r.catalogue_name;
   if (r.priority) out.priority = r.priority;
@@ -294,6 +337,7 @@ console.log(`rows dropped with no part number at all: ${noNumber.length}${noNumb
 console.log(`rows merged by OEM within a vertical: ${merged} (pumps: ${mergedPumps})`);
 console.log(`empty engine entries kept (0 parts): ${emptyModels.length}`);
 console.log(`output: ${EQUIP.models.length} models, ${parts.length} parts`);
+console.log(`machinery parts confirmed on some machines, to be confirmed on others (verifyFits): ${parts.filter(p => p.verifyFits).map(p => p.oem + " [" + p.verifyFits.join(", ") + "]").join("; ") || "none"}`);
 console.log(`BNF PLUS stock tags on equipment parts: ${BNF_TAGS.length}`);
 console.log(`dealer marine (Parsun): ${parsun.length} models, ${parts.filter(p => p.fits.some(f => parsun.some(m => m.id === f))).length} parts`);
 for (const v of verticals.filter(v => v.id !== "bikes")) {

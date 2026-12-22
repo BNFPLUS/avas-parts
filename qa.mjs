@@ -73,7 +73,9 @@ ok(total > 100, `catalogue renders (${total} cards)`);
 ok(equipReqs.length === 0, "data-equip.js is not requested on the default bike page");
 ok(bnfReqs.length === 0, "data-bnf.js is not requested on the default bike page");
 ok(await page.locator('#vertChips [data-vertical="bikes"][aria-pressed="true"]').count() === 1, "category picker shows Bikes selected by default");
-ok(await page.locator("#vertChips [data-vertical]").count() === 9, "category picker lists 9 categories (7 + Belts, Impellers)");
+ok((await page.locator("#vertChips [data-vertical]").allTextContents()).join() === "Bikes,Outboards,Marine diesel,Jet skis,Generators,Pumps & power products,Heavy machinery",
+   "What are you fixing? lists the 7 vehicle and machine categories only");
+ok((await page.locator("#prodChips [data-vertical]").allTextContents()).join() === "Belts,Impellers", "Browse by product lists Belts and Impellers");
 ok(await page.locator(".eqcard").count() === 0 && !(await page.locator("#rNote").isVisible()), "no equipment cards or model note on the bike default");
 ok(await page.locator(".card .art, .card .nophoto, .card svg[role=img], .card img").count() === 0, "photoless cards have no image area, icon, drawing or stock image");
 ok(!/No photo yet/i.test(await page.locator("#grid, .grid").first().textContent()), "no 'No photo yet' label on cards");
@@ -633,6 +635,53 @@ const overflow2 = await page2.evaluate(() => document.documentElement.scrollWidt
 ok(overflow2 <= 1, `no horizontal overflow at 390px on an equipment page (${overflow2}px)`);
 await page2.close();
 
+/* ================= Category buttons: exactly one looks selected ================= */
+console.log("\nCategory buttons");
+{
+  const pg = await browser.newPage({ viewport: { width: 1400, height: 1000 } });
+  await guard(pg);
+  await pg.goto(url);
+  await pg.waitForTimeout(400);
+  /* Every unpressed button must keep the plain --rule border and no outline;
+     the pressed one is filled. Read after transitions settle. */
+  const looks = () => pg.waitForTimeout(250).then(() => pg.$$eval(".vchip", bs => bs.map(b => {
+    const cs = getComputedStyle(b);
+    return { id: b.dataset.vertical, pressed: b.getAttribute("aria-pressed") === "true",
+             border: cs.borderTopColor, fill: cs.backgroundColor, outline: cs.outlineStyle !== "none" && cs.outlineWidth !== "0px" };
+  })));
+  const plain = "rgb(198, 202, 194)", ink = "rgb(20, 24, 26)";
+  const oneSelected = (ls, id) => ls.filter(l => l.pressed).map(l => l.id).join() === id &&
+    ls.every(l => l.pressed ? l.fill === ink : l.border === plain && l.fill !== ink && !l.outline);
+  const ids = await pg.$$eval(".vchip", bs => bs.map(b => b.dataset.vertical));
+  const order = [...ids, "bikes", "belts", "impellers", "bikes", "impellers", "machinery", "belts"];
+  const bad = [];
+  for (const id of order) {
+    await pg.click(`.vchip[data-vertical="${id}"]`);
+    await pg.mouse.move(5, 5);                     // pointer off the row
+    if (!oneSelected(await looks(), id)) bad.push(id);
+  }
+  ok(!bad.length, `mouse: each of the ${ids.length} buttons, clicked in turn, is the only one that looks selected` + (bad.length ? " → " + bad.join(",") : ""));
+  await pg.click('.vchip[data-vertical="bikes"]');
+  await pg.click('.vchip[data-vertical="belts"]');
+  await pg.hover('.vchip[data-vertical="bikes"]');
+  const hov = (await looks()).find(l => l.id === "bikes");
+  ok(hov.border === plain, "hovering an unselected button does not darken its border");
+  await pg.mouse.move(5, 5);
+  ok(oneSelected(await looks(), "belts"), "after hovering Bikes and moving away, only Belts looks selected");
+  /* keyboard: Enter keeps focus on the chosen button; the red ring follows focus only */
+  await pg.focus('.vchip[data-vertical="outboards"]');
+  await pg.keyboard.press("Enter");
+  await pg.waitForTimeout(600);
+  const focused = await pg.evaluate(() => document.activeElement.dataset.vertical);
+  ok(focused === "outboards", `keyboard: focus stays on the chosen button after Enter (${focused})`);
+  await pg.keyboard.press("Tab");
+  const ls = await looks();
+  ok(ls.filter(l => l.outline).map(l => l.id).join() === "marine_diesel" && ls.filter(l => l.pressed).map(l => l.id).join() === "outboards" &&
+     ls.find(l => l.id === "bikes").border === plain && !ls.find(l => l.id === "bikes").outline,
+     "keyboard: Tab moves the focus ring to the next button; Bikes is not ringed");
+  await pg.close();
+}
+
 
 /* ================= Belts and impellers (BNF PLUS stock) ================= */
 console.log("\nBelts");
@@ -873,7 +922,8 @@ console.log("\nImpeller tags on engine parts");
   ok((await pg.locator("#rTitle").textContent()) === "Yanmar 6HYM-WET · impellers" && await pg.locator(".card").count() === 2, "?v=impellers&m=<engine> lists that engine's impellers");
   await pg.goto(url + "?v=belts");
   await pg.waitForSelector(".bnfcard", { timeout: 8000 });
-  ok(await pg.locator('#vertChips [data-vertical="belts"][aria-pressed="true"]').count() === 1, "?v=belts opens the Belts section");
+  ok(await pg.locator('#prodChips [data-vertical="belts"][aria-pressed="true"]').count() === 1 &&
+     await pg.locator('.vchip[aria-pressed="true"]').count() === 1, "?v=belts opens the Belts section, only Belts pressed");
   await pg.setViewportSize({ width: 390, height: 844 });
   await pg.waitForTimeout(300);
   ok(await pg.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth) <= 1, "no horizontal overflow at 390px on Belts");
@@ -885,6 +935,132 @@ console.log("\nImpeller tags on engine parts");
   await pg.waitForTimeout(400);
   const bearing = pg.locator(".card", { has: pg.locator('[data-detail="n0117"]') });
   ok(/BNF PLUS stock/i.test(await bearing.locator(".refs").innerText()) && !/MVR|price/i.test(await bearing.locator(".refs").innerText()), "bike bearing n0117 shows its BNF PLUS stock line, no price");
+  await pg.close();
+}
+
+console.log("\nHeavy machinery (RTI 12438): type headings, common here, new parts");
+{
+  const pg = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  pg.on("pageerror", e => errors.push("pageerror(hm): " + e.message));
+  const chips = () => pg.locator("#modelChips [data-model]").evaluateAll(els => els.map(e => e.dataset.model));
+  const heads = () => pg.locator("#modelChips .mtype").evaluateAll(els => els.map(e => e.textContent));
+  await pg.goto(url + "?v=machinery&b=Kobelco");
+  await pg.waitForSelector("#modelChips [data-model]", { timeout: 8000 });
+  await pg.waitForTimeout(200);
+  ok((await heads()).join("|") === "Excavators|Cranes", `Kobelco machines sit under type headings (${(await heads()).join(", ")})`);
+  const kChips = await chips();
+  ok(kChips.length === 8 && kChips[kChips.length - 1] === "kobelco-rk250", `Kobelco lists 8 machines, the RK250 crane under Cranes (${kChips.length})`);
+  ok(await pg.locator('#modelChips [data-model="kobelco-sk380xdlc-10"].hotpick').count() === 1, "SK380XDLC-10 carries the common-here mark");
+  ok(await pg.locator("#modelChips .hotpick").count() === 8, "all 8 Kobelco machines are common here (RTI family >= 15)");
+  ok(/common here/.test(await pg.locator("#step2Label").textContent()), "Step 2 label explains the ● common-here mark on Heavy machinery");
+  ok(await pg.locator('#modelChips [data-model="kobelco-rk250"] .cc').textContent() === "0 parts", "RK250 (no parts yet) shows 0 parts");
+  ok(!/\b97\b|\b560\b|RTI/.test(await pg.locator("#modelChips").textContent()), "the RTI count is not rendered");
+  await pg.click('#brandChips [data-brand="Caterpillar"]');
+  await pg.waitForTimeout(200);
+  const cChips = await chips();
+  ok((await heads()).join("|") === "Excavators|Wheel & skid-steer loaders" && cChips.indexOf("cat-924h-wheel-loader") < cChips.indexOf("cat-950h-wheel-loader"),
+     "Caterpillar: Excavators then Wheel & skid-steer loaders; common 924H before 950H");
+  ok(await pg.locator('#modelChips [data-model="cat-950h-wheel-loader"].hotpick').count() === 0, "950H (10 registrations) has no common mark");
+  await pg.click('#brandChips [data-brand="Komatsu"]');
+  await pg.waitForTimeout(200);
+  ok((await chips())[0] === "komatsu-pc56-7" && await pg.locator("#modelChips .hotpick").count() === 1, "Komatsu: PC56-7 (common) listed first, the only marked one");
+  await pg.setViewportSize({ width: 390, height: 844 });
+  await pg.waitForTimeout(200);
+  ok(await pg.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth) <= 1, "no horizontal overflow at 390px on the machinery list");
+  await pg.setViewportSize({ width: 1280, height: 900 });
+  await pg.click('[data-vertical="outboards"]');
+  await pg.waitForSelector("#brandChips [data-brand]");
+  await pg.click('#brandChips [data-brand="Mercury"]');
+  await pg.waitForTimeout(200);
+  ok(await pg.locator("#modelChips .hotpick, #modelChips .mtype").count() === 0 && !/common here/.test(await pg.locator("#step2Label").textContent()),
+     "outboards: no type headings or common marks (machinery only)");
+
+  await pg.goto(url + "?v=machinery&m=cat-336d-336d2-excavator");
+  await pg.waitForSelector(".eqcard", { timeout: 8000 });
+  await pg.waitForTimeout(300);
+  ok(await pg.locator(".card").count() === 19, `Cat 336D lists 19 parts (${await pg.locator(".card").count()})`);
+  const t0762 = await pg.locator(".eqcard", { has: pg.locator('[data-detail="hm063"]') }).locator(".refs").innerText();
+  ok(/BNF PLUS stock/i.test(t0762) && /FIL1405/.test(t0762) && !/MVR|price/i.test(t0762), `1R-0762 shows its BNF PLUS tag (${t0762.replace(/\n/g, " ")})`);
+  /* 9, not 10: FIL2164 is the primary air filter 453-5509 only; the secondary 471-6955 (hm075) carries no tag. */
+  ok(await pg.locator(".eqcard .refs").count() === 9 && await pg.locator('.eqcard:has([data-detail="hm075"]) .refs').count() === 0 &&
+     /FIL2164/.test(await pg.locator('.eqcard:has([data-detail="hm074"]) .refs').innerText()),
+     `Cat 336D: BNF PLUS tags on ${await pg.locator(".eqcard .refs").count()} parts; FIL2164 on the primary air filter only`);
+  await pg.click('[data-detail="m01281"]');
+  await pg.waitForTimeout(300);
+  const d326 = await pg.locator("#detailBody").textContent();
+  ok(/Cross-reference:/.test(d326) && /FIL1588/.test(d326) && /FIL1335/.test(d326) && /FIL1406/.test(d326), "326-1644 drawer: cross-reference label and all 3 BNF items");
+  ok(/320D/.test(d326) && /924H/.test(d326) && /950H/.test(d326), "326-1644 drawer lists the 320D, 336D, 924H and 950H it fits");
+  await pg.keyboard.press("Escape");
+
+  await pg.goto(url + "?v=machinery&m=kobelco-sk380xdlc-10");
+  await pg.waitForSelector(".eqcard", { timeout: 8000 });
+  await pg.waitForTimeout(300);
+  const unvSk380 = pg.locator('.eqcard:has([data-detail="hm035"]) .unver');
+  ok(await unvSk380.count() === 1 && /Number to be confirmed/.test(await unvSk380.textContent()), "verify row (SK380XDLC-10 VH15613E0470) shows \"Number to be confirmed — verify\"");
+
+  /* VHS156072190 (m01597): confirmed on SK350LC-8, to be confirmed on SK330-8 / SK220-10 / SK380XDLC-10 / SK200-8 (verifyFits). */
+  const vhsUnv = async (q) => {
+    await pg.goto(url + q);
+    await pg.waitForSelector('.eqcard:has([data-detail="m01597"])', { timeout: 8000 });
+    await pg.waitForTimeout(200);
+    const card = await pg.locator('.eqcard:has([data-detail="m01597"]) .unver').count();
+    await pg.click('[data-detail="m01597"]');
+    await pg.waitForTimeout(250);
+    const det = await pg.locator("#detailBody .unver").count();
+    await pg.keyboard.press("Escape");
+    return [card, det];
+  };
+  ok((await vhsUnv("?v=machinery&m=kobelco-sk350lc-8")).join() === "0,0", "VHS156072190 on SK350LC-8: confirmed (no verify badge on card or detail)");
+  ok((await vhsUnv("?v=machinery&m=kobelco-sk330-8")).join() === "1,1", "VHS156072190 on SK330-8: \"Number to be confirmed\" on card and detail");
+  ok((await vhsUnv("?v=machinery&m=kobelco-sk220-10")).join() === "1,1", "VHS156072190 on SK220-10: \"Number to be confirmed\" on card and detail");
+  ok((await vhsUnv("?v=machinery&m=kobelco-sk380xdlc-10")).join() === "1,1", "VHS156072190 on SK380XDLC-10: \"Number to be confirmed\" on card and detail");
+  ok((await vhsUnv("?v=machinery&q=VHS156072190")).join() === "0,0", "VHS156072190 with no machine selected: confirmed");
+
+  /* Long fitment chips wrap inside their card (no chip past the card edge, no card past the page). */
+  const chipOverflow = () => pg.evaluate(() => {
+    const vw = document.documentElement.clientWidth, bad = [];
+    for (const c of document.querySelectorAll(".fitchip, .fitfull .m")) {
+      const box = c.closest(".card, .fitfull");
+      if (!box || !c.offsetParent) continue;
+      /* the card itself must also stay inside its grid (a nowrap chip used to widen it) */
+      const wrap = box.closest(".grid, #detailBody") || document.documentElement;
+      const r = c.getBoundingClientRect(), b = box.getBoundingClientRect(), g = wrap.getBoundingClientRect();
+      if (r.right > b.right + 0.5 || r.left < b.left - 0.5 || b.right > g.right + 0.5 || b.right > vw + 0.5) bad.push(c.textContent.trim());
+    }
+    return { bad, n: document.querySelectorAll(".fitchip").length, x: document.documentElement.scrollWidth - vw };
+  });
+  for (const w of [1280, 390]) {
+    await pg.setViewportSize({ width: w, height: 900 });
+    for (const q of ["?v=machinery&m=cat-336d-336d2-excavator", "?v=machinery&m=kobelco-sk350lc-8", "?v=machinery", "?v=belts", "?v=impellers", "?q=VHS156072190", "?"]) {
+      await pg.goto(url + q);
+      await pg.waitForSelector(".card", { timeout: 8000 });
+      await pg.waitForTimeout(250);
+      const r = await chipOverflow();
+      ok((r.n > 0 || q === "?v=belts") && !r.bad.length && r.x <= 1, `${w}px ${q}: ${r.n} fit chips, none past its card${r.bad.length ? " (" + r.bad.slice(0, 3).join(" | ") + ")" : ""}`);
+    }
+    await pg.goto(url + "?v=machinery&m=cat-336d-336d2-excavator");
+    await pg.waitForSelector(".eqcard", { timeout: 8000 });
+    await pg.click('[data-detail="m01281"]');
+    await pg.waitForTimeout(300);
+    const r = await chipOverflow();
+    ok(!r.bad.length, `${w}px 326-1644 detail: machine names stay inside the drawer`);
+    await pg.keyboard.press("Escape");
+  }
+  const chip336 = pg.locator(".fitchip", { hasText: "Caterpillar 336D / 336D L / 336D2 / 336D2 L excavator" }).first();
+  await pg.goto(url + "?v=machinery&m=cat-336d-336d2-excavator");
+  await pg.waitForSelector(".eqcard", { timeout: 8000 });
+  ok(await chip336.evaluate(e => e.getBoundingClientRect().height > 20), "at 390px the long Cat 336D chip wraps onto two lines");
+  const shortChip = pg.locator('.fitchip', { hasText: /^Caterpillar 924H wheel loader$/ }).first();
+  ok(await shortChip.count() > 0 && await shortChip.evaluate(e => e.getBoundingClientRect().height < 21 && getComputedStyle(e).fontSize === "10.5px"), "a short chip (Caterpillar 924H wheel loader) stays on one line at 390px, same size");
+  await pg.setViewportSize({ width: 1280, height: 900 });
+
+  await pg.goto(url + "?v=machinery&m=bobcat-e35-excavator");
+  await pg.waitForSelector(".eqcard", { timeout: 8000 });
+  await pg.waitForTimeout(300);
+  ok(await pg.locator(".card").count() === 7 && await pg.locator(".card:has(.price .asklab)").count() === 7, "Bobcat E35: 7 parts, all ask-for-price");
+  ok(await pg.locator(".card img, .card .art").count() === 0, "new machinery cards show no photo");
+  const cardText = (await pg.locator(".card").allTextContents()).join(" ");
+  ok((await outsideLinks(pg, "main")).length === 0 && !SOURCE_TEXT.test(cardText), "no outside link or source text on the machinery cards");
   await pg.close();
 }
 
