@@ -22,6 +22,15 @@ const mdup = MODELS.map(m => m.id).filter((id, i, a) => a.indexOf(id) !== i);
 ok(!mdup.length, "duplicate model ids: " + mdup.join(", "));
 const badBrand = MODELS.filter(m => !BRANDS.includes(m.brand)).map(m => m.id);
 ok(!badBrand.length, "models with unknown brand: " + badBrand.join(", "));
+/* Model names are shown on the picker buttons: no source, dealer or catalogue notes in them. */
+const leakyName = MODELS.filter(m => /auto ?care|catalog|asia-direct|dealer|source|numbers\)/i.test(m.name)).map(m => m.name);
+ok(!leakyName.length, "model names with source/catalogue notes: " + leakyName.join(" | "));
+/* "● common here" is pop 5 (app.js COMMON_POP), set from the Maldives registration counts. */
+const common = (brand) => MODELS.filter(m => !m.vertical && m.brand === brand && m.pop >= 5).map(m => m.id);
+ok(["honda-moove-autocare", "honda-wave100-autocare", "honda-wave110i-th-2021", "honda-wave-alpha110-2017-2022", "honda-scoopy110-th-2012-2016", "honda-pcx160-th-2024"]
+   .every(id => common("Honda").includes(id)), "Honda big sellers (Moove, Wave 100, Wave 110i/Alpha, every Scoopy, PCX 160) are common here");
+ok(["nmax155", "aerox155", "exciter150", "mio125", "lc135"].every(id => common("Yamaha").includes(id)), "Yamaha NMAX, Aerox, Exciter, Mio/Fino and LC135 are common here");
+ok(!common("Honda").includes("honda-dream-autocare") && !common("Honda").includes("honda-click-autocare"), "low-volume Dream and Click are not common here");
 
 sec("Referential integrity");
 const mids = new Set(MODELS.map(m => m.id));
@@ -334,7 +343,7 @@ ok(parsunParts.every(p => p.fits.every(f => pids.has(f))), "Parsun parts fit onl
 ok(parsunDealerIds.every(id => parsunParts.some(p => p.fits.includes(id))), "every MotoX Parsun model with a parts list has parts");
 ok(["parsun-f130", "parsun-f300"].every(id => pids.has(id) && !parsunParts.some(p => p.fits.includes(id))), "Parsun F130 and F300 are empty engine entries");
 console.log(`  Parsun: ${parsun.length} models, ${parsunParts.length} parts`);
-ok(html.includes('id="vertChips"'), "index.html has the category picker");
+ok(html.includes('id="vertChips"') && html.includes('id="prodChips"'), "index.html has the category picker and the product row");
 
 sec("Mercury 115 FourStroke EFI (stock list)");
 const m115 = E.models.find(m => m.id === M115);
@@ -474,6 +483,16 @@ sec("Heavy machinery from RTI 12438 (src-data/data-machinery-next.js)");
   const vhs = partFor("VHS156072190");
   ok(vhs.id === "m01597" && vhs.name === "Engine oil filter element" && vhs.note.startsWith("label confirmed as engine oil filter element against the Kobelco"),
      "VHS156072190 keeps its row, is named engine oil filter element and carries the catalogue note");
+  ok(vhs.tier === "genuine" && vhs.verifyFits.join() === "kobelco-sk200-8,kobelco-sk220-10,kobelco-sk330-8,kobelco-sk380xdlc-10" && !vhs.verifyFits.includes("kobelco-sk350lc-8"),
+     "VHS156072190 is confirmed on SK350LC-8 and to be confirmed (verifyFits) on SK200-8, SK220-10, SK330-8, SK380XDLC-10");
+  ok(!/inconsistent|aftermarket seller|\[verify\]/i.test(vhs.note) && /still to be confirmed/.test(vhs.note), "VHS156072190 note does not contradict itself");
+  /* Every machine a merged number came from with a "verify" row, and no confirmed row, is in verifyFits. */
+  const rowStatus = new Map();
+  for (const r of MACHINERY_PARTS) for (const f of r.fits) { const k = r.oem + "|" + f; rowStatus.set(k, rowStatus.get(k) === "confirmed" ? "confirmed" : r.confirmed); }
+  const missedVerify = machParts.filter(p => p.tier === "genuine").flatMap(p => p.fits.filter(f => rowStatus.get(p.oem + "|" + f) === "verify" && !(p.verifyFits || []).includes(f)).map(f => p.oem + " " + f));
+  ok(!missedVerify.length, `no merged machinery part shows as confirmed on a machine whose row says verify (${missedVerify.join(", ") || "none"})`);
+  ok(machParts.every(p => !p.verifyFits || (p.tier === "genuine" && p.verifyFits.length && p.verifyFits.every(f => p.fits.includes(f)))), "verifyFits only on confirmed parts, and only names machines the part fits");
+  ok(/verifyFits\.includes\(state\.model\)/.test(app), "app.js flags a verifyFits number while one of those machines is selected");
   /* A part shared with a new machine has a neutral name; the 320D detail moves to the note.
      Parts that fit only the 320D keep their suffix. */
   const SHARED = { "1R-1807": "Engine oil filter", "438-5386": "Water separator element", "360-8960": "Fuel filter element" };
@@ -490,7 +509,7 @@ sec("Heavy machinery from RTI 12438 (src-data/data-machinery-next.js)");
   ok(machParts.filter(p => p.fits.includes("bobcat-e35-excavator")).length === 7 && machParts.filter(p => p.fits.includes("kobelco-sk350lc-8")).length === 11, "Bobcat E35 has 7 parts; SK350LC-8 has 11");
   ok(!machParts.some(p => /source_internal|catalogue page|serviceman handbook, Filters/i.test(p.note || "")), "no internal source labels copied into notes");
   ok(/class="mtype"/.test(app) && /m\.common \? " hotpick"/.test(app) && /machine_type === t/.test(app), "app.js groups Heavy machinery by type and marks common machines");
-  ok(/m\.pop >= 5 \? " hotpick"/.test(app), "bike common-here marks unchanged");
+  ok(/const COMMON_POP = 5;/.test(app) && /m\.pop >= COMMON_POP \? " hotpick"/.test(app), "bike common-here marks unchanged (pop >= COMMON_POP, 5)");
   console.log(`  ${mach.length} machines (${COMMON.length} common here), ${machParts.length} parts (${fresh.length} new numbers)`);
 }
 
@@ -593,17 +612,17 @@ ok(impBy.IMP1036.fits.join() === "cummins-marine-qsl" && impBy.IMP1037.fits.sort
 ok(IMPS.filter(p => p.fits.length).length === 4 && IMPS.filter(p => !p.fits.length).every(p => !p.xparts), "only matched impellers carry engines (no invented fitment)");
 ok(app.includes("?v=impellers&amp;q=") && !/href="https?:[^"]*imp/i.test(app), "the impeller tag links inside the site only");
 
-sec("BNF PLUS stock tags: 22 ported from preview-catalogue + 2 bike + 26 Heavy machinery");
+sec("BNF PLUS stock tags: 22 ported from preview-catalogue + 2 bike + 25 Heavy machinery");
 const TAGS = JSON.parse(fs.readFileSync("src-data/bnf/bnf-tags.json", "utf8"));
 const EQ_TAG_IDS = ["m00003", "m00014", "m00023", "m01279", "m01280", "m01300", "m01309", "m01310", "m01314", "m01316", "m01318",
   "m01320", "m01321", "m01325", "m01327", "m01329", "m01331", "m01332", "m01333", "m01334", "m01336", "m01339"];
 /* Heavy machinery (bnf-matches.csv): new parts plus 5 existing Cat 320D parts the 336D shares. */
 const MACH_TAG_IDS = ["m01282", "hm113", "hm115", "hm063", "hm060", "hm114", "hm082", "m01281", "hm083", "m01304", "hm065",
-  "m01302", "hm074", "hm075", "m01283", "hm096", "hm101", "hm003", "hm040", "hm026", "hm002", "hm030", "hm031", "hm004", "hm051", "hm052"];
+  "m01302", "hm074", "m01283", "hm096", "hm101", "hm003", "hm040", "hm026", "hm002", "hm030", "hm031", "hm004", "hm051", "hm052"];
 ok(TAGS.equipment.map(t => t.id).join() === [...EQ_TAG_IDS, ...MACH_TAG_IDS].join() && TAGS.bike.map(t => t.id).join() === "n0117,n0568",
-   "src-data/bnf/bnf-tags.json holds the 22 ported + 26 Heavy machinery equipment tags and 2 bike tags");
+   "src-data/bnf/bnf-tags.json holds the 22 ported + 25 Heavy machinery equipment tags and 2 bike tags");
 const eqTagged = E.parts.filter(p => p.bnf).map(p => p.id).sort();
-ok(eqTagged.join() === [...EQ_TAG_IDS, ...MACH_TAG_IDS].sort().join(), `the 48 equipment filters carry a bnf tag (${eqTagged.length})`);
+ok(eqTagged.join() === [...EQ_TAG_IDS, ...MACH_TAG_IDS].sort().join(), `the 47 equipment filters carry a bnf tag (${eqTagged.length})`);
 ok(E.parts.filter(p => p.bnf).every(p => ["filter_exact", "filter_equiv"].includes(p.bnf.kind) && p.bnf.sku && p.bnf.pn && typeof p.bnf.brand === "string" &&
    p.bnf.matches.length && p.bnf.matches[0].sku === p.bnf.sku), "equipment tags: filter_exact / filter_equiv with SKU, brand, number; first match is the headline");
 ok(EQ_TAG_IDS.every(id => E.parts.find(p => p.id === id).bnf.kind === "filter_exact"), "the 22 ported tags are unchanged (filter_exact)");
@@ -612,6 +631,9 @@ ok(tagBy["1R-0762"].kind === "filter_exact" && tagBy["1R-0762"].sku === "FIL1405
    "a BNF row whose own number is the part number is filter_exact (1R-0762 → FIL1405, 1R-1808 → FIL2103)");
 ok(tagBy["326-1644"].kind === "filter_equiv" && tagBy["326-1644"].matches.length === 3, "a cross-referenced row is filter_equiv (326-1644: 3 items)");
 ok(tagBy["093-7521"].matches.every(m => m.sku !== "FIL1235"), "093-7521 skips FIL1235 (its number \"LFD\" is only a series code)");
+/* FIL2164 (OSK A-N15068, Ø271 x 530 H x 148 ID mm) is the primary (outer) air filter 453-5509, not the secondary 471-6955. */
+ok(E.parts.filter(p => p.bnf && JSON.stringify(p.bnf).includes("FIL2164")).map(p => p.oem).join() === "453-5509" && !tagBy["471-6955"],
+   "FIL2164 tags only the primary air filter 453-5509; the secondary 471-6955 has no BNF tag");
 ok(tagBy["1R-1807"].sku === "FIL1407" && tagBy["1R-1807"].matches.length === 1, "the existing 320D tag on 1R-1807 (now also 950H) stays as it was");
 const bikeTagged = PARTS.filter(p => p.bnf).map(p => p.id).sort();
 ok(bikeTagged.join() === "n0117,n0568" && PARTS.filter(p => p.bnf).every(p => p.bnf.kind === "bearing_confirmed" && p.bnf.matches.length), "the 2 bike bearings (n0117, n0568) carry their bearing tags");

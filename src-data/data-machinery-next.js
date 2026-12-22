@@ -10,7 +10,8 @@
                      with each other or with an existing machinery part merge
                      into one part in the build (fits are combined).
                      status "verify" ships as tier genuine-unverified.
-   MACHINERY_NOTES   notes added in front of a merged part's note, by number.
+   MACHINERY_NOTES   the whole note of a merged part, by number; replaces the
+                     row notes it was merged from where those contradict.
 
    rti is the RTI 12438 family count; it is data only and never rendered.
    common = family registrations >= 15. No prices, photos or source links. */
@@ -201,5 +202,5 @@ const MACHINERY_PARTS = [
 }));
 
 const MACHINERY_NOTES = {
-  "VHS156072190": "label confirmed as engine oil filter element against the Kobelco SK350-8 and SK200-10 / SK210LC-10 catalogue filter lists",
+  "VHS156072190": "label confirmed as engine oil filter element against the Kobelco SK350-8 and SK200-10 / SK210LC-10 catalogue filter lists; SK350-8 (Hino J08E) catalogue prints S1560-72190; fit on SK200-8, SK330-8, SK220-10 and SK380XDLC-10 still to be confirmed",
 };

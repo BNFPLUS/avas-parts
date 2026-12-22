@@ -223,6 +223,10 @@ for (const p of MARINE_PARTS) {
     catalogue_name: p.catalogue_name, priority: p.priority,
     sources: [...new Set([p.source_url, ...(p.sources || [])].filter(Boolean))],
     stock: typeof p.stock === "number" ? p.stock : null,
+    /* Per-model status, kept so a merge can tell which machines a number is
+       still to be confirmed on (machinery only; see verifyFits below). */
+    ...(() => { const ok = p.confirmed !== "verify" && p.tier === "genuine";
+      return { okFits: ok ? [...fits] : [], unvFits: ok ? [] : [...fits] }; })(),
   });
 }
 
@@ -242,13 +246,15 @@ for (const r of rows) {
   if (r.tier === "genuine") prev.tier = "genuine";
   if (typeof r.stock === "number") prev.stock = Math.max(prev.stock ?? 0, r.stock);
   prev.v = Math.max(prev.v, r.v);
+  if (prev.okFits && r.okFits) { prev.okFits = uniq([...prev.okFits, ...r.okFits]); prev.unvFits = uniq([...prev.unvFits, ...r.unvFits]); }
 }
 
-/* Notes put in front of a merged machinery part (src-data/data-machinery-next.js). */
+/* A merged machinery part's whole note, replacing the row notes it came from
+   (src-data/data-machinery-next.js). */
 for (const [oem, note] of Object.entries(MACHINERY_NOTES)) {
   const r = byKey.get("machinery|" + oem);
   if (!r) throw new Error("MACHINERY_NOTES names a number with no machinery part: " + oem);
-  r.note = uniq([...note.split("; "), ...r.note.split("; ")]).join("; ");
+  r.note = note;
 }
 
 const urls = [], URL_IX = new Map();
@@ -260,6 +266,13 @@ const parts = [...byKey.values()].map(r => {
     v: r.v, alts: r.alts, fits, tier: r.tier,
     price: null, askPrice: true,
   };
+  /* A merged machinery number confirmed on one machine but marked "verify" on
+     another ships as genuine with verifyFits: the app shows "to be confirmed"
+     only when one of those machines is selected. */
+  if (r.vertical === "machinery" && r.tier === "genuine" && r.unvFits) {
+    const vf = r.unvFits.filter(f => !r.okFits.includes(f));
+    if (vf.length) out.verifyFits = vf.sort();
+  }
   if (r.note) out.note = r.note;
   if (r.catalogue_name && r.catalogue_name.toLowerCase() !== r.name.toLowerCase()) out.catalogue_name = r.catalogue_name;
   if (r.priority) out.priority = r.priority;
@@ -316,6 +329,7 @@ console.log(`rows dropped with no part number at all: ${noNumber.length}${noNumb
 console.log(`rows merged by OEM within a vertical: ${merged} (pumps: ${mergedPumps})`);
 console.log(`empty engine entries kept (0 parts): ${emptyModels.length}`);
 console.log(`output: ${EQUIP.models.length} models, ${parts.length} parts`);
+console.log(`machinery parts confirmed on some machines, to be confirmed on others (verifyFits): ${parts.filter(p => p.verifyFits).map(p => p.oem + " [" + p.verifyFits.join(", ") + "]").join("; ") || "none"}`);
 console.log(`BNF PLUS stock tags on equipment parts: ${BNF_TAGS.length}`);
 console.log(`dealer marine (Parsun): ${parsun.length} models, ${parts.filter(p => p.fits.some(f => parsun.some(m => m.id === f))).length} parts`);
 for (const v of verticals.filter(v => v.id !== "bikes")) {

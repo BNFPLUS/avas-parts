@@ -1001,25 +1001,6 @@
    }
   },
   {
-   "id": "hm075",
-   "oem": "471-6955",
-   "bnf": {
-    "kind": "filter_equiv",
-    "sku": "FIL2164",
-    "brand": "OSK",
-    "pn": "A-N15068",
-    "avail": "stock",
-    "matches": [
-     {
-      "sku": "FIL2164",
-      "brand": "OSK",
-      "pn": "A-N15068",
-      "avail": "stock"
-     }
-    ]
-   }
-  },
-  {
    "id": "m01283",
    "oem": "5I-8670",
    "bnf": {
