@@ -149,7 +149,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: var(--ink); white-space: nowrap;
   transition: background .12s, border-color .12s, color .12s;
 }
-.chip:hover { border-color: var(--ink-2); }
+/* Hover tints the fill and leaves the border alone: a dark border on an unpressed
+   chip read as a second selection. Real pointers only, so a tap on a phone
+   cannot leave a sticky hover behind. */
+@media (hover: hover) {
+  .chip:not([aria-pressed="true"]):hover { background: var(--ground); }
+}
 .chip[aria-pressed="true"] {
   background: var(--ink); color: var(--ground); border-color: var(--ink);
 }
@@ -166,8 +171,17 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .chip.hotpick[aria-pressed="true"]::before { color: var(--ground); }
 
+/* Heavy machinery Step 2: a small machine-type heading on its own line. */
+.mtype {
+  flex-basis: 100%; font-family: var(--f-mono); font-size: 10.5px; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--ink-3); margin-top: 6px;
+}
+.mtype:first-child { margin-top: 0; }
+
 /* Vertical picker — what are you fixing? Sits above Step 1. */
-.vrow { margin-bottom: 16px; }
+.vrow { margin-bottom: 12px; }
+/* Browse by product (belts, impellers, ...): its own row under the vehicles. */
+.prow { margin-bottom: 16px; }
 .vchip { font-weight: 600; padding: 7px 13px; }
 .loading { font-family: var(--f-mono); font-size: 12px; color: var(--ink-2); padding: 6px 0; display: inline-flex; gap: 8px; align-items: center; }
 .loading[role="status"]::before {
@@ -234,6 +248,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-radius: var(--r); padding: 13px 14px 12px;
   display: flex; flex-direction: column; gap: 9px;
   transition: border-color .14s, transform .14s;
+  min-width: 0;   /* a grid item; never wider than its track */
 }
 .card:hover { border-color: var(--ink-2); }
 
@@ -334,12 +349,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .sizeline { font-family: var(--f-mono); font-size: 11px; color: var(--ink-2); }
 
 /* fitment ribbon */
-.ribbon { display: flex; flex-wrap: wrap; gap: 4px; }
+.ribbon { display: flex; flex-wrap: wrap; gap: 4px; min-width: 0; max-width: 100%; }
+/* Long machine names ("Caterpillar 336D / 336D L / 336D2 / 336D2 L excavator")
+   wrap inside the card; short chips stay on one line as before. */
 .fitchip {
   font-family: var(--f-mono); font-size: 10.5px;
   padding: 2px 6px; border-radius: 2px;
   background: var(--rule-2); color: var(--ink-2);
-  white-space: nowrap;
+  max-width: 100%; min-width: 0; white-space: normal; overflow-wrap: anywhere;
 }
 .fitchip.on { background: var(--hot); color: var(--hot-ink); font-weight: 600; }
 .fitchip.uni { background: transparent; border: 1px dashed var(--rule); color: var(--ink-3); }
@@ -522,8 +539,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
   font-size: 9px; letter-spacing: .08em; text-transform: uppercase;
   color: var(--ink-3); margin-left: auto; white-space: nowrap;
 }
-.fitfull { display: flex; flex-wrap: wrap; gap: 5px; }
+.fitfull { display: flex; flex-wrap: wrap; gap: 5px; min-width: 0; }
 .fitfull .m {
+  max-width: 100%; min-width: 0; overflow-wrap: anywhere;
   font-size: 12px; padding: 3px 8px; border-radius: 2px;
   background: var(--panel-2); border: 1px solid var(--rule-2);
 }
