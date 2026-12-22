@@ -10,7 +10,9 @@
                                    its bike half is merged into data.js by tools/merge-dealers.js)
      src-data/data-engine-range.js MODEL_META (Step 2 names + numeric sort size for outboards,
                                    marine diesel, jet skis, generators), RANGE_MODELS (engines
-                                   sold in the Maldives with no public parts list; zero parts)
+                                   sold in the Maldives with no public parts list)
+     src-data/data-zero-parts.js   ZERO_PARTS_ROWS (researched service parts for the
+                                   RANGE_MODELS; every row confirmed:"verify")
 
    Output: data-equip.js — one global, `var EQUIP = {verticals, cats, models, parts}`.
    The site loads it lazily; data.js (bikes) is untouched.
@@ -22,8 +24,13 @@
      replace the older marine WB20XT / WB30XT / WT30X models. Marine-only rows for
      those models are kept, re-pointed to the honda.mv model and noted.
    - Rows sharing an OEM number within one vertical merge into one part.
-   - Models with no parts are kept (RANGE_MODELS are empty by design); the site
-     shows "0 parts" and asks for a price and the engine serial.
+   - RANGE_MODELS take their parts from ZERO_PARTS_ROWS. A range model with no
+     rows is kept as an empty entry; the site shows "0 parts" and asks for a
+     price and the engine serial.
+   - A zero-parts row whose number already exists in its vertical adds its
+     engines to that part's fits (noted "fit added for ...: verify by engine
+     serial"); the part keeps its tier, sources and stock flag. The rest ship as
+     genuine-unverified ("verify") with no source link.
    - `stock` passes through only as a public flag (Mercury 115 rows: 1 = In stock);
      the held quantity stays out of the site.
    - BNF PLUS stock tags from src-data/bnf/bnf-tags.json go onto the parts they
@@ -40,12 +47,13 @@ vm.runInContext(
   fs.readFileSync(path.join(root, "src-data/data-marine.js"), "utf8") + "\n" +
   fs.readFileSync(path.join(root, "src-data/data-power-next.js"), "utf8") + "\n" +
   fs.readFileSync(path.join(root, "src-data/data-dealers-next.js"), "utf8") + "\n" +
-  fs.readFileSync(path.join(root, "src-data/data-engine-range.js"), "utf8") +
+  fs.readFileSync(path.join(root, "src-data/data-engine-range.js"), "utf8") + "\n" +
+  fs.readFileSync(path.join(root, "src-data/data-zero-parts.js"), "utf8") +
   "\n;globalThis.__X = {VERTICALS, MARINE_CATS, MARINE_MODELS, MARINE_PARTS, POWER_MODELS, POWER_PARTS," +
-  " DEALER_MARINE_MODELS, DEALER_MARINE_PARTS, MODEL_META, RANGE_MODELS};",
+  " DEALER_MARINE_MODELS, DEALER_MARINE_PARTS, MODEL_META, RANGE_MODELS, ZERO_PARTS_ROWS};",
   ctx);
 const { VERTICALS, MARINE_CATS, POWER_MODELS, POWER_PARTS, DEALER_MARINE_MODELS, DEALER_MARINE_PARTS,
-  MODEL_META, RANGE_MODELS } = ctx.__X;
+  MODEL_META, RANGE_MODELS, ZERO_PARTS_ROWS } = ctx.__X;
 /* Dealer marine rows (Parsun) share the marine schema, so they go through the
    same path as the scraped marine catalogue. Their notes lose reference prices
    and dated stock remarks first (tools/dealer-notes.js). */
@@ -134,10 +142,14 @@ for (const m of MARINE_MODELS) {
     note: DEALER_MARINE_MODELS.includes(m) || /^generated from /.test(m.note) ? null : m.note,
   }));
 }
-/* Empty engine entries: no parts, no catalogue or source link, no note. */
+/* Engine-range models: no catalogue or source link, no note. Those with
+   zero-parts rows are normal models; the rest are empty entries. */
+const zeroFits = new Set(ZERO_PARTS_ROWS.flatMap(r => r.fits));
 for (const [id, vertical, brand, name, size, unit, fam] of RANGE_MODELS) {
   if (models.some(m => m.id === id)) throw new Error("range model id collision " + id);
-  models.push({ id, vertical, brand, name, size, unit, fam, empty: true });
+  const m = { id, vertical, brand, name, size, unit, fam };
+  if (!zeroFits.has(id)) m.empty = true;
+  models.push(m);
 }
 const unusedMeta = Object.keys(MODEL_META).filter(id => !models.some(m => m.id === id));
 if (unusedMeta.length) throw new Error("MODEL_META entries with no model: " + unusedMeta.join(", "));
@@ -204,15 +216,41 @@ for (const p of MARINE_PARTS) {
   });
 }
 
-/* Merge rows with the same OEM inside a vertical. */
+/* Zero-parts rows (src-data/data-zero-parts.js): researched numbers for the
+   engine-range models, all to be verified by engine serial. */
+const RANGE_IDS = new Set(RANGE_MODELS.map(r => r[0]));
+for (const z of ZERO_PARTS_ROWS) {
+  if (!/^zp\d{4}$/.test(z.id)) throw new Error("bad zero-parts id " + z.id);
+  if (z.confirmed !== "verify") throw new Error("zero-parts row not marked verify: " + z.id);
+  if (!CAT_IDS.has(z.cat)) throw new Error("unknown cat " + z.cat + " on " + z.id);
+  if (!z.fits.length || z.fits.some(f => !RANGE_IDS.has(f))) throw new Error("zero-parts row fits a non-range model: " + z.id);
+  const vs = [...new Set(z.fits.map(f => MODEL[f].vertical))];
+  if (vs.length !== 1) throw new Error(`zero-parts row ${z.id} fits models in several verticals: ${vs.join(", ")}`);
+  rows.push({
+    id: z.id, vertical: vs[0], cat: z.cat, name: z.name, oem: z.oem, v: 0,
+    alts: [], fits: [...z.fits], tier: "genuine-unverified", note: z.note || "",
+    sources: [], stock: null, zp: true,
+  });
+}
+
+/* Merge rows with the same OEM inside a vertical. A zero-parts row landing on
+   an existing part only adds its engines: that part's tier, note, sources and
+   stock stay, and the note says which fits are new and to be verified. */
 const byKey = new Map();
 const uniq = (a) => [...new Set(a.filter(Boolean))];
-let merged = 0, mergedPumps = 0;
+let merged = 0, mergedPumps = 0, zpMerged = 0;
 for (const r of rows) {
   const key = r.vertical + "|" + r.oem;
   const prev = byKey.get(key);
   if (!prev) { byKey.set(key, r); continue; }
   merged++; if (r.vertical === "pumps") mergedPumps++;
+  if (r.zp && !prev.zp) {
+    zpMerged++;
+    const added = r.fits.filter(f => !prev.fits.includes(f));
+    prev.fits = uniq([...prev.fits, ...added]);
+    prev.zpAdded = uniq([...(prev.zpAdded || []), ...added]);
+    continue;
+  }
   prev.fits = uniq([...prev.fits, ...r.fits]);
   prev.alts = uniq([...prev.alts, ...r.alts]).filter(a => a !== prev.oem);
   prev.sources = uniq([...prev.sources, ...r.sources]);
@@ -220,6 +258,11 @@ for (const r of rows) {
   if (r.tier === "genuine") prev.tier = "genuine";
   if (typeof r.stock === "number") prev.stock = Math.max(prev.stock ?? 0, r.stock);
   prev.v = Math.max(prev.v, r.v);
+}
+
+for (const r of byKey.values()) if (r.zpAdded && r.zpAdded.length) {
+  const names = r.zpAdded.map(f => MODEL[f].brand + " " + MODEL[f].name).join(", ");
+  r.note = [r.note.replace(/[.;]\s*$/, ""), `fit added for ${names}: verify by engine serial`].filter(Boolean).join("; ");
 }
 
 const urls = [], URL_IX = new Map();
@@ -247,8 +290,9 @@ const parts = [...byKey.values()].map(r => {
   return out;
 });
 
-/* Models with no parts stay in the picker. Only RANGE_MODELS are expected to be
-   empty; a scraped model losing all its parts is a build error. */
+/* Models with no parts stay in the picker. Only RANGE_MODELS with no
+   zero-parts rows may be empty; any other model losing all its parts is a
+   build error. */
 const used = new Set(parts.flatMap(p => p.fits));
 const emptyModels = models.filter(m => !used.has(m.id));
 const lostParts = emptyModels.filter(m => !m.empty).map(m => m.id);
@@ -276,15 +320,18 @@ const banner = "/* avas.parts marine + equipment catalogue. GENERATED by tools/b
 fs.writeFileSync(path.join(root, "data-equip.js"), banner + "var EQUIP=" + JSON.stringify(EQUIP) + ";\n");
 
 /* ---------- Report ---------- */
-const rowsIn = POWER_PARTS.length + MARINE_PARTS.length;
+const rowsIn = POWER_PARTS.length + MARINE_PARTS.length + ZERO_PARTS_ROWS.length;
 const parsun = EQUIP.models.filter(m => m.brand === "Parsun");
 console.log(`data-equip.js written (${fs.statSync(path.join(root, "data-equip.js")).size} bytes)`);
-console.log(`inputs: ${MARINE_MODELS.length} marine + ${POWER_MODELS.length} power models; ${MARINE_PARTS.length} marine + ${POWER_PARTS.length} power part rows = ${rowsIn}`);
+console.log(`inputs: ${MARINE_MODELS.length} marine + ${POWER_MODELS.length} power + ${RANGE_MODELS.length} range models; ${MARINE_PARTS.length} marine + ${POWER_PARTS.length} power + ${ZERO_PARTS_ROWS.length} zero-parts rows = ${rowsIn}`);
 console.log(`dropped marine pump models (replaced by honda.mv lists): ${droppedModels.join(", ")}`);
 console.log(`marine pump rows re-pointed to honda.mv models: ${repointed} (${repointedNoted} not in the honda.mv list, noted "check serial")`);
 console.log(`plug rows with only a maker code (code used as part number): ${makerCode}`);
 console.log(`rows dropped with no part number at all: ${noNumber.length}${noNumber.length ? " (" + noNumber.join(", ") + ")" : ""}`);
 console.log(`rows merged by OEM within a vertical: ${merged} (pumps: ${mergedPumps})`);
+const zpOwn = parts.filter(p => /^zp/.test(p.id));
+console.log(`zero-parts rows: ${ZERO_PARTS_ROWS.length} (${ZERO_PARTS_ROWS.reduce((a, z) => a + z.fits.length, 0)} fits) -> ${zpOwn.length} new verify parts, ${zpMerged} merged into existing parts (${parts.filter(p => !/^zp/.test(p.id) && p.note && /fit added for/.test(p.note)).length} parts)`);
+console.log(`range models with parts: ${RANGE_MODELS.filter(r => used.has(r[0])).length} of ${RANGE_MODELS.length}`);
 console.log(`empty engine entries kept (0 parts): ${emptyModels.length}`);
 console.log(`output: ${EQUIP.models.length} models, ${parts.length} parts`);
 console.log(`BNF PLUS stock tags on equipment parts: ${BNF_TAGS.length}`);

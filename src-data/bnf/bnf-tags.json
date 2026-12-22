@@ -704,6 +704,75 @@
      }
     ]
    }
+  },
+  {
+   "id": "zp0084",
+   "oem": "15412-93J10",
+   "bnf": {
+    "kind": "filter_exact",
+    "sku": "FIL2242",
+    "brand": "OSK",
+    "pn": "15412-93J10",
+    "avail": "indent",
+    "matches": [
+     {
+      "sku": "FIL2242",
+      "brand": "OSK",
+      "pn": "15412-93J10",
+      "avail": "indent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "zp0177",
+   "oem": "1R-1808",
+   "bnf": {
+    "kind": "filter_exact",
+    "sku": "FIL2103",
+    "brand": "LASEN",
+    "pn": "1R-1808",
+    "avail": "indent",
+    "matches": [
+     {
+      "sku": "FIL2103",
+      "brand": "LASEN",
+      "pn": "1R-1808",
+      "avail": "indent"
+     },
+     {
+      "sku": "FIL1381",
+      "brand": "SUREFILTER",
+      "pn": "SFO 4005",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "zp0178",
+   "oem": "1R-0749",
+   "bnf": {
+    "kind": "filter_exact",
+    "sku": "FIL1402",
+    "brand": "CATERPILLAR",
+    "pn": "1R-0749",
+    "avail": "indent",
+    "matches": [
+     {
+      "sku": "FIL1402",
+      "brand": "CATERPILLAR",
+      "pn": "1R-0749",
+      "avail": "indent"
+     },
+     {
+      "sku": "FIL1367",
+      "brand": "SURE",
+      "pn": "SFF 0712",
+      "avail": "stock"
+     }
+    ]
+   }
   }
  ]
 }

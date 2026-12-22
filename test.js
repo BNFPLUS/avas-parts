@@ -308,11 +308,20 @@ ok(emids.has("honda-wx10-water-pump"), "Honda WX10 (not in honda.mv) should be k
 const oemSeen = {}, oemDup = [];
 E.parts.forEach(p => { const k = p.vertical + "|" + p.oem; if (oemSeen[k]) oemDup.push(k); oemSeen[k] = 1; });
 ok(!oemDup.length, "duplicate OEM within a vertical: " + oemDup.slice(0, 20).join(", "));
-/* Mercury 115 stock-list parts deliberately ship with no source link (research
-   URLs stay in src-data/mercury-115-sources.md); every other part needs one. */
+/* Mercury 115 stock-list parts and zero-parts rows (src-data/data-zero-parts.js)
+   deliberately ship with no source link (research stays outside the site);
+   every other part needs one. A stock-list part may also fit engine-range
+   models added by a zero-parts row. */
+const RG = {};
+vm.createContext(RG);
+vm.runInContext(fs.readFileSync("src-data/data-engine-range.js", "utf8") + "\n" + fs.readFileSync("src-data/data-zero-parts.js", "utf8") +
+  "\n;globalThis.__R = {MODEL_META, RANGE_MODELS, ZERO_PARTS_ROWS};", RG);
+const rangeIds = new Set(RG.__R.RANGE_MODELS.map(r => r[0]));
+const ZP = RG.__R.ZERO_PARTS_ROWS;
+const isZp = (p) => /^zp\d{4}$/.test(p.id);
 const M115 = "mercury-115-fourstroke-efi";
-const isM115 = (p) => p.fits.length === 1 && p.fits[0] === M115;
-const eBadSrc = E.parts.filter(p => !isM115(p)).filter(p => !(p.src || []).length || p.src.some(i => !/^https?:\/\//.test(E.urls[i] || ""))).map(p => p.id);
+const isM115 = (p) => p.fits.includes(M115) && p.fits.every(f => f === M115 || rangeIds.has(f));
+const eBadSrc = E.parts.filter(p => !isM115(p) && !isZp(p)).filter(p => !(p.src || []).length || p.src.some(i => !/^https?:\/\//.test(E.urls[i] || ""))).map(p => p.id);
 ok(!eBadSrc.length, "equipment parts without a resolvable source url: " + eBadSrc.slice(0, 20).join(", "));
 ok(E.parts.some(p => /\//.test(p.oem)), "slash part numbers (e.g. JCB 320/B4420) kept as printed");
 const unv = E.parts.filter(p => p.tier === "genuine-unverified").length;
@@ -325,11 +334,19 @@ const parsunDealerIds = DL.DEALER_MARINE_MODELS.map(m => m.id);
 ok(parsunDealerIds.length === 4 && parsunDealerIds.every(id => E.models.some(m => m.id === id)), "the 4 MotoX Parsun models with parts are all in the picker");
 const pids = new Set(parsun.map(m => m.id));
 const parsunParts = E.parts.filter(p => p.fits.some(f => pids.has(f)));
-ok(parsunParts.length === DL.DEALER_MARINE_PARTS.length, `all ${DL.DEALER_MARINE_PARTS.length} Parsun rows are in data-equip.js (${parsunParts.length})`);
-ok(parsunParts.every(p => p.price === null && p.askPrice === true && p.src.length), "Parsun parts are ask-for-price with sources");
-ok(parsunParts.every(p => p.fits.every(f => pids.has(f))), "Parsun parts fit only Parsun engines");
-ok(parsunDealerIds.every(id => parsunParts.some(p => p.fits.includes(id))), "every MotoX Parsun model with a parts list has parts");
-ok(["parsun-f130", "parsun-f300"].every(id => pids.has(id) && !parsunParts.some(p => p.fits.includes(id))), "Parsun F130 and F300 are empty engine entries");
+/* The dealer (MotoX) rows; F130 / F300 parts come from zero-parts rows. */
+const dealerRowIds = new Set(DL.DEALER_MARINE_PARTS.map(p => p.id));
+const parsunDealerParts = parsunParts.filter(p => dealerRowIds.has(p.id));
+ok(parsunDealerParts.length === DL.DEALER_MARINE_PARTS.length, `all ${DL.DEALER_MARINE_PARTS.length} Parsun rows are in data-equip.js (${parsunDealerParts.length})`);
+ok(parsunDealerParts.every(p => p.price === null && p.askPrice === true && p.src.length), "Parsun parts are ask-for-price with sources");
+ok(parsunDealerParts.every(p => p.fits.every(f => pids.has(f))), "Parsun parts fit only Parsun engines");
+ok(parsunDealerIds.every(id => parsunDealerParts.some(p => p.fits.includes(id))), "every MotoX Parsun model with a parts list has parts");
+ok(["parsun-f130", "parsun-f300"].every(id => rangeIds.has(id) && parsunParts.some(p => p.fits.includes(id))), "Parsun F130 and F300 (engine range) now list parts");
+ok(parsunParts.filter(p => !dealerRowIds.has(p.id)).every(p => p.fits.filter(f => pids.has(f)).every(f => rangeIds.has(f)) &&
+   (isZp(p) || /fit added for Parsun F130 130 hp: verify by engine serial/.test(p.note))),
+   "Parsun parts outside the dealer list come from zero-parts rows (F130 / F300 only; shared numbers noted to verify)");
+ok(parsunDealerParts.filter(p => p.fits.includes("parsun-f130")).every(p => /fit added for Parsun F130 130 hp: verify by engine serial/.test(p.note)),
+   "F115 numbers shared with the F130 are noted as an added fit to verify");
 console.log(`  Parsun: ${parsun.length} models, ${parsunParts.length} parts`);
 ok(html.includes('id="vertChips"'), "index.html has the category picker");
 
@@ -340,7 +357,9 @@ ok(m115 && m115.vertical === "outboards" && m115.brand === "Mercury" && m115.nam
 ok(m115 && !m115.catalogue_url && !/https?:|www\./i.test(m115.note || ""), "Mercury 115 model has no outside link");
 ok(m115 && /2B095049/.test(m115.note) && /serial/i.test(m115.note), "Mercury 115 model note asks for the engine serial");
 const m115Parts = E.parts.filter(p => p.fits.includes(M115));
-ok(m115Parts.length === 58 && m115Parts.every(isM115), `Mercury 115 has 58 parts fitting only that engine (${m115Parts.length})`);
+ok(m115Parts.length === 58 && m115Parts.every(isM115), `Mercury 115 has 58 parts fitting only that engine or engine-range models (${m115Parts.length})`);
+ok(m115Parts.filter(p => p.fits.length > 1).every(p => /fit added for [^;]*: verify by engine serial/.test(p.note)),
+   "a 115 stock part that also fits an engine-range model says the fit is added and to be verified");
 ok(m115Parts.every(p => p.price === null && p.askPrice === true), "Mercury 115 parts are ask-for-price");
 ok(m115Parts.every(p => p.stock === 1 && !("rop" in p) && !("bin" in p) && !("cost" in p)), "Mercury 115 parts ship a stock flag of 1 only (no qty, rop, bin, cost)");
 ok(m115Parts.every(p => Array.isArray(p.src) && p.src.length === 0 && !p.source_url && !p.sources), "Mercury 115 parts ship no source urls");
@@ -373,15 +392,13 @@ console.log(`  ${m115Parts.length} parts: ${m115Parts.length - m115Unv} confirme
 
 sec("Engine range: empty models, names, Step 2 sort");
 const ENGINE_V = ["outboards", "marine_diesel", "jetski", "generators"];
-const RG = {};
-vm.createContext(RG);
-vm.runInContext(fs.readFileSync("src-data/data-engine-range.js", "utf8") + "\n;globalThis.__R = {MODEL_META, RANGE_MODELS};", RG);
-const rangeIds = new Set(RG.__R.RANGE_MODELS.map(r => r[0]));
 const fitCount = {};
 E.parts.forEach(p => p.fits.forEach(f => { fitCount[f] = (fitCount[f] || 0) + 1; }));
 const emptyModels = E.models.filter(m => !fitCount[m.id]);
-ok(emptyModels.length === rangeIds.size && emptyModels.every(m => rangeIds.has(m.id)),
-   `only the engine-range entries are empty (${emptyModels.length} empty, ${rangeIds.size} range entries)`);
+const zpFits = new Set(ZP.flatMap(r => r.fits));
+const rangeNoRows = [...rangeIds].filter(id => !zpFits.has(id));
+ok(emptyModels.every(m => rangeIds.has(m.id)) && emptyModels.map(m => m.id).sort().join() === rangeNoRows.sort().join(),
+   `only engine-range entries with no zero-parts rows are empty (${emptyModels.length} empty, ${rangeNoRows.length} range entries without rows)`);
 ok(emptyModels.every(m => !m.catalogue_url && !m.source_url && !m.sources && !m.note && !m.src),
    "empty engine entries ship no catalogue / source link and no note");
 ok(!/https?:|www\./i.test(fs.readFileSync("src-data/data-engine-range.js", "utf8")), "src-data/data-engine-range.js holds no URLs");
@@ -399,7 +416,12 @@ const HM = ["SeaPro 15 hp", "SeaPro 25 hp", "SeaPro 60 hp", "SeaPro 90 hp", "Sea
   "FourStroke 2.1L 115 hp", "FourStroke V8 4.6L 250–300 hp", "Verado L6 200–350 hp"];
 const merc = E.models.filter(m => m.vertical === "outboards" && m.brand === "Mercury");
 ok(HM.every(n => merc.some(m => m.name === n)) && merc.length === HM.length, `Mercury lists the Hassan Marine range + existing engines (${merc.length})`);
-ok(!fitCount["mercury-seapro-115"], "SeaPro 115 does not carry the FourStroke 115 stock list");
+{
+  const sp115 = E.parts.filter(p => p.fits.includes("mercury-seapro-115") && p.fits.includes(M115));
+  const zpOems = new Set(ZP.filter(r => r.fits.includes("mercury-seapro-115")).map(r => r.oem));
+  ok(sp115.length < 58 && sp115.every(p => zpOems.has(p.oem) && /fit added for [^;]*SeaPro 2\.1L 115 hp[^;]*: verify by engine serial/.test(p.note)),
+     `SeaPro 115 shares only researched numbers with the FourStroke 115 stock list, each noted to verify (${sp115.length})`);
+}
 ok(E.models.some(m => m.id === "yamaha-15fmh-2stroke") && E.models.some(m => m.id === "yamaha-e15dmh-enduro-2stroke"), "Yamaha 15FMH and E15DMH stay separate engines");
 // The picker's sort, run from app.js on the shipped models.
 const sortSrc = app.match(/function byEngineSize[\s\S]*?\n}\n/);
@@ -523,16 +545,28 @@ ok(Object.keys(B.links).every(id => E.parts.some(p => p.id === id) || PARTS.some
 const impBy = Object.fromEntries(IMPS.map(p => [p.sku, p]));
 ok(impBy.IMP1043.fits.join() === "yanmar-6hym-wet" && impBy.IMP1002.fits.join() === "yanmar-6hym-wet", "IMP1043 / IMP1002 fitment chips: Yanmar 6HYM");
 ok(impBy.IMP1036.fits.join() === "cummins-marine-qsl" && impBy.IMP1037.fits.sort().join() === "cummins-marine-qsb5-9,cummins-marine-qsb6-7", "IMP1036 → Cummins QSL; IMP1037 → Cummins QSB5.9 / QSB6.7");
-ok(IMPS.filter(p => p.fits.length).length === 4 && IMPS.filter(p => !p.fits.length).every(p => !p.xparts), "only matched impellers carry engines (no invented fitment)");
+ok(JSON.stringify(B.links.zp0179) === JSON.stringify(["IMP1048"]) && JSON.stringify(B.links.zp0183) === JSON.stringify(["IMP1047"]),
+   "Caterpillar sea water impellers 296-8388 (zp0179) / 282-0683 (zp0183) link to IMP1048 / IMP1047 by xref");
+ok(impBy.IMP1048.fits.sort().join() === "caterpillar-c12-marine,caterpillar-c18-marine" && impBy.IMP1047.fits.join() === "caterpillar-c18-marine",
+   "IMP1048 → Caterpillar C12 / C18; IMP1047 → Caterpillar C18");
+ok(IMPS.filter(p => p.fits.length).length === 6 && IMPS.filter(p => !p.fits.length).every(p => !p.xparts), "only matched impellers carry engines (no invented fitment)");
 ok(app.includes("?v=impellers&amp;q=") && !/href="https?:[^"]*imp/i.test(app), "the impeller tag links inside the site only");
 
 sec("BNF PLUS stock tags ported from preview-catalogue (24)");
 const TAGS = JSON.parse(fs.readFileSync("src-data/bnf/bnf-tags.json", "utf8"));
 const EQ_TAG_IDS = ["m00003", "m00014", "m00023", "m01279", "m01280", "m01300", "m01309", "m01310", "m01314", "m01316", "m01318",
-  "m01320", "m01321", "m01325", "m01327", "m01329", "m01331", "m01332", "m01333", "m01334", "m01336", "m01339"];
-ok(TAGS.equipment.map(t => t.id).join() === EQ_TAG_IDS.join() && TAGS.bike.map(t => t.id).join() === "n0117,n0568", "src-data/bnf/bnf-tags.json holds the 22 equipment + 2 bike tags");
+  "m01320", "m01321", "m01325", "m01327", "m01329", "m01331", "m01332", "m01333", "m01334", "m01336", "m01339",
+  /* engine-range filters from the zero-parts rows */
+  "zp0084", "zp0177", "zp0178"];
+ok(TAGS.equipment.map(t => t.id).join() === EQ_TAG_IDS.join() && TAGS.bike.map(t => t.id).join() === "n0117,n0568", "src-data/bnf/bnf-tags.json holds the 25 equipment + 2 bike tags");
 const eqTagged = E.parts.filter(p => p.bnf).map(p => p.id).sort();
-ok(eqTagged.join() === EQ_TAG_IDS.join(), `the 22 equipment filters carry a bnf tag (${eqTagged.length})`);
+ok(eqTagged.join() === EQ_TAG_IDS.join(), `the 25 equipment filters carry a bnf tag (${eqTagged.length})`);
+const tagOf = (id) => { const p = E.parts.find(x => x.id === id); return p && p.bnf ? p.oem + " " + p.bnf.matches.map(m => `${m.sku}|${m.brand}|${m.pn}|${m.avail}`).join(" ") : ""; };
+ok(tagOf("zp0084") === "15412-93J10 FIL2242|OSK|15412-93J10|indent", "Suzuki DF250AP / DF325A fuel filter 15412-93J10 → FIL2242");
+ok(tagOf("zp0178") === "1R-0749 FIL1402|CATERPILLAR|1R-0749|indent FIL1367|SURE|SFF 0712|stock", "Caterpillar fuel filter 1R-0749 → FIL1402, FIL1367 (not the FIL1609 oil filter)");
+ok(tagOf("zp0177") === "1R-1808 FIL2103|LASEN|1R-1808|indent FIL1381|SUREFILTER|SFO 4005|stock", "Caterpillar oil filter 1R-1808 → FIL2103, FIL1381");
+ok(!/FIL2243|FIL2244|FIL1609/.test(tagJSONAll()), "no tag on FIL2243 / FIL2244 / FIL1609 (not exact matches)");
+function tagJSONAll() { return JSON.stringify(TAGS); }
 ok(E.parts.filter(p => p.bnf).every(p => p.bnf.kind === "filter_exact" && p.bnf.sku && p.bnf.pn && p.bnf.brand), "equipment tags: filter_exact with SKU, brand, number");
 const bikeTagged = PARTS.filter(p => p.bnf).map(p => p.id).sort();
 ok(bikeTagged.join() === "n0117,n0568" && PARTS.filter(p => p.bnf).every(p => p.bnf.kind === "bearing_confirmed" && p.bnf.matches.length), "the 2 bike bearings (n0117, n0568) carry their bearing tags");
@@ -540,6 +574,25 @@ const tagJSON = JSON.stringify([...E.parts, ...PARTS].filter(p => p.bnf).map(p =
 ok(!/price|cost|mvr/i.test(tagJSON), "no ported tag carries a price");
 ok(!PARTS.some(p => /^h3[45]\d\d$/.test(p.id)), "the 27 Honda fiche-only tags (h3442–h3522) are not imported");
 ok(/function refsHTML/.test(app) && /function bnfSummary/.test(app) && /bnfText\(p\.bnf\)/.test(app), "app.js renders and searches BNF tags (refsHTML / bnfSummary / haystack)");
+
+sec("Zero-parts rows: the 47 engine-range models (src-data/data-zero-parts.js)");
+{
+  ok(rangeIds.size === 47 && ZP.length === 185 && ZP.reduce((a, r) => a + r.fits.length, 0) === 316, `47 range models, 185 rows, 316 fits (${rangeIds.size}, ${ZP.length})`);
+  const noParts = [...rangeIds].filter(id => !fitCount[id]);
+  ok(!noParts.length, "every engine-range model has at least 1 part: " + noParts.join(", "));
+  ok(ZP.every(r => E.parts.some(p => p.oem === r.oem && r.fits.every(f => p.fits.includes(f)))), "every zero-parts row and fit reaches the catalogue");
+  const zpParts = E.parts.filter(isZp);
+  ok(zpParts.length > 0 && zpParts.every(p => p.price === null && p.askPrice === true && p.tier === "genuine-unverified"),
+     `every zero-parts part is ask-for-price and to be verified (${zpParts.length})`);
+  ok(zpParts.every(p => Array.isArray(p.src) && !p.src.length && !("stock" in p) && !("cost" in p) && !("bin" in p) && !("rop" in p) && !p.catalogue_url),
+     "zero-parts parts ship no source, stock, cost, bin or re-order point");
+  ok(zpParts.every(p => p.fits.every(f => rangeIds.has(f))), "zero-parts parts fit only engine-range models");
+  const merged = E.parts.filter(p => !isZp(p) && p.fits.some(f => zpFits.has(f) && rangeIds.has(f)));
+  ok(merged.every(p => p.tier === "genuine" || p.tier === "genuine-unverified") && merged.every(p => /fit added for [^;]*: verify by engine serial/.test(p.note)),
+     `existing parts that picked up a range model keep their tier and say the fit is to be verified (${merged.length})`);
+  ok(E.models.filter(m => rangeIds.has(m.id)).every(m => !m.catalogue_url && !m.note && !m.src && !m.sources), "engine-range models ship no catalogue link or note");
+  console.log(`  ${zpParts.length} new parts (verify), ${merged.length} existing parts with added fits`);
+}
 
 sec("Rendered-text guard still bites");
 {

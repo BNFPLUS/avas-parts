@@ -309,13 +309,13 @@ for (const v of VERTS) {
   await page.waitForSelector("#brandChips [data-brand]", { timeout: 10000 });
   await page.waitForTimeout(150);
   const brands = await page.locator("#brandChips [data-brand]").count();
-  /* first make that has a model with parts (Caterpillar marine is empty entries only) */
+  /* first make that has a model with parts (any make with only empty entries is skipped) */
   const firstBrand = await page.evaluate((v) => [...document.querySelectorAll("#brandChips [data-brand]")]
     .findIndex(b => EQ.models.some(m => m.vertical === v && m.brand === b.dataset.brand && EQ.parts.some(p => p.fits.includes(m.id)))), v);
   await page.locator("#brandChips [data-brand]").nth(firstBrand).click();
   await page.waitForTimeout(200);
   const models = await page.locator("#modelChips [data-model]").count();
-  /* empty engine entries (0 parts) are checked separately below */
+  /* skip empty engine entries (0 parts); none ship now, see the SeaPro 15 check below */
   const firstFull = await page.locator("#modelChips [data-model]").evaluateAll(els =>
     els.findIndex(e => e.querySelector(".cc").textContent !== "0 parts"));
   await page.locator("#modelChips [data-model]").nth(firstFull).click();
@@ -486,9 +486,9 @@ const parsunIds = await cardIds();
 const parsunMisfit = await page.evaluate((ids) => ids.filter(id => !PART_BY_ID[id].fits.includes("parsun-f60-efi")), parsunIds);
 ok(parsunIds.length > 0 && parsunMisfit.length === 0 && (await page.locator("#rTitle").textContent()).includes("Parsun F60"),
    `Outboards > Parsun > F60 loads its parts (${parsunIds.length})`);
-ok(await page.locator("#modelChips [data-model]").count() === 6, "Parsun lists 6 engines (4 with parts, F130 and F300 empty)");
+ok(await page.locator("#modelChips [data-model]").count() === 6, "Parsun lists 6 engines (all with parts, F130 and F300 from the engine range)");
 
-console.log("\nStep 2 engine order and empty engines");
+console.log("\nStep 2 engine order and engine-range models");
 await page.click('[data-vertical="outboards"]');
 await page.waitForTimeout(150);
 await page.click('#brandChips [data-brand="Mercury"]');
@@ -499,13 +499,21 @@ ok(mChips.length === 18 && mChips[0] === "mercury-avator-7-5e" && mChips.indexOf
    `Mercury Step 2 is smallest first, FourStroke 115 just before SeaPro 115 (${mChips.length} engines)`);
 await page.click('#modelChips [data-model="mercury-seapro-15"]');
 await page.waitForTimeout(250);
-ok(await page.locator('#modelChips [data-model="mercury-seapro-15"] .cc').textContent() === "0 parts", "SeaPro 15 chip shows 0 parts");
-ok(await page.locator(".card").count() === 0 && await page.locator(".emptymodel h3").textContent() === "Ask for a price" &&
-   /engine serial/.test(await page.locator(".emptymodel").textContent()), "empty engine asks for a price and the engine serial");
-const askHref = await page.locator("#askEngine").getAttribute("href");
-ok(askHref.startsWith("https://wa.me/9609600000?text=") && decodeURIComponent(askHref).includes("Mercury SeaPro 15 hp") &&
-   await page.locator("#grid a, #rNote a").count() === 1 && await page.locator("#rNote").isHidden(),
-   "the only link is the shop's WhatsApp, prefilled with the engine; no source link");
+/* SeaPro 15 was an empty engine entry; it now lists researched parts (zero-parts
+   rows). No model ships empty any more, so the empty-engine panel (.emptymodel,
+   #askEngine in app.js) is kept but no longer exercised here. */
+const sp15Count = await page.evaluate(() => EQ.parts.filter(p => p.fits.includes("mercury-seapro-15")).length);
+const sp15Ids = await cardIds();
+ok(sp15Count > 0 && await page.locator('#modelChips [data-model="mercury-seapro-15"] .cc').textContent() === `${sp15Count} parts` &&
+   sp15Ids.length === sp15Count && await page.locator(".emptymodel").count() === 0,
+   `SeaPro 15 chip and grid list its ${sp15Count} parts (no empty-engine panel)`);
+ok(await page.locator(".card:has(.price .asklab)").count() === sp15Ids.length &&
+   await page.evaluate((ids) => ids.every(id => PART_BY_ID[id].price === null && PART_BY_ID[id].askPrice === true), sp15Ids),
+   "every SeaPro 15 card is ask-for-price");
+ok((await outsideLinks(page, "#grid")).length === 0 && (await outsideLinks(page, "#rNote")).length === 0,
+   "SeaPro 15 parts carry no outside or source link");
+ok(await page.evaluate(() => EQ.models.filter(m => !EQ.parts.some(p => p.fits.includes(m.id))).length) === 0,
+   "no engine ships as an empty entry (all 47 engine-range models have parts)");
 await page.click('[data-vertical="outboards"]');
 await page.waitForTimeout(150);
 await page.click('#brandChips [data-brand="Yamaha"]');

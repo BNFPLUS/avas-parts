@@ -7,8 +7,10 @@
                 Every model in these four verticals must have an entry; the
                 builder stops if one is missing.
    RANGE_MODELS engines sold or common in the Maldives that have no confirmed
-                public parts list yet. They ship with zero parts; the site asks
-                for a price and the engine serial. No part numbers are invented.
+                public parts list. Their parts are researched service numbers in
+                src-data/data-zero-parts.js (all "verify by engine serial"); a
+                range model with no rows there ships as an empty entry and the
+                site asks for a price and the engine serial.
 
    size   numeric sort key: hp (outboards, lower bound of a range), litres
           (marine diesel, diesel generator sets), kVA (Honda inverter
@@ -136,10 +138,11 @@ const MODEL_META = {
   "honda-eu70is-generator": ["EU70is inverter generator", 7, "kVA", 0],
 };
 
-/* [id, vertical, brand, name, size, unit, family] — empty model entries. */
+/* [id, vertical, brand, name, size, unit, family] — engine-range models. */
 const RANGE_MODELS = [
-  /* Mercury, Hassan Marine range (SeaPro, Verado V10, Avator). SeaPro 115 stays
-     empty: the 115 stock list is confirmed for the FourStroke 2.1L 115 only. */
+  /* Mercury, Hassan Marine range (SeaPro, Verado V10, Avator). The 115 stock
+     list is confirmed for the FourStroke 2.1L 115 only; SeaPro 115 shares just
+     the researched numbers from src-data/data-zero-parts.js, to verify. */
   ["mercury-seapro-15",      "outboards", "Mercury", "SeaPro 15 hp",            15, "hp", 2],
   ["mercury-seapro-25",      "outboards", "Mercury", "SeaPro 25 hp",            25, "hp", 2],
   ["mercury-seapro-60",      "outboards", "Mercury", "SeaPro 60 hp",            60, "hp", 2],
