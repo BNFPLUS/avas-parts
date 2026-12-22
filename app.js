@@ -424,6 +424,8 @@ function stockLine(p) {
 const SERIAL_HINT = /serial|frame no|engine code|variant|\bhull\b|type range|verify engine/i;
 const needsSerial = (p) => SERIAL_HINT.test(p.note || "");
 const unverified = (p) => p.tier === "genuine-unverified";
+/* A confirmed number whose fit on the selected model is still to be confirmed. */
+const fitToVerify = (p) => !!(state.model && p.verifyFits && p.verifyFits.includes(state.model));
 const eqModelName = (m) => `${m.brand} ${m.name}`;
 
 function eqPlateHTML(oem) {
@@ -431,7 +433,7 @@ function eqPlateHTML(oem) {
 }
 
 function eqFlagsHTML(p) {
-  return (unverified(p) ? `<span class="unver">Number to be confirmed — verify</span>` : "") +
+  return (unverified(p) || fitToVerify(p) ? `<span class="unver">Number to be confirmed — verify</span>` : "") +
     (needsSerial(p) ? `<span class="serialnote">Check frame/serial number</span>` : "");
 }
 
@@ -671,6 +673,8 @@ function openEqDetail(p) {
       ${eqPlateHTML(p.oem)}
       <p class="hint" style="margin-top:6px">${unverified(p)
         ? `<span class="unver">Number to be confirmed — verify</span> The source lists this number with a doubt. We confirm it before we order.`
+        : fitToVerify(p)
+        ? `<span class="unver">Number to be confirmed — verify</span> The fit on this engine is still to be confirmed. We check it before we order.`
         : "Printed exactly as the maker's catalogue shows it."}</p>
       ${needsSerial(p) ? `<p class="hint"><span class="serialnote">Check frame/serial number</span> The fit depends on the serial, frame or engine code. Send it with your order.</p>` : ""}
       ${p.catalogue_name ? `<p class="hint">Catalogue name: ${esc(p.catalogue_name)}</p>` : ""}

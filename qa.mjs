@@ -521,6 +521,16 @@ await page.waitForTimeout(150);
 const yChips = await page.locator("#modelChips [data-model]").evaluateAll(els => els.map(e => e.dataset.model));
 ok(yChips[0] === "yamaha-4hp-2stroke" && yChips.indexOf("yamaha-4hp-2stroke") < yChips.indexOf("yamaha-f350"), "Yamaha: 2-stroke 4 hp before F350");
 
+/* Range models: a confirmed number merged in from a zero-parts row still shows
+   the to-be-confirmed line on that model's page (p.verifyFits). */
+for (const [vert, brand, id] of [["outboards", "Parsun", "parsun-f130"], ["jetski", "Yamaha", "yamaha-waverunner-fx-1.9l-ho"]]) {
+  await pickModel(vert, brand, id);
+  const n = (await cardIds()).length;
+  const nUnv = await page.locator(".card:has(.unver)").count();
+  ok(n > 0 && nUnv === n && (await page.locator(".card .unver").first().textContent()).includes("Number to be confirmed"),
+     `${id}: every card shows "Number to be confirmed — verify" (${nUnv}/${n})`);
+}
+
 console.log("\nMercury 115 FourStroke EFI (stock list)");
 await pickModel("outboards", "Mercury", "mercury-115-fourstroke-efi");
 const m115Ids = await cardIds();

@@ -590,6 +590,12 @@ sec("Zero-parts rows: the 47 engine-range models (src-data/data-zero-parts.js)")
   const merged = E.parts.filter(p => !isZp(p) && p.fits.some(f => zpFits.has(f) && rangeIds.has(f)));
   ok(merged.every(p => p.tier === "genuine" || p.tier === "genuine-unverified") && merged.every(p => /fit added for [^;]*: verify by engine serial/.test(p.note)),
      `existing parts that picked up a range model keep their tier and say the fit is to be verified (${merged.length})`);
+  const mergedFits = ZP.flatMap(r => r.fits.map(f => ({ f, p: E.parts.find(p => p.oem === r.oem && p.fits.includes(f)) }))).filter(x => x.p && !isZp(x.p));
+  ok(mergedFits.length > 0 && mergedFits.every(x => Array.isArray(x.p.verifyFits) && x.p.verifyFits.includes(x.f)),
+     `every zero-parts fit merged into an existing part is listed in its verifyFits (${mergedFits.length} fits)`);
+  const vfParts = E.parts.filter(p => "verifyFits" in p);
+  ok(vfParts.every(p => !isZp(p) && p.verifyFits.length && p.verifyFits.every((f, i, a) => p.fits.includes(f) && rangeIds.has(f) && (!i || a[i - 1] < f))),
+     `verifyFits is sorted, unique, on existing parts only, and lists only range models the part fits (${vfParts.length} parts)`);
   ok(E.models.filter(m => rangeIds.has(m.id)).every(m => !m.catalogue_url && !m.note && !m.src && !m.sources), "engine-range models ship no catalogue link or note");
   console.log(`  ${zpParts.length} new parts (verify), ${merged.length} existing parts with added fits`);
 }

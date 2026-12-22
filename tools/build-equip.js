@@ -28,7 +28,7 @@
      rows is kept as an empty entry; the site shows "0 parts" and asks for a
      price and the engine serial.
    - A zero-parts row whose number already exists in its vertical adds its
-     engines to that part's fits (noted "fit added for ...: verify by engine
+     engines to that part's fits and verifyFits (noted "fit added for ...: verify by engine
      serial"); the part keeps its tier, sources and stock flag. The rest ship as
      genuine-unverified ("verify") with no source link.
    - `stock` passes through only as a public flag (Mercury 115 rows: 1 = In stock);
@@ -235,7 +235,8 @@ for (const z of ZERO_PARTS_ROWS) {
 
 /* Merge rows with the same OEM inside a vertical. A zero-parts row landing on
    an existing part only adds its engines: that part's tier, note, sources and
-   stock stay, and the note says which fits are new and to be verified. */
+   stock stay, the note says which fits are new and to be verified, and those
+   model ids go in verifyFits. */
 const byKey = new Map();
 const uniq = (a) => [...new Set(a.filter(Boolean))];
 let merged = 0, mergedPumps = 0, zpMerged = 0;
@@ -275,6 +276,9 @@ const parts = [...byKey.values()].map(r => {
     price: null, askPrice: true,
   };
   if (r.note) out.note = r.note;
+  /* Range models whose fit came from a zero-parts row: the app shows the
+     to-be-confirmed line on this card when one of them is selected. */
+  if (r.zpAdded && r.zpAdded.length) out.verifyFits = [...new Set(r.zpAdded)].sort();
   if (r.catalogue_name && r.catalogue_name.toLowerCase() !== r.name.toLowerCase()) out.catalogue_name = r.catalogue_name;
   if (r.priority) out.priority = r.priority;
   /* A stock flag only (1 = in stock), never the held quantity; the app shows it
