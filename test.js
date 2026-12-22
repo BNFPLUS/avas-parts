@@ -283,7 +283,7 @@ const allModelIds = MODELS.map(m => m.id).concat(E.models.map(m => m.id));
 const midDup = allModelIds.filter((id, i, a) => a.indexOf(id) !== i);
 ok(!midDup.length, "duplicate model ids across bikes + equipment: " + midDup.join(", "));
 const vids = new Set(E.verticals.map(v => v.id));
-ok(vids.has("bikes") && E.verticals.length === 7, "expected 7 verticals including bikes");
+ok(vids.has("bikes") && E.verticals.length === 8, "expected 8 verticals including bikes");
 ok(E.models.every(m => vids.has(m.vertical) && m.vertical !== "bikes"), "equipment model with a bad vertical");
 ok(E.parts.every(p => vids.has(p.vertical) && p.vertical !== "bikes"), "equipment part with a bad vertical");
 ok(E.parts.every(p => p.fits.every(f => E.models.find(m => m.id === f).vertical === p.vertical)),
@@ -312,7 +312,8 @@ ok(!oemDup.length, "duplicate OEM within a vertical: " + oemDup.slice(0, 20).joi
    URLs stay in src-data/mercury-115-sources.md); every other part needs one. */
 const M115 = "mercury-115-fourstroke-efi";
 const isM115 = (p) => p.fits.length === 1 && p.fits[0] === M115;
-const eBadSrc = E.parts.filter(p => !isM115(p)).filter(p => !(p.src || []).length || p.src.some(i => !/^https?:\/\//.test(E.urls[i] || ""))).map(p => p.id);
+/* Appliances & tools ship no source at all (checked in their own section). */
+const eBadSrc = E.parts.filter(p => !isM115(p) && p.vertical !== "appliances").filter(p => !(p.src || []).length || p.src.some(i => !/^https?:\/\//.test(E.urls[i] || ""))).map(p => p.id);
 ok(!eBadSrc.length, "equipment parts without a resolvable source url: " + eBadSrc.slice(0, 20).join(", "));
 ok(E.parts.some(p => /\//.test(p.oem)), "slash part numbers (e.g. JCB 320/B4420) kept as printed");
 const unv = E.parts.filter(p => p.tier === "genuine-unverified").length;
@@ -376,12 +377,18 @@ const ENGINE_V = ["outboards", "marine_diesel", "jetski", "generators"];
 const RG = {};
 vm.createContext(RG);
 vm.runInContext(fs.readFileSync("src-data/data-engine-range.js", "utf8") + "\n;globalThis.__R = {MODEL_META, RANGE_MODELS};", RG);
-const rangeIds = new Set(RG.__R.RANGE_MODELS.map(r => r[0]));
+const AP = {};
+vm.createContext(AP);
+vm.runInContext(fs.readFileSync("src-data/data-appliances.js", "utf8") +
+  "\n;globalThis.__A = {APPLIANCE_VERTICAL, APPLIANCE_BRANDS, APPLIANCE_CATS, APPLIANCE_MODELS, APPLIANCE_PARTS};", AP);
+const apNoParts = AP.__A.APPLIANCE_MODELS.filter(m => m[5] === "noParts").map(m => m[0]);
+/* Empty by design: the engine range plus appliance models with no parts list yet. */
+const rangeIds = new Set([...RG.__R.RANGE_MODELS.map(r => r[0]), ...apNoParts]);
 const fitCount = {};
 E.parts.forEach(p => p.fits.forEach(f => { fitCount[f] = (fitCount[f] || 0) + 1; }));
 const emptyModels = E.models.filter(m => !fitCount[m.id]);
 ok(emptyModels.length === rangeIds.size && emptyModels.every(m => rangeIds.has(m.id)),
-   `only the engine-range entries are empty (${emptyModels.length} empty, ${rangeIds.size} range entries)`);
+   `only the engine-range entries and appliance noParts models are empty (${emptyModels.length} empty, ${rangeIds.size} expected)`);
 ok(emptyModels.every(m => !m.catalogue_url && !m.source_url && !m.sources && !m.note && !m.src),
    "empty engine entries ship no catalogue / source link and no note");
 ok(!/https?:|www\./i.test(fs.readFileSync("src-data/data-engine-range.js", "utf8")), "src-data/data-engine-range.js holds no URLs");
@@ -425,6 +432,49 @@ if (sortSrc) {
 for (const v of ENGINE_V) {
   const ms = E.models.filter(m => m.vertical === v);
   console.log(`  ${v.padEnd(14)} ${ms.length} models (${ms.filter(m => !fitCount[m.id]).length} empty)`);
+}
+
+sec("Appliances & tools (src-data/data-appliances.js)");
+{
+  const apV = E.verticals.find(v => v.id === "appliances");
+  ok(apV && apV.name === "Appliances & tools" && apV.unit === "machine", "appliances vertical exists and is labelled Appliances & tools");
+  const vuiAp = app.match(/const VERTICALS_UI = \[([\s\S]*?)\];/)[1];
+  const chipOrder = [...vuiAp.matchAll(/id: "([a-z_]+)"/g)].map(m => m[1]);
+  ok(chipOrder.indexOf("appliances") === chipOrder.indexOf("machinery") + 1 && chipOrder.indexOf("belts") === chipOrder.indexOf("appliances") + 1,
+     "Appliances & tools chip sits after Heavy machinery, before Belts");
+  ok(JSON.stringify(apV && apV.brands) === JSON.stringify(["Metabo", "Makita", "Bosch", "LG", "Daikin", "Midea", "Gree"]), "appliance make order: Metabo, Makita, Bosch, LG, Daikin, Midea, Gree");
+  const apModels = E.models.filter(m => m.vertical === "appliances");
+  const apParts = E.parts.filter(p => p.vertical === "appliances");
+  ok(apModels.length === 27 && apModels.map(m => m.id).join() === AP.__A.APPLIANCE_MODELS.map(m => m[0]).join(), `all 27 appliance models, ids as given (${apModels.length})`);
+  const apOems = new Set(AP.__A.APPLIANCE_PARTS.map(r => r[3]));
+  ok(apParts.length === apOems.size && apParts.length === 128, `one part per number: ${AP.__A.APPLIANCE_PARTS.length} rows → ${apParts.length} parts`);
+  ok(apParts.every(p => /^ap\d{4}$/.test(p.id) && p.cat.startsWith("a_")), "appliance parts have stable ap#### ids and a_* categories");
+  ok(E.parts.filter(p => p.cat.startsWith("a_")).every(p => p.vertical === "appliances"), "a_* categories are used only by appliances");
+  ok(apParts.every(p => p.price === null && p.askPrice === true && !p.img && !A.IMAGES[p.id] && A.artHTML(p) === ""), "every appliance part is price null / askPrice true / no photo");
+  ok(apParts.every(p => !("src" in p) && !p.sources && !p.source_url && !p.catalogue_url) && apModels.every(m => !m.catalogue_url && !m.source_url && !m.note),
+     "appliance parts and models ship no source, catalogue url or model note");
+  const fitsOf = (oem) => (apParts.find(p => p.oem === oem) || { fits: [] }).fits;
+  ok(fitsOf("143115660").length === 3 && fitsOf("211129-9").length === 4 && fitsOf("191998-3").length === 2 && fitsOf("MAP61913707").length === 3,
+     "shared numbers merge into one part with several fits (143115660, 211129-9, 191998-3, MAP61913707)");
+  const verifyOnly = [...apOems].filter(o => AP.__A.APPLIANCE_PARTS.filter(r => r[3] === o).every(r => r[5] === "verify"));
+  ok(verifyOnly.length === 10 && verifyOnly.every(o => { const p = apParts.find(x => x.oem === o); return p.tier === "genuine-unverified" && p.v === 0; }),
+     `verify rows are genuine-unverified (${verifyOnly.length})`);
+  ok(apParts.filter(p => p.tier === "genuine").every(p => p.v === 1), "confirmed numbers are genuine, v:1");
+  const AC = ["daikin-ftke-ftkf-split", "midea-xtreme-plus-split", "gree-wall-split"];
+  ok(AC.every(id => apModels.some(m => m.id === id) && !apParts.some(p => p.fits.includes(id))) && apNoParts.join() === AC.join(),
+     "the 3 split AC models stay in the picker with no parts");
+  const bearing = apParts.find(p => p.oem === "211129-9");
+  ok(bearing && bearing.bnf && bearing.bnf.kind === "bearing_confirmed" && bearing.bnf.designation === "6201" && bearing.bnf.matches.length === 20,
+     "a bearing part (Makita 211129-9, 6201) carries its BNF PLUS tag");
+  const seal = apParts.find(p => p.oem === "4036ER2004A");
+  ok(seal && seal.bnf && seal.bnf.kind === "seal_size" && seal.bnf.matches.length === 1, "LG drum shaft seal 4036ER2004A carries a seal_size tag");
+  ok(apParts.filter(p => p.bnf).length === 41 && apParts.filter(p => p.bnf).every(p => p.bnf.matches.every(m => m.sku && m.brand && m.pn && m.avail)),
+     "41 appliance parts carry BNF tags with sku / brand / number / availability");
+  const apSrc = fs.readFileSync("src-data/data-appliances.js", "utf8");
+  ok(!/https?:|www\.|listing|dealer|showroom|order no|price/i.test(apSrc.replace(/\/\*[\s\S]*?\*\//g, "")) &&
+     AP.__A.APPLIANCE_MODELS.every(m => m.length <= 6) && AP.__A.APPLIANCE_PARTS.every(r => r.length === 8),
+     "src-data/data-appliances.js holds no URL, dealer evidence, source column or price");
+  console.log(`  ${apModels.length} models (${AC.length} empty) · ${apParts.length} parts (${verifyOnly.length} to be confirmed) · ${apParts.filter(p => p.bnf).length} BNF tags`);
 }
 
 sec("No reference prices in customer notes");
@@ -530,10 +580,11 @@ sec("BNF PLUS stock tags ported from preview-catalogue (24)");
 const TAGS = JSON.parse(fs.readFileSync("src-data/bnf/bnf-tags.json", "utf8"));
 const EQ_TAG_IDS = ["m00003", "m00014", "m00023", "m01279", "m01280", "m01300", "m01309", "m01310", "m01314", "m01316", "m01318",
   "m01320", "m01321", "m01325", "m01327", "m01329", "m01331", "m01332", "m01333", "m01334", "m01336", "m01339"];
-ok(TAGS.equipment.map(t => t.id).join() === EQ_TAG_IDS.join() && TAGS.bike.map(t => t.id).join() === "n0117,n0568", "src-data/bnf/bnf-tags.json holds the 22 equipment + 2 bike tags");
-const eqTagged = E.parts.filter(p => p.bnf).map(p => p.id).sort();
+const portedEq = TAGS.equipment.filter(t => !/^ap\d{4}$/.test(t.id));
+ok(portedEq.map(t => t.id).join() === EQ_TAG_IDS.join() && TAGS.bike.map(t => t.id).join() === "n0117,n0568", "src-data/bnf/bnf-tags.json holds the 22 equipment + 2 bike tags");
+const eqTagged = E.parts.filter(p => p.bnf && p.vertical !== "appliances").map(p => p.id).sort();
 ok(eqTagged.join() === EQ_TAG_IDS.join(), `the 22 equipment filters carry a bnf tag (${eqTagged.length})`);
-ok(E.parts.filter(p => p.bnf).every(p => p.bnf.kind === "filter_exact" && p.bnf.sku && p.bnf.pn && p.bnf.brand), "equipment tags: filter_exact with SKU, brand, number");
+ok(E.parts.filter(p => p.bnf && p.vertical !== "appliances").every(p => p.bnf.kind === "filter_exact" && p.bnf.sku && p.bnf.pn && p.bnf.brand), "equipment tags: filter_exact with SKU, brand, number");
 const bikeTagged = PARTS.filter(p => p.bnf).map(p => p.id).sort();
 ok(bikeTagged.join() === "n0117,n0568" && PARTS.filter(p => p.bnf).every(p => p.bnf.kind === "bearing_confirmed" && p.bnf.matches.length), "the 2 bike bearings (n0117, n0568) carry their bearing tags");
 const tagJSON = JSON.stringify([...E.parts, ...PARTS].filter(p => p.bnf).map(p => p.bnf));

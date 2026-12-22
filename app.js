@@ -10,7 +10,7 @@ const CAT_BY_ID   = Object.fromEntries(CATS.map(c => [c.id, c]));
 const PART_BY_ID  = Object.fromEntries(PARTS.map(p => [p.id, p]));
 
 /* ---------- Verticals: bikes live in data.js; everything else (outboards,
-   marine diesel, jet skis, generators, pumps, machinery) is in data-equip.js,
+   marine diesel, jet skis, generators, pumps, machinery, appliances & tools) is in data-equip.js,
    which is only fetched when someone asks for it. Belts and impellers (BNF PLUS
    stock, bnf: true) are in data-bnf.js, fetched the same way. ---------- */
 const VERTICALS_UI = [
@@ -21,6 +21,8 @@ const VERTICALS_UI = [
   { id: "generators",    name: "Generators",             unit: "set",     pick: "generator set" },
   { id: "pumps",         name: "Pumps & power products", unit: "machine", pick: "pump or engine" },
   { id: "machinery",     name: "Heavy machinery",        unit: "machine", pick: "machine" },
+  { id: "appliances",    name: "Appliances & tools",     unit: "machine", pick: "model", ask: ["model number", "model number from the rating label"],
+    lede: "Power tools, washing machines and air conditioners. Pick the make and the model, and we will show you the exact number from the maker's parts list and what to check before you order." },
   { id: "belts",         name: "Belts",                  unit: "belt",    pick: "size", bnf: true },
   { id: "impellers",     name: "Impellers",              unit: "impeller", pick: "engine", bnf: true },
 ];
@@ -223,7 +225,7 @@ function sameJob(part) {
    A <script> tag, not fetch(): it has to work from file:// too. */
 function integrateEquip() {
   const E = EQUIP;
-  E.verticals.forEach(v => { if (VERT_BY_ID[v.id]) Object.assign(VERT_BY_ID[v.id], { name: v.name, unit: v.unit }); });
+  E.verticals.forEach(v => { if (VERT_BY_ID[v.id]) Object.assign(VERT_BY_ID[v.id], { name: v.name, unit: v.unit }, v.brands ? { brands: v.brands } : {}); });
   E.models.forEach(m => { MODEL_BY_ID[m.id] = m; });
   E.cats.forEach(c => { CAT_BY_ID[c.id] = c; });
   E.parts.forEach(p => { p._h = eqHaystack(p); PART_BY_ID[p.id] = p; });
@@ -325,10 +327,10 @@ function renderHero() {
     return;
   }
   if ($("#step1Label").innerHTML !== BIKE_COPY.step1) $("#step1Label").innerHTML = BIKE_COPY.step1;
-  $("#lede").textContent =
+  $("#lede").textContent = (v.lede ? v.lede + " " :
     `One wrong digit means the wrong part on the next boat. Pick the make and the ${v.pick}, ` +
     `and we will show you the exact number from the maker's catalogue ` +
-    `and what to check before you order. ` +
+    `and what to check before you order. `) +
     (onlineCheckoutOn() ? `We confirm every price before you pay.` : `Every price is confirmed on WhatsApp.`);
   $("#step2Label").textContent = `Step 2 — pick the ${v.pick}`;
 }
@@ -352,9 +354,12 @@ function renderEqPickers() {
     return;
   }
   const models = pickerModels(state.vertical).sort(byEngineSize);
-  /* belt types keep their own order (ribbed first); makes go A–Z */
+  /* belt types keep their own order (ribbed first); makes go A–Z unless the
+     vertical sets its own make order (appliances: priority makes first) */
   const brands = [...new Set(models.map(m => m.brand))];
-  if (!bnf || state.vertical === "impellers") brands.sort();
+  const order = VERT_BY_ID[state.vertical].brands;
+  if (order) brands.sort((a, b) => (order.indexOf(a) + 1 || Infinity) - (order.indexOf(b) + 1 || Infinity) || a.localeCompare(b));
+  else if (!bnf || state.vertical === "impellers") brands.sort();
   $("#brandChips").innerHTML = brands.map(b =>
     `<button class="chip" data-brand="${esc(b)}" aria-pressed="${state.brand === b}">${esc(b)}</button>`
   ).join("");
@@ -644,11 +649,13 @@ function renderResults() {
 /* An engine we sell for but have no confirmed parts list for: no invented
    numbers, just ask for a price with the serial. */
 function emptyModelHTML(m) {
-  const txt = `Hi, I need parts for a ${eqModelName(m)}. Engine serial number: `;
+  /* what to send: [button / message label, full wording]; engines by default */
+  const [what, serial] = (VERT_BY_ID[m.vertical] && VERT_BY_ID[m.vertical].ask) || ["engine serial", "engine serial number"];
+  const txt = `Hi, I need parts for a ${eqModelName(m)}. ${serial[0].toUpperCase() + serial.slice(1)}: `;
   return `<div class="empty emptymodel" style="grid-column:1/-1">
       <h3>Ask for a price</h3>
-      <p>We have no confirmed part numbers for the ${esc(eqModelName(m))} on the site yet. Send us the engine serial number and the part you need, and we will find the right part and price it.</p>
-      <a class="clearbtn" id="askEngine" href="${esc(waURL(txt))}" target="_blank" rel="noopener">Send the engine serial on WhatsApp</a>
+      <p>We have no confirmed part numbers for the ${esc(eqModelName(m))} on the site yet. Send us the ${esc(serial)} and the part you need, and we will find the right part and price it.</p>
+      <a class="clearbtn" id="askEngine" href="${esc(waURL(txt))}" target="_blank" rel="noopener">Send the ${esc(what)} on WhatsApp</a>
     </div>`;
 }
 

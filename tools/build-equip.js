@@ -11,6 +11,8 @@
      src-data/data-engine-range.js MODEL_META (Step 2 names + numeric sort size for outboards,
                                    marine diesel, jet skis, generators), RANGE_MODELS (engines
                                    sold in the Maldives with no public parts list; zero parts)
+     src-data/data-appliances.js   APPLIANCE_* (Appliances & tools: power tools, washing
+                                   machines, split AC; own categories, stable ap0001… ids)
 
    Output: data-equip.js — one global, `var EQUIP = {verticals, cats, models, parts}`.
    The site loads it lazily; data.js (bikes) is untouched.
@@ -22,6 +24,7 @@
      replace the older marine WB20XT / WB30XT / WT30X models. Marine-only rows for
      those models are kept, re-pointed to the honda.mv model and noted.
    - Rows sharing an OEM number within one vertical merge into one part.
+   - Appliances & tools ship no source, catalogue or photo field at all.
    - Models with no parts are kept (RANGE_MODELS are empty by design); the site
      shows "0 parts" and asks for a price and the engine serial.
    - `stock` passes through only as a public flag (Mercury 115 rows: 1 = In stock);
@@ -40,12 +43,15 @@ vm.runInContext(
   fs.readFileSync(path.join(root, "src-data/data-marine.js"), "utf8") + "\n" +
   fs.readFileSync(path.join(root, "src-data/data-power-next.js"), "utf8") + "\n" +
   fs.readFileSync(path.join(root, "src-data/data-dealers-next.js"), "utf8") + "\n" +
-  fs.readFileSync(path.join(root, "src-data/data-engine-range.js"), "utf8") +
+  fs.readFileSync(path.join(root, "src-data/data-engine-range.js"), "utf8") + "\n" +
+  fs.readFileSync(path.join(root, "src-data/data-appliances.js"), "utf8") +
   "\n;globalThis.__X = {VERTICALS, MARINE_CATS, MARINE_MODELS, MARINE_PARTS, POWER_MODELS, POWER_PARTS," +
-  " DEALER_MARINE_MODELS, DEALER_MARINE_PARTS, MODEL_META, RANGE_MODELS};",
+  " DEALER_MARINE_MODELS, DEALER_MARINE_PARTS, MODEL_META, RANGE_MODELS," +
+  " APPLIANCE_VERTICAL, APPLIANCE_BRANDS, APPLIANCE_CATS, APPLIANCE_MODELS, APPLIANCE_PARTS};",
   ctx);
 const { VERTICALS, MARINE_CATS, POWER_MODELS, POWER_PARTS, DEALER_MARINE_MODELS, DEALER_MARINE_PARTS,
-  MODEL_META, RANGE_MODELS } = ctx.__X;
+  MODEL_META, RANGE_MODELS, APPLIANCE_VERTICAL, APPLIANCE_BRANDS, APPLIANCE_CATS, APPLIANCE_MODELS,
+  APPLIANCE_PARTS } = ctx.__X;
 /* Dealer marine rows (Parsun) share the marine schema, so they go through the
    same path as the scraped marine catalogue. Their notes lose reference prices
    and dated stock remarks first (tools/dealer-notes.js). */
@@ -62,17 +68,25 @@ const UNIT = {
   generators:    ["set", "sets"],
   pumps:         ["machine", "machines"],
   machinery:     ["machine", "machines"],
+  appliances:    ["machine", "machines"],
 };
-const verticals = VERTICALS.map(v => ({
+const verticals = [...VERTICALS, APPLIANCE_VERTICAL].map(v => ({
   id: v.id,
   name: v.id === "pumps" ? "Pumps & power products" : v.name,
   unit: UNIT[v.id][0],
   units: UNIT[v.id][1],
 }));
+/* Make chips follow this order instead of A–Z (priority makes first). */
+verticals.find(v => v.id === "appliances").brands = [...APPLIANCE_BRANDS];
 
 /* ---------- Categories ---------- */
 const cats = MARINE_CATS.map(c => ({ id: c.id, name: c.name }));
 const CAT_IDS = new Set(cats.map(c => c.id));
+const APPLIANCE_CAT_IDS = new Set(APPLIANCE_CATS.map(c => c.id));
+for (const c of APPLIANCE_CATS) {
+  if (CAT_IDS.has(c.id)) throw new Error("appliance category id clashes with a marine one: " + c.id);
+  cats.push({ id: c.id, name: c.name });
+}
 
 /* ---------- Models ---------- */
 /* Outboards, marine diesel, jet skis and generators take their display name and
@@ -138,6 +152,13 @@ for (const m of MARINE_MODELS) {
 for (const [id, vertical, brand, name, size, unit, fam] of RANGE_MODELS) {
   if (models.some(m => m.id === id)) throw new Error("range model id collision " + id);
   models.push({ id, vertical, brand, name, size, unit, fam, empty: true });
+}
+/* Appliances & tools. "group" (Power tools / Washing machines / Air conditioners)
+   ships as kind, so a search for "washing machine" finds the machines. */
+for (const [id, brand, name, group, , flag] of APPLIANCE_MODELS) {
+  if (models.some(m => m.id === id)) throw new Error("appliance model id collision " + id);
+  if (!APPLIANCE_BRANDS.includes(brand)) throw new Error(`appliance model ${id}: make ${brand} not in APPLIANCE_BRANDS`);
+  models.push({ id, vertical: "appliances", brand, name, kind: group, ...(flag === "noParts" ? { empty: true } : {}) });
 }
 const unusedMeta = Object.keys(MODEL_META).filter(id => !models.some(m => m.id === id));
 if (unusedMeta.length) throw new Error("MODEL_META entries with no model: " + unusedMeta.join(", "));
@@ -247,14 +268,56 @@ const parts = [...byKey.values()].map(r => {
   return out;
 });
 
-/* Models with no parts stay in the picker. Only RANGE_MODELS are expected to be
-   empty; a scraped model losing all its parts is a build error. */
+/* ---------- Appliances & tools parts ----------
+   One part per number; rows for other machines add fits. A number confirmed on
+   any machine is genuine. A note that applies to only some of the machines is
+   prefixed with their short labels ("SBE 650: Motor bearing"). */
+const AP_SHORT = Object.fromEntries(APPLIANCE_MODELS.map(m => [m[0], m[4]]));
+const apById = new Map(), apIdOfOem = new Map();
+for (const [id, model, name, oem, cat, status, , note] of APPLIANCE_PARTS) {
+  if (!MODEL[model] || MODEL[model].vertical !== "appliances") throw new Error(`appliance part ${id}: unknown model ${model}`);
+  if (!APPLIANCE_CAT_IDS.has(cat)) throw new Error(`appliance part ${id}: unknown category ${cat}`);
+  if (status !== "confirmed" && status !== "verify") throw new Error(`appliance part ${id}: status ${status}`);
+  if (!oem || oem !== oem.trim()) throw new Error(`appliance part ${id}: bad part number "${oem}"`);
+  if ((apIdOfOem.get(oem) || id) !== id) throw new Error(`part number ${oem} has two ids (${apIdOfOem.get(oem)}, ${id})`);
+  apIdOfOem.set(oem, id);
+  const prev = apById.get(id);
+  if (prev && prev.oem !== oem) throw new Error(`appliance part id ${id} used for ${prev.oem} and ${oem}`);
+  if (prev && prev.cat !== cat) throw new Error(`appliance part ${id}: category differs between rows`);
+  const r = prev || { id, oem, cat, name, rows: [] };
+  r.rows.push({ model, status, note });
+  apById.set(id, r);
+}
+const apNote = (rows) => {
+  const byNote = new Map();
+  for (const r of rows) if (r.note) byNote.set(r.note, [...(byNote.get(r.note) || []), r.model]);
+  return [...byNote].map(([note, ms]) => ms.length === rows.length ? note
+    : `${ms.map(m => AP_SHORT[m]).join(", ")}: ${note}`).join("; ");
+};
+const apParts = [...apById.values()].map(r => {
+  const confirmed = r.rows.some(x => x.status === "confirmed");
+  const out = {
+    id: r.id, vertical: "appliances", cat: r.cat, name: r.name, oem: r.oem,
+    v: confirmed ? 1 : 0, alts: [], fits: [...new Set(r.rows.map(x => x.model))],
+    tier: confirmed ? "genuine" : "genuine-unverified",
+    price: null, askPrice: true,
+  };
+  const note = apNote(r.rows);
+  if (note) out.note = note;
+  return out;
+});
+const apClash = apParts.filter(p => parts.some(q => q.id === p.id)).map(p => p.id);
+if (apClash.length) throw new Error("appliance part ids clash: " + apClash.join(", "));
+parts.push(...apParts);
+
+/* Models with no parts stay in the picker. Only RANGE_MODELS and appliance
+   models marked noParts are expected to be empty; a scraped model losing all its parts is a build error. */
 const used = new Set(parts.flatMap(p => p.fits));
 const emptyModels = models.filter(m => !used.has(m.id));
 const lostParts = emptyModels.filter(m => !m.empty).map(m => m.id);
 if (lostParts.length) throw new Error("models that lost all their parts: " + lostParts.join(", "));
 const rangeWithParts = models.filter(m => m.empty && used.has(m.id)).map(m => m.id);
-if (rangeWithParts.length) throw new Error("RANGE_MODELS entries that picked up parts: " + rangeWithParts.join(", "));
+if (rangeWithParts.length) throw new Error("RANGE_MODELS / noParts entries that picked up parts: " + rangeWithParts.join(", "));
 for (const m of models) delete m.empty;
 
 /* BNF PLUS stock tags (SKU, brand, their number, availability; never a price)
@@ -277,6 +340,7 @@ fs.writeFileSync(path.join(root, "data-equip.js"), banner + "var EQUIP=" + JSON.
 
 /* ---------- Report ---------- */
 const rowsIn = POWER_PARTS.length + MARINE_PARTS.length;
+const apModels = EQUIP.models.filter(m => m.vertical === "appliances");
 const parsun = EQUIP.models.filter(m => m.brand === "Parsun");
 console.log(`data-equip.js written (${fs.statSync(path.join(root, "data-equip.js")).size} bytes)`);
 console.log(`inputs: ${MARINE_MODELS.length} marine + ${POWER_MODELS.length} power models; ${MARINE_PARTS.length} marine + ${POWER_PARTS.length} power part rows = ${rowsIn}`);
@@ -288,6 +352,8 @@ console.log(`rows merged by OEM within a vertical: ${merged} (pumps: ${mergedPum
 console.log(`empty engine entries kept (0 parts): ${emptyModels.length}`);
 console.log(`output: ${EQUIP.models.length} models, ${parts.length} parts`);
 console.log(`BNF PLUS stock tags on equipment parts: ${BNF_TAGS.length}`);
+console.log(`appliances & tools: ${apModels.length} models, ${APPLIANCE_PARTS.length} rows → ${apParts.length} parts ` +
+  `(${apParts.filter(p => p.tier === "genuine-unverified").length} to be confirmed, ${apParts.filter(p => p.bnf).length} with a BNF tag)`);
 console.log(`dealer marine (Parsun): ${parsun.length} models, ${parts.filter(p => p.fits.some(f => parsun.some(m => m.id === f))).length} parts`);
 for (const v of verticals.filter(v => v.id !== "bikes")) {
   const nm = EQUIP.models.filter(m => m.vertical === v.id).length;

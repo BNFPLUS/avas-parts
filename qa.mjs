@@ -73,7 +73,9 @@ ok(total > 100, `catalogue renders (${total} cards)`);
 ok(equipReqs.length === 0, "data-equip.js is not requested on the default bike page");
 ok(bnfReqs.length === 0, "data-bnf.js is not requested on the default bike page");
 ok(await page.locator('#vertChips [data-vertical="bikes"][aria-pressed="true"]').count() === 1, "category picker shows Bikes selected by default");
-ok(await page.locator("#vertChips [data-vertical]").count() === 9, "category picker lists 9 categories (7 + Belts, Impellers)");
+ok(await page.locator("#vertChips [data-vertical]").count() === 10, "category picker lists 10 categories (8 + Belts, Impellers)");
+ok((await page.locator("#vertChips [data-vertical]").evaluateAll(els => els.map(e => e.dataset.vertical))).join() ===
+   "bikes,outboards,marine_diesel,jetski,generators,pumps,machinery,appliances,belts,impellers", "Appliances & tools chip sits after Heavy machinery, before Belts");
 ok(await page.locator(".eqcard").count() === 0 && !(await page.locator("#rNote").isVisible()), "no equipment cards or model note on the bike default");
 ok(await page.locator(".card .art, .card .nophoto, .card svg[role=img], .card img").count() === 0, "photoless cards have no image area, icon, drawing or stock image");
 ok(!/No photo yet/i.test(await page.locator("#grid, .grid").first().textContent()), "no 'No photo yet' label on cards");
@@ -303,7 +305,7 @@ const cardIds = () => page.evaluate(() => [...document.querySelectorAll(".card [
 
 console.log("\nCategory picker — every non-bike category");
 const reqsBefore = equipReqs.length;   // the search step above may have loaded it in the previous page instance
-const VERTS = ["outboards", "marine_diesel", "jetski", "generators", "pumps", "machinery"];
+const VERTS = ["outboards", "marine_diesel", "jetski", "generators", "pumps", "machinery", "appliances"];
 for (const v of VERTS) {
   await page.click(`[data-vertical="${v}"]`);
   await page.waitForSelector("#brandChips [data-brand]", { timeout: 10000 });
@@ -344,6 +346,7 @@ const EXACT = [
   ["marine_diesel", "Yanmar", "yanmar-6hym-wet", "6HYM"],
   ["generators", "Cummins", "cummins-kta50g3-genset", "KTA50G3"],
   ["machinery", "Komatsu", "komatsu-pc200-8", "PC200-8"],
+  ["appliances", "Makita", "makita-9553b", "9553B"],
   ["pumps", "Honda", "honda-wb30xt-water-pump", "WB30XT3"],
 ];
 for (const [v, brand, model, word] of EXACT) {
@@ -487,6 +490,34 @@ const parsunMisfit = await page.evaluate((ids) => ids.filter(id => !PART_BY_ID[i
 ok(parsunIds.length > 0 && parsunMisfit.length === 0 && (await page.locator("#rTitle").textContent()).includes("Parsun F60"),
    `Outboards > Parsun > F60 loads its parts (${parsunIds.length})`);
 ok(await page.locator("#modelChips [data-model]").count() === 6, "Parsun lists 6 engines (4 with parts, F130 and F300 empty)");
+
+console.log("\nAppliances & tools");
+await page.click('[data-vertical="appliances"]');
+await page.waitForSelector("#brandChips [data-brand]", { timeout: 10000 });
+await page.waitForTimeout(150);
+ok((await page.locator("#brandChips [data-brand]").evaluateAll(els => els.map(e => e.dataset.brand))).join() === "Metabo,Makita,Bosch,LG,Daikin,Midea,Gree",
+   "appliance make chips: Metabo, Makita, Bosch, LG, Daikin, Midea, Gree");
+ok((await page.locator("#step2Label").textContent()) === "Step 2 — pick the model" && /Power tools, washing machines/.test(await page.locator("#lede").textContent()),
+   "appliances: own lede and Step 2 label");
+const apRail = await page.locator("#catWrap .catbtn").evaluateAll(els => els.map(e => e.dataset.cat).filter(Boolean));
+ok(apRail.length > 0 && apRail.every(c => c.startsWith("a_")) &&
+   await page.evaluate((r) => r.every(c => EQ.parts.some(p => p.vertical === "appliances" && p.cat === c)), apRail),
+   `appliances category rail lists only appliance categories with parts (${apRail.join(", ")})`);
+await page.click('#brandChips [data-brand="Daikin"]');
+await page.waitForTimeout(150);
+await page.click('#modelChips [data-model="daikin-ftke-ftkf-split"]');
+await page.waitForTimeout(250);
+ok(await page.locator(".card").count() === 0 && await page.locator(".emptymodel h3").textContent() === "Ask for a price" &&
+   /model number/.test(await page.locator(".emptymodel").textContent()) && page.url().includes("v=appliances&m=daikin-ftke-ftkf-split"),
+   "empty split AC model stays visible and asks for a price and the model number");
+await page.click('#brandChips [data-brand="LG"]');
+await page.waitForTimeout(150);
+await page.click('#modelChips [data-model="lg-f2y1-front-load"]');
+await page.waitForTimeout(250);
+const lgBearing = await page.evaluate(() => EQ.parts.find(p => p.oem === "MAP61913707").id);
+ok(/BNF PLUS stock/i.test(await page.locator(".card", { has: page.locator(`[data-detail="${lgBearing}"]`) }).innerText()) &&
+   await page.locator(".card .price .asklab").count() === await page.locator(".card").count() && await page.locator(".card").count() === 3,
+   "LG drum bearing shows its BNF PLUS stock tag; every appliance card is ask-for-price");
 
 console.log("\nStep 2 engine order and empty engines");
 await page.click('[data-vertical="outboards"]');
@@ -748,6 +779,15 @@ console.log("\nImpeller tags on engine parts");
   await pg.goto(url + "?v=belts");
   await pg.waitForSelector(".bnfcard", { timeout: 8000 });
   ok(await pg.locator('#vertChips [data-vertical="belts"][aria-pressed="true"]').count() === 1, "?v=belts opens the Belts section");
+  await pg.goto(url + "?v=appliances&m=metabo-sbe-650");
+  await pg.waitForSelector(".eqcard", { timeout: 8000 });
+  await pg.waitForTimeout(250);
+  const sbe = await pg.evaluate(() => [...document.querySelectorAll(".card [data-detail]")].map(e => PART_BY_ID[e.dataset.detail]));
+  ok((await pg.locator("#rTitle").textContent()) === "Metabo SBE 650 impact drill" && sbe.length === 6 && sbe.every(p => p.fits.includes("metabo-sbe-650")) &&
+     await pg.locator('#vertChips [data-vertical="appliances"][aria-pressed="true"]').count() === 1, `?v=appliances&m=metabo-sbe-650 opens that model (${sbe.length} parts)`);
+  await pg.fill("#q", "143115660");
+  await pg.waitForTimeout(400);
+  ok((await pg.locator(".card").count()) === 1 && /SBE 760/.test(await pg.locator(".eqcard").innerText()), "search 143115660 finds the shared Metabo 626 bearing, fitting several models");
   await pg.setViewportSize({ width: 390, height: 844 });
   await pg.waitForTimeout(300);
   ok(await pg.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth) <= 1, "no horizontal overflow at 390px on Belts");
