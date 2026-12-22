@@ -704,6 +704,584 @@
      }
     ]
    }
+  },
+  {
+   "id": "m01282",
+   "oem": "093-7521",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1809",
+    "brand": "SAKURA",
+    "pn": "HC-7901",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1809",
+      "brand": "SAKURA",
+      "pn": "HC-7901",
+      "avail": "stock"
+     },
+     {
+      "sku": "FIL2092",
+      "brand": "",
+      "pn": "LP 093-7521",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm113",
+   "oem": "15601-76008-71",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL2201",
+    "brand": "OSK",
+    "pn": "O-1639",
+    "avail": "indent",
+    "matches": [
+     {
+      "sku": "FIL2201",
+      "brand": "OSK",
+      "pn": "O-1639",
+      "avail": "indent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm115",
+   "oem": "17743-23600-71",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1102",
+    "brand": "OSK",
+    "pn": "A-P827654",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1102",
+      "brand": "OSK",
+      "pn": "A-P827654",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm063",
+   "oem": "1R-0762",
+   "bnf": {
+    "kind": "filter_exact",
+    "sku": "FIL1405",
+    "brand": "CATERPILLAR",
+    "pn": "1R-0762",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1405",
+      "brand": "CATERPILLAR",
+      "pn": "1R-0762",
+      "avail": "stock"
+     },
+     {
+      "sku": "FIL1176",
+      "brand": "LOCAL",
+      "pn": "FFD-07-62 (1R-0762)",
+      "avail": "stock"
+     },
+     {
+      "sku": "FIL1332",
+      "brand": "SAKURA",
+      "pn": "FC-5517",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm060",
+   "oem": "1R-1808",
+   "bnf": {
+    "kind": "filter_exact",
+    "sku": "FIL2103",
+    "brand": "LASEN",
+    "pn": "1R-1808",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL2103",
+      "brand": "LASEN",
+      "pn": "1R-1808",
+      "avail": "stock"
+     },
+     {
+      "sku": "FIL1381",
+      "brand": "SURE FILTER",
+      "pn": "SFO 4005",
+      "avail": "indent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm114",
+   "oem": "23390-64480",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1116",
+    "brand": "OSK",
+    "pn": "F-1182",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1116",
+      "brand": "OSK",
+      "pn": "F-1182",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm082",
+   "oem": "299-8229",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1506",
+    "brand": "STAL",
+    "pn": "ST-28843 (F-299-8229)",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1506",
+      "brand": "STAL",
+      "pn": "ST-28843 (F-299-8229)",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m01281",
+   "oem": "326-1644",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1588",
+    "brand": "SAKURA",
+    "pn": "SFC-55170",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1588",
+      "brand": "SAKURA",
+      "pn": "SFC-55170",
+      "avail": "stock"
+     },
+     {
+      "sku": "FIL1335",
+      "brand": "STAL",
+      "pn": "P-551010 (326-1644)",
+      "avail": "indent"
+     },
+     {
+      "sku": "FIL1406",
+      "brand": "CATERPILLAR",
+      "pn": "1R-0770",
+      "avail": "indent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm083",
+   "oem": "341-6643",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1374",
+    "brand": "SURE FILTER",
+    "pn": "SFH 4378",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1374",
+      "brand": "SURE FILTER",
+      "pn": "SFH 4378",
+      "avail": "stock"
+     },
+     {
+      "sku": "FIL1518",
+      "brand": "PIONEER",
+      "pn": "SFH-4378 (LFD65-55)",
+      "avail": "indent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m01304",
+   "oem": "360-8960",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1824",
+    "brand": "OSK",
+    "pn": "N42038",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1824",
+      "brand": "OSK",
+      "pn": "N42038",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm065",
+   "oem": "422-7587",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL2091",
+    "brand": "",
+    "pn": "LP 422-7587",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL2091",
+      "brand": "",
+      "pn": "LP 422-7587",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m01302",
+   "oem": "438-5386",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1825",
+    "brand": "DONALDSON",
+    "pn": "P501108",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1825",
+      "brand": "DONALDSON",
+      "pn": "P501108",
+      "avail": "stock"
+     },
+     {
+      "sku": "FIL2089",
+      "brand": "CATERPILLAR",
+      "pn": "LP 438‐5386",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm074",
+   "oem": "453-5509",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL2164",
+    "brand": "OSK",
+    "pn": "A-N15068",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL2164",
+      "brand": "OSK",
+      "pn": "A-N15068",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm075",
+   "oem": "471-6955",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL2164",
+    "brand": "OSK",
+    "pn": "A-N15068",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL2164",
+      "brand": "OSK",
+      "pn": "A-N15068",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m01283",
+   "oem": "5I-8670",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1823",
+    "brand": "OSK",
+    "pn": "N13045",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1823",
+      "brand": "OSK",
+      "pn": "N13045",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm096",
+   "oem": "6667352",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1187",
+    "brand": "FLEETGUARD",
+    "pn": "FS1251",
+    "avail": "indent",
+    "matches": [
+     {
+      "sku": "FIL1187",
+      "brand": "FLEETGUARD",
+      "pn": "FS1251",
+      "avail": "indent"
+     },
+     {
+      "sku": "FIL1785",
+      "brand": "FLEETGUARD",
+      "pn": "FS1235",
+      "avail": "indent"
+     },
+     {
+      "sku": "FIL1806",
+      "brand": "DONALDSON",
+      "pn": "P551039",
+      "avail": "indent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm101",
+   "oem": "6672467",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1095",
+    "brand": "OSK",
+    "pn": "A-P821575",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1095",
+      "brand": "OSK",
+      "pn": "A-P821575",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm003",
+   "oem": "FS19551",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1191",
+    "brand": "FLEETGUARD",
+    "pn": "FS19532",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1191",
+      "brand": "FLEETGUARD",
+      "pn": "FS19532",
+      "avail": "stock"
+     },
+     {
+      "sku": "FIL1385",
+      "brand": "SURE FILTER",
+      "pn": "SFR 90P3FW",
+      "avail": "stock"
+     },
+     {
+      "sku": "FIL1791",
+      "brand": "LASEN",
+      "pn": "R90T",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm040",
+   "oem": "LC52V01006P1",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1828",
+    "brand": "SAKURA",
+    "pn": "H-41110",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1828",
+      "brand": "SAKURA",
+      "pn": "H-41110",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm026",
+   "oem": "VH23303EV010",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1835",
+    "brand": "OSK",
+    "pn": "F-N1510EF",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1835",
+      "brand": "OSK",
+      "pn": "F-N1510EF",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm002",
+   "oem": "VH23390E0010",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1398",
+    "brand": "FLEETGUARD",
+    "pn": "FF5786",
+    "avail": "indent",
+    "matches": [
+     {
+      "sku": "FIL1398",
+      "brand": "FLEETGUARD",
+      "pn": "FF5786",
+      "avail": "indent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm030",
+   "oem": "YN11P00029S003",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1077",
+    "brand": "FLEETGUARD",
+    "pn": "AF-25414/AF-25412",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1077",
+      "brand": "FLEETGUARD",
+      "pn": "AF-25414/AF-25412",
+      "avail": "stock"
+     },
+     {
+      "sku": "FIL1499",
+      "brand": "OSK",
+      "pn": "A-P821938",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm031",
+   "oem": "YN11P00073S002",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1106",
+    "brand": "DONALDSON",
+    "pn": "P821963",
+    "avail": "indent",
+    "matches": [
+     {
+      "sku": "FIL1106",
+      "brand": "DONALDSON",
+      "pn": "P821963",
+      "avail": "indent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm004",
+   "oem": "YN52V01011P1",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1439",
+    "brand": "KOBE STEEL",
+    "pn": "H-7923 (YN52V01011P1) Kobe Steel",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1439",
+      "brand": "KOBE STEEL",
+      "pn": "H-7923 (YN52V01011P1) Kobe Steel",
+      "avail": "stock"
+     },
+     {
+      "sku": "FIL1679",
+      "brand": "FLOURISHED",
+      "pn": "H-7923",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm051",
+   "oem": "YR52V01002P2",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL2017",
+    "brand": "SAKURA",
+    "pn": "H-41060",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL2017",
+      "brand": "SAKURA",
+      "pn": "H-41060",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hm052",
+   "oem": "YT11P00009S002",
+   "bnf": {
+    "kind": "filter_equiv",
+    "sku": "FIL1101",
+    "brand": "OSK",
+    "pn": "A-P827653",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1101",
+      "brand": "OSK",
+      "pn": "A-P827653",
+      "avail": "stock"
+     }
+    ]
+   }
   }
  ]
 }

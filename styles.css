@@ -166,6 +166,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .chip.hotpick[aria-pressed="true"]::before { color: var(--ground); }
 
+/* Heavy machinery Step 2: a small machine-type heading on its own line. */
+.mtype {
+  flex-basis: 100%; font-family: var(--f-mono); font-size: 10.5px; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--ink-3); margin-top: 6px;
+}
+.mtype:first-child { margin-top: 0; }
+
 /* Vertical picker — what are you fixing? Sits above Step 1. */
 .vrow { margin-bottom: 16px; }
 .vchip { font-weight: 600; padding: 7px 13px; }

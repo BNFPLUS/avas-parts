@@ -762,6 +762,73 @@ console.log("\nImpeller tags on engine parts");
   await pg.close();
 }
 
+console.log("\nHeavy machinery (RTI 12438): type headings, common here, new parts");
+{
+  const pg = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  pg.on("pageerror", e => errors.push("pageerror(hm): " + e.message));
+  const chips = () => pg.locator("#modelChips [data-model]").evaluateAll(els => els.map(e => e.dataset.model));
+  const heads = () => pg.locator("#modelChips .mtype").evaluateAll(els => els.map(e => e.textContent));
+  await pg.goto(url + "?v=machinery&b=Kobelco");
+  await pg.waitForSelector("#modelChips [data-model]", { timeout: 8000 });
+  await pg.waitForTimeout(200);
+  ok((await heads()).join("|") === "Excavators|Cranes", `Kobelco machines sit under type headings (${(await heads()).join(", ")})`);
+  const kChips = await chips();
+  ok(kChips.length === 8 && kChips[kChips.length - 1] === "kobelco-rk250", `Kobelco lists 8 machines, the RK250 crane under Cranes (${kChips.length})`);
+  ok(await pg.locator('#modelChips [data-model="kobelco-sk380xdlc-10"].hotpick').count() === 1, "SK380XDLC-10 carries the common-here mark");
+  ok(await pg.locator("#modelChips .hotpick").count() === 8, "all 8 Kobelco machines are common here (RTI family >= 15)");
+  ok(/common here/.test(await pg.locator("#step2Label").textContent()), "Step 2 label explains the ● common-here mark on Heavy machinery");
+  ok(await pg.locator('#modelChips [data-model="kobelco-rk250"] .cc').textContent() === "0 parts", "RK250 (no parts yet) shows 0 parts");
+  ok(!/\b97\b|\b560\b|RTI/.test(await pg.locator("#modelChips").textContent()), "the RTI count is not rendered");
+  await pg.click('#brandChips [data-brand="Caterpillar"]');
+  await pg.waitForTimeout(200);
+  const cChips = await chips();
+  ok((await heads()).join("|") === "Excavators|Wheel & skid-steer loaders" && cChips.indexOf("cat-924h-wheel-loader") < cChips.indexOf("cat-950h-wheel-loader"),
+     "Caterpillar: Excavators then Wheel & skid-steer loaders; common 924H before 950H");
+  ok(await pg.locator('#modelChips [data-model="cat-950h-wheel-loader"].hotpick').count() === 0, "950H (10 registrations) has no common mark");
+  await pg.click('#brandChips [data-brand="Komatsu"]');
+  await pg.waitForTimeout(200);
+  ok((await chips())[0] === "komatsu-pc56-7" && await pg.locator("#modelChips .hotpick").count() === 1, "Komatsu: PC56-7 (common) listed first, the only marked one");
+  await pg.setViewportSize({ width: 390, height: 844 });
+  await pg.waitForTimeout(200);
+  ok(await pg.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth) <= 1, "no horizontal overflow at 390px on the machinery list");
+  await pg.setViewportSize({ width: 1280, height: 900 });
+  await pg.click('[data-vertical="outboards"]');
+  await pg.waitForSelector("#brandChips [data-brand]");
+  await pg.click('#brandChips [data-brand="Mercury"]');
+  await pg.waitForTimeout(200);
+  ok(await pg.locator("#modelChips .hotpick, #modelChips .mtype").count() === 0 && !/common here/.test(await pg.locator("#step2Label").textContent()),
+     "outboards: no type headings or common marks (machinery only)");
+
+  await pg.goto(url + "?v=machinery&m=cat-336d-336d2-excavator");
+  await pg.waitForSelector(".eqcard", { timeout: 8000 });
+  await pg.waitForTimeout(300);
+  ok(await pg.locator(".card").count() === 19, `Cat 336D lists 19 parts (${await pg.locator(".card").count()})`);
+  const t0762 = await pg.locator(".eqcard", { has: pg.locator('[data-detail="hm063"]') }).locator(".refs").innerText();
+  ok(/BNF PLUS stock/i.test(t0762) && /FIL1405/.test(t0762) && !/MVR|price/i.test(t0762), `1R-0762 shows its BNF PLUS tag (${t0762.replace(/\n/g, " ")})`);
+  ok(await pg.locator(".eqcard .refs").count() >= 10, `Cat 336D: BNF PLUS tags on ${await pg.locator(".eqcard .refs").count()} parts`);
+  await pg.click('[data-detail="m01281"]');
+  await pg.waitForTimeout(300);
+  const d326 = await pg.locator("#detailBody").textContent();
+  ok(/Cross-reference:/.test(d326) && /FIL1588/.test(d326) && /FIL1335/.test(d326) && /FIL1406/.test(d326), "326-1644 drawer: cross-reference label and all 3 BNF items");
+  ok(/320D/.test(d326) && /924H/.test(d326) && /950H/.test(d326), "326-1644 drawer lists the 320D, 336D, 924H and 950H it fits");
+  await pg.keyboard.press("Escape");
+
+  await pg.goto(url + "?v=machinery&m=kobelco-sk380xdlc-10");
+  await pg.waitForSelector(".eqcard", { timeout: 8000 });
+  await pg.waitForTimeout(300);
+  const unvSk380 = pg.locator('.eqcard:has([data-detail="hm035"]) .unver');
+  ok(await unvSk380.count() === 1 && /Number to be confirmed/.test(await unvSk380.textContent()), "verify row (SK380XDLC-10 VH15613E0470) shows \"Number to be confirmed — verify\"");
+
+  await pg.goto(url + "?v=machinery&m=bobcat-e35-excavator");
+  await pg.waitForSelector(".eqcard", { timeout: 8000 });
+  await pg.waitForTimeout(300);
+  ok(await pg.locator(".card").count() === 7 && await pg.locator(".card:has(.price .asklab)").count() === 7, "Bobcat E35: 7 parts, all ask-for-price");
+  ok(await pg.locator(".card img, .card .art").count() === 0, "new machinery cards show no photo");
+  const cardText = (await pg.locator(".card").allTextContents()).join(" ");
+  ok((await outsideLinks(pg, "main")).length === 0 && !SOURCE_TEXT.test(cardText), "no outside link or source text on the machinery cards");
+  await pg.close();
+}
+
 
 /* ================= Online checkout ================= */
 const num2 = s => +String(s).replace(/[^0-9]/g, "");
