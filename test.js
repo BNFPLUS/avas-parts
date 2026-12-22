@@ -577,7 +577,7 @@ ok(/function refsHTML/.test(app) && /function bnfSummary/.test(app) && /bnfText\
 
 sec("Zero-parts rows: the 47 engine-range models (src-data/data-zero-parts.js)");
 {
-  ok(rangeIds.size === 47 && ZP.length === 185 && ZP.reduce((a, r) => a + r.fits.length, 0) === 316, `47 range models, 185 rows, 316 fits (${rangeIds.size}, ${ZP.length})`);
+  ok(rangeIds.size === 47 && ZP.length === 186 && ZP.reduce((a, r) => a + r.fits.length, 0) === 316, `47 range models, 186 rows, 316 fits (${rangeIds.size}, ${ZP.length})`);
   const noParts = [...rangeIds].filter(id => !fitCount[id]);
   ok(!noParts.length, "every engine-range model has at least 1 part: " + noParts.join(", "));
   ok(ZP.every(r => E.parts.some(p => p.oem === r.oem && r.fits.every(f => p.fits.includes(f)))), "every zero-parts row and fit reaches the catalogue");

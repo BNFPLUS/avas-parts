@@ -1616,8 +1616,6 @@ const ZERO_PARTS_ROWS = [
   "name": "Oil filter",
   "oem": "35-877761K01",
   "fits": [
-   "mercury-seapro-90",
-   "mercury-seapro-115",
    "mercury-seapro-150"
   ],
   "note": "2.1L family; verify fitment by engine serial",
@@ -2167,6 +2165,18 @@ const ZERO_PARTS_ROWS = [
    "caterpillar-c32-marine"
   ],
   "note": "10 vane, 10 spline; verify fitment by engine serial and pump",
+  "confirmed": "verify"
+ },
+ {
+  "id": "zp0186",
+  "cat": "m_service",
+  "name": "Oil filter",
+  "oem": "35-8M0162830",
+  "fits": [
+   "mercury-seapro-90",
+   "mercury-seapro-115"
+  ],
+  "note": "2.1L family; verify fitment by engine serial",
   "confirmed": "verify"
  }
 ];
