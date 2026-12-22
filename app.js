@@ -67,7 +67,9 @@ function cartTotals(lines) {
 function parsePN(oem) {
   const p = String(oem).split("-");
   if (p.length === 3) {
-    if (/^\d{5}$/.test(p[0])) {
+    /* Honda: 5-digit group, 3-character family. Suzuki 5-5-3 numbers
+       (12100-05200-050) share the shape but are not Honda numbers. */
+    if (/^\d{5}$/.test(p[0]) && /^[A-Z0-9]{3}$/.test(p[1])) {
       return { style: "honda", segs: [
         { val: p[0], lab: "group",  cls: "g" },
         { val: p[1], lab: "family", cls: "f" },

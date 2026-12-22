@@ -843,6 +843,44 @@
      }
     ]
    }
+  },
+  {
+   "id": "mr2145",
+   "oem": "42430-550060",
+   "bnf": {
+    "kind": "filter_exact",
+    "sku": "FIL1367",
+    "brand": "SURE",
+    "pn": "SFF 0712",
+    "avail": "stock",
+    "matches": [
+     {
+      "sku": "FIL1367",
+      "brand": "SURE",
+      "pn": "SFF 0712",
+      "avail": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mr1053",
+   "oem": "120324-55760",
+   "bnf": {
+    "kind": "filter_exact",
+    "sku": "FIL1200",
+    "brand": "OSK",
+    "pn": "F-SMC32",
+    "avail": "indent",
+    "matches": [
+     {
+      "sku": "FIL1200",
+      "brand": "OSK",
+      "pn": "F-SMC32",
+      "avail": "indent"
+     }
+    ]
+   }
   }
  ]
 }

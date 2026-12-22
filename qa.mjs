@@ -736,16 +736,16 @@ console.log("\nRTI 12438 gaps: small Yanmar diesels and BNF tags");
      `Yanmar Step 2: small diesels first, smallest first (${yChips.slice(0, 8).join(", ")})`);
   await pg.waitForFunction(() => PART_BY_ID.md0218 && PART_BY_ID.md0218.bnfImp, null, { timeout: 8000 });
   await pg.evaluate(() => renderResults());
-  ok(await pg.locator(".card").count() === 6, "SB12 / SP12 lists 6 parts");
+  ok(await pg.locator(".card").count() === 10, "SB12 / SP12 lists 10 parts");
   ok(/IMP1008 · in stock/.test(await pg.locator(".eqcard", { has: pg.locator('[data-detail="md0218"]') }).locator(".refs").innerText()), "SB12 impeller 104211-42071 links to IMP1008 (in stock)");
   ok(/FIL1551/.test(await pg.locator(".eqcard", { has: pg.locator('[data-detail="md0217"]') }).locator(".refs").innerText()), "SB12 fuel filter shows FIL1551");
   await pg.click('#modelChips [data-model="yanmar-3tm"]');
   await pg.waitForTimeout(250);
   const tmText = await pg.locator("#grid").innerText();
-  ok(await pg.locator(".card").count() === 9 && !/sea water pump impeller/i.test(tmText), `3TM lists 9 parts and no impeller (${await pg.locator(".card").count()})`);
+  ok(await pg.locator(".card").count() === 767 && !/sea water pump impeller/i.test(tmText), `3TM lists 767 parts and no impeller (${await pg.locator(".card").count()})`);
   await pg.click('#modelChips [data-model="yanmar-4ch"]');
   await pg.waitForTimeout(250);
-  ok(await pg.locator(".card").count() === 7, "4CH series lists 7 parts");
+  ok(await pg.locator(".card").count() === 996, "4CH series lists 996 parts");
   await pg.click('#modelChips [data-model="yanmar-2te"]');
   await pg.waitForTimeout(250);
   const ask = await pg.locator("#askEngine").getAttribute("href");
@@ -760,6 +760,82 @@ console.log("\nRTI 12438 gaps: small Yanmar diesels and BNF tags");
   await pg.waitForTimeout(250);
   ok(/FIL1598/.test(await pg.locator(".card", { has: pg.locator('[data-detail="d0235"]') }).locator(".refs").innerText()), "GN125 oil filter shows FIL1598");
   ok(await pg.locator('#grid img').count() === 0, "GN125 parts carry no photo");
+  await pg.close();
+}
+
+console.log("\nRTI 12438 complete catalogues: big model pages and search");
+{
+  const pg = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  pg.on("pageerror", e => errors.push("pageerror(rtifull): " + e.message));
+  const t0 = Date.now();
+  await pg.goto(url);
+  await pg.waitForSelector(".card");
+  const loadMs = Date.now() - t0;
+  /* model chip click -> synchronous render, plus a forced layout; timed inside the page */
+  const pick = (sel) => pg.evaluate((s) => { const t = performance.now(); document.querySelector(s).click(); void document.body.offsetHeight; return Math.round(performance.now() - t); }, sel);
+  const misfits = (m) => pg.evaluate((m) => [...document.querySelectorAll(".card [data-detail]")].map(e => PART_BY_ID[e.dataset.detail])
+    .filter(p => !p.universal && !p.fits.includes(m)).map(p => p.id), m);
+  const timings = [];
+  const BIG = [["Honda", "honda-moove-autocare", 593], ["Suzuki", "suzuki-gn125", 585], ["Honda", "honda-wave100-autocare", 714], ["Honda", "honda-airblade150", 632]];
+  for (const [brand, model, own] of BIG) {
+    const n = own + await pg.evaluate(() => PARTS.filter(p => p.universal).length);   // + the "fits any bike" parts
+    await pick("#clearBtn").catch(() => {});
+    await pick(`#brandChips [data-brand="${brand}"]`);
+    const ms = await pick(`#modelChips [data-model="${model}"]`);
+    const cards = await pg.locator(".card").count();
+    const count = (await pg.locator("#rCount").textContent()).trim();
+    timings.push(`${model} ${cards} cards ${ms} ms`);
+    ok(cards === n && count === `${n} parts` && (await misfits(model)).length === 0, `${model} renders its ${own} parts + universal ones (${cards}, "${count}")`);
+    ok(await pg.locator("#grid img").count() === 0, `${model}: no photos on the catalogue rows`);
+  }
+  ok((await outsideLinks(pg, "main")).length === 0, "no outside link on the big bike pages");
+  /* search inside a model, then globally by a catalogue-only number */
+  await pg.fill("#q", "crankshaft");
+  await pg.waitForTimeout(350);
+  const crank = await pg.locator(".card [data-detail]").evaluateAll(els => els.map(e => PART_BY_ID[e.dataset.detail]));
+  ok(crank.length > 0 && crank.every(p => p.fits.includes("honda-airblade150")), `search "crankshaft" inside Air Blade 150 (${crank.length})`);
+  await pick("#clearBtn");
+  await pg.fill("#q", "12391-KZR-600");
+  await pg.waitForTimeout(350);
+  const gk = await pg.locator(".card [data-detail]").evaluateAll(els => els.map(e => PART_BY_ID[e.dataset.detail]));
+  ok(gk.length === 1 && gk[0].oem === "12391-KZR-600" && gk[0].fits.includes("honda-airblade150"), "search 12391-KZR-600 finds the Air Blade 150 head cover gasket");
+  await pg.fill("#q", "12391KZR600");
+  await pg.waitForTimeout(350);
+  ok(await pg.locator('.card [data-detail]').count() >= 1, "the same number without dashes finds it");
+  await pg.fill("#q", "53205-K50-T00ZG");
+  await pg.waitForTimeout(350);
+  const fr = await pg.locator(".card .cardname").allTextContents();
+  ok(fr.length === 1 && /handle/i.test(fr[0]) && !/COUVERCLE|NOIR/i.test(fr[0]), `colour-coded body part shows an English name (${fr[0]})`);
+  await pg.locator(".card [data-detail]").first().click();
+  await pg.waitForTimeout(250);
+  const det = await pg.locator("#detailBody").textContent();
+  ok(/Honda Moove 110 catalogue/.test(det) && !SOURCE_TEXT.test(det) && !/fiche/i.test(det), "detail drawer shows the catalogue note and no source");
+  await pg.keyboard.press("Escape");
+  /* all bike parts with no model picked */
+  await pg.fill("#q", "");
+  await pick("#clearBtn").catch(() => {});
+  await pg.waitForTimeout(350);
+  const allN = await pg.evaluate(() => PARTS.length);
+  ok((await pg.locator("#rCount").textContent()).trim() === `${allN} parts` && await pg.locator(".card").count() === allN, `bikes "All parts" renders every bike part (${allN})`);
+  /* marine: the two biggest engines and a number search */
+  const tm = Date.now();
+  await pg.goto(url + "?v=marine_diesel&m=yanmar-4ch");
+  await pg.waitForSelector(".eqcard", { timeout: 8000 });
+  const eqLoad = Date.now() - tm;
+  ok(await pg.locator(".card").count() === 996, "Yanmar 4CH deep link renders 996 parts");
+  const t2t = await pick('#modelChips [data-model="yanmar-2t"]');
+  ok(await pg.locator(".card").count() === 832, "Yanmar 2T renders 832 parts");
+  timings.push(`yanmar-4ch deep link ${eqLoad} ms (incl. data-equip.js)`, `yanmar-2t 832 cards ${t2t} ms`);
+  await pick("#clearBtn");
+  await pg.fill("#q", "123325-59420");
+  await pg.waitForTimeout(350);
+  const fp = await pg.locator(".card [data-detail]").evaluateAll(els => els.map(e => PART_BY_ID[e.dataset.detail]));
+  ok(fp.length >= 1 && fp.some(p => p.oem === "123325-59420" && p.fits.includes("yanmar-4ch")), "search 123325-59420 finds the 4CH fuel pipe");
+  await pg.fill("#q", "42430550060");
+  await pg.waitForTimeout(350);
+  ok(/FIL1367/.test(await pg.locator("#grid").innerText()), "2T fuel element 42430-550060 (searched without dashes) shows FIL1367");
+  ok((await outsideLinks(pg, "main")).length === 0, "no outside link on the big Yanmar pages");
+  console.log(`  page load ${loadMs} ms; ` + timings.join("; "));
   await pg.close();
 }
 

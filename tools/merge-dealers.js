@@ -17,7 +17,9 @@
    - Reference prices and dated stock remarks in dealer notes are research,
      not customer text: tools/dealer-notes.js strips them from every note this
      tool writes, including rows merged on an earlier run.
-   - Parsun (marine) is not handled here: tools/build-equip.js reads it. */
+   - Parsun (marine) is not handled here: tools/build-equip.js reads it.
+   - RTI 12438 complete catalogues (src-data/data-rti-full.js, bike half) are
+     merged here too; the marine half goes through tools/build-equip.js. */
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
@@ -117,7 +119,7 @@ for (const d of DEALER_PARTS) {
   if (own) {
     if (own.v !== d.v || own.confirmed !== d.confirmed) log.push(`flags updated: ${d.id} confirmed=${d.confirmed}`);
     own.v = d.v; own.confirmed = d.confirmed;
-    if (!(own.merged_from || []).length) own.note = d.note;
+    if (!(own.merged_from || []).some(id => !/^r\d{4}$/.test(id))) own.note = d.note;
     continue;
   }
   if (D.PARTS.some(p => (p.merged_from || []).includes(d.id))) continue;
@@ -127,6 +129,44 @@ for (const d of DEALER_PARTS) {
   if (target) { mergeInto(target, d); continue; }
   D.PARTS.push({ ...d, oem });
   log.push(`part added: ${d.id} ${oem}`);
+}
+
+/* ---------- RTI 12438 complete catalogues ---------- */
+/* src-data/data-rti-full.js (tools/gen-rti-full.js): one row per catalogue line.
+   A number already on a bike part (primary or alternate) adds the model to that
+   part's fits; its price, flags and note stay. Only a verify catalogue (GN125E),
+   or a catalogue line landing on a row still marked verify, adds its note, and
+   never to a dealer-file row (its note follows the dealer file). Rows sharing a number with each other become
+   one part. The diagram field stays in the source file: the site has no grouping
+   for it and it is never a customer note. */
+vm.runInContext(fs.readFileSync(path.join(root, "src-data/data-rti-full.js"), "utf8") +
+  "\n;globalThis.__F = RTI_FULL_PARTS;", ctx);
+const RTI_FULL = ctx.__F;
+const FULL_TAG = "rti-12438-full-2026";
+/* Dealer-file rows keep the dealer file's note (test.js checks they do not drift). */
+const DEALER_IDS = new Set(DEALER_PARTS.map(d => d.id));
+const oemIx = new Map(), altIx = new Map(), mergedIx = new Set();
+for (const p of D.PARTS) {
+  oemIx.set(p.oem, p);
+  for (const a of p.alts || []) if (!altIx.has(a)) altIx.set(a, p);
+  for (const id of p.merged_from || []) mergedIx.add(id);
+}
+for (const f of RTI_FULL) {
+  if (oemIx.has(f.oem) && oemIx.get(f.oem).id === f.id) continue;   // added on an earlier run
+  if (mergedIx.has(f.id)) continue;
+  const t = oemIx.get(f.oem) || altIx.get(f.oem);
+  const { diagram, ...row } = f;
+  if (!t) {
+    D.PARTS.push(row); oemIx.set(row.oem, row);
+    continue;
+  }
+  t.merged_from = t.merged_from || [];
+  t.merged_from.push(f.id); mergedIx.add(f.id);
+  t.fits = uniq([...t.fits, ...f.fits]);
+  if (t.added_by === FULL_TAG) {
+    addNote(t, f.note);
+    if (t.confirmed === "verify" && f.confirmed === "yes") t.confirmed = "yes";
+  } else if (!DEALER_IDS.has(t.id) && (f.confirmed === "verify" || t.confirmed === "verify")) addNote(t, f.note);
 }
 
 /* ---------- Aerox / Exciter fixes ---------- */

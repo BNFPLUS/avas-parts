@@ -1109,7 +1109,8 @@ const PARTS = [
   "fits": [
    "honda-airblade125-ad-2023",
    "honda-airblade160-2022-2025",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -1122,7 +1123,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2024/ACA160CAFP/Frame/MIRROR/108069/F3/2/49941",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/MIRROR/108905/F3/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2145"
+  ]
  },
  {
   "id": "n0005",
@@ -1379,7 +1383,8 @@ const PARTS = [
   "fits": [
    "honda-airblade125-ad-2023",
    "honda-airblade160-2022-2025",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -1392,7 +1397,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2024/ACA160CAFP/Frame/MIRROR/108069/F3/2/49941",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/MIRROR/108905/F3/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2143"
+  ]
  },
  {
   "id": "n0017",
@@ -1675,7 +1683,9 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-scoopy110-th-2017-2020",
-   "honda-scoopy110-th-2021-k2f"
+   "honda-scoopy110-th-2021-k2f",
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -1687,7 +1697,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Frame/HANDLE-LEVER--CABLE--SWITCH/108349/F410/2/39115",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2023/ACF110CBTP_TH/Frame/HANDLE-LEVER--CABLE--SWITCH/108406/F410/2/46877"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0280",
+   "r1544"
+  ]
  },
  {
   "id": "n0030",
@@ -1704,7 +1718,8 @@ const PARTS = [
    "honda-wave110i-th-2021",
    "honda-wave125i-th-2018-2022-k73",
    "honda-zoomerx-2016-2017",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -1722,7 +1737,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Frame/FRONT-BRAKE-MASTER-CYLINDER/99723/F_05/2/36684",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Frame/FRONT-BRAKE-MASTER-CYLINDER/103320/F_05/2/39209"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0304"
+  ]
  },
  {
   "id": "n0031",
@@ -1788,7 +1806,8 @@ const PARTS = [
    "honda-winnerr150-vn-2024",
    "honda-adv160-2025-as",
    "honda-pcx160-th-2024",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -1811,7 +1830,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/PCX/2024/WW160AR_TH/Frame/FRONT-BRAKE-MASTER-CYLINDER/108442/F51/2/49416",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/FRONT-BRAKE-MASTER-CYLINDER/108905/F5/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2175"
+  ]
  },
  {
   "id": "n0034",
@@ -1823,7 +1845,8 @@ const PARTS = [
   "fits": [
    "honda-airblade160-2022-2025",
    "honda-pcx150-th-2014-2017",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -1836,7 +1859,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/150-SCOOTER/PCX/2015/WW150F_TH/Frame/LEVER--SWITCH--CABLE/108562/F4/2/47723",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/HANDLE-LEVER--CABLE--SWITCH/108905/F4/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2160"
+  ]
  },
  {
   "id": "n0035",
@@ -2385,7 +2411,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0229"
+   "d0229",
+   "r2316"
   ]
  },
  {
@@ -2472,7 +2499,8 @@ const PARTS = [
   "askPrice": true,
   "merged_from": [
    "d0207",
-   "d0257"
+   "d0257",
+   "r0425"
   ]
  },
  {
@@ -2571,7 +2599,9 @@ const PARTS = [
    "honda-wave125i-th-2023-k1m",
    "honda-wave125i-th-2024-k3f",
    "honda-winnerr150-vn-2024",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-moove-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -2595,7 +2625,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/150-MOTO/WINNER/2024/FS150FAR/Frame/FRONT-BRAKE-CALIPER/108996/F12/2/50263",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/FRONT-BRAKE-CALIPER/108905/F18/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0424",
+   "r2315"
+  ]
  },
  {
   "id": "n0066",
@@ -2775,7 +2809,8 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-airblade160-2022-2025",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -2787,7 +2822,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2024/ACA160CAFP/Frame/HANDLE-LEVER--CABLE--SWITCH/108069/F4/2/49941",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/HANDLE-LEVER--CABLE--SWITCH/108905/F4/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2167"
+  ]
  },
  {
   "id": "n0074",
@@ -2980,7 +3018,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0230"
+   "d0230",
+   "r2350"
   ]
  },
  {
@@ -3019,7 +3058,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0216"
+   "d0216",
+   "r1615"
   ]
  },
  {
@@ -3111,7 +3151,9 @@ const PARTS = [
   "price_flag": "kept_from_p026",
   "merged_from": [
    "d0208",
-   "d0258"
+   "d0258",
+   "r0454",
+   "r2351"
   ]
  },
  {
@@ -3258,7 +3300,8 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-airblade125-vn-2013-2015"
+   "honda-airblade125-vn-2013-2015",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -3269,7 +3312,10 @@ const PARTS = [
   "sources": [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2014/ACA125CBFE_V/Frame/FRONT-BRAKE-MASTER-CYLINDER/109074/F5/2/20741"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0316"
+  ]
  },
  {
   "id": "n0093",
@@ -3375,7 +3421,8 @@ const PARTS = [
   "fits": [
    "honda-airblade160-2022-2025",
    "honda-winnerr150-vn-2024",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -3388,7 +3435,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/150-MOTO/WINNER/2024/FS150FAR/Frame/--FRONT-BRAKE-MASTER-CYLINDER-FS150FA-/108996/F510/2/50263",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/FRONT-BRAKE-MASTER-CYLINDER/108905/F5/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2192"
+  ]
  },
  {
   "id": "n0098",
@@ -3455,7 +3505,9 @@ const PARTS = [
    "honda-wave125i-th-2018-2022-k73",
    "honda-wave125i-th-2023-k1m",
    "honda-wave125i-th-2024-k3f",
-   "honda-scoopy110-th-2024-cbtr"
+   "honda-scoopy110-th-2024-cbtr",
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -3477,7 +3529,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2024/AFS125MSFR/Frame/FRONT-FORK/108352/F11/2/49545",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2024/ACF110CBTR_TH/Frame/FRONT-FORK/108429/F17/2/46880"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0412",
+   "r1603"
+  ]
  },
  {
   "id": "n0101",
@@ -3489,7 +3545,8 @@ const PARTS = [
   "fits": [
    "honda-airblade125-ad-2023",
    "honda-airblade160-2022-2025",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -3502,7 +3559,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2024/ACA160CAFP/Frame/FRONT-FORK/108069/F17/2/49941",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/FRONT-FORK/108905/F17/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2303"
+  ]
  },
  {
   "id": "n0102",
@@ -3593,7 +3653,8 @@ const PARTS = [
   "fits": [
    "honda-airblade125-ad-2023",
    "honda-airblade160-2022-2025",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -3606,7 +3667,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2024/ACA160CAFP/Frame/FRONT-FORK/108069/F17/2/49941",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/FRONT-FORK/108905/F17/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2309"
+  ]
  },
  {
   "id": "n0106",
@@ -3627,7 +3691,9 @@ const PARTS = [
    "honda-wave125i-th-2018-2022-k73",
    "honda-wave125i-th-2023-k1m",
    "honda-wave125i-th-2024-k3f",
-   "honda-scoopy110-th-2024-cbtr"
+   "honda-scoopy110-th-2024-cbtr",
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -3649,7 +3715,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2024/AFS125MSFR/Frame/FRONT-FORK/108352/F11/2/49545",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2024/ACF110CBTR_TH/Frame/FRONT-FORK/108429/F17/2/46880"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0418",
+   "r1609"
+  ]
  },
  {
   "id": "n0107",
@@ -3756,7 +3826,8 @@ const PARTS = [
    "honda-adv160-2025-as",
    "honda-scoopy110-th-2024-cbtr",
    "honda-pcx160-th-2024",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -3785,7 +3856,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/PCX/2024/WW160AR_TH/Frame/FRONT-WHEEL/108442/F2040/2/49416",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/FRONT-WHEEL/108905/F2020/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0450"
+  ]
  },
  {
   "id": "n0111",
@@ -3875,7 +3949,9 @@ const PARTS = [
    "honda-adv160-2025-as",
    "honda-scoopy110-th-2024-cbtr",
    "honda-pcx160-th-2024",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-moove-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -3904,7 +3980,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/PCX/2024/WW160AR_TH/Frame/FRONT-WHEEL/108442/F2040/2/49416",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/FRONT-WHEEL/108905/F2020/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0451",
+   "r2347"
+  ]
  },
  {
   "id": "n0114",
@@ -4225,7 +4305,8 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-zoomerx-2016-2017",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -4237,7 +4318,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Frame/REAR-SHOCK-ABSORBER-2-/99723/F_36/2/36684",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Frame/REAR-CUSHION/103320/F_36/2/39209"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0538"
+  ]
  },
  {
   "id": "n0123",
@@ -4496,7 +4580,8 @@ const PARTS = [
    "honda-pcx160-th-2021-2023",
    "honda-adv160-2025-as",
    "honda-pcx160-th-2024",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -4515,7 +4600,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/PCX/2024/WW160AR_TH/Frame/REAR-WHEEL--SWINGARM/108442/F2240/2/49416",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/SWING-ARM/108905/F23/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2367"
+  ]
  },
  {
   "id": "n0135",
@@ -4686,7 +4774,10 @@ const PARTS = [
    "honda-winnerr150-vn-2024",
    "honda-scoopy110-th-2024-cbtr",
    "honda-pcx160-th-2024",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -4719,7 +4810,12 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/PCX/2024/WW160AR_TH/Frame/STEERING-STEM/108442/F10/2/49416",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/STEERING-STEM/108905/F10/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0350",
+   "r1571",
+   "r2228"
+  ]
  },
  {
   "id": "n0141",
@@ -4774,7 +4870,10 @@ const PARTS = [
    "honda-winnerr150-vn-2024",
    "honda-scoopy110-th-2024-cbtr",
    "honda-pcx160-th-2024",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -4807,7 +4906,12 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/PCX/2024/WW160AR_TH/Frame/STEERING-STEM/108442/F10/2/49416",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/STEERING-STEM/108905/F10/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0351",
+   "r1572",
+   "r2229"
+  ]
  },
  {
   "id": "n0143",
@@ -4862,7 +4966,10 @@ const PARTS = [
    "honda-winnerr150-vn-2024",
    "honda-scoopy110-th-2024-cbtr",
    "honda-pcx160-th-2024",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -4895,7 +5002,12 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/PCX/2024/WW160AR_TH/Frame/STEERING-STEM/108442/F10/2/49416",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/STEERING-STEM/108905/F10/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0353",
+   "r1574",
+   "r2232"
+  ]
  },
  {
   "id": "n0145",
@@ -4948,7 +5060,10 @@ const PARTS = [
    "honda-winnerr150-vn-2024",
    "honda-scoopy110-th-2024-cbtr",
    "honda-pcx160-th-2024",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -4979,7 +5094,12 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/PCX/2024/WW160AR_TH/Frame/STEERING-STEM/108442/F10/2/49416",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/STEERING-STEM/108905/F10/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0354",
+   "r1575",
+   "r2233"
+  ]
  },
  {
   "id": "n0147",
@@ -5112,7 +5232,8 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-zoomerx-2016-2017"
+   "honda-zoomerx-2016-2017",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -5123,7 +5244,10 @@ const PARTS = [
   "sources": [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Engine/CYLINDER-HEAD-COVER/99723/E_02/1/36684"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0011"
+  ]
  },
  {
   "id": "n0153",
@@ -5197,7 +5321,8 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-airblade125-vn-2013-2015",
-   "honda-pcx150-th-2014-2017"
+   "honda-pcx150-th-2014-2017",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -5209,7 +5334,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2014/ACA125CBFE_V/Engine/COVER/109074/E2/1/20741",
    "https://www.bike-parts-honda.com/honda-motorcycle/150-SCOOTER/PCX/2015/WW150F_TH/Engine/COVER/108562/E2/1/47723"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r1889"
+  ]
  },
  {
   "id": "n0157",
@@ -5219,7 +5347,8 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-airblade125-ad-2023"
+   "honda-airblade125-ad-2023",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -5230,7 +5359,10 @@ const PARTS = [
   "sources": [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2023/ACA125CBFP_AD/Frame/HANDLE-LEVER--CABLE--SWITCH/108067/F410/2/45722"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0281"
+  ]
  },
  {
   "id": "n0158",
@@ -5422,7 +5554,8 @@ const PARTS = [
   "fits": [
    "honda-airblade125-ad-2023",
    "honda-airblade160-2022-2025",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -5435,7 +5568,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2024/ACA160CAFP/Frame/HANDLE-LEVER--CABLE--SWITCH/108069/F4/2/49941",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/HANDLE-LEVER--CABLE--SWITCH/108905/F4/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2164"
+  ]
  },
  {
   "id": "n0167",
@@ -5967,7 +6103,8 @@ const PARTS = [
   "fits": [
    "honda-airblade125-ad-2023",
    "honda-airblade160-2022-2025",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -5980,7 +6117,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2024/ACA160CAFP/Frame/HANDLE-LEVER--CABLE--SWITCH/108069/F4/2/49941",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/HANDLE-LEVER--CABLE--SWITCH/108905/F4/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2163"
+  ]
  },
  {
   "id": "n0190",
@@ -6950,7 +7090,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0231"
+   "d0231",
+   "r2462"
   ]
  },
  {
@@ -7103,7 +7244,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0209"
+   "d0209",
+   "r0555"
   ]
  },
  {
@@ -7121,7 +7263,8 @@ const PARTS = [
    "honda-zoomerx-2016-2017",
    "honda-adv160-2025-as",
    "honda-scoopy110-th-2024-cbtr",
-   "honda-pcx160-th-2024"
+   "honda-pcx160-th-2024",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -7139,7 +7282,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2024/ACF110CBTR_TH/Frame/BATTERY/108429/F40/2/46880",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/PCX/2024/WW160AR_TH/Frame/BATTERY/108442/F40/2/49416"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0556"
+  ]
  },
  {
   "id": "n0239",
@@ -7174,7 +7320,8 @@ const PARTS = [
    "honda-scoopy110-th-2021-k2f",
    "honda-wave125i-th-2023-k1m",
    "honda-wave125i-th-2024-k3f",
-   "honda-scoopy110-th-2024-cbtr"
+   "honda-scoopy110-th-2024-cbtr",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -7189,7 +7336,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2024/AFS125MSFR/Frame/FRONT-INDICATOR/108352/F3510/2/49545",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2024/ACF110CBTR_TH/Frame/REAR-FENDER/108429/F39/2/46880"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0544"
+  ]
  },
  {
   "id": "n0241",
@@ -7285,7 +7435,8 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-wave125i-th-2012-2017-kyz"
+   "honda-wave125i-th-2012-2017-kyz",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -7296,7 +7447,10 @@ const PARTS = [
   "sources": [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2015/AFS125MSFE/Frame/HEADLIGHT/108585/F1/2/20804"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0236"
+  ]
  },
  {
   "id": "n0246",
@@ -7416,7 +7570,10 @@ const PARTS = [
    "honda-wave110i-th-2009-2013",
    "honda-wave110i-th-2014-2020",
    "honda-wave110i-th-2021",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -7433,7 +7590,12 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-MOTO/WAVE/2021/AFS110MSFM/Frame/LIGHTS/108539/F3610/2/41963",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/HEADLIGHT/108905/F1/2/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0237",
+   "r1505",
+   "r2129"
+  ]
  },
  {
   "id": "n0251",
@@ -7445,7 +7607,8 @@ const PARTS = [
   "fits": [
    "honda-wave110i-th-2009-2013",
    "honda-wave110i-th-2021",
-   "honda-zoomerx-2016-2017"
+   "honda-zoomerx-2016-2017",
+   "honda-wave100-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -7458,7 +7621,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-MOTO/WAVE/2021/AFS110MSFM/Frame/LIGHTS/108539/F3610/2/41963",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Frame/TAILLIGHT--LICENSE-PLATE-LIGHT/99723/F_38/2/36684"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r1827"
+  ]
  },
  {
   "id": "n0252",
@@ -7498,7 +7664,8 @@ const PARTS = [
    "honda-wave110i-th-2014-2020",
    "honda-wave125i-th-2012-2017-kyz",
    "honda-wave125i-th-2018-2022-k73",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -7514,7 +7681,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2020/AFS125MSFL/Frame/METER/106402/F2/2/41308",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Frame/METER/103320/F_02/2/39209"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0241"
+  ]
  },
  {
   "id": "n0254",
@@ -7528,7 +7698,8 @@ const PARTS = [
    "honda-wave110i-th-2014-2020",
    "honda-wave125i-th-2012-2017-kyz",
    "honda-wave125i-th-2018-2022-k73",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -7543,7 +7714,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2020/AFS125MSFL/Frame/METER/106402/F2/2/41308",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Frame/METER/103320/F_02/2/39209"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0244"
+  ]
  },
  {
   "id": "n0255",
@@ -7575,7 +7749,9 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-wave125i-th-2018-2022-k73",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -7587,7 +7763,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2020/AFS125MSFL/Frame/METER/106402/F2/2/41308",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Frame/METER/103320/F_02/2/39209"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0245",
+   "r1521"
+  ]
  },
  {
   "id": "n0257",
@@ -7600,7 +7780,8 @@ const PARTS = [
    "honda-scoopy110-th-2012-2016",
    "honda-wave125i-th-2012-2017-kyz",
    "honda-wave125i-th-2018-2022-k73",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -7614,7 +7795,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2020/AFS125MSFL/Frame/METER/106402/F2/2/41308",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Frame/METER/103320/F_02/2/39209"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0243"
+  ]
  },
  {
   "id": "n0258",
@@ -7850,7 +8034,9 @@ const PARTS = [
   "fits": [
    "honda-pcx150-th-2014-2017",
    "honda-scoopy110-th-2017-2020",
-   "honda-zoomerx-2016-2017"
+   "honda-zoomerx-2016-2017",
+   "honda-moove-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -7863,7 +8049,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Frame/BATTERY/108349/F40/2/39115",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Frame/BODY-COVER--LUGGAGE-BOX--LUGGAGE-CARRIER/99723/F_15/2/36684"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0564",
+   "r2500"
+  ]
  },
  {
   "id": "n0267",
@@ -7910,7 +8100,9 @@ const PARTS = [
    "honda-wave125i-th-2024-k3f",
    "honda-zoomerx-2016-2017",
    "honda-zoomerx-th-2012-2015",
-   "honda-winnerr150-vn-2024"
+   "honda-winnerr150-vn-2024",
+   "honda-moove-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -7935,7 +8127,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Frame/WIRE-HARNESS/103320/F_41/2/39209",
    "https://www.bike-parts-honda.com/honda-motorcycle/150-MOTO/WINNER/2024/FS150FAR/Frame/WIRE-HARNESS/108996/F38/2/50263"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0565",
+   "r2501"
+  ]
  },
  {
   "id": "n0269",
@@ -7953,7 +8149,8 @@ const PARTS = [
    "honda-wave125i-th-2018-2022-k73",
    "honda-wave125i-th-2023-k1m",
    "honda-wave125i-th-2024-k3f",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -7972,7 +8169,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2024/AFS125MSFR/Frame/WIRE-HARNESS/108352/F38/2/49545",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Frame/WIRE-HARNESS/103320/F_41/2/39209"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2502"
+  ]
  },
  {
   "id": "n0270",
@@ -7986,7 +8186,9 @@ const PARTS = [
    "honda-lead125-th-2022-k2t",
    "honda-pcx150-th-2014-2017",
    "honda-scoopy110-th-2017-2020",
-   "honda-zoomerx-2016-2017"
+   "honda-zoomerx-2016-2017",
+   "honda-moove-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -8001,7 +8203,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Frame/BATTERY/108349/F40/2/39115",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Frame/BODY-COVER--LUGGAGE-BOX--LUGGAGE-CARRIER/99723/F_15/2/36684"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0566",
+   "r2503"
+  ]
  },
  {
   "id": "n0271",
@@ -9190,7 +9396,8 @@ const PARTS = [
    "honda-wave110i-th-2014-2020",
    "honda-wave110i-th-2021",
    "honda-wave125i-th-2012-2017-kyz",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -9205,7 +9412,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2015/AFS125MSFE/Frame/METER/108585/F2/2/20804",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Frame/WIRE-HARNESS/103320/F_41/2/39209"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0254"
+  ]
  },
  {
   "id": "n0325",
@@ -9241,7 +9451,9 @@ const PARTS = [
    "honda-wave110i-th-2014-2020",
    "honda-wave110i-th-2021",
    "honda-wave125i-th-2012-2017-kyz",
-   "honda-wave125i-th-2018-2022-k73"
+   "honda-wave125i-th-2018-2022-k73",
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -9255,7 +9467,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2015/AFS125MSFE/Frame/METER/108585/F2/2/20804",
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2020/AFS125MSFL/Frame/METER/106402/F2/2/41308"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0255",
+   "r1849"
+  ]
  },
  {
   "id": "n0327",
@@ -9354,7 +9570,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0203"
+   "d0203",
+   "r0502"
   ]
  },
  {
@@ -9642,7 +9859,8 @@ const PARTS = [
    "honda-airblade160-2022-2025",
    "honda-lead125-th-2022-k2t",
    "honda-adv160-2025-as",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -9657,7 +9875,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/ADV/2025/ADV160AS_MA/Engine/CAM-CHAIN--TENSIONER/108749/E5/1/49985",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Engine/CAM-CHAIN--TENSIONER/108905/E5/1/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r1929"
+  ]
  },
  {
   "id": "n0344",
@@ -9789,7 +10010,8 @@ const PARTS = [
    "honda-scoopy110-th-2012-2016",
    "honda-scoopy110-th-2017-2020",
    "honda-zoomerx-2016-2017",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": 395,
@@ -9805,7 +10027,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Engine/CAM-CHAIN-TENSIONER/103320/E_05/1/39209"
   ],
   "old_id": "p051",
-  "price_flag": "kept_from_p051"
+  "price_flag": "kept_from_p051",
+  "merged_from": [
+   "r0049"
+  ]
  },
  {
   "id": "n0350",
@@ -9887,7 +10112,8 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-scoopy110-th-2012-2016",
-   "honda-scoopy110-th-2017-2020"
+   "honda-scoopy110-th-2017-2020",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -9899,7 +10125,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2014/ACF110SFE_TH/Engine/CLUTCH/101328/E_17/1/39404",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Engine/CLUTCH/108349/E17/1/39115"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0116"
+  ]
  },
  {
   "id": "n0354",
@@ -9999,7 +10228,8 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-pcx150-th-2014-2017"
+   "honda-pcx150-th-2014-2017",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -10010,7 +10240,10 @@ const PARTS = [
   "sources": [
    "https://www.bike-parts-honda.com/honda-motorcycle/150-SCOOTER/PCX/2015/WW150F_TH/Engine/CLUTCH/108562/E17/1/47723"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2005"
+  ]
  },
  {
   "id": "n0359",
@@ -10228,7 +10461,8 @@ const PARTS = [
   "askPrice": true,
   "merged_from": [
    "d0047",
-   "d0259"
+   "d0259",
+   "r0017"
   ]
  },
  {
@@ -10687,7 +10921,8 @@ const PARTS = [
   "old_id": "p005",
   "price_flag": "kept_from_p005",
   "merged_from": [
-   "d0224"
+   "d0224",
+   "r2013"
   ]
  },
  {
@@ -10740,7 +10975,8 @@ const PARTS = [
   "old_id": "p002",
   "price_flag": "kept_from_p002",
   "merged_from": [
-   "d0202"
+   "d0202",
+   "r0122"
   ]
  },
  {
@@ -10890,7 +11126,8 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-scoopy110-th-2017-2020",
-   "honda-zoomerx-2016-2017"
+   "honda-zoomerx-2016-2017",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -10902,7 +11139,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Engine/VARIATOR/108349/E16/1/39115",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Engine/VARIATOR--KICK-STARTER-SPINDLE/99723/E_16/1/36684"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0098"
+  ]
  },
  {
   "id": "n0397",
@@ -10956,7 +11196,8 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-airblade125-vn-2013-2015"
+   "honda-airblade125-vn-2013-2015",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -10967,7 +11208,10 @@ const PARTS = [
   "sources": [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2014/ACA125CBFE_V/Engine/VARIATOR/109074/E16/1/20741"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r1996"
+  ]
  },
  {
   "id": "n0400",
@@ -11075,7 +11319,8 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-pcx150-th-2014-2017"
+   "honda-pcx150-th-2014-2017",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -11086,7 +11331,10 @@ const PARTS = [
   "sources": [
    "https://www.bike-parts-honda.com/honda-motorcycle/150-SCOOTER/PCX/2015/WW150F_TH/Engine/CLUTCH/108562/E17/1/47723"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r2018"
+  ]
  },
  {
   "id": "n0405",
@@ -11117,7 +11365,8 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-scoopy110-th-2017-2020"
+   "honda-scoopy110-th-2017-2020",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -11128,7 +11377,10 @@ const PARTS = [
   "sources": [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Engine/CLUTCH/108349/E17/1/39115"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0127"
+  ]
  },
  {
   "id": "n0407",
@@ -11250,7 +11502,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0234"
+   "d0234",
+   "r2390"
   ]
  },
  {
@@ -11319,7 +11572,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0212"
+   "d0212",
+   "r0487"
   ]
  },
  {
@@ -11601,7 +11855,8 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-scoopy110-th-2017-2020",
-   "honda-zoomerx-2016-2017"
+   "honda-zoomerx-2016-2017",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -11613,7 +11868,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Engine/VARIATOR/108349/E16/1/39115",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Engine/VARIATOR--KICK-STARTER-SPINDLE/99723/E_16/1/36684"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0102"
+  ]
  },
  {
   "id": "n0428",
@@ -11685,7 +11943,9 @@ const PARTS = [
    "honda-adv160-2025-as",
    "honda-scoopy110-th-2024-cbtr",
    "honda-pcx160-th-2024",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-moove-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -11714,7 +11974,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/PCX/2024/WW160AR_TH/Engine/LEFT-CRANKCASE-COVER/108442/E1920/1/49416",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Engine/LEFT-CRANKCASE-COVER/108905/E1920/1/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0168",
+   "r2070"
+  ]
  },
  {
   "id": "n0431",
@@ -11729,7 +11993,8 @@ const PARTS = [
    "honda-wave110i-th-2014-2020",
    "honda-wave125i-th-2012-2017-kyz",
    "honda-wave125i-th-2018-2022-k73",
-   "honda-winnerr150-vn-2024"
+   "honda-winnerr150-vn-2024",
+   "honda-wave100-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -11745,7 +12010,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-MOTO/WAVE/2020/AFS125MSFL/Engine/CRANKCASE-COVER/106402/E15/1/41308",
    "https://www.bike-parts-honda.com/honda-motorcycle/150-MOTO/WINNER/2024/FS150FAR/Engine/CRANKCASE/108996/E15/1/50263"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r1388"
+  ]
  },
  {
   "id": "n0432",
@@ -11770,7 +12038,9 @@ const PARTS = [
    "honda-adv160-2025-as",
    "honda-scoopy110-th-2024-cbtr",
    "honda-pcx160-th-2024",
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-moove-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -11796,7 +12066,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/PCX/2024/WW160AR_TH/Engine/LEFT-CRANKCASE-COVER/108442/E1920/1/49416",
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Engine/LEFT-CRANKCASE-COVER/108905/E1920/1/50160"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0173",
+   "r2074"
+  ]
  },
  {
   "id": "n0433",
@@ -11820,7 +12094,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0215"
+   "d0215",
+   "r1313"
   ]
  },
  {
@@ -11853,7 +12128,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0206"
+   "d0206",
+   "r0183"
   ]
  },
  {
@@ -11942,7 +12218,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0228"
+   "d0228",
+   "r2083"
   ]
  },
  {
@@ -12063,7 +12340,9 @@ const PARTS = [
    "honda-scoopy110-th-2012-2016",
    "honda-scoopy110-th-2017-2020",
    "honda-zoomerx-2016-2017",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-moove-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -12079,7 +12358,11 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Engine/LEFT-CRANKCASE/99723/E_19_20/1/36684",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Engine/LEFT-CRANKCASE/103320/E_19_20/1/39209"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0184",
+   "r2084"
+  ]
  },
  {
   "id": "n0442",
@@ -12278,7 +12561,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0223"
+   "d0223",
+   "r1897"
   ]
  },
  {
@@ -12351,7 +12635,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0201"
+   "d0201",
+   "r0019"
   ]
  },
  {
@@ -12362,7 +12647,8 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-scoopy110-th-2017-2020"
+   "honda-scoopy110-th-2017-2020",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -12373,7 +12659,10 @@ const PARTS = [
   "sources": [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2019/ACF110CBTK_TH/Engine/CYLINDER-HEAD/108349/E3/1/39115"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0020"
+  ]
  },
  {
   "id": "n0454",
@@ -13252,7 +13541,8 @@ const PARTS = [
   "fits": [
    "honda-scoopy110-th-2012-2016",
    "honda-zoomerx-2016-2017",
-   "honda-zoomerx-th-2012-2015"
+   "honda-zoomerx-th-2012-2015",
+   "honda-moove-autocare"
   ],
   "tier": "genuine",
   "price": null,
@@ -13265,7 +13555,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2016/ACG110CBTG/Engine/VARIATOR--KICK-STARTER-SPINDLE/99723/E_16/1/36684",
    "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/ZOOMER/2014/ACG110CBFE_TH/Engine/DRIVE-FACE/103320/E_16/1/39209"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r0097"
+  ]
  },
  {
   "id": "n0494",
@@ -13276,7 +13569,8 @@ const PARTS = [
   "alts": [],
   "fits": [
    "honda-airblade125-vn-2013-2015",
-   "honda-pcx150-th-2014-2017"
+   "honda-pcx150-th-2014-2017",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -13288,7 +13582,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2014/ACA125CBFE_V/Engine/VARIATOR/109074/E16/1/20741",
    "https://www.bike-parts-honda.com/honda-motorcycle/150-SCOOTER/PCX/2015/WW150F_TH/Engine/VARIATOR/108562/E16/1/47723"
   ],
-  "askPrice": true
+  "askPrice": true,
+  "merged_from": [
+   "r1995"
+  ]
  },
  {
   "id": "n0495",
@@ -13429,7 +13726,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0226"
+   "d0226",
+   "r1999"
   ]
  },
  {
@@ -13456,7 +13754,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0204"
+   "d0204",
+   "r0103"
   ]
  },
  {
@@ -13693,7 +13992,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0210"
+   "d0210",
+   "r0444"
   ]
  },
  {
@@ -14144,7 +14444,8 @@ const PARTS = [
   ],
   "askPrice": true,
   "merged_from": [
-   "d0211"
+   "d0211",
+   "r0456"
   ]
  },
  {
@@ -16643,7 +16944,8 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -16655,7 +16957,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/MIRROR/108905/F3/2/50160"
   ],
   "askPrice": true,
-  "added_by": "hondamv"
+  "added_by": "hondamv",
+  "merged_from": [
+   "r2144"
+  ]
  },
  {
   "id": "n0597",
@@ -16665,7 +16970,8 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-airblade160-2025-cafs"
+   "honda-airblade160-2025-cafs",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -16677,7 +16983,10 @@ const PARTS = [
    "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/Frame/MIRROR/108905/F3/2/50160"
   ],
   "askPrice": true,
-  "added_by": "hondamv"
+  "added_by": "hondamv",
+  "merged_from": [
+   "r2146"
+  ]
  },
  {
   "id": "d0001",
@@ -17680,7 +17989,9 @@ const PARTS = [
   "v": 1,
   "alts": [],
   "fits": [
-   "honda-click-autocare"
+   "honda-click-autocare",
+   "honda-moove-autocare",
+   "honda-airblade150"
   ],
   "tier": "genuine",
   "price": null,
@@ -17693,7 +18004,11 @@ const PARTS = [
   ],
   "askPrice": true,
   "confirmed": "verify",
-  "added_by": "dealers-2026-11"
+  "added_by": "dealers-2026-11",
+  "merged_from": [
+   "r0130",
+   "r2021"
+  ]
  },
  {
   "id": "d0045",
@@ -17762,7 +18077,10 @@ const PARTS = [
   ],
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "dealers-2026-11"
+  "added_by": "dealers-2026-11",
+  "merged_from": [
+   "r0204"
+  ]
  },
  {
   "id": "d0049",
@@ -17785,7 +18103,10 @@ const PARTS = [
   ],
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "dealers-2026-11"
+  "added_by": "dealers-2026-11",
+  "merged_from": [
+   "r0199"
+  ]
  },
  {
   "id": "d0050",
@@ -17808,7 +18129,10 @@ const PARTS = [
   ],
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "dealers-2026-11"
+  "added_by": "dealers-2026-11",
+  "merged_from": [
+   "r0147"
+  ]
  },
  {
   "id": "d0051",
@@ -17854,7 +18178,10 @@ const PARTS = [
   ],
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "dealers-2026-11"
+  "added_by": "dealers-2026-11",
+  "merged_from": [
+   "r1600"
+  ]
  },
  {
   "id": "d0053",
@@ -18862,7 +19189,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r0120"
+  ]
  },
  {
   "id": "d0213",
@@ -18881,7 +19211,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r1190"
+  ]
  },
  {
   "id": "d0214",
@@ -18900,7 +19233,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r1727"
+  ]
  },
  {
   "id": "d0217",
@@ -18919,7 +19255,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r1796"
+  ]
  },
  {
   "id": "d0218",
@@ -18938,7 +19277,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r1425"
+  ]
  },
  {
   "id": "d0219",
@@ -18957,7 +19299,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r1657"
+  ]
  },
  {
   "id": "d0220",
@@ -18976,7 +19321,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r1831"
+  ]
  },
  {
   "id": "d0221",
@@ -18995,7 +19343,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r1538"
+  ]
  },
  {
   "id": "d0222",
@@ -19014,7 +19365,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r1545"
+  ]
  },
  {
   "id": "d0225",
@@ -19033,7 +19387,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r2407"
+  ]
  },
  {
   "id": "d0227",
@@ -19052,7 +19409,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r2011"
+  ]
  },
  {
   "id": "d0232",
@@ -19071,7 +19431,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r2340"
+  ]
  },
  {
   "id": "d0233",
@@ -19090,7 +19453,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "yes",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r2353"
+  ]
  },
  {
   "id": "d0235",
@@ -19124,7 +19490,10 @@ const PARTS = [
      "avail": "low"
     }
    ]
-  }
+  },
+  "merged_from": [
+   "r0973"
+  ]
  },
  {
   "id": "d0236",
@@ -19143,7 +19512,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "verify",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r0595"
+  ]
  },
  {
   "id": "d0237",
@@ -19181,7 +19553,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "verify",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r0831"
+  ]
  },
  {
   "id": "d0239",
@@ -19200,7 +19575,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "verify",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r1009"
+  ]
  },
  {
   "id": "d0240",
@@ -19219,7 +19597,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "verify",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r1139"
+  ]
  },
  {
   "id": "d0241",
@@ -19238,7 +19619,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "verify",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r1134"
+  ]
  },
  {
   "id": "d0242",
@@ -19257,7 +19641,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "verify",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r1029"
+  ]
  },
  {
   "id": "d0243",
@@ -19314,7 +19701,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "verify",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r0878"
+  ]
  },
  {
   "id": "d0246",
@@ -19333,7 +19723,10 @@ const PARTS = [
   "priority": "A",
   "askPrice": true,
   "confirmed": "verify",
-  "added_by": "rti-12438-2026"
+  "added_by": "rti-12438-2026",
+  "merged_from": [
+   "r1032"
+  ]
  },
  {
   "id": "d0247",
@@ -19524,6 +19917,40144 @@ const PARTS = [
   "askPrice": true,
   "confirmed": "verify",
   "added_by": "rti-12438-2026"
+ },
+ {
+  "id": "r0001",
+  "cat": "engine",
+  "name": "Fan cover assembly",
+  "oem": "19610-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER COMP., FAN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0002",
+  "cat": "engine",
+  "name": "IN. shroud",
+  "oem": "19621-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SHROUD, IN.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0003",
+  "cat": "engine",
+  "name": "Shroud seal",
+  "oem": "19625-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SEAL, SHROUD",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0004",
+  "cat": "engine",
+  "name": "EX. shroud",
+  "oem": "19631-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SHROUD, EX.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0005",
+  "cat": "engine",
+  "name": "Mounting rubber",
+  "oem": "19639-GBC-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RUBBER, MOUNTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0006",
+  "cat": "engine",
+  "name": "Taillight setting collar",
+  "oem": "33715-GB0-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COLLAR, TAILLIGHT SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0007",
+  "cat": "engine",
+  "name": "Bolt-washer 6X20",
+  "oem": "93404-0602000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT-WASHER, 6X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2467"
+  ]
+ },
+ {
+  "id": "r0008",
+  "cat": "engine",
+  "name": "Tapping screw 5X16",
+  "oem": "93903-25380",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, TAPPING, 5X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0009",
+  "cat": "engine",
+  "name": "Flange bolt 6X25",
+  "oem": "96001-0602507",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 6X25",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0010",
+  "cat": "engine",
+  "name": "Head cover assembly",
+  "oem": "12310-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER COMP., HEAD",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0012",
+  "cat": "engine",
+  "name": "Head cover bolt",
+  "oem": "90017-GCC-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, HEAD COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0013",
+  "cat": "engine",
+  "name": "Mounting rubber",
+  "oem": "90543-MV9-670",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RUBBER, MOUNTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0014",
+  "cat": "engine",
+  "name": "Cylinder head assembly",
+  "oem": "12200-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "HEAD COMP., CYLINDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0015",
+  "cat": "engine",
+  "name": "Valve guide (O.S.)",
+  "oem": "12204-KVY-305",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GUIDE, VALVE (O.S.)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0016",
+  "cat": "engine",
+  "name": "Valve guide clip",
+  "oem": "12206-KPL-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLIP, VALVE GUIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0018",
+  "cat": "engine",
+  "name": "Cylinder head gasket (O.S. 0.75/1.00)",
+  "oem": "12252-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GASKET, CYLINDER HEAD (O.S. 0.75/1.00)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0021",
+  "cat": "elec",
+  "name": "Oxygen sensor (NGK)",
+  "oem": "36532-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SENSOR, OXYGEN (NGK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0022",
+  "cat": "elec",
+  "name": "Thermostat sensor assembly",
+  "oem": "37750-KPH-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SENSOR ASSY., THERMOSTAT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0023",
+  "cat": "engine",
+  "name": "Bolt-washer 6X13",
+  "oem": "90014-GGC-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT-WASHER, 6X13",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0024",
+  "cat": "engine",
+  "name": "Hex. nut 7MM",
+  "oem": "90201-GCC-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "NUT, HEX., 7MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0025",
+  "cat": "engine",
+  "name": "Washer 7.2X16X2.5",
+  "oem": "90401-GFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "WASHER, 7.2X16X2.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0026",
+  "cat": "engine",
+  "name": "Sealing washer 10.2MM",
+  "oem": "90443-MB0-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "WASHER, SEALING, 10.2MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0027",
+  "cat": "engine",
+  "name": "Special dowel pin 8X14",
+  "oem": "90701-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "DOWEL PIN, SPECIAL, 8X14",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1246"
+  ]
+ },
+ {
+  "id": "r0028",
+  "cat": "engine",
+  "name": "Stud bolt 6X12",
+  "oem": "92900-060120B",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, STUD, 6X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0029",
+  "cat": "engine",
+  "name": "Stud bolt 6X40",
+  "oem": "92900-060400B",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, STUD, 6X40",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0030",
+  "cat": "engine",
+  "name": "Flange bolt 6X95",
+  "oem": "95701-0609500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X95",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1910"
+  ]
+ },
+ {
+  "id": "r0031",
+  "cat": "engine",
+  "name": "Valve stem seal (NOK)",
+  "oem": "12209-GB4-681",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SEAL, VALVE STEM (NOK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1208",
+   "r1912"
+  ]
+ },
+ {
+  "id": "r0032",
+  "cat": "engine",
+  "name": "Valve stem seal (ARAI)",
+  "oem": "12209-GB4-682",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SEAL, VALVE STEM (ARAI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1913"
+  ]
+ },
+ {
+  "id": "r0033",
+  "cat": "engine",
+  "name": "Camshaft assembly",
+  "oem": "14100-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CAMSHAFT COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0034",
+  "cat": "engine",
+  "name": "Cam sprocket (34T)",
+  "oem": "14321-KZL-E00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SPROCKET, CAM (34T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0035",
+  "cat": "engine",
+  "name": "IN. valve rock arm assembly",
+  "oem": "14430-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "ARM COMP., IN. VALVE ROCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0036",
+  "cat": "engine",
+  "name": "EX. valve rock arm assembly",
+  "oem": "14440-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "ARM COMP., EX. VALVE ROCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0037",
+  "cat": "engine",
+  "name": "IN. rocker arm shaft",
+  "oem": "14451-KYY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SHAFT, IN. ROCKER ARM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0038",
+  "cat": "engine",
+  "name": "EX. rocker arm shaft",
+  "oem": "14452-KYY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SHAFT, EX. ROCKER ARM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0039",
+  "cat": "engine",
+  "name": "IN. valve",
+  "oem": "14711-KVY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "VALVE, IN.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0040",
+  "cat": "engine",
+  "name": "EX. valve",
+  "oem": "14721-KVY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "VALVE, EX.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0041",
+  "cat": "engine",
+  "name": "Valve spring",
+  "oem": "14751-KWP-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SPRING, VALVE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0042",
+  "cat": "engine",
+  "name": "Valve spring retainer",
+  "oem": "14771-GB4-680",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RETAINER, VALVE SPRING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1217"
+  ]
+ },
+ {
+  "id": "r0043",
+  "cat": "engine",
+  "name": "Valve spring seat",
+  "oem": "14775-KVY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SEAT, VALVE SPRING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0044",
+  "cat": "engine",
+  "name": "Valve cotter",
+  "oem": "14781-MA6-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COTTER, VALVE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1220",
+   "r1924"
+  ]
+ },
+ {
+  "id": "r0045",
+  "cat": "engine",
+  "name": "Flange bolt 5X12",
+  "oem": "90002-KWB-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 5X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1925"
+  ]
+ },
+ {
+  "id": "r0046",
+  "cat": "engine",
+  "name": "Tappet adjusting screw",
+  "oem": "90012-KWW-740",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, TAPPET ADJUSTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0047",
+  "cat": "engine",
+  "name": "Knock bolt 5MM",
+  "oem": "90083-GB6-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, KNOCK, 5MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1237"
+  ]
+ },
+ {
+  "id": "r0048",
+  "cat": "engine",
+  "name": "Tappet adjusting nut",
+  "oem": "90206-001-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, TAPPET ADJUSTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1222",
+   "r1928"
+  ]
+ },
+ {
+  "id": "r0050",
+  "cat": "engine",
+  "name": "Cam chain tensioner",
+  "oem": "14510-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "TENSIONER, CAM CHAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0051",
+  "cat": "engine",
+  "name": "Tensioner lifter assembly",
+  "oem": "14520-GFC-771",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "LIFTER ASSY., TENSIONER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0052",
+  "cat": "engine",
+  "name": "Cam chain tensioner pivot",
+  "oem": "14531-KVY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PIVOT, CAM CHAIN TENSIONE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0053",
+  "cat": "engine",
+  "name": "Tensioner lifter gasket",
+  "oem": "14560-KCW-851",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GASKET, TENSIONER LIFTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0054",
+  "cat": "engine",
+  "name": "Cam chain guide",
+  "oem": "14611-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GUIDE, CAM CHAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0055",
+  "cat": "engine",
+  "name": "Pan screw 6X6",
+  "oem": "90005-KY7-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, PAN, 6X6",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1935"
+  ]
+ },
+ {
+  "id": "r0056",
+  "cat": "engine",
+  "name": "O-ring 15.2X1.5",
+  "oem": "91301-GR0-004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "O-RING, 15.2X1.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0057",
+  "cat": "engine",
+  "name": "O-ring 1.5X9.5",
+  "oem": "91306-MG3-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, 1.5X9.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1936"
+  ]
+ },
+ {
+  "id": "r0058",
+  "cat": "engine",
+  "name": "Flange bolt 6X22",
+  "oem": "95701-0602200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X22",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1890"
+  ]
+ },
+ {
+  "id": "r0059",
+  "cat": "engine",
+  "name": "Cylinder assembly",
+  "oem": "12100-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CYLINDER COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0060",
+  "cat": "engine",
+  "name": "Cylinder gasket",
+  "oem": "12191-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GASKET, CYLINDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0061",
+  "cat": "elec",
+  "name": "Cooling fan assembly",
+  "oem": "19510-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "FAN COMP., COOLING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0062",
+  "cat": "elec",
+  "name": "Flywheel assembly (MITSUBA)",
+  "oem": "31210-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "FLYWHEEL COMP. (MITSUBA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0063",
+  "cat": "elec",
+  "name": "Stator assembly",
+  "oem": "31220-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "STATOR COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0064",
+  "cat": "elec",
+  "name": "A.C. generator clamper C",
+  "oem": "32961-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLAMPER, A.C. GENERATOR C",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0065",
+  "cat": "elec",
+  "name": "Socket bolt 6X18",
+  "oem": "90001-KWR-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, SOCKET, 6X18",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1953"
+  ]
+ },
+ {
+  "id": "r0066",
+  "cat": "elec",
+  "name": "Washer 12X24X2.3",
+  "oem": "90439-KWZ-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, 12X24X2.3",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1954"
+  ]
+ },
+ {
+  "id": "r0067",
+  "cat": "elec",
+  "name": "Flange nut 12MM",
+  "oem": "94050-12000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, FLANGE, 12MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1955"
+  ]
+ },
+ {
+  "id": "r0068",
+  "cat": "elec",
+  "name": "Flange bolt 6X14",
+  "oem": "95701-0601400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X14",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1908"
+  ]
+ },
+ {
+  "id": "r0069",
+  "cat": "elec",
+  "name": "Flange bolt 6X16",
+  "oem": "95701-0601600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1854",
+   "r1993"
+  ]
+ },
+ {
+  "id": "r0070",
+  "cat": "elec",
+  "name": "Socket bolt 6X20",
+  "oem": "96700-0602000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, SOCKET, 6X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0071",
+  "cat": "engine",
+  "name": "Oil pump assembly",
+  "oem": "15100-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PUMP ASSY., OIL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0072",
+  "cat": "cvt",
+  "name": "Oil pump driven gear (39)",
+  "oem": "15133-KVY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GEAR, OIL PUMP DRIVEN (39",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0073",
+  "cat": "engine",
+  "name": "Oil pump shaft assembly",
+  "oem": "15135-KVY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SHAFT COMP., OIL PUMP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0074",
+  "cat": "engine",
+  "name": "Oil pump inner rotor",
+  "oem": "15331-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "ROTOR, OIL PUMP INNER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0075",
+  "cat": "engine",
+  "name": "Oil pump outer rotor",
+  "oem": "15332-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "ROTOR, OIL PUMP OUTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0076",
+  "cat": "engine",
+  "name": "Hex. bolt 6X30",
+  "oem": "90002-GFC-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, HEX., 6X30",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0077",
+  "cat": "engine",
+  "name": "Dowel pin 8X12",
+  "oem": "90702-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "DOWEL PIN, 8X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1223"
+  ]
+ },
+ {
+  "id": "r0078",
+  "cat": "engine",
+  "name": "Tapping screw 4X8",
+  "oem": "93901-34120",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, TAPPING, 4X8",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0079",
+  "cat": "engine",
+  "name": "Roller 3X16.8",
+  "oem": "96220-30168",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "ROLLER, 3X16.8",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0080",
+  "cat": "engine",
+  "name": "Vent hole cover",
+  "oem": "11230-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER, VENT HOLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0081",
+  "cat": "engine",
+  "name": "Left side cover assembly",
+  "oem": "11340-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER COMP., L. SIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0082",
+  "cat": "engine",
+  "name": "Left cover plate",
+  "oem": "11342-KZL-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PLATE, L. COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0083",
+  "cat": "engine",
+  "name": "Drain tube",
+  "oem": "11343-KVG-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "TUBE, DRAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2081"
+  ]
+ },
+ {
+  "id": "r0084",
+  "cat": "engine",
+  "name": "Left cover gasket",
+  "oem": "11395-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GASKET, L. COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0085",
+  "cat": "engine",
+  "name": "Left cover duct",
+  "oem": "19641-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "DUCT, L. COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0086",
+  "cat": "engine",
+  "name": "Left cover cap",
+  "oem": "19642-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CAP, L. COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0087",
+  "cat": "engine",
+  "name": "Duct seal",
+  "oem": "19748-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SEAL, DUCT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0088",
+  "cat": "engine",
+  "name": "Left duct cover seal",
+  "oem": "19749-KVY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SEAL, L. DUCT COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0089",
+  "cat": "engine",
+  "name": "Socket bolt 6X18",
+  "oem": "90101-K29-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, SOCKET, 6X18",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1964"
+  ]
+ },
+ {
+  "id": "r0090",
+  "cat": "engine",
+  "name": "Internal circlip 32MM",
+  "oem": "90601-KZL-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CIRCLIP, INTERNAL, 32MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0091",
+  "cat": "chassis",
+  "name": "Bearing assembly (6002UU) (N)",
+  "oem": "91005-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING COMP. (6002UU) (N",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1966"
+  ]
+ },
+ {
+  "id": "r0092",
+  "cat": "engine",
+  "name": "Oil seal 16X26X6 (ARAI)",
+  "oem": "91211-PE9-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "OIL SEAL, 16X26X6 (ARAI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0093",
+  "cat": "engine",
+  "name": "Tapping screw 4X12",
+  "oem": "93903-34320",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 4X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2226"
+  ]
+ },
+ {
+  "id": "r0094",
+  "cat": "engine",
+  "name": "Tube clip (C12)",
+  "oem": "95002-80000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLIP, TUBE (C12)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2099"
+  ]
+ },
+ {
+  "id": "r0095",
+  "cat": "engine",
+  "name": "Flange bolt 6X35",
+  "oem": "96001-0603500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 6X35",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0096",
+  "cat": "engine",
+  "name": "Flange bolt 6X85",
+  "oem": "96001-0608500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 6X85",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0099",
+  "cat": "cvt",
+  "name": "Washer 15X25X2",
+  "oem": "22103-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "WASHER, 15X25X2",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0100",
+  "cat": "cvt",
+  "name": "Drive face boss",
+  "oem": "22105-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOSS, DRIVE FACE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0101",
+  "cat": "cvt",
+  "name": "Starter ratchet",
+  "oem": "22109-KZL-840",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RATCHET, STARTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0104",
+  "cat": "cvt",
+  "name": "Ramp plate",
+  "oem": "22131-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PLATE, RAMP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0105",
+  "cat": "cvt",
+  "name": "Kick driven gear spring",
+  "oem": "28223-KZL-840",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SPRING, KICK DRIVEN GEAR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0106",
+  "cat": "cvt",
+  "name": "Kick driven gear assembly (7T)",
+  "oem": "28230-KZL-840",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GEAR COMP., KICK DRIVEN (7T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0107",
+  "cat": "engine",
+  "name": "Kick starter spindle assembly",
+  "oem": "28250-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SPINDLE COMP., KICK STARTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0108",
+  "cat": "cvt",
+  "name": "Kick spindle bush",
+  "oem": "28253-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BUSH, KICK SPINDLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0109",
+  "cat": "cvt",
+  "name": "Kick boss collar",
+  "oem": "28255-GS6-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COLLAR, KICK BOSS",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0110",
+  "cat": "cvt",
+  "name": "Kick return spring",
+  "oem": "28281-KZL-C00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SPRING, KICK RETURN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0111",
+  "cat": "cvt",
+  "name": "Thrust washer 10MM",
+  "oem": "90412-KZL-840",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "WASHER, THRUST, 10MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0112",
+  "cat": "cvt",
+  "name": "Special washer 14MM",
+  "oem": "90426-KZL-840",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RONDELLE SPECIALE, 14MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0113",
+  "cat": "cvt",
+  "name": "Washer 16X22",
+  "oem": "90439-443-740",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "WASHER, 16X22",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0114",
+  "cat": "cvt",
+  "name": "Hex. nut 14MM",
+  "oem": "94030-14200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, HEX., 14MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2002"
+  ]
+ },
+ {
+  "id": "r0115",
+  "cat": "cvt",
+  "name": "External circlip 16MM",
+  "oem": "94511-16000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CIRCLIP, EXTERNAL, 16MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0117",
+  "cat": "cvt",
+  "name": "Obsolete",
+  "oem": "22350-K44-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0118",
+  "cat": "cvt",
+  "name": "Clutch side plate",
+  "oem": "22361-K44-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PLATE, CLUTCH SIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0119",
+  "cat": "cvt",
+  "name": "Clutch spring",
+  "oem": "22401-GCC-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SPRING, CLUTCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0121",
+  "cat": "cvt",
+  "name": "Clutch damper rubber",
+  "oem": "22804-148-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RUBBER, CLUTCH DAMPER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2012"
+  ]
+ },
+ {
+  "id": "r0123",
+  "cat": "cvt",
+  "name": "Driven face set",
+  "oem": "23205-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "FACE SET, DRIVEN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0124",
+  "cat": "cvt",
+  "name": "Movable driven face set",
+  "oem": "23224-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "FACE SET, MOVABLE DRIVEN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0125",
+  "cat": "cvt",
+  "name": "Roller guide pin",
+  "oem": "23225-KSY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIN, ROLLER GUIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2016"
+  ]
+ },
+ {
+  "id": "r0126",
+  "cat": "cvt",
+  "name": "Guide roller",
+  "oem": "23226-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "ROLLER, GUIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2017"
+  ]
+ },
+ {
+  "id": "r0128",
+  "cat": "cvt",
+  "name": "Seal collar",
+  "oem": "23237-GY6-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COLLAR, SEAL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0129",
+  "cat": "cvt",
+  "name": "Spring collar",
+  "oem": "23238-GCC-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COLLAR, SPRING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0131",
+  "cat": "cvt",
+  "name": "Washer 12.2X29X2.5",
+  "oem": "90441-GY6-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, 12.2X29X2.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2022"
+  ]
+ },
+ {
+  "id": "r0132",
+  "cat": "cvt",
+  "name": "Circlip 6MM",
+  "oem": "90454-GB2-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CIRCLIP, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0133",
+  "cat": "cvt",
+  "name": "Needle bearing 20X29X18",
+  "oem": "91001-KCW-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, NEEDLE, 20X29X18",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2024"
+  ]
+ },
+ {
+  "id": "r0134",
+  "cat": "cvt",
+  "name": "Needle bearing 20X29X18",
+  "oem": "91109-KVY-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BEARING, NEEDLE, 20X29X18",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0135",
+  "cat": "cvt",
+  "name": "Radial ball bearing 690",
+  "oem": "91002-GA7-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 690",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2025"
+  ]
+ },
+ {
+  "id": "r0136",
+  "cat": "cvt",
+  "name": "Radial ball bearing 690",
+  "oem": "91009-KVY-961",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 690",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2027"
+  ]
+ },
+ {
+  "id": "r0137",
+  "cat": "cvt",
+  "name": "Radial ball bearing 690",
+  "oem": "91002-GA7-702",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BEARING, RADIAL BALL, 690",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0138",
+  "cat": "cvt",
+  "name": "Driven face seal 34X41X",
+  "oem": "91211-K44-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SEAL, DRIVEN FACE, 34X41X",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0139",
+  "cat": "cvt",
+  "name": "O-ring 38.8X1.",
+  "oem": "91384-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, 38.8X1.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2032"
+  ]
+ },
+ {
+  "id": "r0140",
+  "cat": "cvt",
+  "name": "Hex. nut 12MM",
+  "oem": "94030-12200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, HEX., 12MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2033"
+  ]
+ },
+ {
+  "id": "r0141",
+  "cat": "cvt",
+  "name": "Internal circlip 28MM",
+  "oem": "94520-28000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CIRCLIP, INTERNAL, 28MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2034"
+  ]
+ },
+ {
+  "id": "r0142",
+  "cat": "chassis",
+  "name": "Mission bearing se plate",
+  "oem": "11108-KZL-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PLATE, MISSION BEARING SE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0143",
+  "cat": "brake",
+  "name": "Rear brake cam sleeve",
+  "oem": "11204-KGF-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SLEEVE, RR. BRAKE CAM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2035"
+  ]
+ },
+ {
+  "id": "r0144",
+  "cat": "engine",
+  "name": "Mission breather tube",
+  "oem": "11211-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "TUBE, MISSION BREATHER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0145",
+  "cat": "engine",
+  "name": "Transmission case assembly",
+  "oem": "21200-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CASE COMP., TRANSMISSION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0146",
+  "cat": "engine",
+  "name": "Transmission case gasket",
+  "oem": "21395-KVB-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GASKET, TRANSMISSION CASE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0148",
+  "cat": "engine",
+  "name": "Countershaft (12T)",
+  "oem": "23421-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUNTERSHAFT (12T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0149",
+  "cat": "engine",
+  "name": "Counter gear (51T)",
+  "oem": "23422-KVG-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GEAR, COUNTER (51T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0150",
+  "cat": "engine",
+  "name": "Counter gear (51T)",
+  "oem": "23422-KZL-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GEAR, COUNTER (51T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0151",
+  "cat": "engine",
+  "name": "Final gear assembly (45T)",
+  "oem": "23430-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GEAR COMP., FINAL (45T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0152",
+  "cat": "chassis",
+  "name": "Radial ball bearing 620",
+  "oem": "91003-KZR-602",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 620",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2090"
+  ]
+ },
+ {
+  "id": "r0153",
+  "cat": "chassis",
+  "name": "Radial ball bearing 620",
+  "oem": "91006-KZR-602",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 620",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2049"
+  ]
+ },
+ {
+  "id": "r0154",
+  "cat": "chassis",
+  "name": "Radial ball bearing 60/",
+  "oem": "91009-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BEARING, RADIAL BALL, 60/",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0155",
+  "cat": "engine",
+  "name": "Oil seal 14X20X3.2 (ARAI)",
+  "oem": "91201-434-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "OIL SEAL, 14X20X3.2 (ARAI",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2050"
+  ]
+ },
+ {
+  "id": "r0156",
+  "cat": "engine",
+  "name": "Oil seal 29X44X7 (NOK)",
+  "oem": "91204-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "JOINT D'ETANCHEITE D'HUILE, 29X44X7 (NOK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0157",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "94510-20000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0158",
+  "cat": "engine",
+  "name": "Tube clip (C9)",
+  "oem": "95002-50000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLIP, TUBE (C9)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1389",
+   "r2053"
+  ]
+ },
+ {
+  "id": "r0159",
+  "cat": "engine",
+  "name": "Flange bolt 6X30",
+  "oem": "95701-0603000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 6X30",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0160",
+  "cat": "engine",
+  "name": "Flange bolt 6X40",
+  "oem": "95701-0604000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X40",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1909"
+  ]
+ },
+ {
+  "id": "r0161",
+  "cat": "engine",
+  "name": "Right crankcase assembly",
+  "oem": "11100-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CRANKCASE COMP., R.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0162",
+  "cat": "engine",
+  "name": "Engine hanger rubber bush",
+  "oem": "11103-KVB-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BUSH, ENGINE HANGER RUBBE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2057"
+  ]
+ },
+ {
+  "id": "r0163",
+  "cat": "body",
+  "name": "Mainstand bush",
+  "oem": "11205-GBC-300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BUSH, MAINSTAND",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2062"
+  ]
+ },
+ {
+  "id": "r0164",
+  "cat": "engine",
+  "name": "Oil pump cover",
+  "oem": "11361-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER, OIL PUMP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0165",
+  "cat": "engine",
+  "name": "Oil level gauge",
+  "oem": "15651-KZL-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GAUGE, OIL LEVEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0166",
+  "cat": "elec",
+  "name": "Engine harness clamp",
+  "oem": "32962-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLAMP, ENGINE HARNESS",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0167",
+  "cat": "engine",
+  "name": "Stud bolt A 7X192.5",
+  "oem": "90031-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT A, STUD, 7X192.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0169",
+  "cat": "engine",
+  "name": "Special dowel pin 6.3X1",
+  "oem": "90702-KZL-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PIN, SPECIAL DOWEL, 6.3X1",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0170",
+  "cat": "engine",
+  "name": "Oil seal 20.8X30.5X6 (NOK)",
+  "oem": "91201-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "JOINT D'ETANCHEITE D'HUILE, 20.8X30.5X6 (NOK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0171",
+  "cat": "engine",
+  "name": "O-ring 61X2",
+  "oem": "91301-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "O-RING, 61X2",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0172",
+  "cat": "engine",
+  "name": "O-ring 18X3",
+  "oem": "91307-035-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, 18X3",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1260",
+   "r2073"
+  ]
+ },
+ {
+  "id": "r0174",
+  "cat": "engine",
+  "name": "Dowel pin 8X10",
+  "oem": "94301-08100",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DOWEL PIN, 8X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1949"
+  ]
+ },
+ {
+  "id": "r0175",
+  "cat": "engine",
+  "name": "Flange bolt 6X20",
+  "oem": "95701-0602000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1308",
+   "r2405"
+  ]
+ },
+ {
+  "id": "r0176",
+  "cat": "engine",
+  "name": "Flange bolt 6X55",
+  "oem": "95701-0605500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 6X55",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0177",
+  "cat": "engine",
+  "name": "Flange bolt 6X80",
+  "oem": "95701-0608000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X80",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2077"
+  ]
+ },
+ {
+  "id": "r0178",
+  "cat": "engine",
+  "name": "Flange bolt 6X90",
+  "oem": "95701-0609000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 6X90",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0179",
+  "cat": "engine",
+  "name": "Flange bolt 6X115",
+  "oem": "95701-0611500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 6X115",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0180",
+  "cat": "engine",
+  "name": "Left crankcase assembly",
+  "oem": "11200-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CRANKCASE COMP., L.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0181",
+  "cat": "chassis",
+  "name": "Rear cushion under bush R",
+  "oem": "11203-KVB-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BUSH, RR. CUSHION UNDER R",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0182",
+  "cat": "engine",
+  "name": "Tappet adjusting hole cap",
+  "oem": "12361-035-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CAP, TAPPET ADJUSTING HOL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1179",
+   "r2082"
+  ]
+ },
+ {
+  "id": "r0185",
+  "cat": "elec",
+  "name": "Speed sensor protector",
+  "oem": "32112-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PROTECTOR, SPEED SENSOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0186",
+  "cat": "elec",
+  "name": "Speed sensor assembly (TDK-)",
+  "oem": "37700-MJE-D01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SENSOR ASSY., SPEED (TDK-",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0187",
+  "cat": "engine",
+  "name": "Stud bolt B 7X197",
+  "oem": "90032-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT B, STUD, 7X197",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0188",
+  "cat": "engine",
+  "name": "Sealing washer 8MM",
+  "oem": "90474-333-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "WASHER, SEALING, 8MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0189",
+  "cat": "chassis",
+  "name": "Radial ball special bearing",
+  "oem": "91002-K44-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BEARING, RADIAL BALL SPEC",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0190",
+  "cat": "chassis",
+  "name": "Radial ball bearing 630",
+  "oem": "91005-KZR-602",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 630",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2092"
+  ]
+ },
+ {
+  "id": "r0191",
+  "cat": "chassis",
+  "name": "Radial ball bearing 630",
+  "oem": "91008-KZR-602",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 630",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2094"
+  ]
+ },
+ {
+  "id": "r0192",
+  "cat": "engine",
+  "name": "Oil seal 20.8X52X6X7.5 (NOK)",
+  "oem": "91202-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "JOINT D'ETANCHEITE D'HUILE, 20.8X52X6X7.5 (NOK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0193",
+  "cat": "engine",
+  "name": "Oil seal 20X32X6 (NOK)",
+  "oem": "91203-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "OIL SEAL, 20X32X6 (NOK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2096"
+  ]
+ },
+ {
+  "id": "r0194",
+  "cat": "engine",
+  "name": "O-ring 30.8MM",
+  "oem": "91302-001-020",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, 30.8MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2097"
+  ]
+ },
+ {
+  "id": "r0195",
+  "cat": "engine",
+  "name": "O-ring 14.8X2.4 (ARAI)",
+  "oem": "91303-KF0-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "O-RING, 14.8X2.4 (ARAI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0196",
+  "cat": "engine",
+  "name": "Internal circlip 52MM",
+  "oem": "94520-52150",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CIRCLIP, INTERNAL, 52MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0197",
+  "cat": "engine",
+  "name": "Flange bolt 8X12",
+  "oem": "95701-0801200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 8X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0198",
+  "cat": "engine",
+  "name": "Crankshaft assembly",
+  "oem": "13000-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CRANKSHAFT COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0200",
+  "cat": "engine",
+  "name": "Piston ring set (0.25) (0.25) (RIKEN)",
+  "oem": "13021-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RING SET, PISTON (0.25) (0.25) (RIKEN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0201",
+  "cat": "engine",
+  "name": "Piston ring set (0.25) (0.50) (RIKEN)",
+  "oem": "13031-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RING SET, PISTON (0.25) (0.50) (RIKEN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0202",
+  "cat": "engine",
+  "name": "Piston ring set (0.25) (0.75) (RIKEN)",
+  "oem": "13041-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RING SET, PISTON (0.25) (0.75) (RIKEN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0203",
+  "cat": "engine",
+  "name": "Piston ring set (0.25) (1.00) (RIKEN)",
+  "oem": "13051-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RING SET, PISTON (0.25) (1.00) (RIKEN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0205",
+  "cat": "engine",
+  "name": "Piston (0.25)",
+  "oem": "13102-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PISTON (0.25)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0206",
+  "cat": "engine",
+  "name": "Piston (0.50)",
+  "oem": "13103-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PISTON (0.50)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0207",
+  "cat": "engine",
+  "name": "Piston (0.75)",
+  "oem": "13104-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PISTON (0.75)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0208",
+  "cat": "engine",
+  "name": "Piston (1.00)",
+  "oem": "13105-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PISTON (1.00)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0209",
+  "cat": "engine",
+  "name": "Piston pin",
+  "oem": "13111-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PIN, PISTON",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0210",
+  "cat": "engine",
+  "name": "Piston pin clip 13MM",
+  "oem": "13115-GN5-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CLIP, PISTON PIN, 13MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1409"
+  ]
+ },
+ {
+  "id": "r0211",
+  "cat": "engine",
+  "name": "Woodruff key 25X14X4",
+  "oem": "90741-003-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "KEY, WOODRUFF, 25X14X4",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1413",
+   "r2110"
+  ]
+ },
+ {
+  "id": "r0212",
+  "cat": "body",
+  "name": "Screw set",
+  "oem": "16016-K03-H11",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2111"
+  ]
+ },
+ {
+  "id": "r0213",
+  "cat": "body",
+  "name": "Throttle body O-ring",
+  "oem": "16075-K25-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "O-RING, THROTTLE BODY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0214",
+  "cat": "body",
+  "name": "Torx screw 5X8.7",
+  "oem": "16081-KPH-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, TORX, 5X8.7",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0215",
+  "cat": "body",
+  "name": "Torx screw 5X8.7",
+  "oem": "16081-KYJ-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TORX, 5X8.7",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2114"
+  ]
+ },
+ {
+  "id": "r0216",
+  "cat": "body",
+  "name": "Wire stay",
+  "oem": "16169-GGZ-J01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "STAY, WIRE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2115"
+  ]
+ },
+ {
+  "id": "r0217",
+  "cat": "body",
+  "name": "Throttle body assembly (GQR0B A)",
+  "oem": "16400-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "THROTTLE BODY ASSY. (GQR0B A)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0218",
+  "cat": "body",
+  "name": "Body set",
+  "oem": "16410-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BODY SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0219",
+  "cat": "body",
+  "name": "Fuel injector assembly",
+  "oem": "16450-K03-H11",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "INJECTOR ASSY., FUEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0220",
+  "cat": "body",
+  "name": "Seal ring",
+  "oem": "16472-KPC-D50",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RING, SEAL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2119"
+  ]
+ },
+ {
+  "id": "r0221",
+  "cat": "body",
+  "name": "Solenoid",
+  "oem": "16480-KVB-S51",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SOLENOID",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2120"
+  ]
+ },
+ {
+  "id": "r0222",
+  "cat": "body",
+  "name": "Seat set",
+  "oem": "16485-GGZ-J01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SEAT SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2121"
+  ]
+ },
+ {
+  "id": "r0223",
+  "cat": "body",
+  "name": "IN. pipe",
+  "oem": "17111-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PIPE, IN.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0224",
+  "cat": "body",
+  "name": "IN. pipe insulator",
+  "oem": "17119-GGC-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "INSULATOR, IN. PIPE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0225",
+  "cat": "body",
+  "name": "Injector joint assembly",
+  "oem": "17560-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "JOINT COMP., INJECTOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0226",
+  "cat": "body",
+  "name": "O-ring 6.3X2.2",
+  "oem": "91301-GGL-J01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, 6.3X2.2",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2123"
+  ]
+ },
+ {
+  "id": "r0227",
+  "cat": "body",
+  "name": "O-ring 25.5X1.9",
+  "oem": "91308-GFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "O-RING, 25.5X1.9",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0228",
+  "cat": "body",
+  "name": "Screw-washer 5X12",
+  "oem": "93892-0501218",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW-WASHER, 5X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2124"
+  ]
+ },
+ {
+  "id": "r0229",
+  "cat": "body",
+  "name": "Flange nut 6MM",
+  "oem": "94050-06000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, FLANGE, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1626",
+   "r2200"
+  ]
+ },
+ {
+  "id": "r0230",
+  "cat": "body",
+  "name": "Flange bolt 6X25",
+  "oem": "96001-0602500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X25",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1189",
+   "r2125"
+  ]
+ },
+ {
+  "id": "r0231",
+  "cat": "body",
+  "name": "O-ring 1.9X20.4",
+  "oem": "16077-KVB-S51",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, 1.9X20.4",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2113"
+  ]
+ },
+ {
+  "id": "r0232",
+  "cat": "elec",
+  "name": "Cord clamp",
+  "oem": "32920-MN5-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLAMP, CORD",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0233",
+  "cat": "elec",
+  "name": "Headlight unit",
+  "oem": "33110-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "HEADLIGHT UNIT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0234",
+  "cat": "elec",
+  "name": "Cp pipe",
+  "oem": "33113-K20-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PIPE, CP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0235",
+  "cat": "elec",
+  "name": "Cord clamp",
+  "oem": "33116-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLAMP, CORD",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0238",
+  "cat": "elec",
+  "name": "Pan screw 5X11.5",
+  "oem": "91509-GE2-760",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, PAN, 5X11.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1724",
+   "r2133"
+  ]
+ },
+ {
+  "id": "r0239",
+  "cat": "elec",
+  "name": "Bolt-washer 6X16",
+  "oem": "93404-0601600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT-WASHER, 6X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0240",
+  "cat": "elec",
+  "name": "Tapping screw 4X12",
+  "oem": "93903-34380",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 4X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1519",
+   "r2227"
+  ]
+ },
+ {
+  "id": "r0242",
+  "cat": "elec",
+  "name": "Wedge base bulb (T10) (12V 3.4W) (ZM) (VIRAGE)",
+  "oem": "34908-GCC-C51",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BULB, WEDGE BASE (T10) (12V 3.4W) (ZM) (VIRAGE)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0246",
+  "cat": "elec",
+  "name": "Wedge base bulb (T10) (12V 1.7W) (T10) (12V 1.7W) (ZM)",
+  "oem": "34909-GCC-C51",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BULB, WEDGE BASE (T10) (12V 1.7W) (T10) (12V 1.7W) (ZM)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0247",
+  "cat": "elec",
+  "name": "Speedometer assembly (KPH)",
+  "oem": "37200-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SPEEDOMETER ASSY. (KPH)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0248",
+  "cat": "elec",
+  "name": "Speedometer assembly (KPH)",
+  "oem": "37210-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SPEEDOMETER COMP. (KPH)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0249",
+  "cat": "elec",
+  "name": "Lens assembly",
+  "oem": "37213-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "LENS ASSY.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0250",
+  "cat": "elec",
+  "name": "Case assembly",
+  "oem": "37212-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CASE ASSY.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0251",
+  "cat": "elec",
+  "name": "Clamp",
+  "oem": "37215-KS3-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLAMP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0252",
+  "cat": "elec",
+  "name": "Socket assembly",
+  "oem": "37224-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SOCKET COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0253",
+  "cat": "elec",
+  "name": "Screw-washer 3X22",
+  "oem": "37305-KE5-008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW-WASHER, 3X22",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1530"
+  ]
+ },
+ {
+  "id": "r0256",
+  "cat": "elec",
+  "name": "Winker relay suspension",
+  "oem": "38306-K46-N01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SUSPENSION, WINKER RELAY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0257",
+  "cat": "elec",
+  "name": "Winker relay suspension",
+  "oem": "38306-KJ6-740",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SUSPENSION, WINKER RELAY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0258",
+  "cat": "control",
+  "name": "Speedometer cable assembly",
+  "oem": "44830-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CABLE COMP., SPEEDOMETER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0259",
+  "cat": "control",
+  "name": "Speedometer cable guide",
+  "oem": "44832-K16-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GUIDE, SPEEDOMETER CABLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0260",
+  "cat": "elec",
+  "name": "Special screw-washer 4X",
+  "oem": "90035-166-008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW-WASHER, SPECIAL, 4X",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1533"
+  ]
+ },
+ {
+  "id": "r0261",
+  "cat": "elec",
+  "name": "Tapping screw 3X14",
+  "oem": "90101-KY6-008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, TAPPING, 3X14",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0262",
+  "cat": "elec",
+  "name": "Tapping screw 4X14",
+  "oem": "90109-MZ5-008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, TAPPING, 4X14",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0263",
+  "cat": "elec",
+  "name": "O-ring 10X1.5",
+  "oem": "91256-KK3-840",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "O-RING, 10X1.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0264",
+  "cat": "elec",
+  "name": "Tapping screw 5X12",
+  "oem": "93903-25210",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, TAPPING, 5X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1887"
+  ]
+ },
+ {
+  "id": "r0265",
+  "cat": "engine",
+  "name": "Lock nut cap",
+  "oem": "88114-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CAP, LOCK NUT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2142"
+  ]
+ },
+ {
+  "id": "r0266",
+  "cat": "body",
+  "name": "Mirror boot",
+  "oem": "88114-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOOT, MIRROR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0267",
+  "cat": "engine",
+  "name": "Adapter bolt 10MM",
+  "oem": "88115-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, ADAPTER, 10MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0268",
+  "cat": "engine",
+  "name": "Adapter bolt 10MM",
+  "oem": "88116-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, ADAPTER, 10MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0269",
+  "cat": "body",
+  "name": "Right mirror assembly",
+  "oem": "88210-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "MIRROR COMP., R.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0270",
+  "cat": "body",
+  "name": "Left mirror assembly",
+  "oem": "88220-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "MIRROR COMP., L.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0271",
+  "cat": "engine",
+  "name": "Hex. nut 10MM (LEFT HAND)",
+  "oem": "90301-KWW-640",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "NUT, HEX., 10MM (LEFT HAN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0272",
+  "cat": "control",
+  "name": "Throttle cable assembly A (HI-LEX)",
+  "oem": "17910-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CABLE COMP. A, THROTTLE (HI-LEX)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0273",
+  "cat": "control",
+  "name": "Throttle cable assembly B (HI-LEX)",
+  "oem": "17920-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CABLE COMP. B, THROTTLE (HI-LEX)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0274",
+  "cat": "control",
+  "name": "Throttle cable clamper",
+  "oem": "17925-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLAMPER, THROTTLE CABLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0275",
+  "cat": "control",
+  "name": "Starter switch unit (ASAHI)",
+  "oem": "35160-K27-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SWITCH UNIT, STARTER (ASA",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0276",
+  "cat": "control",
+  "name": "Dimmer switch unit (ASAHI)",
+  "oem": "35170-K27-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SWITCH UNIT, DIMMER (ASAH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0277",
+  "cat": "control",
+  "name": "Horn switch unit (ASAHI)",
+  "oem": "35180-K47-N01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SWITCH UNIT, HORN (ASAHI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2157"
+  ]
+ },
+ {
+  "id": "r0278",
+  "cat": "control",
+  "name": "Idle switch unit (ASAHI)",
+  "oem": "35190-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SWITCH UNIT, IDLE (ASAHI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2158"
+  ]
+ },
+ {
+  "id": "r0279",
+  "cat": "control",
+  "name": "Winker switch unit (ASAHI)",
+  "oem": "35200-K47-N01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SWITCH UNIT, WINKER (ASAHI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0282",
+  "cat": "brake",
+  "name": "Rear brake cable assembly (HI-LEX)",
+  "oem": "43450-K46-N01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CABLE COMP., RR. BRAKE (HI-LEX)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0283",
+  "cat": "brake",
+  "name": "Rear brake cable clamper",
+  "oem": "43455-KZL-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLAMPER, RR. BRAKE CABLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0284",
+  "cat": "engine",
+  "name": "Throttle grip assembly (type 1)",
+  "oem": "53140-K50-T00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "POIGNEE COMP. GAZ *TYPE1* (TYPE1 ) *53140K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0285",
+  "cat": "engine",
+  "name": "Left grip (type 1)",
+  "oem": "53166-KYT-900ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "POIGNEE G. *TYPE1* (TYPE1 ) *53166KYT900*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0286",
+  "cat": "engine",
+  "name": "Upper throttle housing",
+  "oem": "53167-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "HOUSING, UPPER THROTTLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0287",
+  "cat": "engine",
+  "name": "Under throttle housing",
+  "oem": "53168-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "HOUSING, UNDER THROTTLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0288",
+  "cat": "brake",
+  "name": "Left brake lever bracket",
+  "oem": "53172-K25-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BRACKET, L. BRAKE LEVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0289",
+  "cat": "engine",
+  "name": "Handle bracket band",
+  "oem": "53173-KVB-920",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BAND, HANDLE BRACKET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0290",
+  "cat": "brake",
+  "name": "Left brake lever bracket cover",
+  "oem": "53174-KVB-920",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER, L. BRAKE LEVER BRA",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0291",
+  "cat": "brake",
+  "name": "Brake lever rod boot",
+  "oem": "53176-GBL-870",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOOT, BRAKE LEVER ROD",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0292",
+  "cat": "control",
+  "name": "Left steering handle lever",
+  "oem": "53178-K25-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "LEVER, L. STEERING HANDLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0293",
+  "cat": "engine",
+  "name": "Equalizer assembly",
+  "oem": "53180-K25-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "EQUALIZER ASSY.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0294",
+  "cat": "brake",
+  "name": "Rear brake lock arm assembly",
+  "oem": "53185-K25-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "ARM COMP., RR. BRAKE LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0295",
+  "cat": "brake",
+  "name": "Rear brake lock lever cover",
+  "oem": "53186-GBL-870",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER, RR. BRAKE LOCK LEV",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0296",
+  "cat": "brake",
+  "name": "Brake lock arm re spring",
+  "oem": "53188-KVB-920",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SPRING, BRAKE LOCK ARM RE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0297",
+  "cat": "engine",
+  "name": "Handle lever pivot screw",
+  "oem": "90115-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, HANDLE LEVER PIVOT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0298",
+  "cat": "engine",
+  "name": "Pan screw 5X13",
+  "oem": "90118-GFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, PAN, 5X13",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0299",
+  "cat": "engine",
+  "name": "Nut U 5MM",
+  "oem": "90302-KVB-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, U, 5MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2172"
+  ]
+ },
+ {
+  "id": "r0300",
+  "cat": "engine",
+  "name": "Bolt-washer 6X20",
+  "oem": "93401-0602000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT-WASHER, 6X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0301",
+  "cat": "engine",
+  "name": "Pan screw 5X12",
+  "oem": "93500-050121H",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, PAN, 5X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0302",
+  "cat": "engine",
+  "name": "Pan screw 5X20",
+  "oem": "93500-050200A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, PAN, 5X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1741"
+  ]
+ },
+ {
+  "id": "r0303",
+  "cat": "brake",
+  "name": "Front stop switch sub cord",
+  "oem": "32101-KVB-N60",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SUB CORD, FR. STOP SWITCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0305",
+  "cat": "brake",
+  "name": "Front brake hose assembly",
+  "oem": "45126-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "HOSE COMP., FR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0306",
+  "cat": "brake",
+  "name": "Brake hose clamper A",
+  "oem": "45156-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLAMPER A, BRAKE HOSE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0307",
+  "cat": "brake",
+  "name": "Brake hose clamper B",
+  "oem": "45157-KVB-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLAMPER B, BRAKE HOSE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0308",
+  "cat": "brake",
+  "name": "Front master cylinder assembly",
+  "oem": "45500-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CYLINDER ASSY., FR. MASTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0309",
+  "cat": "brake",
+  "name": "Boot assembly",
+  "oem": "45504-410-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOOT COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2183"
+  ]
+ },
+ {
+  "id": "r0310",
+  "cat": "brake",
+  "name": "Protector",
+  "oem": "45512-MA6-006",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PROTECTOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2185"
+  ]
+ },
+ {
+  "id": "r0311",
+  "cat": "brake",
+  "name": "Master cylinder cap",
+  "oem": "45513-GW0-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CAP, MASTER CYLINDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2186"
+  ]
+ },
+ {
+  "id": "r0312",
+  "cat": "brake",
+  "name": "Master cylinder holder",
+  "oem": "45517-GW0-751",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "HOLDER, MASTER CYLINDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0313",
+  "cat": "brake",
+  "name": "Diaphragm",
+  "oem": "45520-GW0-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DIAPHRAGM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2188"
+  ]
+ },
+ {
+  "id": "r0314",
+  "cat": "brake",
+  "name": "Diaphragm plate",
+  "oem": "45521-GW0-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PLATE, DIAPHRAGM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2189"
+  ]
+ },
+ {
+  "id": "r0315",
+  "cat": "brake",
+  "name": "Master cylinder set (NISSIN)",
+  "oem": "45530-KVY-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CYLINDER SET, MASTER (NIS",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0317",
+  "cat": "brake",
+  "name": "Return spring",
+  "oem": "53198-GBL-870",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SPRING, RETURN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0318",
+  "cat": "brake",
+  "name": "Brake lever return spring",
+  "oem": "53199-KVG-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SPRING, BRAKE LEVER RETUR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0319",
+  "cat": "brake",
+  "name": "Handle lever bolt",
+  "oem": "90114-KVG-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, HANDLE LEVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0320",
+  "cat": "brake",
+  "name": "Oil bolt 10X22 (NISSIN)",
+  "oem": "90145-KPH-B30",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, OIL, 10X22 (NISSIN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2195"
+  ]
+ },
+ {
+  "id": "r0321",
+  "cat": "brake",
+  "name": "Oil bolt washer",
+  "oem": "90545-300-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, OIL BOLT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2196"
+  ]
+ },
+ {
+  "id": "r0322",
+  "cat": "brake",
+  "name": "Circlip",
+  "oem": "90651-MA5-671",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CIRCLIP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0323",
+  "cat": "brake",
+  "name": "Flat screw 4X12",
+  "oem": "93600-040121G",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, FLAT, 4X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2198"
+  ]
+ },
+ {
+  "id": "r0324",
+  "cat": "brake",
+  "name": "Screw-washer 4X12",
+  "oem": "93893-0401217",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW-WASHER, 4X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2199"
+  ]
+ },
+ {
+  "id": "r0325",
+  "cat": "brake",
+  "name": "Flange bolt 6X12",
+  "oem": "95701-0601200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1685",
+   "r2174"
+  ]
+ },
+ {
+  "id": "r0326",
+  "cat": "brake",
+  "name": "Flange bolt 6X22",
+  "oem": "96001-0602200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X22",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1340",
+   "r2205"
+  ]
+ },
+ {
+  "id": "r0327",
+  "cat": "body",
+  "name": "Steering handlebar pipe assembly",
+  "oem": "53100-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "TUYAU COMP. GUIDON DE DIRECTION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0328",
+  "cat": "body",
+  "name": "Handle weight A",
+  "oem": "53102-KVB-S00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "WEIGHT A, HANDLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0329",
+  "cat": "body",
+  "name": "Front visor (B)",
+  "oem": "53203-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "VISOR, FR. (B)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0330",
+  "cat": "body",
+  "name": "Handle front cover (NH1 black)",
+  "oem": "53205-K50-T00ZG",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER, HANDLE FR. *NH1* (NH1 NOIR) *53205K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0331",
+  "cat": "body",
+  "name": "Speedometer cover (R340C candy rosy red)",
+  "oem": "53207-K50-T00ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE DE COMPTEUR DE VITESSE *R340C* (R340C ROUGE ROSE CANDY) *53207K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0332",
+  "cat": "body",
+  "name": "Handle front cover set (G177M / type 1)",
+  "oem": "53210-K50-T00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER SET, HANDLE FR. *G177M* (WL) *TYPE1* (TYPE1 ) *53210K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0333",
+  "cat": "body",
+  "name": "Rear handlebar cover assembly (NH1 black)",
+  "oem": "53250-K50-T00ZG",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COMP. COUVERCLE, AR. POIGNEE *NH1* (NH1 NOIR) *53250K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0334",
+  "cat": "body",
+  "name": "Front visor set (type 1)",
+  "oem": "53280-K50-T00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "VISOR SET, FR. (WL) (WL) *TYPE1* (TYPE1 ) *53280K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0335",
+  "cat": "body",
+  "name": "Product emblem (MARUI)",
+  "oem": "86150-GFC-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "EMBLEM, PRODUCT (MARUI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0336",
+  "cat": "body",
+  "name": "Product emblem (MARUI)",
+  "oem": "86150-GFC-902",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "EMBLEM, PRODUCT (MARUI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0337",
+  "cat": "body",
+  "name": "Product emblem (SHINKO A)",
+  "oem": "86150-KYS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "EMBLEM, PRODUCT (SHINKO A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0338",
+  "cat": "body",
+  "name": "Oval screw 6X45",
+  "oem": "90191-KWB-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, OVAL, 6X45",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0339",
+  "cat": "body",
+  "name": "Spring nut 4MM",
+  "oem": "90302-KWW-A00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "NUT, SPRING, 4MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0340",
+  "cat": "body",
+  "name": "Nut U 10MM (FUJI SEIMITSU)",
+  "oem": "90304-KGH-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, U, 10MM (FUJI SEIMIT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1569"
+  ]
+ },
+ {
+  "id": "r0341",
+  "cat": "body",
+  "name": "Handle setting collar A",
+  "oem": "90501-KPH-880",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR A, HANDLE SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2222"
+  ]
+ },
+ {
+  "id": "r0342",
+  "cat": "body",
+  "name": "Handle setting collar B",
+  "oem": "90505-KPH-880",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR B, HANDLE SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2223"
+  ]
+ },
+ {
+  "id": "r0343",
+  "cat": "body",
+  "name": "Snap fitting clip",
+  "oem": "90601-SJA-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLIP, SNAP FITTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0344",
+  "cat": "body",
+  "name": "Clip nut 5MM",
+  "oem": "90677-KAN-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, CLIP, 5MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2132"
+  ]
+ },
+ {
+  "id": "r0345",
+  "cat": "body",
+  "name": "Tapping screw 4X10",
+  "oem": "93903-24210",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, TAPPING, 4X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0346",
+  "cat": "body",
+  "name": "Tapping screw 4X12",
+  "oem": "93903-24380",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, TAPPING, 4X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0347",
+  "cat": "body",
+  "name": "Flange bolt 10X50",
+  "oem": "90106-GN5-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 10X50",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1567"
+  ]
+ },
+ {
+  "id": "r0348",
+  "cat": "chassis",
+  "name": "Steel ball set #6X23",
+  "oem": "06530-GBG-B20",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BALL SET, STEEL, #6X23",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0349",
+  "cat": "chassis",
+  "name": "Steel ball set #6X29",
+  "oem": "06531-GBG-B20",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BALL SET, STEEL, #6X29",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1570"
+  ]
+ },
+ {
+  "id": "r0352",
+  "cat": "chassis",
+  "name": "Steering stem lock nut",
+  "oem": "50306-GN5-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, STEERING STEM LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1573",
+   "r2230"
+  ]
+ },
+ {
+  "id": "r0355",
+  "cat": "chassis",
+  "name": "Steering head dust seal",
+  "oem": "53214-GN5-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DUST SEAL, STEERING HEAD",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1576",
+   "r2234"
+  ]
+ },
+ {
+  "id": "r0356",
+  "cat": "chassis",
+  "name": "Steering stem sub assembly",
+  "oem": "53219-K16-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "STEM SUB ASSY., STEERING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0357",
+  "cat": "chassis",
+  "name": "Steering he thread assembly",
+  "oem": "53220-GN5-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "THREAD COMP., STEERING HE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1579",
+   "r2237"
+  ]
+ },
+ {
+  "id": "r0358",
+  "cat": "chassis",
+  "name": "Flange bolt 10X45",
+  "oem": "95801-1004508",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 10X45",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0359",
+  "cat": "body",
+  "name": "Front fender (R340C candy rosy red)",
+  "oem": "61100-K50-T00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GARDE-BOUE AV. *R340C* (R340C ROUGE ROSE CANDY) *61100K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0360",
+  "cat": "body",
+  "name": "Flange bolt 6MM",
+  "oem": "90116-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2465"
+  ]
+ },
+ {
+  "id": "r0361",
+  "cat": "body",
+  "name": "Right front cover (R340C candy rosy red)",
+  "oem": "54302-K50-T00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE AV. D. *R340C* (R340C ROUGE ROSE CANDY) *54302K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0362",
+  "cat": "body",
+  "name": "Left front cover (R340C candy rosy red)",
+  "oem": "54303-K50-T00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE AV. G. *R340C* (R340C ROUGE ROSE CANDY) *54303K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0363",
+  "cat": "body",
+  "name": "Right side garnish (NH1 black)",
+  "oem": "54304-K50-T00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GARNITURE LATERALE D. *NH1* (NH1 NOIR) *54304K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0364",
+  "cat": "body",
+  "name": "Left side garnish (NH1 black)",
+  "oem": "54305-K50-T00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GARNITURE LATERALE G. *NH1* (NH1 NOIR) *54305K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0365",
+  "cat": "body",
+  "name": "Front upper cover (R340C candy rosy red)",
+  "oem": "64301-K50-T00ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE SUPERIEUR AV. *R340C* (R340C ROUGE ROSE CANDY) *64301K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0366",
+  "cat": "body",
+  "name": "Luggage hook (NH1)",
+  "oem": "81132-GAH-000ZW",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "HOOK, LUGGAGE *NH1 *",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0367",
+  "cat": "body",
+  "name": "Inner cover (NH1 black)",
+  "oem": "81141-K50-T00ZE",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER, INNER *NH1* (NH1 NOIR) *81141K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0368",
+  "cat": "body",
+  "name": "Right inner cover (NHA87P pearl Himalayas white)",
+  "oem": "81151-K50-T00ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE, CREMAILLERE INT. D. *NHA87P* (NHA87P BLANC PERLE HIMALAYAS) *81151K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0369",
+  "cat": "body",
+  "name": "Left inner cover (NHA87P pearl Himalayas white)",
+  "oem": "81161-K50-T00ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE, CREMAILLERE INT. G. *NHA87P* (NHA87P BLANC PERLE HIMALAYAS) *81161K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0370",
+  "cat": "body",
+  "name": "Special bolt 6MM",
+  "oem": "90107-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, SPECIAL, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0371",
+  "cat": "body",
+  "name": "Tapping screw 4X12",
+  "oem": "93903-24310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, TAPPING, 4X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0372",
+  "cat": "body",
+  "name": "Tapping screw 4X16",
+  "oem": "93903-34410",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, TAPPING, 4X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0373",
+  "cat": "body",
+  "name": "Tapping screw 4X16",
+  "oem": "93903-34480",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 4X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2259"
+  ]
+ },
+ {
+  "id": "r0374",
+  "cat": "body",
+  "name": "Floor step (NH1 black)",
+  "oem": "64310-K50-T00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "STEP, FLOOR *NH1* (NH1 NOIR) *64310K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0375",
+  "cat": "body",
+  "name": "Under cover",
+  "oem": "64340-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER, UNDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0376",
+  "cat": "body",
+  "name": "Right lower cover (R340C candy rosy red)",
+  "oem": "64421-K50-T00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE, INF. D. *R340C* (R340C ROUGE ROSE CANDY) *64421K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0377",
+  "cat": "body",
+  "name": "Right lower cover (NHA87P pearl Himalayas white)",
+  "oem": "64421-K50-T00ZF",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE, INF. D. *NHA87P* (NHA87P BLANC PERLE HIMALAYAS) *64421K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0378",
+  "cat": "body",
+  "name": "Left lower cover (R340C candy rosy red)",
+  "oem": "64431-K50-T00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE, INF. G. *R340C* (R340C ROUGE ROSE CANDY) *64431K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0379",
+  "cat": "body",
+  "name": "Left lower cover (NHA87P pearl Himalayas white)",
+  "oem": "64431-K50-T00ZF",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE, INF. G. *NHA87P* (NHA87P BLANC PERLE HIMALAYAS) *64431K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0380",
+  "cat": "body",
+  "name": "Battery cover (NH1 black)",
+  "oem": "64460-K50-T00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE, BATTERIE *NH1* (NH1 NOIR) *64460K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0381",
+  "cat": "body",
+  "name": "Bumper seal clip",
+  "oem": "90116-SP0-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLIP, BUMPER SEAL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2253"
+  ]
+ },
+ {
+  "id": "r0382",
+  "cat": "body",
+  "name": "Bolt-washer 6X12",
+  "oem": "93404-0601200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT-WASHER, 6X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1904"
+  ]
+ },
+ {
+  "id": "r0383",
+  "cat": "body",
+  "name": "Spring nut 4MM",
+  "oem": "90302-SA4-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, SPRING, 4MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2220"
+  ]
+ },
+ {
+  "id": "r0384",
+  "cat": "engine",
+  "name": "Kick starter stop spring",
+  "oem": "28333-300-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING, KICK STARTER STOP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2272"
+  ]
+ },
+ {
+  "id": "r0385",
+  "cat": "body",
+  "name": "Pillion step click plate",
+  "oem": "50718-KYT-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PLATE, PILLION STEP CLICK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0386",
+  "cat": "body",
+  "name": "Right pillion step arm",
+  "oem": "50720-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BRAS DE MARCHE-PIED SIELLE AR.D.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0387",
+  "cat": "body",
+  "name": "Left pillion step arm",
+  "oem": "50730-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BRAS DE MARCHE-PIED SIELLE AR.G.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0388",
+  "cat": "body",
+  "name": "Plain washer 6MM",
+  "oem": "94101-06000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, PLAIN, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1781",
+   "r2276"
+  ]
+ },
+ {
+  "id": "r0389",
+  "cat": "body",
+  "name": "Split pin 1.6X15",
+  "oem": "94201-16150",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIN, SPLIT, 1.6X15",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1783",
+   "r2277"
+  ]
+ },
+ {
+  "id": "r0390",
+  "cat": "body",
+  "name": "Pillion step pin A",
+  "oem": "95015-81000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIN A, PILLION STEP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2278"
+  ]
+ },
+ {
+  "id": "r0391",
+  "cat": "body",
+  "name": "Steel ball #8 (1/4)",
+  "oem": "96211-08000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BALL, STEEL, #8 (1/4)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2279"
+  ]
+ },
+ {
+  "id": "r0392",
+  "cat": "body",
+  "name": "Right pillion step cover (NH1)",
+  "oem": "64311-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER, R. PILLION STEP *NH1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0393",
+  "cat": "body",
+  "name": "Left pillion step cover (NH1)",
+  "oem": "64312-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER, L. PILLION STEP *NH1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0394",
+  "cat": "body",
+  "name": "Right lower body cover (R340C candy rosy red)",
+  "oem": "64422-K50-T00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE, INF. CORPS D. *R340C* (R340C ROUGE ROSE CANDY) *64422K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0395",
+  "cat": "body",
+  "name": "Right lower body cover (R310 red)",
+  "oem": "64422-K50-T00ZG",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE, INF. CORPS D. *R310* (R310 ROUGE GUILLERET) *64422K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0396",
+  "cat": "body",
+  "name": "Left lower body cover (R340C candy rosy red)",
+  "oem": "64432-K50-T00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE, INF. CARROSSERIE G. *R340C* (R340C ROUGE ROSE CANDY) *64432K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0397",
+  "cat": "body",
+  "name": "Left lower body cover (R310 red)",
+  "oem": "64432-K50-T00ZG",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE, INF. CARROSSERIE G. *R310* (R310 ROUGE GUILLERET) *64432K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0398",
+  "cat": "body",
+  "name": "Center cover (NH1 black)",
+  "oem": "80151-K50-T00ZF",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER, CENTER *NH1* (NH1 NOIR) *80151K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0399",
+  "cat": "body",
+  "name": "Center body cover (NHA87P pearl Himalayas white)",
+  "oem": "80152-K50-T00ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE DE CARROSSERIE CENTRALE *NHA87P* (NHA87P BLANC PERLE HIMALAYAS) *80152K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0400",
+  "cat": "body",
+  "name": "Right body cover (R340C candy rosy red)",
+  "oem": "83500-K50-T00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE DE CORPS D. *R340C* (R340C ROUGE ROSE CANDY) *83500K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0401",
+  "cat": "body",
+  "name": "Lower body cover",
+  "oem": "83550-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE, INF. CARROSSERIE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0402",
+  "cat": "body",
+  "name": "Left body cover (R340C candy rosy red)",
+  "oem": "83600-K50-T00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE DE CORPS G. *R340C* (R340C ROUGE ROSE CANDY) *83600K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0403",
+  "cat": "body",
+  "name": "Rear center cover (R340C candy rosy red)",
+  "oem": "83750-K50-T00ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE CENTRAL AR. *R340C* (R340C ROUGE ROSE CANDY) *83750K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0404",
+  "cat": "body",
+  "name": "Tapping screw 4X16",
+  "oem": "93903-24410",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, TAPPING, 4X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0405",
+  "cat": "body",
+  "name": "Tapping screw 4X12",
+  "oem": "93903-34310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 4X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2268"
+  ]
+ },
+ {
+  "id": "r0406",
+  "cat": "chassis",
+  "name": "Right front fork assembly (SHOWA)",
+  "oem": "51400-K16-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "FORK ASSY., R. FR. (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0407",
+  "cat": "chassis",
+  "name": "Front fork spring",
+  "oem": "51401-KZR-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SPRING, FR. FORK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0408",
+  "cat": "chassis",
+  "name": "Front fork pipe assembly (SHOWA)",
+  "oem": "51410-KWW-641",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PIPE COMP., FR. FORK (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0409",
+  "cat": "chassis",
+  "name": "Rebound spring (SHOWA)",
+  "oem": "51412-GN5-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, REBOUND (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1601"
+  ]
+ },
+ {
+  "id": "r0410",
+  "cat": "chassis",
+  "name": "Back up ring (SHOWA)",
+  "oem": "51412-KWB-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RING, BACK UP (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0411",
+  "cat": "chassis",
+  "name": "Right front bottom case assembly (SHOWA)",
+  "oem": "51420-K16-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CASE COMP., R. FR. BOTTOM (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0413",
+  "cat": "chassis",
+  "name": "Piston ring (SHOWA)",
+  "oem": "51437-KWB-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RING, PISTON (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0414",
+  "cat": "body",
+  "name": "Spring seat B (SHOWA)",
+  "oem": "51454-KEV-881",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SEAT B, SPRING (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1605"
+  ]
+ },
+ {
+  "id": "r0415",
+  "cat": "chassis",
+  "name": "Stopper ring (SHOWA)",
+  "oem": "51456-KPH-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RING, STOPPER (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1606"
+  ]
+ },
+ {
+  "id": "r0416",
+  "cat": "chassis",
+  "name": "Oil seal stopper ring (S)",
+  "oem": "51466-065-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RING, OIL SEAL STOPPER (S",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1607"
+  ]
+ },
+ {
+  "id": "r0417",
+  "cat": "body",
+  "name": "Seat pipe",
+  "oem": "51470-KZR-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PIPE, SEAT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0419",
+  "cat": "chassis",
+  "name": "Left front fork assembly (SHOWA)",
+  "oem": "51500-K16-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "FORK ASSY., L. FR. (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0420",
+  "cat": "chassis",
+  "name": "Left front bottom case assembly (SHOWA)",
+  "oem": "51520-K16-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CASE COMP., L. FR. BOTTOM (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0421",
+  "cat": "chassis",
+  "name": "Socket bolt 8MM (SHOWA)",
+  "oem": "90116-KV3-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, SOCKET, 8MM (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1612"
+  ]
+ },
+ {
+  "id": "r0422",
+  "cat": "chassis",
+  "name": "Special washer 8MM (SHOWA)",
+  "oem": "90544-283-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, SPECIAL, 8MM (SHO",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1613"
+  ]
+ },
+ {
+  "id": "r0423",
+  "cat": "chassis",
+  "name": "O-ring 16MM",
+  "oem": "91356-GM0-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 16MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1614"
+  ]
+ },
+ {
+  "id": "r0426",
+  "cat": "brake",
+  "name": "Bleeder screw (NISSIN)",
+  "oem": "43352-568-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, BLEEDER (NISSIN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2317"
+  ]
+ },
+ {
+  "id": "r0427",
+  "cat": "brake",
+  "name": "Bleeder cap",
+  "oem": "43353-461-771",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CAP, BLEEDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2319"
+  ]
+ },
+ {
+  "id": "r0428",
+  "cat": "brake",
+  "name": "Pad spring",
+  "oem": "45108-KVB-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING, PAD",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2320"
+  ]
+ },
+ {
+  "id": "r0429",
+  "cat": "brake",
+  "name": "Stopper ring",
+  "oem": "45111-MAJ-G41",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RING, STOPPER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2321"
+  ]
+ },
+ {
+  "id": "r0430",
+  "cat": "brake",
+  "name": "Pin bolt",
+  "oem": "45131-GZ0-006",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, PIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2322"
+  ]
+ },
+ {
+  "id": "r0431",
+  "cat": "brake",
+  "name": "Pin bush boot (NISSIN)",
+  "oem": "45132-166-016",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOOT, PIN BUSH (NISSIN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2324"
+  ]
+ },
+ {
+  "id": "r0432",
+  "cat": "brake",
+  "name": "Boot B",
+  "oem": "45133-MA3-006",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOOT B",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2325"
+  ]
+ },
+ {
+  "id": "r0433",
+  "cat": "brake",
+  "name": "Left front caliper sub assembly (NISSIN)",
+  "oem": "45150-KZL-A02",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CALIPER SUB ASSY., L. FR. (NISSIN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0434",
+  "cat": "brake",
+  "name": "Front caliper bracket sub assembly",
+  "oem": "45190-KZL-A01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BRACKET SUB ASSY., FR. CALIPER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2327"
+  ]
+ },
+ {
+  "id": "r0435",
+  "cat": "brake",
+  "name": "Hanger pin",
+  "oem": "45215-KPH-951",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIN, HANGER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2328"
+  ]
+ },
+ {
+  "id": "r0436",
+  "cat": "brake",
+  "name": "Wave washer",
+  "oem": "45216-166-006",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, WAVE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2329"
+  ]
+ },
+ {
+  "id": "r0437",
+  "cat": "brake",
+  "name": "Piston",
+  "oem": "45218-KWB-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PISTON",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2330"
+  ]
+ },
+ {
+  "id": "r0438",
+  "cat": "brake",
+  "name": "Flange bolt 8X25",
+  "oem": "90131-KGH-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 8X25",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0439",
+  "cat": "chassis",
+  "name": "Rear wheel axle",
+  "oem": "42301-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "AXLE, RR. WHEEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1645"
+  ]
+ },
+ {
+  "id": "r0440",
+  "cat": "chassis",
+  "name": "Rear axle distance collar",
+  "oem": "42620-KTR-700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COLLAR, RR. AXLE DISTANCE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0441",
+  "cat": "tyre",
+  "name": "Rim valve (DUNLOP)",
+  "oem": "42753-ML7-004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "VALVE, RIM (DUNLOP)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0442",
+  "cat": "chassis",
+  "name": "Front wheel side collar",
+  "oem": "44311-KVB-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR, FR. WHEEL SIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2335"
+  ]
+ },
+ {
+  "id": "r0443",
+  "cat": "chassis",
+  "name": "Front wheel sub assembly (NH1 black)",
+  "oem": "44650-K50-T10ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "WHEEL SUB ASSY., FR. *NH1* (NH1 NOIR) *44650K50T10*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0445",
+  "cat": "chassis",
+  "name": "Speedometer gear box assembly",
+  "oem": "44800-KVB-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOX ASSY., SPEEDOMETER GEAR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0446",
+  "cat": "chassis",
+  "name": "Speedometer gear (21T)",
+  "oem": "44806-KVB-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GEAR, SPEEDOMETER (21T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0447",
+  "cat": "brake",
+  "name": "Front brake disk (ZHEJIANG)",
+  "oem": "45351-KZR-C01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "DISK, FR. BRAKE (ZHEJIANG)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0448",
+  "cat": "brake",
+  "name": "Brake disk bolt 8X24",
+  "oem": "90105-KGH-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, BRAKE DISK, 8X24",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0449",
+  "cat": "chassis",
+  "name": "Nut U 12MM (FUJI SEIMITSU)",
+  "oem": "90306-KGH-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "NUT, U, 12MM (FUJI SEIMIT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0452",
+  "cat": "chassis",
+  "name": "Dust seal 21X37X7 (ARAI)",
+  "oem": "91251-KPH-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "DUST SEAL, 21X37X7 (ARAI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1642"
+  ]
+ },
+ {
+  "id": "r0453",
+  "cat": "chassis",
+  "name": "Speedometer gear bo seal",
+  "oem": "91258-KM1-004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SEAL, SPEEDOMETER GEAR BO",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0455",
+  "cat": "chassis",
+  "name": "Rear wheel sub assembly (NH1 black)",
+  "oem": "42650-K50-T10ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "WHEEL SUB ASSY., RR. *NH1* (NH1 NOIR) *42650K50T10*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0457",
+  "cat": "tyre",
+  "name": "Rim valve (DUNLOP)",
+  "oem": "42753-KJ9-004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "VALVE, RIM (DUNLOP)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0458",
+  "cat": "brake",
+  "name": "Rear brake cam",
+  "oem": "43141-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CAM, RR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0459",
+  "cat": "brake",
+  "name": "Brake shoe spring",
+  "oem": "43151-329-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING, BRAKE SHOE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2355"
+  ]
+ },
+ {
+  "id": "r0460",
+  "cat": "brake",
+  "name": "Rear brake arm",
+  "oem": "43410-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "ARM, RR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0461",
+  "cat": "brake",
+  "name": "Brake rod adjusting nut B",
+  "oem": "43459-GN5-760",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT B, BRAKE ROD ADJUSTIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2357"
+  ]
+ },
+ {
+  "id": "r0462",
+  "cat": "brake",
+  "name": "Rear brake arm spring",
+  "oem": "43472-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING, RR. BRAKE ARM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2358"
+  ]
+ },
+ {
+  "id": "r0463",
+  "cat": "chassis",
+  "name": "Flange bolt 6X32",
+  "oem": "90112-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X32",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2359"
+  ]
+ },
+ {
+  "id": "r0464",
+  "cat": "chassis",
+  "name": "Nut U 16MM",
+  "oem": "90305-KVB-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "NUT, U, 16MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0465",
+  "cat": "chassis",
+  "name": "Washer 16MM",
+  "oem": "90501-KBN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "WASHER, 16MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0466",
+  "cat": "brake",
+  "name": "Brake arm joint B",
+  "oem": "95015-32001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "JOINT B, BRAKE ARM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1627",
+   "r2360"
+  ]
+ },
+ {
+  "id": "r0467",
+  "cat": "body",
+  "name": "Fuel tank lid",
+  "oem": "17575-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "LID, FUEL TANK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0468",
+  "cat": "body",
+  "name": "Rear grab rail (R340C candy rosy red)",
+  "oem": "50410-K50-T00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RAIL DE PRISE AR. *R340C* (R340C ROUGE ROSE CANDY) *50410K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0469",
+  "cat": "body",
+  "name": "Rear grab rail (R310 red)",
+  "oem": "50410-K50-T00ZG",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RAIL DE PRISE AR. *R310* (R310 ROUGE GUILLERET) *50410K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0470",
+  "cat": "body",
+  "name": "Headlight case grommet",
+  "oem": "61308-KB5-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GROMMET, HEADLIGHT CASE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0471",
+  "cat": "body",
+  "name": "Cover boot",
+  "oem": "64416-KVG-V40",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SOUFFLET, COUVERCLE CARENAGE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0472",
+  "cat": "body",
+  "name": "Seal rubber",
+  "oem": "77115-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RUBBER, SEAL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0473",
+  "cat": "body",
+  "name": "Double seat assembly (type 3)",
+  "oem": "77200-K50-T00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SEAT COMP., DOUBLE *TYPE3* (TYPE3 ) *77200K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0474",
+  "cat": "body",
+  "name": "Seat setting rubber C",
+  "oem": "77215-KW7-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RUBBER C, SEAT SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0475",
+  "cat": "body",
+  "name": "Seat hinge pin",
+  "oem": "77215-KZL-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIN, SEAT HINGE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2374"
+  ]
+ },
+ {
+  "id": "r0476",
+  "cat": "body",
+  "name": "Seat catch assembly",
+  "oem": "77230-K16-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CATCH COMP., SEAT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0477",
+  "cat": "body",
+  "name": "Seat lock spring",
+  "oem": "77234-GN2-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING, SEAT LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2289"
+  ]
+ },
+ {
+  "id": "r0478",
+  "cat": "control",
+  "name": "Seat lock cable assembly",
+  "oem": "77240-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COMP. CABLE, VERROUILLAGE DE SIEGE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0479",
+  "cat": "body",
+  "name": "Luggage box",
+  "oem": "81250-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOX, LUGGAGE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0480",
+  "cat": "body",
+  "name": "Plain washer 8MM",
+  "oem": "94101-08000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, PLAIN, 8MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2384"
+  ]
+ },
+ {
+  "id": "r0481",
+  "cat": "body",
+  "name": "Split pin 1.6X18",
+  "oem": "94201-16180",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIN, SPLIT, 1.6X18",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2385"
+  ]
+ },
+ {
+  "id": "r0482",
+  "cat": "body",
+  "name": "Flange bolt 8X22",
+  "oem": "95701-0802200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 8X22",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0483",
+  "cat": "body",
+  "name": "Flange bolt 6X12",
+  "oem": "96001-0601200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2202"
+  ]
+ },
+ {
+  "id": "r0484",
+  "cat": "engine",
+  "name": "Fuel pump unit",
+  "oem": "16700-K46-N02",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "PUMP UNIT, FUEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0485",
+  "cat": "engine",
+  "name": "O-ring (P7)",
+  "oem": "16706-K81-N01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "O-RING (P7)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0486",
+  "cat": "engine",
+  "name": "O-ring (P7)",
+  "oem": "16706-KVB-S51",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "O-RING (P7)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0488",
+  "cat": "engine",
+  "name": "Right air cleaner drain tube",
+  "oem": "17260-K16-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "TUBE, R. AIR CLEANER DRAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0489",
+  "cat": "engine",
+  "name": "Fuel tray",
+  "oem": "17505-K16-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "TRAY, FUEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0490",
+  "cat": "engine",
+  "name": "Fuel tank assembly",
+  "oem": "17510-K16-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "TANK COMP., FUEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0491",
+  "cat": "engine",
+  "name": "Fuel tank assembly",
+  "oem": "17510-K16-P90",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "TANK COMP., FUEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0492",
+  "cat": "engine",
+  "name": "Fuel pump retainer",
+  "oem": "17517-GGL-J00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RETAINER, FUEL PUMP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2392"
+  ]
+ },
+ {
+  "id": "r0493",
+  "cat": "engine",
+  "name": "Dust seal",
+  "oem": "17518-GGL-J00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "DUST SEAL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0494",
+  "cat": "engine",
+  "name": "Fuel tube joint",
+  "oem": "17525-KBN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "JOINT, FUEL TUBE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0495",
+  "cat": "engine",
+  "name": "Fuel feed hose assembly",
+  "oem": "17528-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "HOSE COMP., FUEL FEED",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0496",
+  "cat": "engine",
+  "name": "Fuel pump O-ring",
+  "oem": "17572-GGL-J00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "O-RING, FUEL PUMP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0497",
+  "cat": "engine",
+  "name": "Fuel filler cap",
+  "oem": "17620-KGH-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CAP, FUEL FILLER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0498",
+  "cat": "engine",
+  "name": "Fuel fill packing",
+  "oem": "17631-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PACKING, FUEL FILL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1678"
+  ]
+ },
+ {
+  "id": "r0499",
+  "cat": "engine",
+  "name": "Fuel unit",
+  "oem": "37800-K46-N01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "FUEL UNIT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0500",
+  "cat": "engine",
+  "name": "Oil drain tube clip",
+  "oem": "15771-KV6-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLIP, OIL DRAIN TUBE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0501",
+  "cat": "engine",
+  "name": "Air cleaner setting collar",
+  "oem": "17208-GFM-970",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COLLAR, AIR CLEANER SETTI",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0503",
+  "cat": "engine",
+  "name": "Air cleaner seal A",
+  "oem": "17213-K16-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SEAL A, AIR CLEANER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0504",
+  "cat": "engine",
+  "name": "Breather tube",
+  "oem": "17218-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "TUBE, BREATHER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0505",
+  "cat": "engine",
+  "name": "Air cleaner case sub assembly",
+  "oem": "17225-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CASE SUB ASSY., AIR CLEANER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0506",
+  "cat": "engine",
+  "name": "Air cleaner cover sub assembly",
+  "oem": "17235-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER SUB ASSY., AIR CLEANER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0507",
+  "cat": "engine",
+  "name": "Air cleaner drain plug",
+  "oem": "17236-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PLUG, AIR CLEANER DRAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2412"
+  ]
+ },
+ {
+  "id": "r0508",
+  "cat": "engine",
+  "name": "Air cleaner connecting tube",
+  "oem": "17253-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "TUBE, AIR CLEANER CONNECTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0509",
+  "cat": "engine",
+  "name": "Drain tube A",
+  "oem": "17366-428-670",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "TUBE A, DRAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0510",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "17370-382-870",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0511",
+  "cat": "engine",
+  "name": "Air cleaner connect band",
+  "oem": "90652-KZL-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BAND, AIR CLEANER CONNECT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0512",
+  "cat": "engine",
+  "name": "Tube clamp (D14.5)",
+  "oem": "91406-KFN-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLAMP, TUBE (D14.5)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0513",
+  "cat": "engine",
+  "name": "Tube clamp (D14.5)",
+  "oem": "91406-MS8-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CLAMP, TUBE, (D14.5)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0514",
+  "cat": "engine",
+  "name": "Bolt-washer 6X40",
+  "oem": "93404-0604008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT-WASHER, 6X40",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0515",
+  "cat": "engine",
+  "name": "Tapping screw 5X20",
+  "oem": "93903-25480",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 5X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2419"
+  ]
+ },
+ {
+  "id": "r0516",
+  "cat": "engine",
+  "name": "Tube clip (B12.5)",
+  "oem": "95002-02130",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLIP, TUBE (B12.5)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2421"
+  ]
+ },
+ {
+  "id": "r0517",
+  "cat": "engine",
+  "name": "EX. pipe gasket",
+  "oem": "18291-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GASKET, EX. PIPE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0518",
+  "cat": "engine",
+  "name": "EX. muffler assembly",
+  "oem": "18300-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "MUFFLER COMP., EX.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0519",
+  "cat": "engine",
+  "name": "Muffler protector collar",
+  "oem": "18316-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR, MUFFLER PROTECTOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2425"
+  ]
+ },
+ {
+  "id": "r0520",
+  "cat": "engine",
+  "name": "Muffler cover (NH1 black)",
+  "oem": "18318-K50-T00ZE",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER, MUFFLER *NH1* (NH1 NOIR) *18318K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0521",
+  "cat": "engine",
+  "name": "Cap nut 6MM",
+  "oem": "90202-ZV0-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "NUT, CAP, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0522",
+  "cat": "engine",
+  "name": "Flange bolt 10X40",
+  "oem": "95701-1004007",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 10X40",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0523",
+  "cat": "engine",
+  "name": "Flange bolt 6X16",
+  "oem": "95801-0601602",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 6X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0524",
+  "cat": "engine",
+  "name": "Kick starter arm assembly",
+  "oem": "28300-KVY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "ARM ASSY., KICK STARTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0525",
+  "cat": "chassis",
+  "name": "Side stand switch assembly",
+  "oem": "35700-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SWITCH ASSY., SIDE STAND",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0526",
+  "cat": "chassis",
+  "name": "Main stand assembly",
+  "oem": "50500-K16-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "STAND COMP., MAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0527",
+  "cat": "chassis",
+  "name": "Main stand shaft",
+  "oem": "50503-KYT-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SHAFT, MAIN STAND",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0528",
+  "cat": "chassis",
+  "name": "Main stand spring",
+  "oem": "50520-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING, MAIN STAND",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2434"
+  ]
+ },
+ {
+  "id": "r0529",
+  "cat": "chassis",
+  "name": "Side stand bar assembly",
+  "oem": "50530-K16-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BAR COMP., SIDE STAND",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0530",
+  "cat": "chassis",
+  "name": "Side stand pivot bolt",
+  "oem": "90108-KZL-860",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, SIDE STAND PIVOT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2436"
+  ]
+ },
+ {
+  "id": "r0531",
+  "cat": "brake",
+  "name": "Switch setting bolt",
+  "oem": "90147-KVY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, SWITCH SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0532",
+  "cat": "chassis",
+  "name": "Side stand nut",
+  "oem": "90203-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "NUT, SIDE STAND",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0533",
+  "cat": "brake",
+  "name": "Plain washer 10MM",
+  "oem": "94101-10800",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, PLAIN, 10MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2439"
+  ]
+ },
+ {
+  "id": "r0534",
+  "cat": "brake",
+  "name": "Split pin 3.0X20",
+  "oem": "94201-30200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIN, SPLIT, 3.0X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2440"
+  ]
+ },
+ {
+  "id": "r0535",
+  "cat": "chassis",
+  "name": "Stand stopper rubber A",
+  "oem": "95011-61000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RUBBER A, STAND STOPPER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0536",
+  "cat": "chassis",
+  "name": "Side stand spring A",
+  "oem": "95014-72102",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING A, SIDE STAND",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2441"
+  ]
+ },
+ {
+  "id": "r0537",
+  "cat": "brake",
+  "name": "Flange bolt 8X25",
+  "oem": "95701-0802500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 8X25",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0539",
+  "cat": "chassis",
+  "name": "Rubber bush (SHOWA)",
+  "oem": "52485-KVY-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BUSH, RUBBER (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0540",
+  "cat": "chassis",
+  "name": "Rubber bush collar (SHOWA)",
+  "oem": "52486-GA7-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, RUBBER BUSH (SHOW",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1813"
+  ]
+ },
+ {
+  "id": "r0541",
+  "cat": "chassis",
+  "name": "Hex. bolt 10X90",
+  "oem": "92201-100900H",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, HEX., 10X90",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0542",
+  "cat": "chassis",
+  "name": "Plain washer 10MM",
+  "oem": "94101-10000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, PLAIN, 10MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1814",
+   "r2370"
+  ]
+ },
+ {
+  "id": "r0543",
+  "cat": "chassis",
+  "name": "Flange bolt 8X32",
+  "oem": "95801-0803200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 8X32",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2446"
+  ]
+ },
+ {
+  "id": "r0545",
+  "cat": "elec",
+  "name": "Taillight unit",
+  "oem": "33710-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "TAILLIGHT UNIT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0546",
+  "cat": "elec",
+  "name": "Rear combination light socket assembly",
+  "oem": "33720-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COMP. DE DOUILLE, AR. COMBINAISON",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0547",
+  "cat": "elec",
+  "name": "Winker bulb (12V 10W) (S)",
+  "oem": "34905-GM9-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BULB, WINKER (12V 10W) (S",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0548",
+  "cat": "elec",
+  "name": "Side cover grommet",
+  "oem": "83601-MN5-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GROMMET, SIDE COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0549",
+  "cat": "body",
+  "name": "Rear reflex reflector (STANLEY)",
+  "oem": "33741-KAN-961",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "REFLECTOR, RR. REFLEX (STANLEY)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2452"
+  ]
+ },
+ {
+  "id": "r0550",
+  "cat": "body",
+  "name": "Rear fender set (type 1)",
+  "oem": "80100-K50-T00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "FENDER SET, RR. (WL) *TYPE1* (TYPE1 ) *80100K50T00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0551",
+  "cat": "body",
+  "name": "Splash guard",
+  "oem": "80104-K16-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GUARD, SPLASH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0552",
+  "cat": "body",
+  "name": "Rear fender",
+  "oem": "80105-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "FENDER, RR.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0553",
+  "cat": "elec",
+  "name": "Engine control unit",
+  "oem": "30400-K50-T02",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CONTROL UNIT, ENGINE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0554",
+  "cat": "elec",
+  "name": "Engine control unit cover",
+  "oem": "30401-GGZ-J00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COUVERCLE, UNITE DE COMMANDE DU MOTEUR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0557",
+  "cat": "control",
+  "name": "Battery sub wire harness",
+  "oem": "32102-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "FAISCEAU DES CABLES AUXILIAIRE, BATTERIE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0558",
+  "cat": "elec",
+  "name": "Dummy cap (4P) (RED)",
+  "oem": "32606-GEV-761",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CAP, DUMMY (4P) (RED)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2475"
+  ]
+ },
+ {
+  "id": "r0559",
+  "cat": "elec",
+  "name": "Mini fuse puller",
+  "oem": "38235-SNA-A01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PULLER, MINI FUSE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2486"
+  ]
+ },
+ {
+  "id": "r0560",
+  "cat": "elec",
+  "name": "Power relay assembly (MICRO)",
+  "oem": "38501-KWN-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RELAY COMP., POWER (MICRO",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0561",
+  "cat": "elec",
+  "name": "Power relay assembly (MICRO)",
+  "oem": "38502-GGZ-J01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RELAY COMP., POWER (MICRO",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0562",
+  "cat": "elec",
+  "name": "Battery cover",
+  "oem": "80110-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER, BATTERY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0563",
+  "cat": "elec",
+  "name": "Fuse box stay",
+  "oem": "80111-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "STAY, FUSE BOX",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0567",
+  "cat": "elec",
+  "name": "Ignition coil assembly",
+  "oem": "30510-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COIL COMP., IGNITION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0568",
+  "cat": "elec",
+  "name": "Ignition coil spacer",
+  "oem": "30520-GFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPACER, IGNITION COIL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2471"
+  ]
+ },
+ {
+  "id": "r0569",
+  "cat": "elec",
+  "name": "Noise suppress cap assembly",
+  "oem": "30700-KYZ-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "CAP ASSY., NOISE SUPPRESS",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0570",
+  "cat": "elec",
+  "name": "Wire harness",
+  "oem": "32100-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "HARNESS, WIRE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0571",
+  "cat": "elec",
+  "name": "Horn assembly",
+  "oem": "38110-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "HORN COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0572",
+  "cat": "elec",
+  "name": "Horn setting collar",
+  "oem": "61105-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COLLAR, HORN SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0573",
+  "cat": "elec",
+  "name": "Mounting rubber B",
+  "oem": "61106-KW6-840",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RUBBER B, MOUNTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2493"
+  ]
+ },
+ {
+  "id": "r0574",
+  "cat": "elec",
+  "name": "Hex. bolt 6X20",
+  "oem": "92101-060204J",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, HEX., 6X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2498"
+  ]
+ },
+ {
+  "id": "r0575",
+  "cat": "chassis",
+  "name": "Key set",
+  "oem": "35010-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "KEY SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0576",
+  "cat": "elec",
+  "name": "Combination & lock switch assembly",
+  "oem": "35101-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SWITCH ASSY., COMBINATION & LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0577",
+  "cat": "chassis",
+  "name": "Socket bolt 5X8",
+  "oem": "35109-K25-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, SOCKET, 5X8",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0578",
+  "cat": "chassis",
+  "name": "Cle obturateur",
+  "oem": "35110-K50-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "OBTURATEUR, CLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0579",
+  "cat": "chassis",
+  "name": "Blank key",
+  "oem": "35121-K44-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "KEY, BLANK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0580",
+  "cat": "chassis",
+  "name": "Seat opener switch assembly",
+  "oem": "35190-K44-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "ENS. COMMUTATEUR, OUVERTURE SIEGE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0581",
+  "cat": "control",
+  "name": "Cable cover",
+  "oem": "35191-K44-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "COVER, CABLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0582",
+  "cat": "body",
+  "name": "Frame body assembly",
+  "oem": "50100-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BODY COMP., FRAME",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0583",
+  "cat": "chassis",
+  "name": "Engine hanger link assembly",
+  "oem": "50350-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "LINK ASSY., ENGINE HANGER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0584",
+  "cat": "chassis",
+  "name": "Link stopper rubber (70)",
+  "oem": "50352-KVB-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RUBBER, LINK STOPPER (70)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0585",
+  "cat": "chassis",
+  "name": "Link stopper lower rubber",
+  "oem": "50353-K16-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "RUBBER, LINK STOPPER LOWE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0586",
+  "cat": "chassis",
+  "name": "Headlight stay",
+  "oem": "64221-K50-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "STAY, HEADLIGHT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0587",
+  "cat": "chassis",
+  "name": "Side cover grommet",
+  "oem": "83551-376-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "GROMMET, SIDE COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0588",
+  "cat": "chassis",
+  "name": "Screen setting screw",
+  "oem": "90101-MT4-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "SCREW, SCREEN SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0589",
+  "cat": "chassis",
+  "name": "Flange bolt 10X270",
+  "oem": "90105-KVY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 10X270",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2509"
+  ]
+ },
+ {
+  "id": "r0590",
+  "cat": "chassis",
+  "name": "Flange bolt 10X238",
+  "oem": "90106-GCC-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 10X238",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0591",
+  "cat": "chassis",
+  "name": "U-lock flat screw 6X12",
+  "oem": "90164-KZL-A00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, U-LOCK FLAT, 6X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2496"
+  ]
+ },
+ {
+  "id": "r0592",
+  "cat": "chassis",
+  "name": "Tapping screw 4X12",
+  "oem": "93901-24320",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 4X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2499"
+  ]
+ },
+ {
+  "id": "r0593",
+  "cat": "chassis",
+  "name": "Flange bolt 8X32",
+  "oem": "95701-0803200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-moove-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Moove 110 catalogue (NFC110CBTF)",
+  "catalogue_name": "BOLT, FLANGE, 8X32",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0594",
+  "cat": "engine",
+  "name": "Cleaner assembly",
+  "oem": "13700-05302",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLEANER ASSY",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0596",
+  "cat": "engine",
+  "name": "Outlet tube",
+  "oem": "13881-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TUBE, OUTLET",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0597",
+  "cat": "engine",
+  "name": "Clamp",
+  "oem": "13826-38300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Clamp",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0598",
+  "cat": "engine",
+  "name": "Breather tube",
+  "oem": "13853-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TUBE, BREATHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0599",
+  "cat": "engine",
+  "name": "Clip",
+  "oem": "09401-14401",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Clip",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0600",
+  "cat": "engine",
+  "name": "Drain tube",
+  "oem": "13870-21308",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TUBE, DRAIN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0601",
+  "cat": "engine",
+  "name": "Clip",
+  "oem": "09401-13409",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Clip",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0602",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "02142-05127",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Screw",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0603",
+  "cat": "elec",
+  "name": "Protector cut as required profile",
+  "oem": "33651-37000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PROTECTOR CUT AS REQUIRED PROFILE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0604",
+  "cat": "elec",
+  "name": "Battery exhaust hose L:780->450",
+  "oem": "33680-16A10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HOSE, BATTERY EXHAUST L:780->450",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0605",
+  "cat": "elec",
+  "name": "Band",
+  "oem": "09462-00020",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BAND",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0606",
+  "cat": "elec",
+  "name": "Battery plus lead wire (+)",
+  "oem": "33820-053A0",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WIRE, BATTERY PLUS LEAD (+)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0607",
+  "cat": "elec",
+  "name": "Starter relay cap",
+  "oem": "31861-10D00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CAP, STARTER RELAY",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0608",
+  "cat": "elec",
+  "name": "Battery plus cap",
+  "oem": "33624-43500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CAP, BATTERY PLUS",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0609",
+  "cat": "elec",
+  "name": "Battery lead wire (-)",
+  "oem": "33860-05550",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LEAD WIRE, BATTERY (-)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0610",
+  "cat": "engine",
+  "name": "Cam shaft drive chain 98LE",
+  "oem": "12760-44A00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CHAIN, CAM SHAFT DRIVE 98LE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0611",
+  "cat": "engine",
+  "name": "Cam chain guide",
+  "oem": "12771-05200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GUIDE, CAM CHAIN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0612",
+  "cat": "engine",
+  "name": "Cam chain tensioner",
+  "oem": "12811-05220",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TENSIONER, CAM CHAIN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0613",
+  "cat": "engine",
+  "name": "Bolt",
+  "oem": "12812-32400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0614",
+  "cat": "engine",
+  "name": "Tensioner adjuster assembly",
+  "oem": "12830-32452",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "ADJUSTER ASSY, TENSIONER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0615",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "09440-11018",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0616",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "12838-45001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Screw",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0617",
+  "cat": "engine",
+  "name": "O ring (D:1.9,ID:5.7)",
+  "oem": "09280-06005",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING (D:1.9,ID:5.7)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0618",
+  "cat": "engine",
+  "name": "Tensioner adjuster gasket",
+  "oem": "12837-32410",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GASKET, TENSIONER ADJUSTER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0619",
+  "cat": "engine",
+  "name": "Sprocket (NT:32)",
+  "oem": "12741-05201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPROCKET (NT:32)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0620",
+  "cat": "engine",
+  "name": "Pin",
+  "oem": "09261-05005",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PIN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0621",
+  "cat": "engine",
+  "name": "Bolt (6X10.5)",
+  "oem": "09111-06032",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (6X10.5)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0622",
+  "cat": "engine",
+  "name": "C ring",
+  "oem": "09390-22002",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "C RING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0623",
+  "cat": "engine",
+  "name": "Valve rocker arm",
+  "oem": "12850-25C00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "ARM, VALVE ROCKER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0624",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "12842-32411",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Screw",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0625",
+  "cat": "engine",
+  "name": "Nut",
+  "oem": "12843-32400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Nut",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0626",
+  "cat": "engine",
+  "name": "Rocker arm shaft",
+  "oem": "12861-05201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SHAFT, ROCKER ARM",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0627",
+  "cat": "engine",
+  "name": "O ring (D:1.9,ID:8.6)",
+  "oem": "09280-09005",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING (D:1.9,ID:8.6)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0628",
+  "cat": "engine",
+  "name": "Wave washer",
+  "oem": "09164-12021",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WAVE WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0629",
+  "cat": "engine",
+  "name": "Gasket",
+  "oem": "09168-06023",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GASKET",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0630",
+  "cat": "engine",
+  "name": "Bolt",
+  "oem": "01550-06257",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0631",
+  "cat": "engine",
+  "name": "Intake Valve",
+  "oem": "12911-04B00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Valve, Intake",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0632",
+  "cat": "engine",
+  "name": "Exhaust Valve",
+  "oem": "12912-24400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Valve, Exhaust",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0633",
+  "cat": "engine",
+  "name": "Valve intake spring set",
+  "oem": "12920-05210",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING SET, VALVE,INTAKE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0634",
+  "cat": "engine",
+  "name": "Valve exhaust spring set",
+  "oem": "12920-05240",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING SET, VALVE,EXHAUST",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0635",
+  "cat": "engine",
+  "name": "Valve cotter",
+  "oem": "12932-24400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "COTTER, VALVE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0636",
+  "cat": "body",
+  "name": "Spring seat",
+  "oem": "12933-49201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SEAT, SPRING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0637",
+  "cat": "engine",
+  "name": "Oil seal (5.5X11X8.2)",
+  "oem": "09289-05015",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "OIL SEAL (5.5X11X8.2)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0638",
+  "cat": "engine",
+  "name": "Tank & valve hose",
+  "oem": "44411-38300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HOSE, TANK & VALVE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0639",
+  "cat": "engine",
+  "name": "Clip",
+  "oem": "09401-10409",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLIP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0640",
+  "cat": "engine",
+  "name": "Breather valve",
+  "oem": "44240-17C00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "VALVE, BREATHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0641",
+  "cat": "engine",
+  "name": "Valve & canister hose",
+  "oem": "44412-38300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HOSE, VALVE & CANISTER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0642",
+  "cat": "engine",
+  "name": "Breather valve plate",
+  "oem": "44890-38300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLATE, BREATHER VALVE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0643",
+  "cat": "chassis",
+  "name": "Cushion",
+  "oem": "44894-24A00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0644",
+  "cat": "engine",
+  "name": "Breather valve plate NO.2",
+  "oem": "44892-24A00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLATE, BREATHER VALVE NO.2",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0645",
+  "cat": "engine",
+  "name": "Clamp",
+  "oem": "09404-06429",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLAMP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0646",
+  "cat": "chassis",
+  "name": "Canister cushion",
+  "oem": "17235-05311",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION, CANISTER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0647",
+  "cat": "engine",
+  "name": "Clip",
+  "oem": "09401-06405",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLIP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0648",
+  "cat": "engine",
+  "name": "Clip",
+  "oem": "09401-08411",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLIP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0649",
+  "cat": "engine",
+  "name": "Clamp",
+  "oem": "09402-82501",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLAMP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0650",
+  "cat": "engine",
+  "name": "Carb hose (L:600->150)",
+  "oem": "09359-35751-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HOSE, CARB (L:600->150)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0651",
+  "cat": "engine",
+  "name": "Pilot air jet (180)",
+  "oem": "09491-36005",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "JET, PILOT AIR (180)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0652",
+  "cat": "engine",
+  "name": "Throttle Valve Spring",
+  "oem": "13503-33200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring, Throttle Valve",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0653",
+  "cat": "engine",
+  "name": "Cover",
+  "oem": "13502-33210",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Cover",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0654",
+  "cat": "engine",
+  "name": "Plate",
+  "oem": "13389-37400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Plate",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0655",
+  "cat": "engine",
+  "name": "Packing",
+  "oem": "13431-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Packing",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0656",
+  "cat": "engine",
+  "name": "Washer",
+  "oem": "09160-04015",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Washer",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0657",
+  "cat": "elec",
+  "name": "Starter shaft assembly",
+  "oem": "13410-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SHAFT ASSY, STARTER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0658",
+  "cat": "engine",
+  "name": "Seal",
+  "oem": "13651-51010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Seal",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0659",
+  "cat": "engine",
+  "name": "Packing",
+  "oem": "13557-47070",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Packing",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0660",
+  "cat": "engine",
+  "name": "E ring",
+  "oem": "13617-44080",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "E RING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0661",
+  "cat": "engine",
+  "name": "Pilot jet (35)",
+  "oem": "09492-35008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "JET, PILOT (35)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0662",
+  "cat": "engine",
+  "name": "Jet needle (4DZ42)",
+  "oem": "13383-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NEEDLE, JET (4DZ42)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0663",
+  "cat": "engine",
+  "name": "Jet needle (4FCH1-1) E33",
+  "oem": "13383-05400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NEEDLE, JET (4FCH1-1) E33",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0664",
+  "cat": "engine",
+  "name": "Needle jet (P-2)",
+  "oem": "09494-00370",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "JET, NEEDLE (P-2)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0665",
+  "cat": "engine",
+  "name": "Needle jet (O-8) E33",
+  "oem": "09494-00740",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "JET, NEEDLE (O-8) E33",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0666",
+  "cat": "engine",
+  "name": "Plug except E33",
+  "oem": "13357-44080",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLUG EXCEPT E33",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0667",
+  "cat": "engine",
+  "name": "Gasket",
+  "oem": "13246-44080",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Gasket",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0668",
+  "cat": "engine",
+  "name": "Drain Screw",
+  "oem": "13247-44080",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Screw, Drain",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0669",
+  "cat": "engine",
+  "name": "Main jet (102.5)",
+  "oem": "09491-20012",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "JET, MAIN (102.5)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0670",
+  "cat": "engine",
+  "name": "Main jet (97.5) E33",
+  "oem": "09491-97003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "JET, MAIN (97.5) E33",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0671",
+  "cat": "engine",
+  "name": "Plate",
+  "oem": "13373-39110",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Plate",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0672",
+  "cat": "engine",
+  "name": "Float",
+  "oem": "13250-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Float",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0673",
+  "cat": "engine",
+  "name": "Pin",
+  "oem": "13254-92311",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Pin",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0674",
+  "cat": "engine",
+  "name": "Needle valve assembly (2.0)",
+  "oem": "13370-44500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "VALVE ASSY, NEEDLE (2.0)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0675",
+  "cat": "engine",
+  "name": "Plug",
+  "oem": "13281-05A00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Plug",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0676",
+  "cat": "engine",
+  "name": "Pilot screw (2.0)",
+  "oem": "13279-45400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SCREW, PILOT (2.0)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0677",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "13268-47070",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0678",
+  "cat": "engine",
+  "name": "Washer",
+  "oem": "13291-29900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Washer",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0679",
+  "cat": "engine",
+  "name": "O ring",
+  "oem": "13295-29900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0680",
+  "cat": "engine",
+  "name": "Diaphragm assembly",
+  "oem": "13500-053D0",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "DIAPHRAGM ASSY",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0681",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "13383-44030",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0682",
+  "cat": "engine",
+  "name": "Spring E33",
+  "oem": "13388-32400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING E33",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0683",
+  "cat": "engine",
+  "name": "Washer",
+  "oem": "13382-44030",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Washer",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0684",
+  "cat": "engine",
+  "name": "E ring",
+  "oem": "13394-10010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "E RING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0685",
+  "cat": "engine",
+  "name": "Ring",
+  "oem": "13387-47010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Ring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0686",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "13438-33110",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Screw",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0687",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "13426-43010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0688",
+  "cat": "engine",
+  "name": "Washer",
+  "oem": "13615-43010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Washer",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0689",
+  "cat": "engine",
+  "name": "Lever",
+  "oem": "13422-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Lever",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0690",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "13605-31210",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Screw",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0691",
+  "cat": "engine",
+  "name": "Hose (3.5X6.5X600) L:600->350",
+  "oem": "09351-35653-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HOSE (3.5X6.5X600) L:600->350",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0692",
+  "cat": "engine",
+  "name": "Hose (3.5X7.5X600) L:600->350 E33",
+  "oem": "09355-35755-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HOSE (3.5X7.5X600) L:600->350,E33",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0693",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "13268-37420",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0694",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "13601-04148",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Screw",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0695",
+  "cat": "engine",
+  "name": "Carburetor assembly E33",
+  "oem": "13200-05402",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CARBURETOR ASSY E33",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0696",
+  "cat": "engine",
+  "name": "Pillion rider handle",
+  "oem": "46210-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HANDLE, PILLION RIDER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0697",
+  "cat": "engine",
+  "name": "Helmet lock set",
+  "oem": "95700-37810",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LOCK SET, HELMET",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0698",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "09139-06075",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SCREW",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0699",
+  "cat": "engine",
+  "name": "Sport opt carrier",
+  "oem": "46310-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CARRIER, SPORT OPT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0700",
+  "cat": "engine",
+  "name": "Chain case",
+  "oem": "61310-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CASE, CHAIN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0701",
+  "cat": "engine",
+  "name": "Washer",
+  "oem": "09160-06077",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0702",
+  "cat": "engine",
+  "name": "Spacer",
+  "oem": "09180-06259",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0703",
+  "cat": "chassis",
+  "name": "Cushion",
+  "oem": "09320-08021",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0704",
+  "cat": "engine",
+  "name": "Rear shock absorber assembly",
+  "oem": "62100-05330",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "ABSORBER ASSY, REAR SHOCK",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0705",
+  "cat": "engine",
+  "name": "Nut",
+  "oem": "08313-10107",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0706",
+  "cat": "cvt",
+  "name": "Primary driven gear assembly NT:20/59",
+  "oem": "21200-05880",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GEAR ASSY, PRIMARY DRIVEN NT:20/59",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0707",
+  "cat": "cvt",
+  "name": "Washer",
+  "oem": "08211-20353",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0708",
+  "cat": "cvt",
+  "name": "Nut",
+  "oem": "09140-16005",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0709",
+  "cat": "cvt",
+  "name": "Lock Washer",
+  "oem": "09169-16003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Lock Washer",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0710",
+  "cat": "cvt",
+  "name": "Washer",
+  "oem": "08211-20352",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0711",
+  "cat": "cvt",
+  "name": "Drive plate",
+  "oem": "21441-13A01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLATE, DRIVE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0712",
+  "cat": "cvt",
+  "name": "Driven plate",
+  "oem": "21451-19A00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLATE, DRIVEN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0713",
+  "cat": "cvt",
+  "name": "Spring",
+  "oem": "09440-15014",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0714",
+  "cat": "cvt",
+  "name": "Piece",
+  "oem": "23121-38201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PIECE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0715",
+  "cat": "cvt",
+  "name": "Cam shaft",
+  "oem": "23122-05200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CAM SHAFT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0716",
+  "cat": "cvt",
+  "name": "Washer",
+  "oem": "09160-15045",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0717",
+  "cat": "cvt",
+  "name": "Thrust bearing (15X28X2)",
+  "oem": "09263-15003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "THRUST BEARING (15X28X2)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0718",
+  "cat": "cvt",
+  "name": "Oil seal (10X20X6)",
+  "oem": "09282-10012",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "OIL SEAL (10X20X6)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0719",
+  "cat": "cvt",
+  "name": "Screw",
+  "oem": "09134-06010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SCREW",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0720",
+  "cat": "cvt",
+  "name": "Nut",
+  "oem": "09140-06023",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0721",
+  "cat": "cvt",
+  "name": "Release arm",
+  "oem": "23271-46010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "ARM, RELEASE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0722",
+  "cat": "cvt",
+  "name": "Bolt",
+  "oem": "01500-06167",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0723",
+  "cat": "engine",
+  "name": "Pin",
+  "oem": "04211-13189",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Pin",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0724",
+  "cat": "engine",
+  "name": "Bolt (6X55)",
+  "oem": "01547-06557",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (6X55)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0725",
+  "cat": "engine",
+  "name": "Bolt (6X60)",
+  "oem": "01547-06607",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (6X60)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0726",
+  "cat": "engine",
+  "name": "Bolt (6X75)",
+  "oem": "01547-06757",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (6X75)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0727",
+  "cat": "engine",
+  "name": "Plate",
+  "oem": "11319-05200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Plate",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0728",
+  "cat": "engine",
+  "name": "Bolt (8X80)",
+  "oem": "09103-08016",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (8X80)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0729",
+  "cat": "engine",
+  "name": "Bolt (8X88)",
+  "oem": "09103-08010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (8X88)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0730",
+  "cat": "engine",
+  "name": "Nut",
+  "oem": "08319-31087",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0731",
+  "cat": "cvt",
+  "name": "Clutch cover",
+  "oem": "11340-05303",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "COVER, CLUTCH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0732",
+  "cat": "engine",
+  "name": "Oil level lens",
+  "oem": "11971-45010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LENS, OIL LEVEL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0733",
+  "cat": "cvt",
+  "name": "Clutch cover gasket",
+  "oem": "11482-05311",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GASKET, CLUTCH COVER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0734",
+  "cat": "engine",
+  "name": "Bolt (6X30)",
+  "oem": "01547-06307",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (6X30)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0735",
+  "cat": "engine",
+  "name": "Bolt (6X45)",
+  "oem": "01547-06457",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (6X45)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0736",
+  "cat": "engine",
+  "name": "Gasket",
+  "oem": "09168-06024",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GASKET",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0737",
+  "cat": "engine",
+  "name": "Oil filler plug",
+  "oem": "09259-20007",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLUG, OIL FILLER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0738",
+  "cat": "engine",
+  "name": "O ring (D:3.1,ID:16.8)",
+  "oem": "09280-17003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING (D:3.1,ID:16.8)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0739",
+  "cat": "engine",
+  "name": "Oil check plug",
+  "oem": "09247-14026",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLUG, OIL CHECK",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0740",
+  "cat": "elec",
+  "name": "Magneto Cover",
+  "oem": "11351-05302",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Cover, Magneto",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0741",
+  "cat": "elec",
+  "name": "Magneto cover gasket F.NO.V2100403~",
+  "oem": "11483-05312",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GASKET, MAGNETO COVER F.NO.V2100403~",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0742",
+  "cat": "engine",
+  "name": "Pin",
+  "oem": "04211-09129",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PIN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0743",
+  "cat": "engine",
+  "name": "Bolt (6X35)",
+  "oem": "01547-06357",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (6X35)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0744",
+  "cat": "engine",
+  "name": "Bolt (6X40)",
+  "oem": "01547-06407",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (6X40)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0745",
+  "cat": "engine",
+  "name": "Bolt (6X50)",
+  "oem": "01547-06507",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (6X50)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0746",
+  "cat": "engine",
+  "name": "T.D.C plug",
+  "oem": "09247-12104",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLUG, T.D.C",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0747",
+  "cat": "engine",
+  "name": "Gasket",
+  "oem": "09168-12002",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GASKET",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0748",
+  "cat": "engine",
+  "name": "Plug",
+  "oem": "09259-26011",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLUG",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0749",
+  "cat": "engine",
+  "name": "O ring (D:3.1,ID:22.7)",
+  "oem": "09280-22008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING (D:3.1,ID:22.7)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0750",
+  "cat": "drive",
+  "name": "Engine sprocket cover",
+  "oem": "11361-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "COVER, ENGINE SPROCKET",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0751",
+  "cat": "engine",
+  "name": "Bolt",
+  "oem": "01547-05357",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0752",
+  "cat": "engine",
+  "name": "Bolt",
+  "oem": "01547-05257",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0753",
+  "cat": "engine",
+  "name": "Connecting rod set",
+  "oem": "12105-05821",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "ROD SET, CONNECTING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0754",
+  "cat": "chassis",
+  "name": "Bearing (28X36X15.8)",
+  "oem": "09263-28027-0B0",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BEARING (28X36X15.8)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0755",
+  "cat": "engine",
+  "name": "Crankshaft RH",
+  "oem": "12221-05202",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CRANKSHAFT, RH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0756",
+  "cat": "engine",
+  "name": "Crankshaft LH",
+  "oem": "12261-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CRANKSHAFT, LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0757",
+  "cat": "chassis",
+  "name": "Bearing RH (28X68X18)",
+  "oem": "09262-28014",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BEARING, RH (28X68X18)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0758",
+  "cat": "chassis",
+  "name": "Bearing LH (35X72X17)",
+  "oem": "09262-35038",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BEARING, LH (35X72X17)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0759",
+  "cat": "engine",
+  "name": "Oil seal RH (12X21X7)",
+  "oem": "09282-12009",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "OIL SEAL, RH (12X21X7)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0760",
+  "cat": "engine",
+  "name": "Oil pump drive gear",
+  "oem": "16321-05201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GEAR, OIL PUMP DRIVE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0761",
+  "cat": "engine",
+  "name": "Nut",
+  "oem": "09140-16019",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0762",
+  "cat": "engine",
+  "name": "Lock Washer",
+  "oem": "09166-16012",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Lock Washer",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0763",
+  "cat": "engine",
+  "name": "Gear key",
+  "oem": "09421-04004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "KEY, GEAR",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0764",
+  "cat": "engine",
+  "name": "Piston ring set",
+  "oem": "12140-01410",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RING SET, PISTON",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0765",
+  "cat": "engine",
+  "name": "Circlip",
+  "oem": "09381-14001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CIRCLIP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0766",
+  "cat": "engine",
+  "name": "Piston set (OS:0.5) opt",
+  "oem": "12100-05200-050",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PISTON SET (OS:0.5) OPT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0767",
+  "cat": "engine",
+  "name": "Piston set (OS:1.0) opt",
+  "oem": "12100-05200-100",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PISTON SET (OS:1.0) OPT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0768",
+  "cat": "engine",
+  "name": "Stud bolt (L:150)",
+  "oem": "09108-08062",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "STUD BOLT (L:150)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0769",
+  "cat": "engine",
+  "name": "Stud bolt (L:155)",
+  "oem": "09108-08089",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "STUD BOLT (L:155)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0770",
+  "cat": "engine",
+  "name": "Stud bolt (L:25)",
+  "oem": "01421-06257",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "STUD BOLT (L:25)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0771",
+  "cat": "engine",
+  "name": "Nut",
+  "oem": "08316-10067",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0772",
+  "cat": "engine",
+  "name": "Cylinder gasket",
+  "oem": "11241-05311",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GASKET, CYLINDER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0773",
+  "cat": "engine",
+  "name": "Pin (L:14)",
+  "oem": "04211-11149",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PIN (L:14)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0774",
+  "cat": "engine",
+  "name": "Cylinder head assembly",
+  "oem": "11100-05263",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HEAD ASSY, CYLINDER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0775",
+  "cat": "engine",
+  "name": "Valve guide",
+  "oem": "11115-05270",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GUIDE, VALVE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0776",
+  "cat": "engine",
+  "name": "Valve guide ring",
+  "oem": "09381-10004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RING, VALVE GUIDE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0777",
+  "cat": "engine",
+  "name": "Pin",
+  "oem": "09206-08001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Pin",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0778",
+  "cat": "engine",
+  "name": "Bolt (6X35)",
+  "oem": "01550-06357",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (6X35)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0779",
+  "cat": "engine",
+  "name": "Bolt (6X60)",
+  "oem": "01550-06607",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (6X60)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0780",
+  "cat": "engine",
+  "name": "Cylinder head pin",
+  "oem": "04211-11169",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PIN, CYLINDER HEAD",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0781",
+  "cat": "brake",
+  "name": "Rubber Pad",
+  "oem": "11151-45000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Pad, Rubber",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0782",
+  "cat": "engine",
+  "name": "Nut",
+  "oem": "09159-08074",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0783",
+  "cat": "engine",
+  "name": "Washer",
+  "oem": "09160-08039",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0784",
+  "cat": "engine",
+  "name": "Gasket (8.5X17X2.3)",
+  "oem": "09168-08021",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GASKET (8.5X17X2.3)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0785",
+  "cat": "engine",
+  "name": "O ring (D:3.0,ID:29.5)",
+  "oem": "09280-30001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING (D:3.0,ID:29.5)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0786",
+  "cat": "engine",
+  "name": "Head plug",
+  "oem": "09241-22002",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLUG, HEAD",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0787",
+  "cat": "engine",
+  "name": "Sleeve",
+  "oem": "26441-49000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SLEEVE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0788",
+  "cat": "engine",
+  "name": "Seal band",
+  "oem": "26451-45000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SEAL BAND",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0789",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "09128-05101",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SCREW",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0790",
+  "cat": "engine",
+  "name": "Oil seal (5X12X8)",
+  "oem": "09289-05002",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "OIL SEAL (5X12X8)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0791",
+  "cat": "engine",
+  "name": "O ring (D:2.4,ID:31.7)",
+  "oem": "09280-32006",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING (D:2.4,ID:31.7)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0792",
+  "cat": "engine",
+  "name": "Clamp",
+  "oem": "09402-44208",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLAMP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0793",
+  "cat": "engine",
+  "name": "Bolt (8X50)",
+  "oem": "09103-08081",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (8X50)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0794",
+  "cat": "elec",
+  "name": "Starting motor relay",
+  "oem": "31800-49100",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RELAY, STARTING MOTOR",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0795",
+  "cat": "elec",
+  "name": "Starting motor lead wire",
+  "oem": "33850-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LEAD WIRE, STARTING MOTOR",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0796",
+  "cat": "elec",
+  "name": "Terminal cap",
+  "oem": "31861-31500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CAP, TERMINAL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0797",
+  "cat": "elec",
+  "name": "Regulator rectifier",
+  "oem": "32800-29B00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RECTIFIER, REGULATOR",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0798",
+  "cat": "elec",
+  "name": "Screw",
+  "oem": "02112-06207",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SCREW",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0799",
+  "cat": "elec",
+  "name": "Igniter unit",
+  "oem": "32900-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "IGNITER UNIT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0800",
+  "cat": "elec",
+  "name": "Ignition coil",
+  "oem": "33410-05350",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "COIL, IGNITION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0801",
+  "cat": "elec",
+  "name": "Hightension cord seal",
+  "oem": "33542-38B00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SEAL, HIGHTENSION CORD",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0802",
+  "cat": "body",
+  "name": "Footrest bar RH",
+  "oem": "43510-05330",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BAR, FOOTREST RH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0803",
+  "cat": "body",
+  "name": "Footrest bar LH",
+  "oem": "43520-05330",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BAR, FOOTREST LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0804",
+  "cat": "body",
+  "name": "Footrest rubber RH",
+  "oem": "43550-37301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RUBBER, FOOTREST RH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0805",
+  "cat": "body",
+  "name": "Footrest rubber LH",
+  "oem": "43560-37301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RUBBER, FOOTREST LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0806",
+  "cat": "body",
+  "name": "Bolt",
+  "oem": "01550-12257",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0807",
+  "cat": "body",
+  "name": "Pin",
+  "oem": "09200-08002",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PIN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0808",
+  "cat": "body",
+  "name": "Spring",
+  "oem": "09448-14012",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0809",
+  "cat": "body",
+  "name": "Pillion footrest assembly RH",
+  "oem": "43600-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "FOOTREST ASSY, PILLION RH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0810",
+  "cat": "body",
+  "name": "Pillion footrest assembly LH",
+  "oem": "43700-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "FOOTREST ASSY, PILLION LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0811",
+  "cat": "body",
+  "name": "Pillion footrest bar",
+  "oem": "43610-03001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BAR, PILLION FOOTREST",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0812",
+  "cat": "body",
+  "name": "Pin",
+  "oem": "09200-06033",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Pin",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0813",
+  "cat": "chassis",
+  "name": "Frame (BLACK)",
+  "oem": "41100-053E0-019",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "FRAME (BLACK)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0814",
+  "cat": "chassis",
+  "name": "Upper plate",
+  "oem": "41991-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLATE, UPPER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0815",
+  "cat": "chassis",
+  "name": "Lower plate",
+  "oem": "41992-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLATE, LOWER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0816",
+  "cat": "chassis",
+  "name": "Bolt",
+  "oem": "01550-08657",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0817",
+  "cat": "elec",
+  "name": "Battery holder",
+  "oem": "41540-38301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HOLDER, BATTERY",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0818",
+  "cat": "chassis",
+  "name": "Holder bolt",
+  "oem": "09116-06168",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT, HOLDER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0819",
+  "cat": "chassis",
+  "name": "Spacer",
+  "oem": "09180-06038",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0820",
+  "cat": "chassis",
+  "name": "Tool box",
+  "oem": "47431-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOX, TOOL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0821",
+  "cat": "chassis",
+  "name": "Cap",
+  "oem": "47432-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CAP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0822",
+  "cat": "chassis",
+  "name": "Plate",
+  "oem": "47440-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLATE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0823",
+  "cat": "chassis",
+  "name": "Frame cover tape set RH",
+  "oem": "68130-38330-G8G",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TAPE SET, FRAME COVER RH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0824",
+  "cat": "chassis",
+  "name": "Frame cover LH (RED)",
+  "oem": "47211-05301-Y0R",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "COVER, FRAME LH (RED)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0825",
+  "cat": "chassis",
+  "name": "Frame cover tape set LH",
+  "oem": "68140-38330-G8G",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TAPE SET, FRAME COVER LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0826",
+  "cat": "chassis",
+  "name": "Lower cushion RH",
+  "oem": "09320-03004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION, LOWER RH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0827",
+  "cat": "chassis",
+  "name": "Cushion",
+  "oem": "09320-08018",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0828",
+  "cat": "body",
+  "name": "Emblem",
+  "oem": "68131-05310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "EMBLEM",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0829",
+  "cat": "chassis",
+  "name": "Nut",
+  "oem": "09148-03003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0830",
+  "cat": "chassis",
+  "name": "Protector RH E33",
+  "oem": "32851-10D00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PROTECTOR, RH E33",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0832",
+  "cat": "engine",
+  "name": "Carrier LH",
+  "oem": "59350-36501",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CARRIER, LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0833",
+  "cat": "engine",
+  "name": "Boot",
+  "oem": "59312-36500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Boot",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0834",
+  "cat": "engine",
+  "name": "Insulator",
+  "oem": "59313-36500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Insulator",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0835",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "59315-36500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0836",
+  "cat": "engine",
+  "name": "Bleeder",
+  "oem": "59121-18410",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BLEEDER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0837",
+  "cat": "engine",
+  "name": "Cap",
+  "oem": "55156-66310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Cap",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0838",
+  "cat": "brake",
+  "name": "Caliper protector",
+  "oem": "59313-13001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PROTECTOR, CALIPER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0839",
+  "cat": "engine",
+  "name": "Outer tube RH",
+  "oem": "51130-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TUBE, OUTER RH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0840",
+  "cat": "engine",
+  "name": "Outer tube LH",
+  "oem": "51140-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TUBE, OUTER LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0841",
+  "cat": "engine",
+  "name": "Oil Seal",
+  "oem": "51153-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Oil Seal",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0842",
+  "cat": "chassis",
+  "name": "Stopper ring",
+  "oem": "51156-41603",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RING, STOPPER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0843",
+  "cat": "engine",
+  "name": "Gasket",
+  "oem": "51148-41310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Gasket",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0844",
+  "cat": "engine",
+  "name": "Bolt",
+  "oem": "51147-16510",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Bolt",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0845",
+  "cat": "engine",
+  "name": "Dust seal",
+  "oem": "51173-41603",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "DUST SEAL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0846",
+  "cat": "engine",
+  "name": "Oil lock piece",
+  "oem": "51195-36220",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PIECE, OIL LOCK",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0847",
+  "cat": "engine",
+  "name": "Cylinder",
+  "oem": "51146-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CYLINDER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0848",
+  "cat": "engine",
+  "name": "Inner tube",
+  "oem": "51110-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TUBE, INNER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0849",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "51171-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0850",
+  "cat": "engine",
+  "name": "Spring guide",
+  "oem": "51172-18630",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GUIDE, SPRING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0851",
+  "cat": "engine",
+  "name": "Spacer",
+  "oem": "51176-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spacer",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0852",
+  "cat": "engine",
+  "name": "O ring",
+  "oem": "51181-29400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0853",
+  "cat": "engine",
+  "name": "Cap",
+  "oem": "51351-41603",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Cap",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0854",
+  "cat": "chassis",
+  "name": "Front fork damper assembly RH",
+  "oem": "51103-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "DAMPER ASSY, FRONT FORK RH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0855",
+  "cat": "chassis",
+  "name": "Front fork damper assembly LH",
+  "oem": "51104-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "DAMPER ASSY, FRONT FORK LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0856",
+  "cat": "engine",
+  "name": "Front master cylinder assembly",
+  "oem": "59600-05360",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CYLINDER ASSY, FRONT MASTER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0857",
+  "cat": "engine",
+  "name": "Piston / cup set",
+  "oem": "59600-04810",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PISTON / CUP SET",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0858",
+  "cat": "engine",
+  "name": "Diaphragm",
+  "oem": "59667-36500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Diaphragm",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0859",
+  "cat": "engine",
+  "name": "Cap",
+  "oem": "59669-36510",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Cap",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0860",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "59691-36500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Screw",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0861",
+  "cat": "engine",
+  "name": "Holder",
+  "oem": "59671-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Holder",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0862",
+  "cat": "engine",
+  "name": "Bolt",
+  "oem": "59675-19C00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Bolt",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0863",
+  "cat": "engine",
+  "name": "Washer",
+  "oem": "09161-10009",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0864",
+  "cat": "brake",
+  "name": "Brake Hose",
+  "oem": "59480-05350",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Hose, Brake",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0865",
+  "cat": "brake",
+  "name": "Brake hose clamp",
+  "oem": "59246-39100",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLAMP, BRAKE HOSE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0866",
+  "cat": "brake",
+  "name": "Brake hose clamp",
+  "oem": "59268-11300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLAMP, BRAKE HOSE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0867",
+  "cat": "chassis",
+  "name": "Front wheel 1.60X18 (BLACK)",
+  "oem": "54111-05300-291",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WHEEL, FRONT,1.60X18 (BLACK)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0868",
+  "cat": "chassis",
+  "name": "Bearing",
+  "oem": "08123-63017",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BEARING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0869",
+  "cat": "chassis",
+  "name": "Spacer (12.5X19X52)",
+  "oem": "09180-12144",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER (12.5X19X52)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0870",
+  "cat": "chassis",
+  "name": "Front Axle",
+  "oem": "54711-41101",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Axle, Front",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0871",
+  "cat": "chassis",
+  "name": "Front axle spacer LH",
+  "oem": "54740-11300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER, FRONT AXLE, LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0872",
+  "cat": "chassis",
+  "name": "Nut washer",
+  "oem": "08322-01127",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER, NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0873",
+  "cat": "chassis",
+  "name": "Nut",
+  "oem": "09141-12003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0874",
+  "cat": "chassis",
+  "name": "Speedometer gear box assembly",
+  "oem": "54600-36400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOX ASSY, SPEEDOMETER GEAR",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0875",
+  "cat": "brake",
+  "name": "Front brake disc",
+  "oem": "59211-13001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "DISC, FRONT BRAKE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0876",
+  "cat": "chassis",
+  "name": "Bolt (8X28)",
+  "oem": "09100-08140",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (8X28)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0877",
+  "cat": "chassis",
+  "name": "Washer",
+  "oem": "09169-08019",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0879",
+  "cat": "engine",
+  "name": "Joint O ring",
+  "oem": "44348-28070",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING, JOINT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0880",
+  "cat": "engine",
+  "name": "Cup",
+  "oem": "44347-28071",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0881",
+  "cat": "engine",
+  "name": "Cup O ring",
+  "oem": "44346-28070",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING, CUP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0882",
+  "cat": "engine",
+  "name": "Lever gasket",
+  "oem": "44353-12C01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GASKET, LEVER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0883",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "44357-32470",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0884",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "44343-41370",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Screw",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0885",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "09128-06057",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SCREW",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0886",
+  "cat": "engine",
+  "name": "Gasket",
+  "oem": "09168-06026",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GASKET",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0887",
+  "cat": "engine",
+  "name": "Clip",
+  "oem": "09401-08401",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLIP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0888",
+  "cat": "engine",
+  "name": "Fuel tank assembly (RED) E33",
+  "oem": "44100-38361-Y0R",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TANK ASSY, FUEL (RED) E33",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0889",
+  "cat": "engine",
+  "name": "Fuel tank tape set",
+  "oem": "68110-38320-G8F",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TAPE SET, FUEL TANK",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0890",
+  "cat": "body",
+  "name": "Emblem",
+  "oem": "68111-37300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "EMBLEM",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0891",
+  "cat": "engine",
+  "name": "Fuel cap",
+  "oem": "44200-30830",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CAP, FUEL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0892",
+  "cat": "engine",
+  "name": "Fuel cap E33",
+  "oem": "44200-14830",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CAP, FUEL E33",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0893",
+  "cat": "chassis",
+  "name": "Front cushion",
+  "oem": "09329-10016",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION, FRONT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0894",
+  "cat": "chassis",
+  "name": "Upper front cushion",
+  "oem": "44541-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION, UPPER FRONT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0895",
+  "cat": "chassis",
+  "name": "Upper rear cushion",
+  "oem": "44542-38300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION, UPPER REAR",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0896",
+  "cat": "chassis",
+  "name": "Cushion rear NO.2",
+  "oem": "09320-10022",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION REAR, NO.2",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0897",
+  "cat": "engine",
+  "name": "Spacer",
+  "oem": "09180-06067",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0898",
+  "cat": "engine",
+  "name": "Washer",
+  "oem": "09160-06054",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0899",
+  "cat": "engine",
+  "name": "Bolt",
+  "oem": "09100-06033",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0900",
+  "cat": "engine",
+  "name": "Gear shifting fork (1)",
+  "oem": "25221-08300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "FORK, GEAR SHIFTING (1)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0901",
+  "cat": "engine",
+  "name": "Gear shifting fork (3)",
+  "oem": "25231-05201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "FORK, GEAR SHIFTING (3)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0902",
+  "cat": "chassis",
+  "name": "Fork shaft (1)",
+  "oem": "25411-05201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SHAFT, FORK (1)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0903",
+  "cat": "engine",
+  "name": "Pawl (1)",
+  "oem": "25323-34201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PAWL, (1)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0904",
+  "cat": "engine",
+  "name": "Pawl (2)",
+  "oem": "25324-34201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PAWL, (2)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0905",
+  "cat": "engine",
+  "name": "Pin",
+  "oem": "09261-05003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PIN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0906",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "09440-04003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0907",
+  "cat": "engine",
+  "name": "Pawl lifter",
+  "oem": "25331-30001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LIFTER, PAWL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0908",
+  "cat": "engine",
+  "name": "Cam Guide",
+  "oem": "25341-05200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Guide, Cam",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0909",
+  "cat": "brake",
+  "name": "Cam Stopper",
+  "oem": "25350-44A00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Stopper, Cam",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0910",
+  "cat": "engine",
+  "name": "Bolt",
+  "oem": "09111-06054",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0911",
+  "cat": "engine",
+  "name": "Washer",
+  "oem": "08211-06141",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0912",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "09440-11016",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0913",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "09443-08044",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0914",
+  "cat": "engine",
+  "name": "Hook",
+  "oem": "09223-04001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HOOK",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0915",
+  "cat": "engine",
+  "name": "Neutral stopper",
+  "oem": "25351-30010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "STOPPER, NEUTRAL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0916",
+  "cat": "brake",
+  "name": "Stopper plate",
+  "oem": "25381-45400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PLATE, STOPPER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0917",
+  "cat": "engine",
+  "name": "Pin",
+  "oem": "04221-04069",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PIN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0918",
+  "cat": "engine",
+  "name": "Gear shifting shaft",
+  "oem": "25510-05201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SHAFT, GEAR SHIFTING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0919",
+  "cat": "engine",
+  "name": "Spacer (12X20X15.3)",
+  "oem": "09180-12068",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER (12X20X15.3)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0920",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "09444-26013",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0921",
+  "cat": "engine",
+  "name": "Lever Assy",
+  "oem": "25600-05320",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Lever Assy",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0922",
+  "cat": "engine",
+  "name": "Rubber",
+  "oem": "25652-16500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RUBBER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0923",
+  "cat": "elec",
+  "name": "Switch body",
+  "oem": "37720-44700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BODY, SWITCH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0924",
+  "cat": "engine",
+  "name": "Contact",
+  "oem": "09209-05011",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CONTACT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0925",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "09440-04010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0926",
+  "cat": "control",
+  "name": "Throttle grip",
+  "oem": "57110-34300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GRIP, THROTTLE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0927",
+  "cat": "engine",
+  "name": "Handle spacer RH",
+  "oem": "56115-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER, HANDLE RH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0928",
+  "cat": "brake",
+  "name": "Brake lever (BLACK)",
+  "oem": "57421-13001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LEVER, BRAKE (BLACK)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0929",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "57465-17C00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Screw",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0930",
+  "cat": "control",
+  "name": "Grip LH",
+  "oem": "57211-34300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GRIP, LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0931",
+  "cat": "cvt",
+  "name": "Clutch lever assembly",
+  "oem": "57500-05390",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LEVER ASSY, CLUTCH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0932",
+  "cat": "cvt",
+  "name": "Clutch lever",
+  "oem": "57620-05390",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LEVER, CLUTCH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0933",
+  "cat": "engine",
+  "name": "Adjuster",
+  "oem": "57441-45C00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Adjuster",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0934",
+  "cat": "engine",
+  "name": "Nut",
+  "oem": "57442-45C00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Nut",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0935",
+  "cat": "elec",
+  "name": "Switch",
+  "oem": "57560-05A00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Switch",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0936",
+  "cat": "cvt",
+  "name": "Clutch lever cover",
+  "oem": "57661-31000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "COVER, CLUTCH LEVER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0937",
+  "cat": "cvt",
+  "name": "Clutch cable boot",
+  "oem": "58273-31000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOOT, CLUTCH CABLE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0938",
+  "cat": "engine",
+  "name": "Clamp (L:120)",
+  "oem": "09407-12402",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLAMP (L:120)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0939",
+  "cat": "elec",
+  "name": "Handle switch assembly RH",
+  "oem": "37200-45C12",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SWITCH ASSY, HANDLE RH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0940",
+  "cat": "engine",
+  "name": "Handlebar",
+  "oem": "56110-05321",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HANDLEBAR",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0941",
+  "cat": "chassis",
+  "name": "Steering head cover",
+  "oem": "56170-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "COVER, STEERING HEAD",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0942",
+  "cat": "engine",
+  "name": "Pin",
+  "oem": "09200-06004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PIN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0943",
+  "cat": "engine",
+  "name": "Clamp NO.1",
+  "oem": "58626-37400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLAMP, NO.1",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0944",
+  "cat": "engine",
+  "name": "Clamp NO.2",
+  "oem": "58285-05351",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLAMP, NO.2",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0945",
+  "cat": "control",
+  "name": "Throttle cable assembly",
+  "oem": "58300-05320",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CABLE ASSY, THROTTLE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0946",
+  "cat": "engine",
+  "name": "Rim",
+  "oem": "35111-44250",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RIM",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0947",
+  "cat": "engine",
+  "name": "Ring",
+  "oem": "35127-29610",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Ring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0948",
+  "cat": "engine",
+  "name": "Cover",
+  "oem": "35173-29610",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Cover",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0949",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "35136-29610",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Screw",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0950",
+  "cat": "engine",
+  "name": "Adjuster screw",
+  "oem": "35151-31610",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SCREW, ADJUSTER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0951",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "35154-33630",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0952",
+  "cat": "engine",
+  "name": "Nut",
+  "oem": "35152-15611",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Nut",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0953",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "35128-29611",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0954",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "02122-05127",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SCREW",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0955",
+  "cat": "engine",
+  "name": "Headlamp lead wire",
+  "oem": "36853-30500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LEAD WIRE, HEADLAMP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0956",
+  "cat": "engine",
+  "name": "Front side reflex reflector",
+  "oem": "35950-49080",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "REFLEX REFLECTOR, FRONT SIDE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0957",
+  "cat": "engine",
+  "name": "Headlamp housing",
+  "oem": "51810-44201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HOUSING, HEADLAMP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0958",
+  "cat": "engine",
+  "name": "Bolt",
+  "oem": "01264-08207",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0959",
+  "cat": "engine",
+  "name": "Housing spacer",
+  "oem": "51821-36200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER, HOUSING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0960",
+  "cat": "chassis",
+  "name": "Housing cushion",
+  "oem": "51827-27302",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION, HOUSING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0961",
+  "cat": "engine",
+  "name": "Housing molding",
+  "oem": "94631-33C01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "MOLDING, HOUSING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0962",
+  "cat": "body",
+  "name": "Front Fender",
+  "oem": "53110-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Fender, Front",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0963",
+  "cat": "elec",
+  "name": "Stator Assy",
+  "oem": "32101-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Stator Assy",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0964",
+  "cat": "elec",
+  "name": "Flywheel rotor",
+  "oem": "32102-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "ROTOR, FLYWHEEL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0965",
+  "cat": "elec",
+  "name": "Key",
+  "oem": "08341-31039",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "KEY",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0966",
+  "cat": "engine",
+  "name": "Exhaust Pipe Gasket",
+  "oem": "14181-18C00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Gasket, Exhaust Pipe",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0967",
+  "cat": "engine",
+  "name": "Engine oil pump assembly",
+  "oem": "16400-05201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PUMP ASSY, ENGINE OIL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0968",
+  "cat": "cvt",
+  "name": "Driven gear (NT:30)",
+  "oem": "16331-05200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GEAR, DRIVEN (NT:30)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0969",
+  "cat": "engine",
+  "name": "Pin",
+  "oem": "09261-02008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PIN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0970",
+  "cat": "engine",
+  "name": "Engine oil strainer",
+  "oem": "16520-05202",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "STRAINER, ENGINE OIL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0971",
+  "cat": "engine",
+  "name": "Oil strainer cap",
+  "oem": "16523-05200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CAP, OIL STRAINER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0972",
+  "cat": "engine",
+  "name": "O ring (D:2.4,ID:60.5)",
+  "oem": "09280-60005",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING (D:2.4,ID:60.5)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0974",
+  "cat": "engine",
+  "name": "O ring (D:1.9,ID:13)",
+  "oem": "09280-13004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING (D:1.9,ID:13)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0975",
+  "cat": "engine",
+  "name": "Oil filter cap",
+  "oem": "16512-05212",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CAP, OIL FILTER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0976",
+  "cat": "engine",
+  "name": "O ring (D:2.4,ID:52.6)",
+  "oem": "09280-54001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING (D:2.4,ID:52.6)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0977",
+  "cat": "engine",
+  "name": "Nut",
+  "oem": "08313-10067",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0978",
+  "cat": "engine",
+  "name": "Rear combination lamp unit",
+  "oem": "35720-38330-999",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LAMP UNIT, REAR COMBINATION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0979",
+  "cat": "engine",
+  "name": "Lens",
+  "oem": "35712-49130",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LENS",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0980",
+  "cat": "engine",
+  "name": "Gasket",
+  "oem": "35713-49130",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Gasket",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0981",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "35723-44130",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Screw",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0982",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "02112-05167",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Screw",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0983",
+  "cat": "engine",
+  "name": "Spacer",
+  "oem": "35766-39210",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spacer",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0984",
+  "cat": "elec",
+  "name": "Bulb (12V,23/8W)",
+  "oem": "09471-12035",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BULB (12V,23/8W)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0985",
+  "cat": "engine",
+  "name": "Bracket assembly",
+  "oem": "35730-49130",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BRACKET ASSY",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0986",
+  "cat": "chassis",
+  "name": "Cushion",
+  "oem": "35765-22210",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0987",
+  "cat": "engine",
+  "name": "Spacer",
+  "oem": "35766-37120",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spacer",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0988",
+  "cat": "engine",
+  "name": "Bolt",
+  "oem": "09116-06093",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0989",
+  "cat": "engine",
+  "name": "Lead wire grommet",
+  "oem": "09308-09004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GROMMET, LEAD WIRE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0990",
+  "cat": "body",
+  "name": "Rear fender front body",
+  "oem": "63112-05302",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BODY, REAR FENDER, FRONT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0991",
+  "cat": "body",
+  "name": "Cushion",
+  "oem": "09320-06504",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0992",
+  "cat": "body",
+  "name": "Rear bolt",
+  "oem": "01580-08257",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT, REAR",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0993",
+  "cat": "chassis",
+  "name": "Rear swinging arm assembly",
+  "oem": "61000-05300-019",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SWINGING ARM ASSY, REAR",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0994",
+  "cat": "chassis",
+  "name": "Bush",
+  "oem": "61261-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Bush",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0995",
+  "cat": "chassis",
+  "name": "Pivot spacer",
+  "oem": "61251-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER, PIVOT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0996",
+  "cat": "chassis",
+  "name": "Oil seal",
+  "oem": "09286-20001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "OIL SEAL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0997",
+  "cat": "chassis",
+  "name": "Washer",
+  "oem": "08211-14341",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0998",
+  "cat": "chassis",
+  "name": "Pivot cover",
+  "oem": "61262-45002",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "COVER, PIVOT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r0999",
+  "cat": "chassis",
+  "name": "Pivot Shaft",
+  "oem": "61211-05302",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Shaft, Pivot",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1000",
+  "cat": "chassis",
+  "name": "Cushion",
+  "oem": "09320-08020",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1001",
+  "cat": "chassis",
+  "name": "Chain touch defense buffer",
+  "oem": "61273-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BUFFER, CHAIN TOUCH DEFENSE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1002",
+  "cat": "chassis",
+  "name": "Rear torque link (BLACK)",
+  "oem": "64310-05300-019",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TORQUE LINK, REAR (BLACK)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1003",
+  "cat": "chassis",
+  "name": "Front bolt (8X22.5)",
+  "oem": "09111-08012",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT, FRONT (8X22.5)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1004",
+  "cat": "chassis",
+  "name": "Rear bolt (8X26.5)",
+  "oem": "09111-08013",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT, REAR (8X26.5)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1005",
+  "cat": "chassis",
+  "name": "Lock Washer",
+  "oem": "09162-08008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Lock Washer",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1006",
+  "cat": "chassis",
+  "name": "Nut",
+  "oem": "09140-08008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1007",
+  "cat": "chassis",
+  "name": "Rear wheel (2.15X16) (BLACK)",
+  "oem": "64150-38300-291",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WHEEL, REAR (2.15X16)(BLACK)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1008",
+  "cat": "brake",
+  "name": "Rear brake anchor panel",
+  "oem": "64210-39104",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PANEL, REAR BRAKE ANCHOR",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1010",
+  "cat": "brake",
+  "name": "Brake cam",
+  "oem": "54441-29305",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CAME, BRAKE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1011",
+  "cat": "chassis",
+  "name": "O ring (D:2.5,ID:13.8)",
+  "oem": "09280-14011",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING (D:2.5,ID:13.8)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1012",
+  "cat": "chassis",
+  "name": "Washer (14.5X22X1.6)",
+  "oem": "09160-14055",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER (14.5X22X1.6)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1013",
+  "cat": "brake",
+  "name": "Rear brake cam lever",
+  "oem": "64451-48000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LEVER, REAR BRAKE CAME",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1014",
+  "cat": "chassis",
+  "name": "Mounting drum",
+  "oem": "64610-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "DRUM, MOUNTING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1015",
+  "cat": "chassis",
+  "name": "Rear hub shock absorber",
+  "oem": "64651-38300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SHOCK ABSORBER, REAR HUB",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1016",
+  "cat": "chassis",
+  "name": "Drum retainer",
+  "oem": "64733-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RETAINER, DRUM",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1017",
+  "cat": "chassis",
+  "name": "Rear Axle",
+  "oem": "64711-48001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Axle, Rear",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1018",
+  "cat": "chassis",
+  "name": "Spacer LH (15X28X19)",
+  "oem": "09180-15042",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER, LH (15X28X19)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1019",
+  "cat": "chassis",
+  "name": "Nut",
+  "oem": "09141-14001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1020",
+  "cat": "chassis",
+  "name": "Spacer RH (15.2X23X33)",
+  "oem": "09180-15002",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER, RH (15.2X23X33)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1021",
+  "cat": "chassis",
+  "name": "Spacer (15.3X21.7X63)",
+  "oem": "09180-15011",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER (15.3X21.7X63)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1022",
+  "cat": "chassis",
+  "name": "Bearing RH",
+  "oem": "08144-63027",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BEARING, RH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1023",
+  "cat": "chassis",
+  "name": "Bearing LH",
+  "oem": "08143-62027",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BEARING, LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1024",
+  "cat": "chassis",
+  "name": "Oil seal (28X47X7)",
+  "oem": "09285-28001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "OIL SEAL (28X47X7)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1025",
+  "cat": "chassis",
+  "name": "Bearing (20X47X14)",
+  "oem": "09262-20069",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BEARING (20X47X14)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1026",
+  "cat": "drive",
+  "name": "Chain adjuster",
+  "oem": "61410-36002",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "ADJUSTER, CHAIN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1027",
+  "cat": "chassis",
+  "name": "Bolt (8X50)",
+  "oem": "09104-08034",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT (8X50)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1028",
+  "cat": "chassis",
+  "name": "Nut",
+  "oem": "08310-00087",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1030",
+  "cat": "chassis",
+  "name": "Bolt",
+  "oem": "09119-08043",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1031",
+  "cat": "chassis",
+  "name": "Washer",
+  "oem": "09169-08012",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1033",
+  "cat": "chassis",
+  "name": "Inner tube assembly",
+  "oem": "65200-26700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TUBE ASSY, INNER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1034",
+  "cat": "body",
+  "name": "Seat assembly (BLACK)",
+  "oem": "45100-05321-48H",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SEAT ASSY (BLACK)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1035",
+  "cat": "body",
+  "name": "Cushion",
+  "oem": "09321-08009",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1036",
+  "cat": "brake",
+  "name": "Rear brake rod assembly",
+  "oem": "43300-26501",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "ROD ASSY, REAR BRAKE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1037",
+  "cat": "body",
+  "name": "Spring",
+  "oem": "09440-09004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1038",
+  "cat": "body",
+  "name": "Pin",
+  "oem": "09209-11002",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Pin",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1039",
+  "cat": "body",
+  "name": "Pin",
+  "oem": "09200-06013",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Pin",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1040",
+  "cat": "elec",
+  "name": "Speedometer (MILE/KILO)",
+  "oem": "34110-05310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPEEDOMETER (MILE/KILO)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1041",
+  "cat": "elec",
+  "name": "Speedometer socket",
+  "oem": "34173-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SOCKET, SPEEDOMETER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1042",
+  "cat": "elec",
+  "name": "Tachometer socket",
+  "oem": "34273-05320",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SOCKET, TACHOMETER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1043",
+  "cat": "elec",
+  "name": "Bulb (12V 3.4W)",
+  "oem": "09471-12082",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BULB (12V 3.4W)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1044",
+  "cat": "elec",
+  "name": "Meter bracket",
+  "oem": "34950-05320",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BRACKET, METER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1045",
+  "cat": "elec",
+  "name": "Speedometer under cover",
+  "oem": "34193-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "UNDER COVER, SPEEDOMETER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1046",
+  "cat": "elec",
+  "name": "Tachometer under cover",
+  "oem": "34293-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "UNDER COVER, TACHOMETER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1047",
+  "cat": "elec",
+  "name": "Cushion",
+  "oem": "34956-28011",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1048",
+  "cat": "elec",
+  "name": "Washer",
+  "oem": "09160-05013",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1049",
+  "cat": "elec",
+  "name": "Spacer",
+  "oem": "34187-28310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1050",
+  "cat": "elec",
+  "name": "Cushion",
+  "oem": "34189-28310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1051",
+  "cat": "elec",
+  "name": "Washer",
+  "oem": "09160-05024",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1052",
+  "cat": "elec",
+  "name": "Pilot Box",
+  "oem": "36380-05320",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Pilot Box",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1053",
+  "cat": "elec",
+  "name": "Pilot Box Case",
+  "oem": "36381-05320",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Case, Pilot Box",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1054",
+  "cat": "elec",
+  "name": "Gear position indicator",
+  "oem": "36453-05320",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "INDICATOR, GEAR POSITION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1055",
+  "cat": "elec",
+  "name": "Bulb (14V,1.1W)",
+  "oem": "09471-12071",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BULB (14V,1.1W)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1056",
+  "cat": "elec",
+  "name": "Cushion",
+  "oem": "34955-28010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1057",
+  "cat": "elec",
+  "name": "Lower Cover",
+  "oem": "36383-05320",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Cover, Lower",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1058",
+  "cat": "elec",
+  "name": "Screw",
+  "oem": "03112-04163",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SCREW",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1059",
+  "cat": "elec",
+  "name": "Washer",
+  "oem": "08322-01047",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1060",
+  "cat": "control",
+  "name": "Speedometer cable assembly",
+  "oem": "34910-05310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CABLE ASSY, SPEEDOMETER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1061",
+  "cat": "control",
+  "name": "Tachometer cable assembly",
+  "oem": "34940-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CABLE ASSY, TACHOMETER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1062",
+  "cat": "body",
+  "name": "Center stand",
+  "oem": "42100-05303",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "STAND, CENTER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1063",
+  "cat": "body",
+  "name": "Cushion",
+  "oem": "09321-10001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1064",
+  "cat": "body",
+  "name": "Prop stand",
+  "oem": "42310-053F0",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "STAND, PROP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1065",
+  "cat": "body",
+  "name": "Inner spring",
+  "oem": "09443-12025",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING, INNER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1066",
+  "cat": "body",
+  "name": "Outer spring",
+  "oem": "09443-19006",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING, OUTER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1067",
+  "cat": "body",
+  "name": "Bolt",
+  "oem": "09111-10047",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1068",
+  "cat": "body",
+  "name": "Nut",
+  "oem": "09159-10027",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1069",
+  "cat": "body",
+  "name": "Spring",
+  "oem": "09443-14015",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1070",
+  "cat": "body",
+  "name": "Spacer",
+  "oem": "43231-05302",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1071",
+  "cat": "body",
+  "name": "Bolt",
+  "oem": "09116-10121",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1072",
+  "cat": "body",
+  "name": "Bolt",
+  "oem": "09100-06009",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1073",
+  "cat": "body",
+  "name": "Spring tube",
+  "oem": "43261-17C00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "TUBE, SPRING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1074",
+  "cat": "elec",
+  "name": "Starter idle gear",
+  "oem": "12611-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "GEAR, STARTER IDLE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1075",
+  "cat": "engine",
+  "name": "Pin",
+  "oem": "09206-13003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PIN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1076",
+  "cat": "engine",
+  "name": "Spacer",
+  "oem": "09180-13006",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1077",
+  "cat": "engine",
+  "name": "Roller",
+  "oem": "09261-10003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "ROLLER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1078",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "09440-03004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1079",
+  "cat": "engine",
+  "name": "Piece",
+  "oem": "12633-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PIECE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1080",
+  "cat": "chassis",
+  "name": "Bearing (22X28X16)",
+  "oem": "09263-22031",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BEARING (22X28X16)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1081",
+  "cat": "engine",
+  "name": "Shim",
+  "oem": "12649-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SHIM",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1082",
+  "cat": "engine",
+  "name": "Armature",
+  "oem": "31310-11D00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "ARMATURE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1083",
+  "cat": "engine",
+  "name": "Commutator end frame assembly",
+  "oem": "31175-42A01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "FRAME ASSY, COMMUTATOR,END",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1084",
+  "cat": "engine",
+  "name": "Brush",
+  "oem": "31132-32C10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BRUSH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1085",
+  "cat": "engine",
+  "name": "Brush sub assembly",
+  "oem": "31130-32C20",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BRUSH SUB ASSY",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1086",
+  "cat": "engine",
+  "name": "Brush holder",
+  "oem": "31133-32C10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HOLDER, BRUSH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1087",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "31135-32C10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Spring",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1088",
+  "cat": "engine",
+  "name": "Bolt",
+  "oem": "31281-32C10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Bolt",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1089",
+  "cat": "engine",
+  "name": "O ring",
+  "oem": "31156-38300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1090",
+  "cat": "engine",
+  "name": "O ring",
+  "oem": "31264-32C10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1091",
+  "cat": "engine",
+  "name": "Shim",
+  "oem": "31361-38300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SHIM",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1092",
+  "cat": "engine",
+  "name": "Lock Plate",
+  "oem": "31361-32C10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Plate, Lock",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1093",
+  "cat": "engine",
+  "name": "Bracket",
+  "oem": "31150-06C00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Bracket",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1094",
+  "cat": "engine",
+  "name": "O ring (D:3,ID:24.5)",
+  "oem": "09280-24003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING (D:3,ID:24.5)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1095",
+  "cat": "engine",
+  "name": "Screw",
+  "oem": "09137-05004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SCREW",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1096",
+  "cat": "chassis",
+  "name": "Steering stem",
+  "oem": "51410-11311",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "STEM, STEERING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1097",
+  "cat": "chassis",
+  "name": "Outer race",
+  "oem": "51621-33001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RACE, OUTER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1098",
+  "cat": "chassis",
+  "name": "Steering stem head (BLACK)",
+  "oem": "51311-11300-291",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HEAD, STEERING STEM (BLACK)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1099",
+  "cat": "chassis",
+  "name": "Washer",
+  "oem": "51356-22012",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1100",
+  "cat": "chassis",
+  "name": "Bolt",
+  "oem": "51351-29400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1101",
+  "cat": "chassis",
+  "name": "Handle holder (BLACK)",
+  "oem": "56211-29320-291",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HOLDER, HANDLE (BLACK)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1102",
+  "cat": "chassis",
+  "name": "Bolt",
+  "oem": "01254-08357",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1103",
+  "cat": "chassis",
+  "name": "Bolt",
+  "oem": "01500-10407",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1104",
+  "cat": "chassis",
+  "name": "Lock Washer",
+  "oem": "08321-01107",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Lock Washer",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1105",
+  "cat": "chassis",
+  "name": "Bolt",
+  "oem": "51451-28012",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BOLT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1106",
+  "cat": "chassis",
+  "name": "Lock Washer",
+  "oem": "08321-01127",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Lock Washer",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1107",
+  "cat": "chassis",
+  "name": "Headlamp bracket RH",
+  "oem": "51530-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BRACKET, HEADLAMP RH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1108",
+  "cat": "chassis",
+  "name": "Headlamp bracket LH",
+  "oem": "51540-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BRACKET, HEADLAMP LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1109",
+  "cat": "chassis",
+  "name": "Bracket cushion",
+  "oem": "51553-11300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION, BRACKET",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1110",
+  "cat": "chassis",
+  "name": "Steering stem cover",
+  "oem": "51871-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "COVER, STEERING STEM",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1111",
+  "cat": "body",
+  "name": "Cover emblem",
+  "oem": "68211-38300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "EMBLEM, COVER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1112",
+  "cat": "chassis",
+  "name": "Steering stem nut",
+  "oem": "51631-28000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT, STEERING STEM",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1113",
+  "cat": "chassis",
+  "name": "Dust seal",
+  "oem": "51643-25001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "DUST SEAL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1114",
+  "cat": "chassis",
+  "name": "Outer upper race",
+  "oem": "51621-28000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RACE, OUTER UPPER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1115",
+  "cat": "chassis",
+  "name": "Inner upper race",
+  "oem": "51611-20002",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RACE, INNER UPPER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1116",
+  "cat": "chassis",
+  "name": "Inner lower race",
+  "oem": "51611-33002",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RACE, INNER LOWER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1117",
+  "cat": "chassis",
+  "name": "Upper steel ball",
+  "oem": "06111-06003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "STEEL BALL, UPPER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1118",
+  "cat": "chassis",
+  "name": "Lower steel ball",
+  "oem": "06111-08003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "STEEL BALL, LOWER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1119",
+  "cat": "chassis",
+  "name": "Steering lock assembly",
+  "oem": "51910-25311",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LOCK ASSY, STEERING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1120",
+  "cat": "engine",
+  "name": "Countershaft (NT:11)",
+  "oem": "24120-05810",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "COUNTERSHAFT (NT:11)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1121",
+  "cat": "engine",
+  "name": "Bush",
+  "oem": "24125-38201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BUSH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1122",
+  "cat": "engine",
+  "name": "Circlip",
+  "oem": "09380-20009",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CIRCLIP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1123",
+  "cat": "chassis",
+  "name": "Bearing LH",
+  "oem": "08123-60027",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BEARING, LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1124",
+  "cat": "chassis",
+  "name": "Bearing holder",
+  "oem": "24741-05200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HOLDER, BEARING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1125",
+  "cat": "engine",
+  "name": "Driveshaft",
+  "oem": "24130-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "DRIVESHAFT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1126",
+  "cat": "engine",
+  "name": "Washer",
+  "oem": "08211-15251",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1127",
+  "cat": "chassis",
+  "name": "Bearing (15X19X7.8)",
+  "oem": "09263-15023",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BEARING (15X19X7.8)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1128",
+  "cat": "engine",
+  "name": "Washer",
+  "oem": "09167-20011",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1129",
+  "cat": "engine",
+  "name": "Washer",
+  "oem": "24359-05200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1130",
+  "cat": "chassis",
+  "name": "Wheel",
+  "oem": "24421-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WHEEL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1131",
+  "cat": "chassis",
+  "name": "Bearing RH (15X33X12)",
+  "oem": "09263-15024",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BEARING, RH (15X33X12)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1132",
+  "cat": "engine",
+  "name": "Oil seal LH",
+  "oem": "09283-27010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "OIL SEAL, LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1133",
+  "cat": "engine",
+  "name": "Washer",
+  "oem": "08211-15201",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1135",
+  "cat": "engine",
+  "name": "Spacer",
+  "oem": "27531-05200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1136",
+  "cat": "engine",
+  "name": "O ring (D:2.40,ID:19)",
+  "oem": "09280-19005",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "O RING (D:2.40,ID:19)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1137",
+  "cat": "engine",
+  "name": "Nut",
+  "oem": "09140-16017",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1138",
+  "cat": "engine",
+  "name": "Washer (18X38X0.8)",
+  "oem": "09167-20012",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "WASHER (18X38X0.8)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1140",
+  "cat": "engine",
+  "name": "Chain joint (RK)",
+  "oem": "27620-40220",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "JOINT, CHAIN (RK)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1141",
+  "cat": "engine",
+  "name": "Front turn signal lamp",
+  "oem": "35603-47230-999",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LAMP, FRONT TURN SIGNAL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1142",
+  "cat": "engine",
+  "name": "Lens",
+  "oem": "35612-28620",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LENS",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1143",
+  "cat": "engine",
+  "name": "Gasket",
+  "oem": "35613-28620",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Gasket",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1144",
+  "cat": "engine",
+  "name": "Gasket",
+  "oem": "35627-43010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Gasket",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1145",
+  "cat": "engine",
+  "name": "Stay cover",
+  "oem": "35617-47230",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "COVER, STAY",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1146",
+  "cat": "chassis",
+  "name": "Cushion",
+  "oem": "35668-47290",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1147",
+  "cat": "elec",
+  "name": "Bulb (12V,23W)",
+  "oem": "09471-12006",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BULB (12V,23W)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1148",
+  "cat": "engine",
+  "name": "Spacer",
+  "oem": "35695-32401",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPACER",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1149",
+  "cat": "chassis",
+  "name": "Cushion",
+  "oem": "35690-32200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1150",
+  "cat": "engine",
+  "name": "Nut",
+  "oem": "08310-00107",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "NUT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1151",
+  "cat": "engine",
+  "name": "Earth lead wire",
+  "oem": "36660-33000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LEAD WIRE, EARTH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1152",
+  "cat": "engine",
+  "name": "Rear turn signal lamp",
+  "oem": "35603-45230",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LAMP, REAR TURN SIGNAL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1153",
+  "cat": "engine",
+  "name": "Stay cover",
+  "oem": "35657-45230",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "COVER, STAY",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1154",
+  "cat": "chassis",
+  "name": "Cushion",
+  "oem": "09320-15004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CUSHION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1155",
+  "cat": "engine",
+  "name": "Earth lead wire",
+  "oem": "36862-44000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LEAD WIRE, EARTH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1156",
+  "cat": "engine",
+  "name": "Rear bracket RH",
+  "oem": "35621-38300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BRACKET, REAR RH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1157",
+  "cat": "engine",
+  "name": "Rear bracket LH",
+  "oem": "35641-38300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BRACKET, REAR LH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1158",
+  "cat": "elec",
+  "name": "Turn signal relay",
+  "oem": "38610-31X50",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RELAY, TURN SIGNAL",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1159",
+  "cat": "elec",
+  "name": "Wiring Harness",
+  "oem": "36610-053C0",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "Wiring Harness",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1160",
+  "cat": "elec",
+  "name": "Fuse (15A)",
+  "oem": "09481-15001",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "FUSE (15A)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1161",
+  "cat": "engine",
+  "name": "Clamp",
+  "oem": "09407-05403",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLAMP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1162",
+  "cat": "engine",
+  "name": "Clamp (L:125)",
+  "oem": "09407-14403",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLAMP (L:125)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1163",
+  "cat": "engine",
+  "name": "Clamp (L:250)",
+  "oem": "09407-25401",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLAMP (L:250)",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1164",
+  "cat": "cvt",
+  "name": "Clutch cable clamp",
+  "oem": "36651-05301",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "CLAMP, CLUTCH CABLE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1165",
+  "cat": "elec",
+  "name": "Ignition switch assembly",
+  "oem": "37110-33021",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SWITCH ASSY, IGNITION",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1166",
+  "cat": "elec",
+  "name": "Rear brake lamp switch",
+  "oem": "37740-31D00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SWITCH, REAR BRAKE LAMP",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1167",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "09443-06078",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SPRING",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1168",
+  "cat": "elec",
+  "name": "Side stand switch assembly",
+  "oem": "37840-11X50",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "SWITCH ASSY, SIDE STAND",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1169",
+  "cat": "engine",
+  "name": "Protector",
+  "oem": "37841-14D00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "PROTECTOR",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1170",
+  "cat": "elec",
+  "name": "Side stand relay assembly",
+  "oem": "38740-24X50",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "RELAY ASSY, SIDE STAND",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1171",
+  "cat": "elec",
+  "name": "Relay bracket",
+  "oem": "38741-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "BRACKET, RELAY",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1172",
+  "cat": "elec",
+  "name": "Horn",
+  "oem": "38500-38361",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HORN",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1173",
+  "cat": "engine",
+  "name": "Blank opt key",
+  "oem": "37146-49300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "KEY, BLANK OPT",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1174",
+  "cat": "cvt",
+  "name": "Clutch switch lead wire",
+  "oem": "36852-05300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "LEAD WIRE, CLUTCH SWITCH",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1175",
+  "cat": "elec",
+  "name": "Fuse case holder",
+  "oem": "36791-46700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "suzuki-gn125"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "VERIFY: Suzuki GN125E (1997) catalogue; GN125H may differ",
+  "catalogue_name": "HOLDER, FUSE CASE",
+  "askPrice": true,
+  "confirmed": "verify",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1176",
+  "cat": "engine",
+  "name": "Cylinder head cover",
+  "oem": "12301-GB6-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COVER, CYLINDER HEAD",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1177",
+  "cat": "engine",
+  "name": "Right cylinder head side cover",
+  "oem": "12331-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COVER, R. CYLINDER HEAD SIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1178",
+  "cat": "engine",
+  "name": "Left cylinder head side cover",
+  "oem": "12341-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COVER, L. CYLINDER HEAD SIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1180",
+  "cat": "engine",
+  "name": "Cylinder head cover gasket",
+  "oem": "12391-GW8-680",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GASKET, CYLINDER HEAD COV",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1181",
+  "cat": "engine",
+  "name": "Right cylinder head side cover gasket",
+  "oem": "12394-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JOINT DE COUVERCLE LATERAL CULASSED.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1182",
+  "cat": "engine",
+  "name": "Left cylinder head side cover gasket",
+  "oem": "12395-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JOINT DE COUVERCLE LATERAL CULASSEG.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1183",
+  "cat": "engine",
+  "name": "Cap nut 7MM",
+  "oem": "90201-GF6-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, CAP, 7MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1184",
+  "cat": "engine",
+  "name": "Sealing washer 7MM",
+  "oem": "90442-GF6-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, SEALING, 7MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1185",
+  "cat": "engine",
+  "name": "Sealing washer A 7MM",
+  "oem": "90443-GF6-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER A, SEALING, 7MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1186",
+  "cat": "engine",
+  "name": "Sealing washer 12MM",
+  "oem": "90461-357-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, SEALING, 12MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1187",
+  "cat": "engine",
+  "name": "O-ring 30.8X3.2",
+  "oem": "91302-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 30.8X3.2",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1188",
+  "cat": "engine",
+  "name": "Flange bolt 6X110",
+  "oem": "95701-0611000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X110",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1191",
+  "cat": "engine",
+  "name": "Spark plug (U20FS-U) (DENSO)",
+  "oem": "98056-56723",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLUG, SPARK (U20FS-U) (DE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1192",
+  "cat": "engine",
+  "name": "Spark plug (CR7HSA) (NGK)",
+  "oem": "98056-57713",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLUG, SPARK (CR7HSA) (NGK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1193",
+  "cat": "engine",
+  "name": "Spark plug (U22FS-U) (DENSO)",
+  "oem": "98056-57723",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLUG, SPARK (U22FS-U) (DE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1194",
+  "cat": "engine",
+  "name": "Cylinder head assembly",
+  "oem": "12200-KFL-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "HEAD COMP., CYLINDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1195",
+  "cat": "engine",
+  "name": "Valve guide clip",
+  "oem": "12211-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CLIP, VALVE GUIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1196",
+  "cat": "engine",
+  "name": "IN. valve guide (O.S.)",
+  "oem": "12237-KFL-305",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GUIDE, IN. VALVE (O.S.)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1197",
+  "cat": "engine",
+  "name": "Exhaust valve guide (O.S.)",
+  "oem": "12245-KFL-305",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GUIDE DE SOUPAPE D'ECHAPPEMENT(O.S.)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1198",
+  "cat": "engine",
+  "name": "Cylinder gasket H",
+  "oem": "12251-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GASKET, CYLINDER H",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1199",
+  "cat": "engine",
+  "name": "Insulator gasket",
+  "oem": "16201-KEV-750",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GASKET, INSULATOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1200",
+  "cat": "engine",
+  "name": "Carburetor insulator",
+  "oem": "16211-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "INSULATOR, CARBURETOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1201",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "16211-051-690",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1202",
+  "cat": "engine",
+  "name": "Air intake hose",
+  "oem": "17111-KFV-690",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "HOSE, AIR INTAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1203",
+  "cat": "engine",
+  "name": "Flange bolt 6X28 (NSHF)",
+  "oem": "90004-GHB-680",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X28 (NSHF)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1204",
+  "cat": "engine",
+  "name": "Stud bolt 6X32",
+  "oem": "90033-041-020",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, STUD, 6X32",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1205",
+  "cat": "engine",
+  "name": "Spl flange bolt 6",
+  "oem": "90081-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, SPL FLANGE 6",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1206",
+  "cat": "engine",
+  "name": "O-ring 27X2.0 (ARAI)",
+  "oem": "91301-GK4-871",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 27X2.0 (ARAI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1207",
+  "cat": "engine",
+  "name": "O-ring 25X2.4",
+  "oem": "91304-GB1-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 25X2.4",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1209",
+  "cat": "engine",
+  "name": "Front EX. camshaft assembly",
+  "oem": "14100-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAMSHAFT COMP., FR. EX.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1210",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "14150-GN5-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1211",
+  "cat": "engine",
+  "name": "Valve rocker arm",
+  "oem": "14431-GN5-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ARM, VALVE ROCKER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1212",
+  "cat": "engine",
+  "name": "Valve rocker arm shaft",
+  "oem": "14451-035-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SHAFT, VALVE ROCKER ARM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1213",
+  "cat": "engine",
+  "name": "IN. valve",
+  "oem": "14711-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "VALVE, IN.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1214",
+  "cat": "engine",
+  "name": "EX. valve",
+  "oem": "14721-GF6-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "VALVE, EX.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1215",
+  "cat": "engine",
+  "name": "Valve outer spring (NIPPON)",
+  "oem": "14751-GN5-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, VALVE OUTER (NIPP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1216",
+  "cat": "engine",
+  "name": "Valve inner spring (NIPPON)",
+  "oem": "14761-GN5-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, VALVE INNER (NIPP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1218",
+  "cat": "engine",
+  "name": "Valve spring outer seat",
+  "oem": "14775-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SEAT, VALVE SPRING OUTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1219",
+  "cat": "engine",
+  "name": "Valve spring inner seat",
+  "oem": "14776-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SEAT, VALVE SPRING INNER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1221",
+  "cat": "engine",
+  "name": "Tappet adjusting screw",
+  "oem": "90012-333-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, TAPPET ADJUSTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1224",
+  "cat": "engine",
+  "name": "Cam sprocket (32T)",
+  "oem": "14321-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPROCKET, CAM (32T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1225",
+  "cat": "engine",
+  "name": "Cam chain (88L) (DAIDO)",
+  "oem": "14401-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CHAINE DE CAMES (88L) (DAIDO)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1226",
+  "cat": "engine",
+  "name": "Cam chain tensioner arm assembly",
+  "oem": "14500-035-020",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ARM COMP., CAM CHAIN TENS",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1227",
+  "cat": "engine",
+  "name": "Cam chain tensioner roller",
+  "oem": "14502-086-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ROLLER, CAM CHAIN TENSION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1228",
+  "cat": "engine",
+  "name": "Cam chain tensioner pivot",
+  "oem": "14531-035-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIVOT, CAM CHAIN TENSIONE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1229",
+  "cat": "engine",
+  "name": "Cam chain tensioner spring",
+  "oem": "14541-GB4-681",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, CAM CHAIN TENSION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1230",
+  "cat": "engine",
+  "name": "Tensioner push rod assembly",
+  "oem": "14550-GB0-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ROD COMP., TENSIONER PUSH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1231",
+  "cat": "engine",
+  "name": "Cam chain tensioner head",
+  "oem": "14566-086-030",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "HEAD, CAM CHAIN TENSIONER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1232",
+  "cat": "engine",
+  "name": "Cam chain roller assembly G",
+  "oem": "14610-086-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ROLLER COMP., CAM CHAIN G",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1233",
+  "cat": "engine",
+  "name": "Guide roller pin",
+  "oem": "14615-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIN, GUIDE ROLLER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1234",
+  "cat": "engine",
+  "name": "Cam chain sprocket assembly",
+  "oem": "14670-035-030",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPROCKET COMP., CAM CHAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1235",
+  "cat": "engine",
+  "name": "Cam chain guide spindle",
+  "oem": "14675-178-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPINDLE, CAM CHAIN GUIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1236",
+  "cat": "engine",
+  "name": "Sealing bolt 14MM",
+  "oem": "90081-035-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, SEALING, 14MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1238",
+  "cat": "engine",
+  "name": "Sealing washer 14MM",
+  "oem": "90441-035-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, SEALING, 14MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1239",
+  "cat": "engine",
+  "name": "Washer 8MM",
+  "oem": "90481-035-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, 8MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1240",
+  "cat": "engine",
+  "name": "Flange bolt 6X18",
+  "oem": "95701-0601800",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X18",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1241",
+  "cat": "engine",
+  "name": "Cylinder assembly",
+  "oem": "12100-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CYLINDER COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1242",
+  "cat": "engine",
+  "name": "Cylinder gasket",
+  "oem": "12191-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GASKET, CYLINDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1243",
+  "cat": "engine",
+  "name": "Insert rubber A",
+  "oem": "12195-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RUBBER A, INSERT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1244",
+  "cat": "engine",
+  "name": "Insert rubber B",
+  "oem": "12196-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RUBBER B, INSERT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1245",
+  "cat": "engine",
+  "name": "Spl flange bolt 6",
+  "oem": "90082-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, SPL FLANGE 6",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1247",
+  "cat": "engine",
+  "name": "Right crankcase cover assembly",
+  "oem": "11330-KFV-M20",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COVER COMP., R. CRANKCASE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1248",
+  "cat": "engine",
+  "name": "Right cover protector assembly",
+  "oem": "11370-KFV-M20",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PROTECTOR COMP., R. COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1249",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "11394-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1250",
+  "cat": "engine",
+  "name": "Oil level gauge",
+  "oem": "15651-GN5-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GAUGE, OIL LEVEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1251",
+  "cat": "cvt",
+  "name": "Clutch lever assembly",
+  "oem": "22810-GN5-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "LEVER COMP., CLUTCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1252",
+  "cat": "cvt",
+  "name": "Clutch lifter plate",
+  "oem": "22823-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, CLUTCH LIFT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1253",
+  "cat": "cvt",
+  "name": "Clutch lifter assembly",
+  "oem": "22840-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "LIFTER COMP., CLUTCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1254",
+  "cat": "cvt",
+  "name": "Clutch adjusting bolt",
+  "oem": "22846-GN5-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, CLUTCH ADJUSTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1255",
+  "cat": "engine",
+  "name": "Flange bolt 6X12 (NSHF)",
+  "oem": "90004-GHB-610",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X12 (NSHF)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1256",
+  "cat": "engine",
+  "name": "Washer 8MM",
+  "oem": "90485-040-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, 8MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1257",
+  "cat": "chassis",
+  "name": "Needle bearing 1010 (NT)",
+  "oem": "91021-148-004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BEARING, NEEDLE, 1010 (NT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1258",
+  "cat": "engine",
+  "name": "Oil seal 13.8X24X",
+  "oem": "91202-KFL-841",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OIL SEAL 13.8X24X",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1259",
+  "cat": "engine",
+  "name": "O-ring 8MM",
+  "oem": "91303-001-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 8MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1261",
+  "cat": "engine",
+  "name": "Hex. nut 8MM",
+  "oem": "94030-08000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, HEX., 8MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1262",
+  "cat": "engine",
+  "name": "Flange bolt 6X40",
+  "oem": "96001-0604000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X40",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1969"
+  ]
+ },
+ {
+  "id": "r1263",
+  "cat": "engine",
+  "name": "Flange bolt 6X65",
+  "oem": "96001-0606500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X65",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1970"
+  ]
+ },
+ {
+  "id": "r1264",
+  "cat": "engine",
+  "name": "Flange bolt 6X80",
+  "oem": "96001-0608000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X80",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1911"
+  ]
+ },
+ {
+  "id": "r1265",
+  "cat": "engine",
+  "name": "Oil filter cover",
+  "oem": "15431-HF7-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COVER, OIL FILTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1266",
+  "cat": "engine",
+  "name": "Oil filter gasket",
+  "oem": "15439-HF7-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GASKET, OIL FILTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1267",
+  "cat": "cvt",
+  "name": "Clutch weight set",
+  "oem": "22535-KFL-D00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WEIGHT SET, CLUTCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1268",
+  "cat": "engine",
+  "name": "One way retainer spring",
+  "oem": "22606-GN5-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, ONE WAY RETAINER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1269",
+  "cat": "engine",
+  "name": "Primary drive plate assembly",
+  "oem": "22610-KFL-D00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE COMP., PRIMARY DRIVE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1270",
+  "cat": "engine",
+  "name": "One-way clutch inner assembly",
+  "oem": "22630-GB2-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "INNER COMP., ONE-WAY CLUT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1271",
+  "cat": "cvt",
+  "name": "Primary clutch spring",
+  "oem": "22641-KFL-D00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, PRIMARY CLUTCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1272",
+  "cat": "engine",
+  "name": "Clutch side washer (F.C.C.)",
+  "oem": "22642-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RONDELLE LATERALE D'EMBRAYAGE (F.C.C.)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1273",
+  "cat": "engine",
+  "name": "Side friction spring (F.C.C.)",
+  "oem": "22643-KFL-D00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RESSORT DE FRICTION LATERALE (F.C.C.)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1274",
+  "cat": "cvt",
+  "name": "Clutch side plate",
+  "oem": "22644-KFL-851",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, CLUTCH SIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1275",
+  "cat": "cvt",
+  "name": "Primary clutch outer assembly",
+  "oem": "22660-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OUTER ASSY., PRIMARY CLUTCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1276",
+  "cat": "cvt",
+  "name": "Clutch damper rubber",
+  "oem": "22804-GB2-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RUBBER, CLUTCH DAMPER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1277",
+  "cat": "engine",
+  "name": "Primary drive gear assembly (18T/16T)",
+  "oem": "23120-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GEAR COMP., PRIMARY DRIVE (18T/16T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1278",
+  "cat": "engine",
+  "name": "Sub gear (17T)",
+  "oem": "23122-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SUB GEAR (17T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1279",
+  "cat": "engine",
+  "name": "Spring retainer",
+  "oem": "23123-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RETAINER, SPRING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1280",
+  "cat": "engine",
+  "name": "Sub gear spring (F.C.C.)",
+  "oem": "23124-GCE-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RESSORT DE PIGNON AUXILIAIRE (F.C.C.)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1281",
+  "cat": "engine",
+  "name": "Pin (F.C.C.)",
+  "oem": "23125-GN5-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIN (F.C.C.)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1282",
+  "cat": "engine",
+  "name": "Spring collar assembly (SHOWA)",
+  "oem": "23126-GCE-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLIER COMP. DE RESSORT (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1283",
+  "cat": "engine",
+  "name": "Special flange bolt 5X8",
+  "oem": "90083-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, SPECIAL FLANGE, 5X8",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1284",
+  "cat": "engine",
+  "name": "Lock nut B 14MM",
+  "oem": "90231-198-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT B, LOCK, 14MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1285",
+  "cat": "engine",
+  "name": "Washer 30X45X0.8",
+  "oem": "90401-GB2-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, 30X45X0.8",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1286",
+  "cat": "engine",
+  "name": "Lock washer",
+  "oem": "90431-GN5-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1287",
+  "cat": "engine",
+  "name": "Lock washer B",
+  "oem": "90432-086-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER B, LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1288",
+  "cat": "engine",
+  "name": "Washer 17X23X3",
+  "oem": "90433-KW7-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RONDELLE, 17X23X3",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1289",
+  "cat": "engine",
+  "name": "Internal circlip 45MM",
+  "oem": "90455-GB2-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CIRCLIP, INTERNAL, 45MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1290",
+  "cat": "engine",
+  "name": "Snap ring 23MM",
+  "oem": "90603-PX0-A00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BAGUES DE SERRAGE, 23MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1291",
+  "cat": "engine",
+  "name": "Circlip 7MM",
+  "oem": "90605-166-720",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CIRCLIP, 7MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2023"
+  ]
+ },
+ {
+  "id": "r1292",
+  "cat": "engine",
+  "name": "Roller 5X8",
+  "oem": "91101-GB2-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ROLLER, 5X8",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1293",
+  "cat": "cvt",
+  "name": "Oil separator plate",
+  "oem": "15661-GN5-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, OIL SEPARAT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1294",
+  "cat": "cvt",
+  "name": "Clutch outer assembly (69T)",
+  "oem": "22110-KFL-D00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OUTER COMP., CLUTCH (69T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1295",
+  "cat": "cvt",
+  "name": "Clutch center",
+  "oem": "22121-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CENTER, CLUTCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1296",
+  "cat": "cvt",
+  "name": "Clutch friction disk",
+  "oem": "22201-KBW-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "DISK, CLUTCH FRICTION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1297",
+  "cat": "cvt",
+  "name": "Clutch plate",
+  "oem": "22311-KN4-680",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, CLUTCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1298",
+  "cat": "cvt",
+  "name": "Clutch pressure plate",
+  "oem": "22350-115-020",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, CLUTCH PRESSURE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1299",
+  "cat": "cvt",
+  "name": "Clutch lifter plate (F.C)",
+  "oem": "22361-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, CLUTCH LIFTER (F.C",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1300",
+  "cat": "cvt",
+  "name": "Clutch spring",
+  "oem": "22401-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, CLUTCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1301",
+  "cat": "cvt",
+  "name": "Clutch center collar",
+  "oem": "23112-GCE-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, CLUTCH CENTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1302",
+  "cat": "cvt",
+  "name": "Set ring 17MM",
+  "oem": "23217-GN5-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SET RING, 17MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1303",
+  "cat": "cvt",
+  "name": "Special flange bolt 6X2",
+  "oem": "90050-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, SPECIAL FLANGE, 6X2",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1304",
+  "cat": "cvt",
+  "name": "Lock nut 14MM",
+  "oem": "90231-087-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, LOCK, 14MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1305",
+  "cat": "cvt",
+  "name": "Thrust washer 17MM",
+  "oem": "90403-HA0-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, THRUST, 17MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1306",
+  "cat": "cvt",
+  "name": "Thrust washer 14MM",
+  "oem": "90402-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, THRUST, 14MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1307",
+  "cat": "cvt",
+  "name": "Spline washer B 17MM",
+  "oem": "90462-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER B, SPLINE, 17MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1309",
+  "cat": "cvt",
+  "name": "Radial ball bearing 620",
+  "oem": "96100-6200000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BEARING, RADIAL BALL, 620",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1310",
+  "cat": "engine",
+  "name": "Oil pump assembly",
+  "oem": "15100-GBG-931",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PUMP ASSY., OIL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1311",
+  "cat": "engine",
+  "name": "Oil pump body gasket",
+  "oem": "15119-178-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GASKET, OIL PUMP BODY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1312",
+  "cat": "engine",
+  "name": "Oil pump pivot",
+  "oem": "15384-178-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIVOT, OIL PUMP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1314",
+  "cat": "engine",
+  "name": "Pan screw 5X10",
+  "oem": "93500-050100A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, PAN, 5X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1315",
+  "cat": "engine",
+  "name": "Pan screw 6X16",
+  "oem": "93500-060160A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, PAN, 6X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1316",
+  "cat": "engine",
+  "name": "Pan screw 6X22",
+  "oem": "93500-060220A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, PAN, 6X22",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1317",
+  "cat": "engine",
+  "name": "Oil pump rotor set",
+  "oem": "15021-GF6-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ROTOR SET, OIL PUMP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1318",
+  "cat": "engine",
+  "name": "Left crankcase cover",
+  "oem": "11341-KRS-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COVER, L. CRANKCASE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1319",
+  "cat": "engine",
+  "name": "Left rear crankcase cover",
+  "oem": "11360-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COVER, L. RR. CRANKCASE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1320",
+  "cat": "engine",
+  "name": "Crank case gskt L",
+  "oem": "11395-GBJ-730",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GSKT, L CRANK CASE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1321",
+  "cat": "engine",
+  "name": "A.C. generator cord clamper",
+  "oem": "32961-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CLAMPER, A.C. GENERATOR CORD",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1322",
+  "cat": "engine",
+  "name": "Gearshift switch contact set",
+  "oem": "35759-KFL-852",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. CONTACT, COMMUTATEURCHANGEMENT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1323",
+  "cat": "engine",
+  "name": "A.C. generator cap",
+  "oem": "90084-GN5-830",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAP, A.C. GENERATOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1324",
+  "cat": "engine",
+  "name": "Cap 30MM",
+  "oem": "90087-GN5-830",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAP, 30MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1325",
+  "cat": "engine",
+  "name": "Clip 4X50",
+  "oem": "90601-KJ9-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CLIP, 4X50",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1326",
+  "cat": "engine",
+  "name": "O-ring 27X2 (ARAI)",
+  "oem": "91301-028-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 27X2 (ARAI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1327",
+  "cat": "engine",
+  "name": "O-ring 13.8X2.5",
+  "oem": "91303-377-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 13.8X2.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1328",
+  "cat": "engine",
+  "name": "Flange bolt 6X16",
+  "oem": "96001-0601600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r1950"
+  ]
+ },
+ {
+  "id": "r1329",
+  "cat": "engine",
+  "name": "Flange bolt 6X20",
+  "oem": "96001-0602000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1330",
+  "cat": "engine",
+  "name": "Flange bolt 6X32",
+  "oem": "96001-0603200",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X32",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1331",
+  "cat": "engine",
+  "name": "Flange bolt 6X50",
+  "oem": "96001-0605000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X50",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1332",
+  "cat": "engine",
+  "name": "Flange bolt 6X70",
+  "oem": "96001-0607000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X70",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1333",
+  "cat": "cvt",
+  "name": "Clutch outer assembly",
+  "oem": "31110-KFV-M21",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OUTER COMP., CLUTCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1334",
+  "cat": "elec",
+  "name": "Stator assembly (HITACHI)",
+  "oem": "31120-KRS-931",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "STATOR COMP. (HITACHI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1335",
+  "cat": "elec",
+  "name": "A.C. generator clamper C",
+  "oem": "31141-141-860",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CLAMPER, A.C. GENERATOR C",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1336",
+  "cat": "elec",
+  "name": "Washer 10MM",
+  "oem": "90410-HC4-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, 10MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1337",
+  "cat": "elec",
+  "name": "Hex. bolt 5X6",
+  "oem": "93301-050060H",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, HEX., 5X6",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1338",
+  "cat": "elec",
+  "name": "Hex. bolt 5X10",
+  "oem": "93301-050100H",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, HEX., 5X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1339",
+  "cat": "elec",
+  "name": "Flange nut 10MM",
+  "oem": "94050-10000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, FLANGE, 10MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1341",
+  "cat": "engine",
+  "name": "Oil separate plate",
+  "oem": "11321-179-710",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, OIL SEPARATE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1342",
+  "cat": "engine",
+  "name": "Starting chain (DID25H-6)",
+  "oem": "28101-GB4-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CHAIN, STARTING (DID25H-6",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1343",
+  "cat": "engine",
+  "name": "Starting chain (BS25H-62)",
+  "oem": "28101-GB4-702",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CHAIN, STARTING (BS25H-62",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1344",
+  "cat": "elec",
+  "name": "Starter chain guide",
+  "oem": "28102-GB4-700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GUIDE, STARTER CHAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1345",
+  "cat": "elec",
+  "name": "Starter chain protector",
+  "oem": "28103-GB4-700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PROTECTOR, STARTER CHAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1346",
+  "cat": "engine",
+  "name": "Starting sprocket assembly (41T)",
+  "oem": "28110-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPROCKET COMP., STARTING (41T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1347",
+  "cat": "engine",
+  "name": "Starter gear setting plate",
+  "oem": "28117-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLAQUE DE FIXATION DE PIGNONDEMARRAGE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1348",
+  "cat": "cvt",
+  "name": "Starting clutch outer",
+  "oem": "28120-179-710",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OUTER, STARTING CLUTCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1349",
+  "cat": "cvt",
+  "name": "Starting clutch spring R",
+  "oem": "28125-179-710",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, STARTING CLUTCH R",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1350",
+  "cat": "cvt",
+  "name": "Starting clutch roller cap",
+  "oem": "28126-253-030",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAP, STARTING CLUTCH ROLL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1351",
+  "cat": "cvt",
+  "name": "Starting clutch si plate",
+  "oem": "28128-179-710",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, STARTING CLUTCH SI",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1352",
+  "cat": "engine",
+  "name": "Internal circlip 23",
+  "oem": "90464-GB2-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CIRCLIP, INTERNAL, 23",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1353",
+  "cat": "chassis",
+  "name": "Needle bearing 19X23X13",
+  "oem": "91005-GB2-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BEARING, NEEDLE, 19X23X13",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1354",
+  "cat": "chassis",
+  "name": "Needle bearing 19X23X13",
+  "oem": "91005-GB2-702",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BEARING, NEEDLE, 19X23X13",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1355",
+  "cat": "engine",
+  "name": "Roller 10X10",
+  "oem": "91101-179-710",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ROLLER, 10X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1356",
+  "cat": "engine",
+  "name": "Roller 5X11.8",
+  "oem": "91102-179-711",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ROLLER, 5X11.8",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1357",
+  "cat": "engine",
+  "name": "Oil seal 30X42X4.5 (NOK)",
+  "oem": "91201-GB4-691",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OIL SEAL, 30X42X4.5 (NOK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1358",
+  "cat": "engine",
+  "name": "Oil seal 30X42X4.5 (NOK)",
+  "oem": "91201-GB4-692",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OIL SEAL, 30X42X4.5 (NOK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1359",
+  "cat": "engine",
+  "name": "Oil seal 18.9X28X5 (ARAI)",
+  "oem": "91202-GB4-692",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OIL SEAL, 18.9X28X5 (ARAI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1360",
+  "cat": "engine",
+  "name": "O-ring 107X2 (ARAI)",
+  "oem": "91301-035-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 107X2 (ARAI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1361",
+  "cat": "engine",
+  "name": "O-ring 6X1.7 (ARAI)",
+  "oem": "91317-171-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 6X1.7 (ARAI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1362",
+  "cat": "engine",
+  "name": "Flat screw 6X16",
+  "oem": "93600-060160A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, FLAT, 6X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1363",
+  "cat": "engine",
+  "name": "Flange bolt 6X10",
+  "oem": "96001-0601000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2201"
+  ]
+ },
+ {
+  "id": "r1364",
+  "cat": "engine",
+  "name": "Brush set",
+  "oem": "31201-187-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BRUSH SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1365",
+  "cat": "engine",
+  "name": "Sprocket (12T)",
+  "oem": "31202-GB2-700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPROCKET (12T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1366",
+  "cat": "engine",
+  "name": "Brush spring",
+  "oem": "31204-187-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, BRUSH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1367",
+  "cat": "engine",
+  "name": "Packing",
+  "oem": "31205-GB4-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PACKING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1368",
+  "cat": "engine",
+  "name": "Motor assembly (MITSUBA)",
+  "oem": "31208-GB4-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "MOTOR COMP. (MITSUBA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1369",
+  "cat": "engine",
+  "name": "Starting motor unit",
+  "oem": "31210-GN5-761",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "MOTOR UNIT, STARTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1370",
+  "cat": "engine",
+  "name": "Front case A",
+  "oem": "31211-GB4-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CASE A, FR.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1371",
+  "cat": "cvt",
+  "name": "Driven gear assembly (MITSUBA)",
+  "oem": "31213-GB4-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GEAR COMP., DRIVEN (MITSU",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1372",
+  "cat": "elec",
+  "name": "Sub harness A",
+  "oem": "32410-KRS-950",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SUB HARNESS A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1373",
+  "cat": "engine",
+  "name": "O-ring A",
+  "oem": "91308-GB4-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1374",
+  "cat": "engine",
+  "name": "O-ring B",
+  "oem": "91309-GB2-701",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING B",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1375",
+  "cat": "engine",
+  "name": "Circlip",
+  "oem": "91309-GES-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CIRCLIP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1376",
+  "cat": "engine",
+  "name": "Screw-washer 4X6",
+  "oem": "93892-0400608",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW-WASHER, 4X6",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1377",
+  "cat": "engine",
+  "name": "Screw-washer 5X30",
+  "oem": "93892-0503008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW-WASHER, 5X30",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1378",
+  "cat": "engine",
+  "name": "Flange bolt 6X45",
+  "oem": "96001-0604500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X45",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1379",
+  "cat": "engine",
+  "name": "Right crankcase assembly",
+  "oem": "11100-GB6-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CRANKCASE COMP., R.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1380",
+  "cat": "engine",
+  "name": "Crankcase gasket",
+  "oem": "11191-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GASKET, CRANKCASE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1381",
+  "cat": "engine",
+  "name": "Left crankcase assembly",
+  "oem": "11200-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CRANKCASE COMP., L.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1382",
+  "cat": "engine",
+  "name": "Breather tube 5X320",
+  "oem": "15761-087-611",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "TUBE, BREATHER, 5X320",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1383",
+  "cat": "engine",
+  "name": "Overflow tube clamp",
+  "oem": "16236-KFV-M20",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BRIDE, TUYAU DE TROP-PLEIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1384",
+  "cat": "engine",
+  "name": "Stud bolt A 6X199.5X7",
+  "oem": "90031-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GOUJON A, 6X199.5X7",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1385",
+  "cat": "engine",
+  "name": "Stud bolt B 6X207.5X7",
+  "oem": "90032-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GOUJON B, 6X207.5X7",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1386",
+  "cat": "engine",
+  "name": "Drain cock packing 12.5",
+  "oem": "90407-259-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PACKING, DRAIN COCK, 12.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1387",
+  "cat": "engine",
+  "name": "Dowel pin A 10X14",
+  "oem": "90703-HC4-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIN A, DOWEL, 10X14",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1390",
+  "cat": "engine",
+  "name": "Flange bolt 6X60",
+  "oem": "96001-0606000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X60",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1391",
+  "cat": "engine",
+  "name": "Connecting rod kit",
+  "oem": "06381-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ROD KIT, CONNECTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1392",
+  "cat": "engine",
+  "name": "Crankshaft assembly",
+  "oem": "13000-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CRANKSHAFT COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1393",
+  "cat": "engine",
+  "name": "Piston ring set (STD.) (RIKEN)",
+  "oem": "13011-KFL-851",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RING SET, PISTON (STD.)(RIKEN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1394",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "13011-KFL-852",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1395",
+  "cat": "engine",
+  "name": "Piston ring set (0.25) (RIKEN)",
+  "oem": "13012-KFL-851",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RING SET, PISTON (0.25)(RIKEN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1396",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "13012-KFL-852",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1397",
+  "cat": "engine",
+  "name": "Piston ring set (0.50) (RIKEN)",
+  "oem": "13013-KFL-851",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RING SET, PISTON (0.50)(RIKEN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1398",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "13013-KFL-852",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1399",
+  "cat": "engine",
+  "name": "Piston ring set (0.75) (RIKEN)",
+  "oem": "13014-KFL-851",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RING SET, PISTON (0.75)(RIKEN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1400",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "13014-KFL-852",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1401",
+  "cat": "engine",
+  "name": "Piston ring set (1.00) (RIKEN)",
+  "oem": "13015-KFL-851",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RING SET, PISTON (1.00)(RIKEN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1402",
+  "cat": "engine",
+  "name": "Piston ring set",
+  "oem": "13015-KFL-852",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RING SET, PISTON (",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1403",
+  "cat": "engine",
+  "name": "Piston (STD.)",
+  "oem": "13101-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PISTON (STD.)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1404",
+  "cat": "engine",
+  "name": "Piston (0.25)",
+  "oem": "13102-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PISTON (0.25)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1405",
+  "cat": "engine",
+  "name": "Piston (0.50)",
+  "oem": "13103-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PISTON (0.50)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1406",
+  "cat": "engine",
+  "name": "Piston (0.75)",
+  "oem": "13104-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PISTON (0.75)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1407",
+  "cat": "engine",
+  "name": "Piston (1.00)",
+  "oem": "13105-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PISTON (1.00)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1408",
+  "cat": "engine",
+  "name": "Piston pin",
+  "oem": "13111-087-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIN, PISTON",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1410",
+  "cat": "engine",
+  "name": "Right crankshaft assembly",
+  "oem": "13310-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CRANKSHAFT COMP., R.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1411",
+  "cat": "engine",
+  "name": "Left crankshaft",
+  "oem": "13321-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CRANKSHAFT, L.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1412",
+  "cat": "engine",
+  "name": "Timing sprocket",
+  "oem": "14311-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPROCKET, TIMING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1414",
+  "cat": "chassis",
+  "name": "Radial ball bearing 630",
+  "oem": "91001-GF6-004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BEARING, RADIAL BALL, 630",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1415",
+  "cat": "engine",
+  "name": "Mainshaft (12T)",
+  "oem": "23211-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "MAINSHAFT (12T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1416",
+  "cat": "engine",
+  "name": "Countershaft",
+  "oem": "23221-GN5-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUNTERSHAFT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1417",
+  "cat": "engine",
+  "name": "Countershaft first gear (34T)",
+  "oem": "23421-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIGNON PREMIERE D'ARBRE DE RENVOI(34T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1418",
+  "cat": "engine",
+  "name": "Bush 20X9",
+  "oem": "23422-GB4-770",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BUSH, 20X9",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1419",
+  "cat": "engine",
+  "name": "Mainshaft second gear (17T)",
+  "oem": "23431-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIGNON DEUXIEME D'ARBRE PRINCIPAL(17T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1420",
+  "cat": "engine",
+  "name": "Countershaft second gear (29T)",
+  "oem": "23441-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIGNON DEUXIEME D'ARBRE DE RENVOI(29T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1421",
+  "cat": "engine",
+  "name": "Mainshaft third gear (21T)",
+  "oem": "23451-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIGNON TR0ISIEME D'ARBRE PRINCIPAL(21T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1422",
+  "cat": "engine",
+  "name": "Countershaft third gear",
+  "oem": "23461-GK4-762",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GEAR, COUNTERSHAFT THIRD",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1423",
+  "cat": "engine",
+  "name": "Mainshaft fourth gear (24T)",
+  "oem": "23471-KEV-750",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIGNON QUATRIEME D'ARBRE PRINCIPAL(24T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1424",
+  "cat": "engine",
+  "name": "Countershaft fourth gear",
+  "oem": "23481-GB4-771",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GEAR, COUNTERSHAFT FOURTH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1426",
+  "cat": "engine",
+  "name": "Fixing plate",
+  "oem": "23802-GN5-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, FIXING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1427",
+  "cat": "engine",
+  "name": "Collar",
+  "oem": "23911-GB4-770",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1428",
+  "cat": "engine",
+  "name": "Spring",
+  "oem": "24305-GB4-770",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1429",
+  "cat": "engine",
+  "name": "Gearshift drum lock plate",
+  "oem": "24306-GB4-770",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, GEARSHIFT DRUM LOC",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1430",
+  "cat": "engine",
+  "name": "Thrust washer 17MM",
+  "oem": "90452-GB4-770",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, THRUST, 17MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1431",
+  "cat": "engine",
+  "name": "Spline washer 20X1.2",
+  "oem": "90461-GB4-770",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, SPLINE, 20X1.2",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1432",
+  "cat": "engine",
+  "name": "Spline washer 17MM",
+  "oem": "90461-035-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, SPLINE, 17MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1433",
+  "cat": "engine",
+  "name": "Spline washer 20MM",
+  "oem": "90461-459-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, SPLINE, 20MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1434",
+  "cat": "engine",
+  "name": "External circlip 17MM",
+  "oem": "90601-001-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CIRCLIP, EXTERNAL, 17MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1435",
+  "cat": "engine",
+  "name": "Circlip 20MM",
+  "oem": "90601-459-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CIRCLIP, 20MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1436",
+  "cat": "engine",
+  "name": "Oil seal 17X29X5",
+  "oem": "91203-GB5-761",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OIL SEAL 17X29X5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1437",
+  "cat": "engine",
+  "name": "Oil seal 17X29X5",
+  "oem": "91203-GB5-762",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OIL SEAL 17X29X5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1438",
+  "cat": "engine",
+  "name": "Hex. bolt 6X10",
+  "oem": "92101-060100A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, HEX., 6X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1439",
+  "cat": "chassis",
+  "name": "Radial ball bearing 600",
+  "oem": "96100-6001000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BEARING, RADIAL BALL, 600",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1440",
+  "cat": "chassis",
+  "name": "Radial ball bearing 620",
+  "oem": "96100-6201000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BEARING, RADIAL BALL, 620",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1441",
+  "cat": "chassis",
+  "name": "Radial ball bearing 620",
+  "oem": "96100-6203000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BEARING, RADIAL BALL, 620",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1442",
+  "cat": "engine",
+  "name": "Gearshift fork",
+  "oem": "24211-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "FORK, GEARSHIFT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1443",
+  "cat": "engine",
+  "name": "Gearshift fork guide pin",
+  "oem": "24261-121-742",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIN, GEARSHIFT FORK GUIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1444",
+  "cat": "engine",
+  "name": "Gearshift fork guide clip",
+  "oem": "24263-028-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CLIP, GEARSHIFT FORK GUID",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1445",
+  "cat": "engine",
+  "name": "Gearshift drum",
+  "oem": "24301-KFL-851",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "DRUM, GEARSHIFT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1446",
+  "cat": "chassis",
+  "name": "Contact plate assembly",
+  "oem": "24320-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE ASSY., CONTACT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1447",
+  "cat": "engine",
+  "name": "Gearshift drum stopper plate",
+  "oem": "24411-GB4-771",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, GEARSHIFT DRUM STO",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1448",
+  "cat": "engine",
+  "name": "Gearshift drum pin",
+  "oem": "24421-200-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIN, GEARSHIFT DRUM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1449",
+  "cat": "engine",
+  "name": "Shift drum stopper arm assembly",
+  "oem": "24430-GB4-772",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ARM COMP., SHIFT DRUM STO",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1450",
+  "cat": "engine",
+  "name": "Gearshift drum st spring",
+  "oem": "24435-GB4-772",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, GEARSHIFT DRUM ST",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1451",
+  "cat": "engine",
+  "name": "Gearshift spindle assembly",
+  "oem": "24610-GN5-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPINDLE COMP., GEARSHIFT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1452",
+  "cat": "engine",
+  "name": "Gearshift arm assembly",
+  "oem": "24630-GN5-941",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ARM COMP., GEARSHIFT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1453",
+  "cat": "engine",
+  "name": "Gearshift arm spring",
+  "oem": "24641-041-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, GEARSHIFT ARM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1454",
+  "cat": "engine",
+  "name": "Gearshift return spring",
+  "oem": "24651-041-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, GEARSHIFT RETURN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1455",
+  "cat": "chassis",
+  "name": "Shift return spring pin",
+  "oem": "24652-035-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIN, SHIFT RETURN SPRING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1456",
+  "cat": "chassis",
+  "name": "Knock bolt 6MM",
+  "oem": "90071-171-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, KNOCK, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1457",
+  "cat": "chassis",
+  "name": "Oil seal 11.6X24X10 (ARAI)",
+  "oem": "91208-KB4-671",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OIL SEAL, 11.6X24X10 (ARA",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1458",
+  "cat": "chassis",
+  "name": "Spring pin 2X6",
+  "oem": "94305-20062",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIN, SPRING, 2X6",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1459",
+  "cat": "chassis",
+  "name": "Roller 3X8.5",
+  "oem": "96220-30085",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ROLLER, 3X8.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1460",
+  "cat": "chassis",
+  "name": "Roller 4X10",
+  "oem": "96220-40100",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ROLLER, 4X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1461",
+  "cat": "chassis",
+  "name": "Socket bolt 6X16",
+  "oem": "96700-0601610",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, SOCKET, 6X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1462",
+  "cat": "engine",
+  "name": "Kick starter pinion (22T)",
+  "oem": "28211-178-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PINION, KICK STARTER (22T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1463",
+  "cat": "elec",
+  "name": "Starter drive ratchet (1)",
+  "oem": "28221-178-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RATCHET, STARTER DRIVE (1",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1464",
+  "cat": "engine",
+  "name": "Kick starter spindle",
+  "oem": "28251-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPINDLE, KICK STAT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1465",
+  "cat": "engine",
+  "name": "Kick spring retainer",
+  "oem": "28262-041-731",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RETAINER, KICK SPRING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1466",
+  "cat": "elec",
+  "name": "Starter pinion spring",
+  "oem": "28271-121-690",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, STARTER PINION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1467",
+  "cat": "engine",
+  "name": "Kick starter spring (NIPPON)",
+  "oem": "28281-035-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, KICK STARTER (NIP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1468",
+  "cat": "engine",
+  "name": "Washer 17MM",
+  "oem": "90452-115-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, 17MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1469",
+  "cat": "engine",
+  "name": "Thrust washer 20MM",
+  "oem": "90454-107-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, THRUST, 20MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1470",
+  "cat": "engine",
+  "name": "Set ring 20MM",
+  "oem": "90605-200-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SET RING, 20MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1471",
+  "cat": "engine",
+  "name": "External circlip 16MM",
+  "oem": "94510-16000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CIRCLIP, EXTERNAL, 16MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1472",
+  "cat": "engine",
+  "name": "Gasket set",
+  "oem": "16010-GBG-960",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GASKET SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1473",
+  "cat": "engine",
+  "name": "Jet needle set (NCVT)",
+  "oem": "16012-KRS-941",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NEEDLE SET, JET (NCVT)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1474",
+  "cat": "engine",
+  "name": "Float set",
+  "oem": "16013-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "FLOAT SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1475",
+  "cat": "engine",
+  "name": "Top set",
+  "oem": "16014-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "TOP SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1476",
+  "cat": "engine",
+  "name": "Float chamber set",
+  "oem": "16015-KFM-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CHAMBER SET, FLOAT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1477",
+  "cat": "engine",
+  "name": "Screw set",
+  "oem": "16016-KFM-891",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1478",
+  "cat": "engine",
+  "name": "Throttle valve set",
+  "oem": "16022-KFV-691",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "VALVE SET, THROTTLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1479",
+  "cat": "engine",
+  "name": "Screw set",
+  "oem": "16028-KFM-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1480",
+  "cat": "engine",
+  "name": "Valve plate set",
+  "oem": "16037-KFM-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE SET, VALVE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1481",
+  "cat": "engine",
+  "name": "Gasket set",
+  "oem": "16040-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GASKET SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1482",
+  "cat": "engine",
+  "name": "Square nut set",
+  "oem": "16041-GB5-D30",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT SET, SQUARE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1483",
+  "cat": "engine",
+  "name": "O-ring 2.4X25",
+  "oem": "16075-GHB-B40",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 2.4X25",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1484",
+  "cat": "engine",
+  "name": "O-ring 1.3X4.3",
+  "oem": "16075-GHB-640",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 1.3X4.3",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1485",
+  "cat": "engine",
+  "name": "Carburetor assembly (PB5EF A)",
+  "oem": "16100-KRS-941",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. CARBURATEUR (PB5EF A)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1486",
+  "cat": "control",
+  "name": "Cable sealing cap",
+  "oem": "16118-GB4-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAP, CABLE SEALING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1487",
+  "cat": "engine",
+  "name": "Choke dust cap",
+  "oem": "16148-141-881",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAP, CHOKE DUST",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1488",
+  "cat": "engine",
+  "name": "Float valve assembly",
+  "oem": "16155-KRS-861",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "VALVE COMP., FLOAT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1489",
+  "cat": "engine",
+  "name": "Float chamber gasket",
+  "oem": "16163-GBG-960",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GASKET, FLOAT CHAMBER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1490",
+  "cat": "engine",
+  "name": "Fuel strainer cup",
+  "oem": "16175-GB0-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CUP, FUEL STRAINER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1491",
+  "cat": "engine",
+  "name": "Fuel strainer screen",
+  "oem": "16176-GB0-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREEN, FUEL STRAINER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1492",
+  "cat": "engine",
+  "name": "Air vent tube",
+  "oem": "16199-KFL-851",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "TUBE, AIR VENT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1493",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "16199-428-771",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1494",
+  "cat": "body",
+  "name": "Cock body set",
+  "oem": "16951-KFM-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BODY SET, COCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1495",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "93892-0301218",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1496",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "93892-0401818",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1497",
+  "cat": "engine",
+  "name": "Screw-washer 5X10",
+  "oem": "93892-0501018",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW-WASHER, 5X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1498",
+  "cat": "engine",
+  "name": "Tube clip (B1 8)",
+  "oem": "95002-02089",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CLIP, TUBE (B1 8)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1499",
+  "cat": "engine",
+  "name": "Tube clip (B6.5)",
+  "oem": "95002-02659",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CLIP, TUBE (B6.5)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1500",
+  "cat": "engine",
+  "name": "Main jet #72",
+  "oem": "99101-ZH70720",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JET, MAIN, #72",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1501",
+  "cat": "engine",
+  "name": "Slow jet #42",
+  "oem": "99103-KFM0420",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JET, SLOW, #42",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1502",
+  "cat": "elec",
+  "name": "Front combination light socket set",
+  "oem": "33105-KFL-D21",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. EMBOITEMENT, AV. COMBINAISON",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1503",
+  "cat": "elec",
+  "name": "Front combination light",
+  "oem": "33110-KFL-D21",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "APPAREIL COMBINE, AV.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1504",
+  "cat": "elec",
+  "name": "Headlight bulb (12V 18/1)",
+  "oem": "34901-KRS-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BULB, HEADLIGHT (12V 18/1",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1506",
+  "cat": "elec",
+  "name": "Front handlebar cover (NH411M force silver metallic / NH411M)",
+  "oem": "53205-KFL-D21ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE DE GUIDON AV. *NH411M* (NH411M ARGENTE METALLIQUE FORCE) *NH411M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1507",
+  "cat": "elec",
+  "name": "Front handlebar cover (PB171MU traditional blue metallic / PB171MU)",
+  "oem": "53205-KFL-D21ZK",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE DE GUIDON AV. *PB171MU* (PB171MU BLEU TRADITIONNEL METALLIQUE-U) *PB171MU*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1508",
+  "cat": "elec",
+  "name": "Front handlebar cover (Y106 clipper yellow / Y106)",
+  "oem": "53205-KFL-D21ZQ",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE DE GUIDON AV. *Y106* (Y106 JAUNE CLIPPER) *Y106*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1509",
+  "cat": "elec",
+  "name": "Front handlebar cover (PB327M onyx blue metallic / PB327M)",
+  "oem": "53205-KFL-D21ZU",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE DE GUIDON AV. *PB327M* (PB327M BLEU ONYX METALLIQUE) *PB327M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1510",
+  "cat": "elec",
+  "name": "Handle cover rubber",
+  "oem": "53208-KAN-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RUBBER, HANDLE COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1511",
+  "cat": "elec",
+  "name": "Headlight clip",
+  "oem": "53209-GAH-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CLIP, HEADLIGHT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1512",
+  "cat": "elec",
+  "name": "Rear handlebar cover (NH1 black / NH1)",
+  "oem": "53210-KRS-970ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE, POIGNEE AR. *NH1* (NH1 NOIR) *NH1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1513",
+  "cat": "elec",
+  "name": "Clip nut 4MM",
+  "oem": "64521-MN5-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, CLIP, 4MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1514",
+  "cat": "elec",
+  "name": "Product emblem (MARUI)",
+  "oem": "86150-KPG-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "EMBLEM, PRODUCT (MARUI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1515",
+  "cat": "elec",
+  "name": "Adjusting bolt",
+  "oem": "90101-GJ6-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, ADJUSTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1516",
+  "cat": "elec",
+  "name": "Screw 5X12",
+  "oem": "90103-KAN-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, 5X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1517",
+  "cat": "elec",
+  "name": "Lock washer",
+  "oem": "90307-GJ6-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, LOCK,",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1518",
+  "cat": "elec",
+  "name": "Screw-washer 4X16",
+  "oem": "93891-0401607",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW-WASHER, 4X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1520",
+  "cat": "elec",
+  "name": "Wedge base bulb (T6.5)",
+  "oem": "34908-KM1-671",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BULB, WEDGE BASE (T6.5) (",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1522",
+  "cat": "elec",
+  "name": "Wedge base bulb (12V 1.7)",
+  "oem": "34908-MG9-951",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BULB, WEDGE BASE (12V 1.7",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1523",
+  "cat": "elec",
+  "name": "Speedometer assembly (KPH)",
+  "oem": "37200-KRS-971",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPEEDOMETER ASSY. (KPH)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1524",
+  "cat": "elec",
+  "name": "Speedometer assembly",
+  "oem": "37210-KRS-971",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPEEDOMETER COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1525",
+  "cat": "elec",
+  "name": "Speedometer gear box assembly",
+  "oem": "37212-KEV-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOX ASSY., SPEEDOMETER GEAR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1526",
+  "cat": "elec",
+  "name": "Clamp",
+  "oem": "37215-KR1-760",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CLAMP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1527",
+  "cat": "elec",
+  "name": "Winker lens",
+  "oem": "37221-KEV-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "LENS, WINKER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1528",
+  "cat": "elec",
+  "name": "Taillight socket assembly",
+  "oem": "37223-KFL-D21",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SOCKET COMP., TAILLIGHT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1529",
+  "cat": "elec",
+  "name": "Reflecting plate",
+  "oem": "37302-KEV-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, REFLECTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1531",
+  "cat": "control",
+  "name": "Speedometer cable assembly",
+  "oem": "44830-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CABLE COMP., SPEEDOMETER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1532",
+  "cat": "control",
+  "name": "Speedometer inner cable",
+  "oem": "44831-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CABLE, SPEEDOMETER INNER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1534",
+  "cat": "elec",
+  "name": "O-ring 8.5X1.5 (NOK)",
+  "oem": "91352-671-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 8.5X1.5 (NOK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1535",
+  "cat": "elec",
+  "name": "O-ring 8.5X1.5 (NOK)",
+  "oem": "91352-671-004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 8.5X1.5 (NOK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1536",
+  "cat": "elec",
+  "name": "Tapping screw 4X16",
+  "oem": "93903-24420",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, TAPPING, 4X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1537",
+  "cat": "elec",
+  "name": "Tapping screw 5X16",
+  "oem": "93903-25310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, TAPPING, 5X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1539",
+  "cat": "control",
+  "name": "Choke cable assembly",
+  "oem": "17950-KFL-D00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CABLE COMP., CHOKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1540",
+  "cat": "control",
+  "name": "Choke lever assembly",
+  "oem": "17961-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "LEVER COMP., CHOKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1541",
+  "cat": "control",
+  "name": "Cable stopper",
+  "oem": "17962-KPG-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "STOPPER, CABLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1542",
+  "cat": "elec",
+  "name": "Starter switch set",
+  "oem": "35015-KEV-920",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SWITCH SET, STARTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1543",
+  "cat": "elec",
+  "name": "Winker switch assembly",
+  "oem": "35200-KRS-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SWITCH ASSY., WINKER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1546",
+  "cat": "control",
+  "name": "Throttle grip assembly",
+  "oem": "53140-KPH-970",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GRIP COMP., THROTTLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1547",
+  "cat": "control",
+  "name": "Left handle grip",
+  "oem": "53166-KFL-D20",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GRIP, L. HANDLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1548",
+  "cat": "engine",
+  "name": "Under throttle housing",
+  "oem": "53168-KEV-920",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "HOUSING, UNDER THROTTLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1549",
+  "cat": "control",
+  "name": "Right steering handle lever",
+  "oem": "53175-KPW-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "LEVER, R. STEERING HANDLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1550",
+  "cat": "engine",
+  "name": "Lock nut cap",
+  "oem": "88113-KET-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAP, LOCK NUT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1551",
+  "cat": "body",
+  "name": "Right mirror assembly",
+  "oem": "88210-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "MIRROR COMP., R.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1552",
+  "cat": "body",
+  "name": "Left mirror assembly",
+  "oem": "88220-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "MIRROR COMP., L.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1553",
+  "cat": "engine",
+  "name": "Handle lever pivot bolt",
+  "oem": "90115-KRS-690",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, HANDLE LEVER PIVOT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1554",
+  "cat": "engine",
+  "name": "Lock nut",
+  "oem": "90314-KET-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1555",
+  "cat": "engine",
+  "name": "Wave washer",
+  "oem": "90442-147-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, WAVE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1556",
+  "cat": "engine",
+  "name": "Pan screw 5X10",
+  "oem": "93500-050100G",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, PAN, 5X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1557",
+  "cat": "engine",
+  "name": "Pan screw 5X20",
+  "oem": "93500-050200G",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, PAN, 5X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2173"
+  ]
+ },
+ {
+  "id": "r1558",
+  "cat": "engine",
+  "name": "Pan screw 5X25",
+  "oem": "93500-050250G",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, PAN, 5X25",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1559",
+  "cat": "engine",
+  "name": "Hex. nut 5MM",
+  "oem": "94001-050000S",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, HEX., 5MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1560",
+  "cat": "engine",
+  "name": "Wire band B1",
+  "oem": "95014-62100",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BAND B1, WIRE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1561",
+  "cat": "chassis",
+  "name": "Steering handle assembly (G4)",
+  "oem": "53100-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "HANDLE COMP., STEERING *G4*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1562",
+  "cat": "chassis",
+  "name": "Steering handle weight A",
+  "oem": "53105-KEV-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WEIGHT A, STEERING HANDLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1563",
+  "cat": "chassis",
+  "name": "Steering handle weight B",
+  "oem": "53106-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WEIGHT B, STEERING HANDLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1564",
+  "cat": "engine",
+  "name": "Handle weight rubber",
+  "oem": "53107-KW7-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RUBBER, HANDLE WEIGHT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1565",
+  "cat": "engine",
+  "name": "Handle weight snap ring",
+  "oem": "53108-KR3-770",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RING, HANDLE WEIGHT SNAP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1566",
+  "cat": "engine",
+  "name": "Handle setting collar",
+  "oem": "53125-KAN-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, HANDLE SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1568",
+  "cat": "engine",
+  "name": "Oval screw 6X70",
+  "oem": "90191-KPH-880",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, OVAL, 6X70",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1577",
+  "cat": "chassis",
+  "name": "Steering head dus washer",
+  "oem": "53215-GN5-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, STEERING HEAD DUS",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1578",
+  "cat": "chassis",
+  "name": "Steering stem sub assembly",
+  "oem": "53219-KRS-860",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "STEM SUB ASSY., STEERING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1580",
+  "cat": "chassis",
+  "name": "Flange bolt 10X45",
+  "oem": "95801-1004500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 10X45",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1581",
+  "cat": "control",
+  "name": "Throttle cable grommet",
+  "oem": "45451-GN5-730",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GROMMET, THROTTLE CABLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1582",
+  "cat": "body",
+  "name": "Front fender (PB171MU traditional blue metallic / PB171MU)",
+  "oem": "61100-KEV-940ZL",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GARDE-BOUE AV. *PB171MU* (PB171MU BLEU TRADITIONNEL METALLIQUE-U) *PB171MU*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1583",
+  "cat": "body",
+  "name": "Front fender (NH411M)",
+  "oem": "61100-KEV-940ZM",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GARDE-BOUE AV. *NH411M* (NH411M ARGENTE METALLIQUE FORC *NH411M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1584",
+  "cat": "body",
+  "name": "Front fender (PB327M onyx blue metallic / PB327M)",
+  "oem": "61100-KEV-940ZN",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GARDE-BOUE AV. *PB327M* (PB327M BLEU ONYX METALLIQUE) *PB327M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1585",
+  "cat": "body",
+  "name": "Front fender (Y106 clipper yellow / Y106)",
+  "oem": "61100-KEV-940ZP",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GARDE-BOUE AV. *Y106* (Y106 JAUNE CLIPPER) *Y106*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1586",
+  "cat": "body",
+  "name": "Right front fork cover (Y106 clipper yellow / Y106)",
+  "oem": "61200-KEV-900YE",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE DE FOURCHE AV. D. *Y106* (Y106 JAUNE CLIPPER) *Y106*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1587",
+  "cat": "body",
+  "name": "Right front fork cover (PB327M onyx blue metallic / PB327M)",
+  "oem": "61200-KEV-900YH",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE DE FOURCHE AV. D. *PB327M* (PB327M BLEU ONYX METALLIQUE) *PB327M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1588",
+  "cat": "body",
+  "name": "Right front fork cover (NH411M force silver metallic / NH411M)",
+  "oem": "61200-KEV-900ZS",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE DE FOURCHE AV. D. *NH411M* (NH411M ARGENTE METALLIQUE FORCE) *NH411M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1589",
+  "cat": "body",
+  "name": "Right front fork cover (PB171MU traditional blue metallic / PB171MU)",
+  "oem": "61200-KEV-900ZY",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE DE FOURCHE AV. D. *PB171MU* (PB171MU BLEU TRADITIONNEL METALLIQUE-U) *PB171MU*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1590",
+  "cat": "body",
+  "name": "Left front fork cover (Y106 clipper yellow / Y106)",
+  "oem": "61400-KEV-900YF",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE DE FOURCHE AV. G. *Y106* (Y106 JAUNE CLIPPER) *Y106*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1591",
+  "cat": "body",
+  "name": "Left front fork cover (PB327M onyx blue metallic / PB327M)",
+  "oem": "61400-KEV-900YQ",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE DE FOURCHE AV. G. *PB327M* (PB327M BLEU ONYX METALLIQUE) *PB327M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1592",
+  "cat": "body",
+  "name": "Left front fork cover (NH411M force silver metallic / NH411M)",
+  "oem": "61400-KEV-900ZS",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE DE FOURCHE AV. G. *NH411M* (NH411M ARGENTE METALLIQUE FORCE) *NH411M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1593",
+  "cat": "body",
+  "name": "Left front fork cover (PB171MU traditional blue metallic / PB171MU)",
+  "oem": "61400-KEV-900ZY",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE DE FOURCHE AV. G. *PB171MU* (PB171MU BLEU TRADITIONNEL METALLIQUE-U) *PB171MU*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1594",
+  "cat": "body",
+  "name": "Front fender collar",
+  "oem": "81312-KW7-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, FR. FENDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1595",
+  "cat": "body",
+  "name": "Front fender collar",
+  "oem": "90503-KEV-880",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, FR. FENDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1596",
+  "cat": "body",
+  "name": "Flange bolt 6X18",
+  "oem": "95701-0601808",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X18",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1597",
+  "cat": "body",
+  "name": "Flange bolt 6X14",
+  "oem": "96001-0601400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X14",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2204"
+  ]
+ },
+ {
+  "id": "r1598",
+  "cat": "chassis",
+  "name": "Right front fork assembly (SHOWA) (type 2)",
+  "oem": "51400-KRS-971",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. FOURCHE AV. D. (WL) (SHOWA) *TYPE2 * (TYPE2 )",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1599",
+  "cat": "chassis",
+  "name": "Front fork spring (SHOWA)",
+  "oem": "51401-KRS-971",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, FR. FORK (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1602",
+  "cat": "chassis",
+  "name": "Right bottom case assembly",
+  "oem": "51420-KFL-D01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CASE COMP., R. BOTTOM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1604",
+  "cat": "chassis",
+  "name": "Piston ring",
+  "oem": "51437-KGH-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RING, PISTON",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1608",
+  "cat": "body",
+  "name": "Seat pipe",
+  "oem": "51470-KPH-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIPE, SEAT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1610",
+  "cat": "chassis",
+  "name": "Left front fork assembly (SHOWA) (type 1)",
+  "oem": "51500-KRS-971",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. FOURCHE AV. G. (WL) (SHOWA) *TYPE1* (TYPE1 )",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1611",
+  "cat": "chassis",
+  "name": "Left bottom case assembly",
+  "oem": "51520-KFL-D01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CASE COMP., L. BOTTOM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1616",
+  "cat": "brake",
+  "name": "Rear brake cam",
+  "oem": "43141-GC5-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAM, RR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1617",
+  "cat": "brake",
+  "name": "Rear brake cam",
+  "oem": "43141-GC5-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAM, RR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1618",
+  "cat": "chassis",
+  "name": "Speedometer gear (19T)",
+  "oem": "44806-KFM-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIGNON DE COMPTEUR DE VITESSE (19T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1619",
+  "cat": "brake",
+  "name": "Front brake panel sub-assembly (NH44MS)",
+  "oem": "45010-KPW-900ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PANNEAU COMP. AUXILIAIRE DE FREIN AV.*NH44MS* (NH44MS ARGENTE SPECIAL *NH44MS*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1620",
+  "cat": "brake",
+  "name": "Brake shoe spring",
+  "oem": "45133-028-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, BRAKE SHOE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1621",
+  "cat": "brake",
+  "name": "Brake cam dust seal",
+  "oem": "45134-250-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "DUST SEAL, BRAKE CAM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1622",
+  "cat": "brake",
+  "name": "Front brake indicator",
+  "oem": "45145-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "INDICATOR, FR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1623",
+  "cat": "brake",
+  "name": "Front brake arm",
+  "oem": "45410-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ARM, FR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1624",
+  "cat": "brake",
+  "name": "Front brake arm return spring",
+  "oem": "45435-121-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, FR. BRAKE ARM RET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1625",
+  "cat": "brake",
+  "name": "Oil seal 42X54X7 (NISSIN)",
+  "oem": "91251-KFM-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JOINT D'ETANCHEITE D'HUILE, 42X54X7(NISSIN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1628",
+  "cat": "brake",
+  "name": "Brake rod adjusting nut B",
+  "oem": "95015-42000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT B, BRAKE ROD ADJUSTIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1629",
+  "cat": "brake",
+  "name": "Flange bolt 6X28",
+  "oem": "95701-0602800",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X28",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1630",
+  "cat": "chassis",
+  "name": "Wheel rim (1.20X17)",
+  "oem": "42701-086-911",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RIM, WHEEL (1.20X17)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1631",
+  "cat": "tyre",
+  "name": "Tire flap (IRC)",
+  "oem": "42713-001-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "FLAP, TIRE (IRC)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1632",
+  "cat": "chassis",
+  "name": "Front wheel axle",
+  "oem": "44301-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "AXLE, FR. WHEEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1633",
+  "cat": "chassis",
+  "name": "Front wheel side collar",
+  "oem": "44311-KRS-690",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, FR. WHEEL SIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1634",
+  "cat": "chassis",
+  "name": "Spoke set A 12X159.5",
+  "oem": "44605-171-305",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPOKE SET A, 12X159.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1635",
+  "cat": "chassis",
+  "name": "Spoke set A 12X159",
+  "oem": "44606-171-305",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPOKE SET A, 12X159",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1636",
+  "cat": "chassis",
+  "name": "Front axle distance collar",
+  "oem": "44620-400-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, FR. AXLE DISTANCE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1637",
+  "cat": "chassis",
+  "name": "Front hub sub-assembly (NH44MS special silver metallic / NH44MS)",
+  "oem": "44635-KPH-900ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SOUS-ENS. DE MOYEU, AV. *NH44MS* (NH44MS ARGENTE SPECIAL METALLIQUE) *NH44MS*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1638",
+  "cat": "chassis",
+  "name": "Front wheel sub-assembly (NH44MS special silver metallic / NH44MS)",
+  "oem": "44650-KPH-900ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. AUXILIAIRE DE ROUE AV. () *NH44MS* (NH44MS ARGENTE SPECIAL METALLIQUE) *NH44MS*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1639",
+  "cat": "tyre",
+  "name": "Front tyre 60/100-17 M/C 33P (IRC)",
+  "oem": "44711-KRS-941",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PNEU AV. (IRC) (60/100-17 M/C 33P)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1640",
+  "cat": "tyre",
+  "name": "Tire tube (IRC) (70/90-1)",
+  "oem": "42712-041-154",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "TUBE, TIRE (IRC) (70/90-1",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1641",
+  "cat": "elec",
+  "name": "Flange nut 12MM (FUSE R)",
+  "oem": "90306-KF0-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, FLANGE, 12MM (FUSE R",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1643",
+  "cat": "chassis",
+  "name": "Radial ball bearing 620",
+  "oem": "96140-6201010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BEARING, RADIAL BALL, 620",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1644",
+  "cat": "drive",
+  "name": "Right chain adjuster",
+  "oem": "40543-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ADJUSTER, R. CHAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1646",
+  "cat": "brake",
+  "name": "Rear brake panel assembly (NH44MS special silver metallic / NH44MS)",
+  "oem": "43100-KPH-900ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATEAU COMP. FREIN AR. *NH44MS* (NH44MS ARGENTE SPECIAL METALLIQUE) *NH44MS*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1647",
+  "cat": "brake",
+  "name": "Rear brake cam",
+  "oem": "43141-400-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAM, RR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1648",
+  "cat": "brake",
+  "name": "Rear brake cam",
+  "oem": "43141-400-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAM, RR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1649",
+  "cat": "brake",
+  "name": "Rear brake arm",
+  "oem": "43410-086-720",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ARM, RR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1650",
+  "cat": "brake",
+  "name": "Nut U 6MM (FUJI SEIMITS)",
+  "oem": "90301-KGH-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, U, 6MM (FUJI SEIMITS",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1651",
+  "cat": "brake",
+  "name": "Special nut 6MM",
+  "oem": "90302-KBP-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, SPECIAL, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1652",
+  "cat": "brake",
+  "name": "Hex. nut 6MM",
+  "oem": "94001-060000S",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, HEX., 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1653",
+  "cat": "brake",
+  "name": "Flange bolt 6X35",
+  "oem": "95701-0603500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X35",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1654",
+  "cat": "drive",
+  "name": "Wheel damper set",
+  "oem": "06410-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "DAMPER SET, WHEEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1655",
+  "cat": "chassis",
+  "name": "Spoke set A 10X159.0",
+  "oem": "06420-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPOKE SET A, 10X159.0",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1656",
+  "cat": "chassis",
+  "name": "Spoke set A 10X158.5",
+  "oem": "06421-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPOKE SET A, 10X158.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1658",
+  "cat": "chassis",
+  "name": "Rear wheel sleeve",
+  "oem": "42303-KBA-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SLEEVE, RR. WHEEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1659",
+  "cat": "chassis",
+  "name": "Rear axle sleeve collar",
+  "oem": "42304-GF6-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, RR. AXLE SLEEVE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1660",
+  "cat": "chassis",
+  "name": "Final driven flange sub-assembly",
+  "oem": "42615-KFL-D20",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SOUS-ASSEMBLAGE DE BRIDE, ENTRAINEMENT FINAL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1661",
+  "cat": "chassis",
+  "name": "Rear axle distance collar",
+  "oem": "42620-KFL-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, RR. AXLE DISTANCE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1662",
+  "cat": "chassis",
+  "name": "Rear hub sub-assembly (NH44MS special silver metallic / NH44MS)",
+  "oem": "42635-KPH-900ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SOUS-ENS. DE MOYEU, AR. *NH44MS* (NH44MS ARGENTE SPECIAL METALLIQUE) *NH44MS*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1663",
+  "cat": "chassis",
+  "name": "Rear wheel sub-assembly (NH44MS special silver metallic / NH44MS)",
+  "oem": "42650-KPH-900ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. AUXILIAIRE DE ROUE AR. *NH44MS* (NH44MS ARGENTE SPECIAL METALLIQUE) *NH44MS*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1664",
+  "cat": "chassis",
+  "name": "O-ring 40.5X3",
+  "oem": "42653-001-004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "O-RING, 40.5X3 (NIPPON DU",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1665",
+  "cat": "chassis",
+  "name": "Wheel rim",
+  "oem": "42701-KW7-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RIM, WHEEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1666",
+  "cat": "tyre",
+  "name": "Rear tyre 70/90-17 M/C 43P (IRC)",
+  "oem": "42711-KRS-941",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PNEU AR. (IRC) (70/90-17M/C 43P)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1667",
+  "cat": "chassis",
+  "name": "Stud bolt 8X19.5",
+  "oem": "90128-KFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, STUD, 8X19.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1668",
+  "cat": "chassis",
+  "name": "Hex. nut 8MM",
+  "oem": "90309-357-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, HEX., 8MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1669",
+  "cat": "chassis",
+  "name": "Dust seal 27X40X4.5 (NOK)",
+  "oem": "91251-KGH-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "DUST SEAL, 27X40X4.5 (NOK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1670",
+  "cat": "chassis",
+  "name": "Dust seal 27X40X4.5 (NOK)",
+  "oem": "91251-KGH-902",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "DUST SEAL, 27X40X4.5 (NOK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1671",
+  "cat": "chassis",
+  "name": "Radial ball bearing 620",
+  "oem": "96140-6203010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BEARING, RADIAL BALL, 620",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1672",
+  "cat": "chassis",
+  "name": "Radial ball bearing 630",
+  "oem": "96140-6301010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BEARING, RADIAL BALL, 630",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1673",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "16910-KFM-902",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1674",
+  "cat": "engine",
+  "name": "Fuel tank assembly (NH24)",
+  "oem": "17500-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "TANK ASSY., FUEL *NH24* (WL)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1675",
+  "cat": "engine",
+  "name": "Fuel tank side seal rubber",
+  "oem": "17515-KRS-690",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAOUTCHOUC, ETANCHEITE COTERESERVOIR CARBURANT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1676",
+  "cat": "engine",
+  "name": "Fuel filler cap assembly",
+  "oem": "17620-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAP COMP., FUEL FILLER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1677",
+  "cat": "engine",
+  "name": "Fuel tube 5.3X360",
+  "oem": "17630-KRS-690",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "TUYAU D'ESSENCE, 5.3X360",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1679",
+  "cat": "engine",
+  "name": "Fuel unit",
+  "oem": "37800-KRS-971",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "FUEL UNIT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1680",
+  "cat": "engine",
+  "name": "Base packing",
+  "oem": "37801-GA7-700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PACKING, BASE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1681",
+  "cat": "engine",
+  "name": "Fuel unit retainer",
+  "oem": "37802-GA7-700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RETAINER, FUEL UNIT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1682",
+  "cat": "engine",
+  "name": "Hex. nut 6MM",
+  "oem": "94001-060700S",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, HEX., 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1683",
+  "cat": "engine",
+  "name": "Obsolete",
+  "oem": "95001-5506540",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1684",
+  "cat": "engine",
+  "name": "Tube clip (B10)",
+  "oem": "95002-02100",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLIP, TUBE (B10)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2518"
+  ]
+ },
+ {
+  "id": "r1686",
+  "cat": "engine",
+  "name": "Flange bolt 8X16",
+  "oem": "95701-0801600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 8X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2100"
+  ]
+ },
+ {
+  "id": "r1687",
+  "cat": "control",
+  "name": "Rear grip pipe",
+  "oem": "50410-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIPE, RR. GRIP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1688",
+  "cat": "body",
+  "name": "Rear grab rail pipe end cap",
+  "oem": "50415-GN5-730",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CHAPEAU, EXTREMITE DE TUYAU DEPRISEAR.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1689",
+  "cat": "body",
+  "name": "Main stand stopper rubber",
+  "oem": "50524-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAOUTCHOUC DE BUTEE DE BEQUILLEPRINCIPALE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1690",
+  "cat": "body",
+  "name": "Seat hinge assembly",
+  "oem": "77110-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "HINGE COMP., SEAT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1691",
+  "cat": "body",
+  "name": "Double seat assembly",
+  "oem": "77200-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SEAT COMP., DOUBLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1692",
+  "cat": "body",
+  "name": "Seat cushion rubber",
+  "oem": "77206-KW6-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RUBBER, SEAT CUSHION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1693",
+  "cat": "body",
+  "name": "Seat mounting rubber B",
+  "oem": "77207-GN5-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RUBBER B, SEAT MOUNTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1694",
+  "cat": "body",
+  "name": "Seat lock assembly",
+  "oem": "77230-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SEAT LOCK COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1695",
+  "cat": "body",
+  "name": "Seat hinge plate",
+  "oem": "77235-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, SEAT HINGE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1696",
+  "cat": "body",
+  "name": "Lock key setting spring",
+  "oem": "77235-469-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, LOCK KEY SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1697",
+  "cat": "body",
+  "name": "Seat lock washer",
+  "oem": "77236-GW0-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, SEAT LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1698",
+  "cat": "body",
+  "name": "Seat catch spring",
+  "oem": "77237-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, SEAT CATCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1699",
+  "cat": "body",
+  "name": "Seat lock key",
+  "oem": "77239-GB2-721",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "KEY, SEAT LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1700",
+  "cat": "body",
+  "name": "Seat lock key",
+  "oem": "77239-KET-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "KEY, SEAT LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1701",
+  "cat": "body",
+  "name": "Seat mounting collar",
+  "oem": "90324-GN5-730",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, SEAT MOUNTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1702",
+  "cat": "body",
+  "name": "Plain washer 6MM",
+  "oem": "94103-06000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, PLAIN, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1703",
+  "cat": "body",
+  "name": "Flange bolt 8X14",
+  "oem": "95701-0801400",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 8X14",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1704",
+  "cat": "body",
+  "name": "Right body cover set (type 1)",
+  "oem": "64600-KTL-660ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. DE CACHE DE CARROSSERIE D. (WL) *TYPE1* (TYPE1 ) *TYPE1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1705",
+  "cat": "body",
+  "name": "Right body cover set (type 2)",
+  "oem": "64600-KTL-660ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. DE CACHE DE CARROSSERIE D. (WL) *TYPE2* (TYPE2 ) *TYPE2*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1706",
+  "cat": "body",
+  "name": "Cylinder head cover (R263 / type 3)",
+  "oem": "64600-KTL-660ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COVER, CYLINDER HEAD *R263* *TYPE3*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1707",
+  "cat": "body",
+  "name": "Right body cover set (type 4)",
+  "oem": "64600-KTL-660ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. DE CACHE DE CARROSSERIE D. (WL) *TYPE4* (TYPE4 ) *TYPE4*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1708",
+  "cat": "body",
+  "name": "Left body cover set (type 1)",
+  "oem": "64650-KTL-650ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. DE CACHE DE CARROSSERIE G. (WL) *TYPE1* (TYPE1 ) *TYPE1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1709",
+  "cat": "body",
+  "name": "Left body cover set (type 2)",
+  "oem": "64650-KTL-650ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. DE CACHE DE CARROSSERIE G. (WL) *TYPE2 1* (TYPE2 1 ) *TYPE2 1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1710",
+  "cat": "body",
+  "name": "Left body cover set (type 3)",
+  "oem": "64650-KTL-650ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. DE CACHE DE CARROSSERIE G. (WL) *TYPE3 1* (TYPE3 1 ) *TYPE3 1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1711",
+  "cat": "body",
+  "name": "Left body cover set (type 4)",
+  "oem": "64650-KTL-650ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. DE CACHE DE CARROSSERIE G. (WL) *TYPE4 1* (TYPE4 1 ) *TYPE4 1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1712",
+  "cat": "body",
+  "name": "Right side cover set (type 1 / NHA35 / R353)",
+  "oem": "83400-KTL-650ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE COUVERCLE, LATERAL D. (WL) *TYPE1* (TYPE1 ) *NHA35* *R353* *TYPE1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1713",
+  "cat": "body",
+  "name": "Right side cover set (type 2)",
+  "oem": "83400-KTL-650ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE COUVERCLE, LATERAL D. (WL) *TYPE2* (TYPE2 ) *TYPE2*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1714",
+  "cat": "body",
+  "name": "Right side cover set (type 3 / Y216)",
+  "oem": "83400-KTL-650ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE COUVERCLE, LATERAL D. (WL) *TYPE3* (TYPE3 ) *Y216* *TYPE3*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1715",
+  "cat": "body",
+  "name": "Right side cover set (type 4)",
+  "oem": "83400-KTL-650ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE COUVERCLE, LATERAL D. (WL) *TYPE4* (TYPE4 ) *TYPE4*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1716",
+  "cat": "body",
+  "name": "Air cleaner case grommet",
+  "oem": "83551-GE2-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GROMMET, AIR CLEANER CASE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1717",
+  "cat": "body",
+  "name": "Rear cover set (NH411M force silver metallic / NH411M)",
+  "oem": "83600-KTL-660ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, ARRIERE (WL) *NH411M* (NH411M ARGENTE METALLIQUE FORCE) *NH411M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1718",
+  "cat": "body",
+  "name": "Rear cover set (PB171MU traditional blue metallic / PB171MU)",
+  "oem": "83600-KTL-660ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, ARRIERE (WL) *PB171MU* (PB171MU BLEU TRADITIONNEL METALLIQUE- U) *PB171MU*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1719",
+  "cat": "body",
+  "name": "Rear cover set (PB327M onyx blue metallic / PB327M)",
+  "oem": "83600-KTL-660ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, ARRIERE (WL) *PB327M* (PB327M BLEU ONYX METALLIQUE) *PB327M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1720",
+  "cat": "body",
+  "name": "Rear cover set (Y106 clipper yellow / Y106)",
+  "oem": "83600-KTL-660ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, ARRIERE (WL) *Y106* (Y106 JAUNE CLIPPER) *Y106*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1721",
+  "cat": "body",
+  "name": "Fairing setting bolt",
+  "oem": "90107-KW7-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FAIRING SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1722",
+  "cat": "body",
+  "name": "Special screw 6X15",
+  "oem": "90380-GM9-740",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, SPECIAL, 6X15",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1723",
+  "cat": "body",
+  "name": "Washer 5.5X16X2",
+  "oem": "90437-KFL-840",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RONDELLE, 5.5X16X2",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1725",
+  "cat": "body",
+  "name": "Screw-washer 6X16",
+  "oem": "93894-0601608",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW-WASHER, 6X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1726",
+  "cat": "body",
+  "name": "Cap nut 5MM",
+  "oem": "94021-050200S",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, CAP, 5MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1728",
+  "cat": "engine",
+  "name": "Flame trap assembly",
+  "oem": "17212-KFL-840",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "TRAP COMP., FLAME",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1729",
+  "cat": "engine",
+  "name": "Air/c cvr seal",
+  "oem": "17213-GN5-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SEAL, AIR/C CVR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1730",
+  "cat": "engine",
+  "name": "Air/c cvr seal",
+  "oem": "17214-GN5-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SEAL, AIR/C CVR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1731",
+  "cat": "engine",
+  "name": "Air cleaner sub case set",
+  "oem": "17225-KFL-770",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ENS. DE CARTER SECONDAIRE, FILTRE AAIR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1732",
+  "cat": "engine",
+  "name": "Vinyl tube 11X15X45",
+  "oem": "17227-HC0-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "TUBE, VINYL, 11X15X45",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1733",
+  "cat": "engine",
+  "name": "Air cleaner case cover (NH1)",
+  "oem": "17231-KFL-840",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COVER, AIR CLEANER CASE *NH1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1734",
+  "cat": "engine",
+  "name": "R.duct cap",
+  "oem": "17233-GN5-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAP, R.DUCT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1735",
+  "cat": "engine",
+  "name": "Left duct plug",
+  "oem": "17234-GN5-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOUCHON, CONDUIT G.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1736",
+  "cat": "engine",
+  "name": "Air cleaner connecting tube",
+  "oem": "17253-KFV-690",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "TUBE, AIR CLEANER CONNECTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1737",
+  "cat": "engine",
+  "name": "Air cleaner conne band B",
+  "oem": "17256-053-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BAND B, AIR CLEANER CONNE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1738",
+  "cat": "engine",
+  "name": "Air vent tube guide",
+  "oem": "50154-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GUIDE, TUBE D'EVENT D'AIR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1739",
+  "cat": "engine",
+  "name": "Chain case setting washer",
+  "oem": "90522-028-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, CHAIN CASE SETTIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1740",
+  "cat": "engine",
+  "name": "Hex. bolt 6X12",
+  "oem": "92101-060120A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, HEX., 6X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1742",
+  "cat": "engine",
+  "name": "Tapping screw 4X12",
+  "oem": "93901-34310",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, TAPPING, 4X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1743",
+  "cat": "engine",
+  "name": "Tapping screw 5X20",
+  "oem": "93903-25410",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, TAPPING, 5X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1744",
+  "cat": "engine",
+  "name": "Tube clamp (D13)",
+  "oem": "95002-4130008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CLAMP, TUBE (D13)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1745",
+  "cat": "engine",
+  "name": "EX. pipe gasket",
+  "oem": "18291-HB2-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "GASKET, EX. PIPE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1746",
+  "cat": "engine",
+  "name": "EX. muffler assembly",
+  "oem": "18350-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "MUFFLER COMP., EX.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1747",
+  "cat": "engine",
+  "name": "Cap nut 6MM",
+  "oem": "90207-165-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, CAP, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1748",
+  "cat": "control",
+  "name": "Gear change pedal",
+  "oem": "24701-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PEDAL, GEAR CHANGE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1749",
+  "cat": "engine",
+  "name": "Kick starter arm assembly",
+  "oem": "28300-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ARM ASSY., KICK STARTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1750",
+  "cat": "engine",
+  "name": "Kick starter rubber",
+  "oem": "28311-342-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RUBBER, KICK STARTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1751",
+  "cat": "elec",
+  "name": "Rr stop sw assembly",
+  "oem": "35350-KPH-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SW ASSY., RR STOP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1752",
+  "cat": "elec",
+  "name": "Rear stop switch assembly",
+  "oem": "35350-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SWITCH ASSY., RR. STOP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1753",
+  "cat": "brake",
+  "name": "Stop switch spring",
+  "oem": "35357-KW7-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, STOP SWITCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1754",
+  "cat": "brake",
+  "name": "Rear brake rod assembly",
+  "oem": "43451-KRS-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ROD COMP., RR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1755",
+  "cat": "brake",
+  "name": "Brake pedal assembly",
+  "oem": "46500-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PEDAL COMP., BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1756",
+  "cat": "brake",
+  "name": "Rear brake spring assembly R",
+  "oem": "46513-KBP-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING ASSY., RR. BRAKE R",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1757",
+  "cat": "elec",
+  "name": "Switch cover clip",
+  "oem": "90601-KAF-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CLIP, SWITCH COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1758",
+  "cat": "engine",
+  "name": "Hex. bolt 6X20",
+  "oem": "92101-060200A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, HEX., 6X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1759",
+  "cat": "engine",
+  "name": "Hex. bolt 6X22",
+  "oem": "92101-060220A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, HEX., 6X22",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1760",
+  "cat": "engine",
+  "name": "Split pin 2.0X15",
+  "oem": "94201-20150",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIN, SPLIT, 2.0X15",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1761",
+  "cat": "brake",
+  "name": "Brake rod spring A",
+  "oem": "95014-73100",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING A, BRAKE ROD",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1762",
+  "cat": "engine",
+  "name": "Joint pin C",
+  "oem": "95015-53000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIN C, JOINT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1763",
+  "cat": "body",
+  "name": "Step bar assembly",
+  "oem": "50610-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BAR COMP., STEP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1764",
+  "cat": "body",
+  "name": "Step holder rubber",
+  "oem": "50622-KBA-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RUBBER, STEP HOLDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1765",
+  "cat": "body",
+  "name": "Step rubber",
+  "oem": "50661-KEV-880",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RUBBER, STEP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1766",
+  "cat": "body",
+  "name": "Pillion step rubber",
+  "oem": "50710-GN5-830",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RUBBER, PILLION STEP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1767",
+  "cat": "body",
+  "name": "Pillion step plate",
+  "oem": "50711-GN5-730",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PLATE, PILLION STEP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1768",
+  "cat": "body",
+  "name": "Right pillion step holder",
+  "oem": "50713-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "APPUI DE MARCHE PIED SELLE AR.D.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1769",
+  "cat": "body",
+  "name": "R.pillion step bar",
+  "oem": "50713-GN5-830",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BAR, R.PILLION STE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1770",
+  "cat": "body",
+  "name": "Left pillion step holder",
+  "oem": "50714-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "APPUI DE MARCHE PIED SELLE AR.G.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1771",
+  "cat": "body",
+  "name": "Left pillion step bar",
+  "oem": "50714-GN5-830",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BAR, L. PILLION STEP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1772",
+  "cat": "body",
+  "name": "Right pillion step bracket",
+  "oem": "50715-KFL-D01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BRACKET, R. PILLION STEP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1773",
+  "cat": "body",
+  "name": "Left pillion step bracket",
+  "oem": "50716-KFL-D00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BRACKET, L. PILLION STEP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1774",
+  "cat": "body",
+  "name": "Rear step setting collar",
+  "oem": "90116-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BAGUE, FIXATION DE MARCHE ARRIERE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1775",
+  "cat": "body",
+  "name": "Pillion step mounting rubber",
+  "oem": "90117-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAOUTCHOUC, MONTAGEMARCHEPIEDSIEGE TANDEM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1776",
+  "cat": "body",
+  "name": "Muffler mo collar",
+  "oem": "90118-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, MUFFLER MO",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1777",
+  "cat": "body",
+  "name": "Hex. bolt 8X20",
+  "oem": "92101-080200A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, HEX., 8X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1778",
+  "cat": "body",
+  "name": "Hex. bolt 8X28",
+  "oem": "92101-080280A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, HEX., 8X28",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1779",
+  "cat": "body",
+  "name": "Hex. bolt 8X35",
+  "oem": "92101-080350A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, HEX., 8X35",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1780",
+  "cat": "body",
+  "name": "Hex. nut 10MM",
+  "oem": "94002-100000S",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, HEX., 10MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1782",
+  "cat": "body",
+  "name": "Plain washer 8MM",
+  "oem": "94103-08000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, PLAIN, 8MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1784",
+  "cat": "body",
+  "name": "Pillion step pin C",
+  "oem": "95015-83000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIN C, PILLION STEP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1785",
+  "cat": "body",
+  "name": "Flange bolt 8X20",
+  "oem": "95701-0802000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 8X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1786",
+  "cat": "chassis",
+  "name": "Main stand assembly",
+  "oem": "50500-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "STAND COMP., MAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1787",
+  "cat": "brake",
+  "name": "Rear brake pivot pipe",
+  "oem": "50512-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIPE, RR. BRAKE PIVOT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1788",
+  "cat": "chassis",
+  "name": "Main stand spring hook",
+  "oem": "50523-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "HOOK, MAIN STAND SPRING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1789",
+  "cat": "chassis",
+  "name": "Stand stopper rubber",
+  "oem": "50524-397-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RUBBER, STAND STOPPER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1790",
+  "cat": "chassis",
+  "name": "Side stand bar assembly",
+  "oem": "50530-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BAR COMP, SIDE STA",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1791",
+  "cat": "chassis",
+  "name": "Side stand spring",
+  "oem": "50531-KRS-970",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING, SIDE STAND",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1792",
+  "cat": "chassis",
+  "name": "Stand pivot screw",
+  "oem": "90108-223-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, STAND PIVOT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1793",
+  "cat": "brake",
+  "name": "Split pin 3.0X25",
+  "oem": "94201-30250",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PIN, SPLIT, 3.0X25",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1794",
+  "cat": "chassis",
+  "name": "Main stand spring D",
+  "oem": "95014-71402",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SPRING D, MAIN STAND",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1795",
+  "cat": "drive",
+  "name": "Drive chain case",
+  "oem": "40510-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CASE, DRIVE CHAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1797",
+  "cat": "drive",
+  "name": "Drive chain joint set",
+  "oem": "40531-KEV-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JOINT SET, DRIVE CHAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1798",
+  "cat": "cvt",
+  "name": "Chain slider",
+  "oem": "52170-KEV-880",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SLIDER, CHAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1799",
+  "cat": "chassis",
+  "name": "Rear fork pivot rubber bush",
+  "oem": "52181-001-300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BUSH, RR. FORK PIVOT RUBB",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1800",
+  "cat": "chassis",
+  "name": "Rear swingarm (NH44MS special silver metallic / NH44MS)",
+  "oem": "52200-KRS-940ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BRAS OSCILLANT, AR. *NH44MS* (NH44MS ARGENTE SPECIAL METALLIQUE) *NH44MS*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1801",
+  "cat": "chassis",
+  "name": "Obsolete",
+  "oem": "90121-KEV-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1802",
+  "cat": "chassis",
+  "name": "Washer 6X9",
+  "oem": "90513-405-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, 6X9",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1803",
+  "cat": "chassis",
+  "name": "Chain case setting washer",
+  "oem": "90563-KC5-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, CHAIN CASE SETTIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1804",
+  "cat": "chassis",
+  "name": "Flange bolt 6X10",
+  "oem": "95701-0601007",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, FLANGE, 6X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1805",
+  "cat": "chassis",
+  "name": "Rear cushion assembly (SHOWA)",
+  "oem": "52400-KRS-941",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CUSHION ASSY., RR. (SHOWA)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1806",
+  "cat": "chassis",
+  "name": "Flange cap nut 10MM",
+  "oem": "90202-329-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT, FLANGE CAP, 10MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1807",
+  "cat": "chassis",
+  "name": "Washer 10.2X20",
+  "oem": "90528-230-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, 10.2X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1808",
+  "cat": "chassis",
+  "name": "Hex. nut 10MM",
+  "oem": "94001-100000S",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, HEX., 10MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2445"
+  ]
+ },
+ {
+  "id": "r1809",
+  "cat": "chassis",
+  "name": "Plain washer 12MM",
+  "oem": "94101-12000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "WASHER, PLAIN, 12MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1810",
+  "cat": "chassis",
+  "name": "Upper rubber bush (SHOWA)",
+  "oem": "52489-399-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BUSH, UPPER RUBBER (SHOWA",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1811",
+  "cat": "chassis",
+  "name": "Rear cushion rubber collar",
+  "oem": "52486-056-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, RR. CUSHION RUBBE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1812",
+  "cat": "chassis",
+  "name": "Obsolete",
+  "oem": "52485-GA7-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OBSOLETE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1815",
+  "cat": "body",
+  "name": "Reflex reflector",
+  "oem": "33741-KEV-950",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "REFLECTOR, REFLEX",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1816",
+  "cat": "body",
+  "name": "Rear fender (NH1)",
+  "oem": "80100-KEV-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "FENDER, RR. *NH1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1817",
+  "cat": "body",
+  "name": "Rear inner fender",
+  "oem": "80101-KEV-880",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "FENDER, RR. INNER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1818",
+  "cat": "body",
+  "name": "Clip nut C 6MM",
+  "oem": "90344-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "NUT C, CLIP, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1819",
+  "cat": "elec",
+  "name": "Rear combination light assembly (12V 18/5W)",
+  "oem": "33700-KFL-D21",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "LIGHT ASSY., RR. COMBINATION (12V 18/5W)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1820",
+  "cat": "elec",
+  "name": "Taillight lens",
+  "oem": "33701-KEV-751",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "LENS, TAILLIGHT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1821",
+  "cat": "elec",
+  "name": "License lens",
+  "oem": "33702-KEV-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "LENS, LICENSE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1822",
+  "cat": "elec",
+  "name": "Right rear winker lens",
+  "oem": "33703-KFL-D21",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "LENS, R. RR. WINKER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1823",
+  "cat": "elec",
+  "name": "Rear combination base assembly",
+  "oem": "33704-KEV-751",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BASE COMP., RR. COMBINATION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1824",
+  "cat": "elec",
+  "name": "Oil seal 28X47.2X7 (ARAI)",
+  "oem": "33705-KEV-751",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "OIL SEAL, 28X47.2X7 (ARAI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1825",
+  "cat": "elec",
+  "name": "Taillight mount rubber A",
+  "oem": "33705-KW7-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RUBBER A, TAILLIGHT MOUNT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1826",
+  "cat": "elec",
+  "name": "Left rear winker lens",
+  "oem": "33753-KFL-D21",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "LENS, L. RR. WINKER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1828",
+  "cat": "elec",
+  "name": "Front fender collar (WHITE)",
+  "oem": "61104-428-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, FR. FENDER (WHITE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1829",
+  "cat": "elec",
+  "name": "Screw 4X20",
+  "oem": "93901-24510",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, 4X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1830",
+  "cat": "elec",
+  "name": "Flange bolt 6X25",
+  "oem": "95701-0602500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X25",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2075"
+  ]
+ },
+ {
+  "id": "r1832",
+  "cat": "elec",
+  "name": "Battery breather tube",
+  "oem": "31502-GB4-680",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "TUBE, BATTERY BREATHER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1833",
+  "cat": "elec",
+  "name": "Battery case",
+  "oem": "50380-KEV-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CASE, BATTERY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1834",
+  "cat": "elec",
+  "name": "Battery hinge",
+  "oem": "50382-KEV-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CHARNIERE DE BATTERIE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1835",
+  "cat": "elec",
+  "name": "Flange bolt 6MM",
+  "oem": "90111-162-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare",
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5); Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026",
+  "merged_from": [
+   "r2460"
+  ]
+ },
+ {
+  "id": "r1836",
+  "cat": "elec",
+  "name": "Middle cover collar",
+  "oem": "90504-KBP-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COLLAR, MIDDLE COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1837",
+  "cat": "elec",
+  "name": "Recessed bolt 6X14",
+  "oem": "92301-060140A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, RECESSED, 6X14",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1838",
+  "cat": "elec",
+  "name": "Fuse A (10A)",
+  "oem": "98200-11000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "FUSE A (10A)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1839",
+  "cat": "elec",
+  "name": "C.D.I. unit cushion",
+  "oem": "30401-GB6-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CUSHION, C.D.I. UNIT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1840",
+  "cat": "elec",
+  "name": "C.D.I. unit (SHINDENGEN)",
+  "oem": "30410-KRS-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "C.D.I. UNIT (SHINDENGEN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1841",
+  "cat": "elec",
+  "name": "Ignition coil assembly",
+  "oem": "30500-KRS-691",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COIL ASSY., IGNITION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1842",
+  "cat": "elec",
+  "name": "Ignition coil assembly",
+  "oem": "30500-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COIL ASSY., IGNITION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1843",
+  "cat": "elec",
+  "name": "Noise suppress cap assembly",
+  "oem": "30700-KRS-971",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CAP ASSY., NOISE SUPPRESS",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1844",
+  "cat": "elec",
+  "name": "Regulate rectifier assembly (SHINDENGEN)",
+  "oem": "31600-KRS-971",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RECTIFIER COMP., REGULATE (SHINDENGEN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1845",
+  "cat": "elec",
+  "name": "Wire harness",
+  "oem": "32100-KRS-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "HARNESS, WIRE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1846",
+  "cat": "elec",
+  "name": "Fuse connector case (SUMITOMO)",
+  "oem": "32113-230-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CASE, FUSE CONNECTOR (SUM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1847",
+  "cat": "elec",
+  "name": "Fuse connector case (FUR)",
+  "oem": "32113-230-004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "CASE, FUSE CONNECTOR (FUR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1848",
+  "cat": "elec",
+  "name": "High horn assembly",
+  "oem": "38110-KRS-941",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "HORN ASSY., HIGH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1850",
+  "cat": "elec",
+  "name": "Winker relay suspension",
+  "oem": "38306-KK4-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SUSPENSION, WINKER RELAY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1851",
+  "cat": "elec",
+  "name": "Starter relay assembly (OMR)",
+  "oem": "38501-KPH-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "RELAY COMP., STARTER (OMR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1852",
+  "cat": "elec",
+  "name": "Starter relay suspension",
+  "oem": "38506-GN5-740",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SUSPENSION, STARTER RELAY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1853",
+  "cat": "elec",
+  "name": "Pan screw 5X18",
+  "oem": "93500-050180A",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, PAN, 5X18",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1855",
+  "cat": "chassis",
+  "name": "Key set",
+  "oem": "35010-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "KEY SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1856",
+  "cat": "chassis",
+  "name": "Key set",
+  "oem": "35010-KRS-970",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "KEY SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1857",
+  "cat": "elec",
+  "name": "Combination & lock switch assembly",
+  "oem": "35100-KRS-971",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SWITCH ASSY., COMBINATION & LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1858",
+  "cat": "chassis",
+  "name": "Blank key (TYPE 1) (KEY)",
+  "oem": "35121-402-811",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "KEY, BLANK (TYPE 1) (KEY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1859",
+  "cat": "chassis",
+  "name": "Blank key (TYPE 2) (KEY)",
+  "oem": "35122-402-811",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "KEY, BLANK (TYPE 2) (KEY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1860",
+  "cat": "body",
+  "name": "Frame body assembly (NH303M)",
+  "oem": "50100-KRS-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BODY COMP., FRAME *NH303M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1861",
+  "cat": "chassis",
+  "name": "U-lock flat screw 6X12",
+  "oem": "90164-028-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW, U-LOCK FLAT, 6X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1862",
+  "cat": "chassis",
+  "name": "Hex. bolt 8X100",
+  "oem": "95301-0810000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, HEX., 8X100",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1863",
+  "cat": "chassis",
+  "name": "Hex. bolt 8X110",
+  "oem": "95301-0811008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "BOLT, HEX., 8X110",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1864",
+  "cat": "engine",
+  "name": "Right main pipe side cover set (type 1 / NH1K)",
+  "oem": "64200-KTL-660ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, LATERAL DE TUYAUPRINCIPAL D. (WL) *TYPE1* *NH1K* *TYPE1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1865",
+  "cat": "engine",
+  "name": "Right main pipe side cover set (type 2)",
+  "oem": "64200-KTL-660ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, LATERAL DE TUYAUPRINCIPAL D. (WL) *TYPE2* (TYPE2 ) *TYPE2*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1866",
+  "cat": "engine",
+  "name": "Right main pipe side cover set (type 3)",
+  "oem": "64200-KTL-660ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, LATERAL DE TUYAUPRINCIPAL D. (WL) *TYPE3* (TYPE3 ) *TYPE3*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1867",
+  "cat": "engine",
+  "name": "Right main pipe side cover set (type 4)",
+  "oem": "64200-KTL-660ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, LATERAL DE TUYAUPRINCIPAL D. (WL) *TYPE4* (TYPE4 ) *TYPE4*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1868",
+  "cat": "engine",
+  "name": "Left main pipe side cover set (type 1 / NH1K)",
+  "oem": "64250-KTL-660ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, LATERAL DE TUYAUPRINCIPAL G. (WL) *TYPE1* *NH1K* *TYPE1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1869",
+  "cat": "engine",
+  "name": "Left main pipe side cover set (type 2)",
+  "oem": "64250-KTL-660ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, LATERAL DE TUYAUPRINCIPAL G. (WL) *TYPE2* (TYPE2 ) *TYPE2*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1870",
+  "cat": "engine",
+  "name": "Left main pipe side cover set (type 3)",
+  "oem": "64250-KTL-660ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, LATERAL DE TUYAUPRINCIPAL G. (WL) *TYPE3* (TYPE3 ) *TYPE3*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1871",
+  "cat": "engine",
+  "name": "Left main pipe side cover set (type 4)",
+  "oem": "64250-KTL-660ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, LATERAL DE TUYAUPRINCIPAL G. (WL) *TYPE4* (TYPE4 ) *TYPE4*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1872",
+  "cat": "engine",
+  "name": "Front upper cover set (PB171MU traditional blue metallic / PB171MU)",
+  "oem": "64300-KRS-940ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, SUPERIEUR AV. (WL) *PB171MU* (PB171MU BLEU TRADITIONNEL METALLIQUE-U) *PB171MU*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1873",
+  "cat": "engine",
+  "name": "Front upper cover set (NH411M force silver metallic / NH411M)",
+  "oem": "64300-KRS-940ZE",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, SUPERIEUR AV. (WL) *NH411M* (NH411M ARGENTE METALLIQUE FORCE) *NH411M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1874",
+  "cat": "engine",
+  "name": "Front upper cover set (PB327M onyx blue metallic / PB327M)",
+  "oem": "64300-KRS-940ZF",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, SUPERIEUR AV. (WL) *PB327M* (PB327M BLEU ONYX METALLIQUE) *PB327M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1875",
+  "cat": "engine",
+  "name": "Front upper cover set (Y106 clipper yellow / Y106)",
+  "oem": "64300-KRS-940ZG",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "JEU DE CACHE, SUPERIEUR AV. (WL) *Y106* (Y106 JAUNE CLIPPER) *Y106*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1876",
+  "cat": "engine",
+  "name": "Main pipe cover (NH1 black / NH1)",
+  "oem": "64320-KRS-940ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "COUVERCLE DE TUYAU PRINCIPAL *NH1* (NH1 NOIR) *NH1*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1877",
+  "cat": "engine",
+  "name": "Leg shield stay",
+  "oem": "64410-KRS-970",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "ETAI, PROTECTEUR DE JAMBE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1878",
+  "cat": "engine",
+  "name": "Right leg shield (PB171MU traditional blue metallic / PB171MU)",
+  "oem": "64430-KRS-940ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PROTECTEUR DE JAMBE D. *PB171MU* (PB171MU BLEU TRADITIONNEL METALLIQUE-U) *PB171MU*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1879",
+  "cat": "engine",
+  "name": "Right leg shield (NH411M force silver metallic / NH411M)",
+  "oem": "64430-KRS-940ZE",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PROTECTEUR DE JAMBE D. *NH411M* (NH411M ARGENTE METALLIQUE FORCE) *NH411M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1880",
+  "cat": "engine",
+  "name": "Right leg shield (PB327M onyx blue metallic / PB327M)",
+  "oem": "64430-KRS-940ZF",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PROTECTEUR DE JAMBE D. *PB327M*(PB327M BLEU ONYX METALLIQUE) *PB327M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1881",
+  "cat": "engine",
+  "name": "Right leg shield (Y106)",
+  "oem": "64430-KRS-940ZG",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PROTECTEUR DE JAMBE D. *Y106* (Y106JAUNE CLIPPER) *Y106*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1882",
+  "cat": "engine",
+  "name": "Left leg shield (PB171MU traditional blue metallic / PB171MU)",
+  "oem": "64440-KRS-940ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PROTECTEUR DE JAMBE G. *PB171MU* (PB171MU BLEU TRADITIONNEL METALLIQUE-U) *PB171MU*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1883",
+  "cat": "engine",
+  "name": "Left leg shield (NH411M force silver metallic / NH411M)",
+  "oem": "64440-KRS-940ZE",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PROTECTEUR DE JAMBE G. *NH411M*(NH411M ARGENTE METALLIQUE FORCE) *NH411M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1884",
+  "cat": "engine",
+  "name": "Left leg shield (PB327M onyx blue metallic / PB327M)",
+  "oem": "64440-KRS-940ZF",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PROTECTEUR DE JAMBE G. *PB327M*(PB327M BLEU ONYX METALLIQUE) *PB327M*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1885",
+  "cat": "engine",
+  "name": "Left leg shield (Y106)",
+  "oem": "64440-KRS-940ZG",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "PROTECTEUR DE JAMBE G. *Y106* (Y106JAUNE CLIPPER) *Y106*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1886",
+  "cat": "engine",
+  "name": "Screw-washer 4X20",
+  "oem": "93891-0402007",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-wave100-autocare"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Wave 100 catalogue (NF100MDM5)",
+  "catalogue_name": "SCREW-WASHER, 4X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1888",
+  "cat": "engine",
+  "name": "Cylinder head cover assembly",
+  "oem": "12310-KZR-700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER COMP., CYLINDER HEA",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1891",
+  "cat": "engine",
+  "name": "Cylinder head assembly",
+  "oem": "12010-K36-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HEAD ASSY., CYLINDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1892",
+  "cat": "engine",
+  "name": "Valve guide (O.S.)",
+  "oem": "12204-KWN-P00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GUIDE, VALVE (O.S.)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1893",
+  "cat": "engine",
+  "name": "Cylinder head gasket (NLK)",
+  "oem": "12251-K97-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GASKET, CYLINDER HEAD (NLK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1894",
+  "cat": "engine",
+  "name": "Inlet pipe",
+  "oem": "17111-K59-T10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIPE, INLET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1895",
+  "cat": "engine",
+  "name": "IN. pipe insulator",
+  "oem": "17119-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "INSULATOR, IN. PIPE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1896",
+  "cat": "engine",
+  "name": "Fuel hose stay assembly",
+  "oem": "17570-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "STAY COMP., FUEL HOSE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1898",
+  "cat": "elec",
+  "name": "Oxygen sensor",
+  "oem": "36532-K12-V81",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SENSOR, OXYGEN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1899",
+  "cat": "elec",
+  "name": "Water sensor assembly",
+  "oem": "37870-KZR-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SENSOR ASSY., WATER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1900",
+  "cat": "engine",
+  "name": "Stud bolt 7X17",
+  "oem": "90004-KGF-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, STUD, 7X17",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1901",
+  "cat": "engine",
+  "name": "Washer 8MM",
+  "oem": "90483-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, 8MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1902",
+  "cat": "engine",
+  "name": "O-ring 29X2",
+  "oem": "91301-KRJ-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, 29X2",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1903",
+  "cat": "engine",
+  "name": "O-ring 9.5X1.9 (PANASONI)",
+  "oem": "91307-PLC-004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, 9.5X1.9 (PANASONI",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1905",
+  "cat": "engine",
+  "name": "Hex. nut 8MM",
+  "oem": "94030-08280",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, HEX., 8MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1906",
+  "cat": "engine",
+  "name": "Dowel pin 10X16",
+  "oem": "94301-10160",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DOWEL PIN, 10X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1907",
+  "cat": "engine",
+  "name": "Dowel pin 3X5",
+  "oem": "94303-03050",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DOWEL PIN, 3X5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1914",
+  "cat": "engine",
+  "name": "Camshaft assembly",
+  "oem": "14100-K77-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CAMSHAFT COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1915",
+  "cat": "engine",
+  "name": "Cam sprocket (34T)",
+  "oem": "14321-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPROCKET, CAM (34T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1916",
+  "cat": "engine",
+  "name": "IN. valve rock arm assembly",
+  "oem": "14430-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "ARM COMP., IN. VALVE ROCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1917",
+  "cat": "engine",
+  "name": "EX. valve rock arm assembly",
+  "oem": "14440-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "ARM COMP., EX. VALVE ROCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1918",
+  "cat": "engine",
+  "name": "Rocker arm shaft",
+  "oem": "14451-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SHAFT, ROCKER ARM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1919",
+  "cat": "engine",
+  "name": "IN. valve",
+  "oem": "14711-KZY-700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "VALVE, IN.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1920",
+  "cat": "engine",
+  "name": "EX. valve",
+  "oem": "14721-KZY-700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "VALVE, EX.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1921",
+  "cat": "engine",
+  "name": "Valve spring",
+  "oem": "14751-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING, VALVE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1922",
+  "cat": "engine",
+  "name": "Valve spring retainer",
+  "oem": "14771-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RETAINER, VALVE SPRING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1923",
+  "cat": "engine",
+  "name": "Valve spring seat",
+  "oem": "14775-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SEAT, VALVE SPRING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1926",
+  "cat": "engine",
+  "name": "Tappet adjusting screw",
+  "oem": "90012-KWB-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPET ADJUSTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1927",
+  "cat": "engine",
+  "name": "Socket knock bolt 5MM",
+  "oem": "90083-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, SOCKET KNOCK, 5MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1930",
+  "cat": "engine",
+  "name": "Cam chain tensioner assembly",
+  "oem": "14510-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "TENSIONER ASSY., CAM CHAI",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1931",
+  "cat": "engine",
+  "name": "Tensioner lifter assembly",
+  "oem": "14520-K40-F01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "LIFTER ASSY., TENSIONER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1932",
+  "cat": "engine",
+  "name": "Cam chain tensioner pivot",
+  "oem": "14531-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIVOT, CAM CHAIN TENSIONE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1933",
+  "cat": "engine",
+  "name": "Tensioner lifter gasket",
+  "oem": "14560-K97-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GASKET, TENSIONER LIFTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1934",
+  "cat": "engine",
+  "name": "Cam chain guide",
+  "oem": "14611-K97-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GUIDE, CAM CHAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1937",
+  "cat": "engine",
+  "name": "Cylinder assembly",
+  "oem": "12100-K36-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CYLINDER COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1938",
+  "cat": "engine",
+  "name": "Cylinder gasket (NLK)",
+  "oem": "12191-K97-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GASKET, CYLINDER (NLK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1939",
+  "cat": "elec",
+  "name": "Ignition coil stay assembly",
+  "oem": "30515-K35-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "STAY COMP., IGNITION COIL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1940",
+  "cat": "engine",
+  "name": "Sealing washer 6MM",
+  "oem": "90463-ML7-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, SEALING, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1941",
+  "cat": "engine",
+  "name": "Water pump assembly",
+  "oem": "19210-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PUMP COMP., WATER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1942",
+  "cat": "engine",
+  "name": "Water pump cover assembly",
+  "oem": "19220-KWN-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER COMP., WATER PUMP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1943",
+  "cat": "engine",
+  "name": "Water pump cover gasket",
+  "oem": "19226-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GASKET, WATER PUMP COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1944",
+  "cat": "engine",
+  "name": "Thermostat assembly",
+  "oem": "19300-K35-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "THERMOSTAT ASSY.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1945",
+  "cat": "engine",
+  "name": "O-ring",
+  "oem": "19310-K35-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1946",
+  "cat": "engine",
+  "name": "Water hose C",
+  "oem": "19503-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HOSE C, WATER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1947",
+  "cat": "engine",
+  "name": "Water hose clamp 24MM",
+  "oem": "90701-KWN-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLAMP, WATER HOSE, 24MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1948",
+  "cat": "engine",
+  "name": "O-ring 34X2",
+  "oem": "91302-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, 34X2",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1951",
+  "cat": "elec",
+  "name": "Flywheel assembly",
+  "oem": "31210-K97-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "FLYWHEEL COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1952",
+  "cat": "elec",
+  "name": "Stator assembly",
+  "oem": "31220-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "STATOR COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1956",
+  "cat": "elec",
+  "name": "Socket bolt 6X25",
+  "oem": "96700-0602500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, SOCKET, 6X25",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1957",
+  "cat": "engine",
+  "name": "Oil pump set",
+  "oem": "15010-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PUMP SET, OIL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1958",
+  "cat": "cvt",
+  "name": "Oil pump driven gear (35)",
+  "oem": "15133-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GEAR, OIL PUMP DRIVEN (35",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1959",
+  "cat": "engine",
+  "name": "Special bolt 6X23.5",
+  "oem": "90003-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, SPECIAL, 6X23.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1960",
+  "cat": "engine",
+  "name": "Left side cover",
+  "oem": "11341-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, L. SIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1961",
+  "cat": "engine",
+  "name": "Left cover gasket",
+  "oem": "11395-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GASKET, L. COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1962",
+  "cat": "engine",
+  "name": "Left cover duct",
+  "oem": "19641-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DUCT, L. COVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1963",
+  "cat": "engine",
+  "name": "Left cover duct seal",
+  "oem": "19649-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SEAL, L. COVER DUCT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1965",
+  "cat": "engine",
+  "name": "Internal circlip 32MM",
+  "oem": "90652-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CIRCLIP, INTERNAL, 32MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1967",
+  "cat": "engine",
+  "name": "Dowel pin 8X14",
+  "oem": "94301-08140",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DOWEL PIN, 8X14",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1968",
+  "cat": "engine",
+  "name": "Flange bolt 6X28",
+  "oem": "96001-0602800",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X28",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1971",
+  "cat": "engine",
+  "name": "Water hose joint assembly",
+  "oem": "12206-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "JOINT COMP., WATER HOSE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1972",
+  "cat": "engine",
+  "name": "O-ring 15.4X2",
+  "oem": "12207-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, 15.4X2",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1973",
+  "cat": "engine",
+  "name": "Radiator cap assembly",
+  "oem": "19037-K27-V51",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CAP COMP., RADIATOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1974",
+  "cat": "engine",
+  "name": "O-ring A",
+  "oem": "19049-K27-V51",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING A",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1975",
+  "cat": "engine",
+  "name": "O-ring B",
+  "oem": "19051-K27-V51",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING B",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1976",
+  "cat": "engine",
+  "name": "O-ring C",
+  "oem": "19052-K27-V51",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING C",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1977",
+  "cat": "engine",
+  "name": "Radiator assembly",
+  "oem": "19100-K97-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RADIATOR ASSY.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1978",
+  "cat": "engine",
+  "name": "Drain seal",
+  "oem": "19109-GET-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SEAL, DRAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1979",
+  "cat": "engine",
+  "name": "Radiator cover assembly",
+  "oem": "19150-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER COMP., RADIATOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1980",
+  "cat": "engine",
+  "name": "Air breather tube",
+  "oem": "19332-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "TUBE, AIR BREATHER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1981",
+  "cat": "engine",
+  "name": "Collar",
+  "oem": "19416-KEY-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1982",
+  "cat": "engine",
+  "name": "Water hose A",
+  "oem": "19501-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HOSE A, WATER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1983",
+  "cat": "engine",
+  "name": "Water hose B",
+  "oem": "19502-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HOSE B, WATER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1984",
+  "cat": "engine",
+  "name": "Bypass hose",
+  "oem": "19504-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HOSE, BYPASS",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1985",
+  "cat": "engine",
+  "name": "Cooling fan assembly",
+  "oem": "19510-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "FAN COMP., COOLING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1986",
+  "cat": "body",
+  "name": "Fender setting nut",
+  "oem": "84601-HA7-670",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, FENDER SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1987",
+  "cat": "engine",
+  "name": "Flange bolt 6X22 (NSHF)",
+  "oem": "90004-GHB-660",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X22 (NSHF)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1988",
+  "cat": "engine",
+  "name": "Drain bolt",
+  "oem": "90103-GET-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, DRAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1989",
+  "cat": "engine",
+  "name": "Hose clamp (D15.5)",
+  "oem": "90601-K27-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLAMP, HOSE (D15.5)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1990",
+  "cat": "engine",
+  "name": "Hose clamp (D20)",
+  "oem": "90602-K27-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLAMP, HOSE (D20)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1991",
+  "cat": "engine",
+  "name": "Bolt-washer 6X25",
+  "oem": "93401-0602508",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT-WASHER, 6X25",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1992",
+  "cat": "engine",
+  "name": "Tube clamp (D10.5)",
+  "oem": "95002-4105008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLAMP, TUBE (D10.5)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1994",
+  "cat": "engine",
+  "name": "Flange bolt 6X16",
+  "oem": "96001-0601607",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1997",
+  "cat": "cvt",
+  "name": "Drive face boss",
+  "oem": "22105-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOSS, DRIVE FACE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r1998",
+  "cat": "cvt",
+  "name": "Movable drive face assembly",
+  "oem": "22110-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "FACE COMP., MOVABLE DRIVE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2000",
+  "cat": "cvt",
+  "name": "Ramp plate",
+  "oem": "22131-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PLATE, RAMP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2001",
+  "cat": "cvt",
+  "name": "Washer 15X29X7",
+  "oem": "90401-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, 15X29X7",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2003",
+  "cat": "cvt",
+  "name": "Oil seal 24X31X3.5 (F.C.)",
+  "oem": "91203-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "OIL SEAL, 24X31X3.5 (F.C.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2004",
+  "cat": "cvt",
+  "name": "Oil seal 24X31X3.5 (ARAI)",
+  "oem": "91203-K35-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "OIL SEAL, 24X31X3.5 (ARAI",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2006",
+  "cat": "cvt",
+  "name": "Drive plate assembly",
+  "oem": "22350-GFM-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PLATE COMP., DRIVE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2007",
+  "cat": "cvt",
+  "name": "Drive plate assembly",
+  "oem": "22350-K97-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PLATE COMP., DRIVE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2008",
+  "cat": "cvt",
+  "name": "Drive plate assembly",
+  "oem": "22350-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PLATE COMP., DRIVE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2009",
+  "cat": "cvt",
+  "name": "Clutch side plate",
+  "oem": "22361-K29-V81",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PLATE, CLUTCH SIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2010",
+  "cat": "cvt",
+  "name": "Clutch spring",
+  "oem": "22401-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING, CLUTCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2014",
+  "cat": "cvt",
+  "name": "Driven face set (F.C.C.)",
+  "oem": "23205-K29-V80",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "FACE SET, DRIVEN (F.C.C.)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2015",
+  "cat": "cvt",
+  "name": "Movable driven face set",
+  "oem": "23224-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "FACE SET, MOVABLE DRIVEN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2019",
+  "cat": "cvt",
+  "name": "Seal collar",
+  "oem": "23237-K35-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR, SEAL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2020",
+  "cat": "cvt",
+  "name": "Spring collar",
+  "oem": "23238-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR, SPRING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2026",
+  "cat": "cvt",
+  "name": "Radial ball bearing 690",
+  "oem": "91004-GGC-G01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 690",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2028",
+  "cat": "cvt",
+  "name": "Needle bearing 20X29X18",
+  "oem": "91109-GGC-G01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, NEEDLE, 20X29X18",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2029",
+  "cat": "cvt",
+  "name": "Needle bearing 20X29X18",
+  "oem": "91109-KVY-902",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, NEEDLE, 20X29X18",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2030",
+  "cat": "cvt",
+  "name": "Driven face seal 34X41X",
+  "oem": "91211-K97-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SEAL, DRIVEN FACE, 34X41X",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2031",
+  "cat": "cvt",
+  "name": "Driven face seal 34X41X",
+  "oem": "91211-KN7-671",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SEAL, DRIVEN FACE, 34X41X",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2036",
+  "cat": "engine",
+  "name": "Mission breather tube",
+  "oem": "11211-KWN-980",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "TUBE, MISSION BREATHER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2037",
+  "cat": "engine",
+  "name": "Transmission case assembly",
+  "oem": "21200-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CASE COMP., TRANSMISSION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2038",
+  "cat": "engine",
+  "name": "Mission case gasket",
+  "oem": "21395-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GASKET, MISSION CASE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2039",
+  "cat": "engine",
+  "name": "Final drive shaft set (17T)",
+  "oem": "23411-K60-B60",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "ENS. ARBRE, ENTRAINEMENT AR. (17T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2040",
+  "cat": "engine",
+  "name": "Countershaft (13T)",
+  "oem": "23421-K59-A70",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COUNTERSHAFT (13T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2041",
+  "cat": "engine",
+  "name": "Countershaft gear (53T)",
+  "oem": "23422-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GEAR, COUNTERSHAFT (53T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2042",
+  "cat": "engine",
+  "name": "Final gear assembly (44T)",
+  "oem": "23430-K59-A70",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GEAR COMP., FINAL (44T)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2043",
+  "cat": "engine",
+  "name": "Sealing washer 8MM",
+  "oem": "90495-MN5-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, SEALING, 8MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2044",
+  "cat": "chassis",
+  "name": "Radial ball bearing 620",
+  "oem": "91004-KZR-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 620",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2045",
+  "cat": "chassis",
+  "name": "Radial ball bearing 620",
+  "oem": "91004-KZR-602",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 620",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2046",
+  "cat": "chassis",
+  "name": "Radial ball bearing 620",
+  "oem": "91009-KWN-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 620",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2047",
+  "cat": "chassis",
+  "name": "Radial ball bearing 620",
+  "oem": "91006-KAB-004",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 620",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2048",
+  "cat": "chassis",
+  "name": "Radial ball bearing 620",
+  "oem": "91006-KZR-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 620",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2051",
+  "cat": "engine",
+  "name": "Oil seal 34X52X7 (NOK)",
+  "oem": "91204-K59-A11",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "OIL SEAL, 34X52X7 (NOK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2052",
+  "cat": "engine",
+  "name": "Dowel pin 10X12",
+  "oem": "94301-10120",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DOWEL PIN, 10X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2054",
+  "cat": "engine",
+  "name": "Flange bolt 8X45",
+  "oem": "95701-0804500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 8X45",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2055",
+  "cat": "engine",
+  "name": "Flange bolt 8X55",
+  "oem": "95701-0805500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 8X55",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2056",
+  "cat": "engine",
+  "name": "Right crankcase assembly",
+  "oem": "11100-KZR-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CRANKCASE COMP., R.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2058",
+  "cat": "engine",
+  "name": "Engine hanger rubber bush",
+  "oem": "11103-KVB-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BUSH, ENGINE HANGER RUBBE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2059",
+  "cat": "chassis",
+  "name": "Bearing push plug",
+  "oem": "11114-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PLUG, BEARING PUSH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2060",
+  "cat": "chassis",
+  "name": "Bearing push spring",
+  "oem": "11116-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING, BEARING PUSH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2061",
+  "cat": "chassis",
+  "name": "Bearing push plate",
+  "oem": "11117-KWN-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PLATE, BEARING PUSH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2063",
+  "cat": "engine",
+  "name": "Stator base",
+  "oem": "11361-KWN-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BASE, STATOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2064",
+  "cat": "engine",
+  "name": "Stator base gasket",
+  "oem": "11363-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GASKET, STATOR BASE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2065",
+  "cat": "engine",
+  "name": "Oil level gauge",
+  "oem": "15651-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GAUGE, OIL LEVEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2066",
+  "cat": "engine",
+  "name": "A.C. generator clamper C",
+  "oem": "32961-K29-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLAMPER, A.C. GENERATOR C",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2067",
+  "cat": "elec",
+  "name": "Engine harness stay assembly",
+  "oem": "32962-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "STAY COMP., ENGINE HARNESS",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2068",
+  "cat": "engine",
+  "name": "Stud bolt A 8X200.5",
+  "oem": "90031-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT A, STUD, 8X200.5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2069",
+  "cat": "engine",
+  "name": "Radiator distance bolt",
+  "oem": "90036-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, RADIATOR DISTANCE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2071",
+  "cat": "engine",
+  "name": "Special dowel pin 6.3X1",
+  "oem": "90702-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DOWEL PIN, SPECIAL, 6.3X1",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2072",
+  "cat": "engine",
+  "name": "Oil seal 20.8X32X6 (NOK)",
+  "oem": "91201-K59-A11",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "OIL SEAL, 20.8X32X6 (NOK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2076",
+  "cat": "engine",
+  "name": "Flange bolt 6X65",
+  "oem": "95701-0606500",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X65",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2078",
+  "cat": "engine",
+  "name": "Flange bolt 6X130",
+  "oem": "95701-0613000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X130",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2079",
+  "cat": "engine",
+  "name": "Left crankcase assembly",
+  "oem": "11200-K36-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CRANKCASE COMP., L.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2080",
+  "cat": "chassis",
+  "name": "Rear cushion under bush R",
+  "oem": "11203-K35-J00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BUSH, RR. CUSHION UNDER R",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2085",
+  "cat": "elec",
+  "name": "Speed sensor protector",
+  "oem": "32112-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PROTECTOR, SPEED SENSOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2086",
+  "cat": "elec",
+  "name": "Speed sensor grommet",
+  "oem": "32113-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GROMMET, SPEED SENSOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2087",
+  "cat": "elec",
+  "name": "Speed sensor assembly",
+  "oem": "37700-K66-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SENSOR ASSY., SPEED",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2088",
+  "cat": "engine",
+  "name": "Stud bolt B 8X206",
+  "oem": "90032-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT B, STUD, 8X206",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2089",
+  "cat": "chassis",
+  "name": "Radial ball special bearing",
+  "oem": "91002-KZR-602",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL SPEC",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2091",
+  "cat": "chassis",
+  "name": "Radial ball bearing 630",
+  "oem": "91005-KZR-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 630",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2093",
+  "cat": "chassis",
+  "name": "Radial ball bearing 630",
+  "oem": "91008-KZR-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BEARING, RADIAL BALL, 630",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2095",
+  "cat": "engine",
+  "name": "Oil seal 26X45X6",
+  "oem": "91202-KWN-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "OIL SEAL, 26X45X6",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2098",
+  "cat": "engine",
+  "name": "O-ring 14.8X2.4",
+  "oem": "91303-K27-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, 14.8X2.4",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2101",
+  "cat": "engine",
+  "name": "Crankshaft assembly",
+  "oem": "13000-K59-A70",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CRANKSHAFT COMP.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2102",
+  "cat": "engine",
+  "name": "Piston ring set (STD.)",
+  "oem": "13011-K59-A70",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RING SET, PISTON (STD.)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2103",
+  "cat": "engine",
+  "name": "Piston ring set (O.S. 0.25)",
+  "oem": "13021-K59-A70",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RING SET, PISTON (O.S. 0.25)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2104",
+  "cat": "engine",
+  "name": "Piston ring set (O.S. 0.50)",
+  "oem": "13031-K59-A70",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RING SET, PISTON (O.S. 0.50)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2105",
+  "cat": "engine",
+  "name": "Piston (STD.)",
+  "oem": "13101-K36-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PISTON (STD.)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2106",
+  "cat": "engine",
+  "name": "Piston (O.S.) (0.25)",
+  "oem": "13102-K36-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PISTON (O.S.) (0.25)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2107",
+  "cat": "engine",
+  "name": "Piston (O.S.) (0.50)",
+  "oem": "13103-K36-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PISTON (O.S.) (0.50)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2108",
+  "cat": "engine",
+  "name": "Piston pin",
+  "oem": "13111-KGF-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIN, PISTON",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2109",
+  "cat": "engine",
+  "name": "Piston pin clip 14MM",
+  "oem": "13115-KZY-700",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLIP, PISTON PIN, 14MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2112",
+  "cat": "body",
+  "name": "Throttle body O-ring",
+  "oem": "16075-K59-A11",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, THROTTLE BODY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2116",
+  "cat": "body",
+  "name": "Throttle body assembly (GQ10A B) (GQMAB A)",
+  "oem": "16400-K59-A71",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BODY ASSY., THROTTLE (GQ10A B) (GQMAB A)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2117",
+  "cat": "body",
+  "name": "Body set",
+  "oem": "16410-K59-A71",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BODY SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2118",
+  "cat": "body",
+  "name": "Fuel injector assembly",
+  "oem": "16450-K98-E01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "INJECTOR ASSY., FUEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2122",
+  "cat": "body",
+  "name": "Injector joint assembly",
+  "oem": "17565-KZR-650",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "JOINT COMP., INJECTOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2126",
+  "cat": "elec",
+  "name": "Cord clamp",
+  "oem": "32920-KYT-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLAMP, CORD",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2127",
+  "cat": "elec",
+  "name": "Headlight unit",
+  "oem": "33110-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HEADLIGHT UNIT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2128",
+  "cat": "elec",
+  "name": "Front winker socket assembly",
+  "oem": "33150-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SOCKET ASSY., FR. WINKER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2130",
+  "cat": "elec",
+  "name": "Front fender fixing bolt",
+  "oem": "90106-MM9-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FR. FENDER FIXING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2131",
+  "cat": "elec",
+  "name": "Tapping screw 4X14",
+  "oem": "90111-K12-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 4X14",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2134",
+  "cat": "elec",
+  "name": "Speedometer sub harness",
+  "oem": "32101-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SUB HARNESS, SPEEDOMETER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2135",
+  "cat": "elec",
+  "name": "Combination meter assembly (KPH)",
+  "oem": "37100-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "METER ASSY., COMBINATION (KPH)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2136",
+  "cat": "elec",
+  "name": "Meter assembly (KPH)",
+  "oem": "37210-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "METER COMP. (KPH)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2137",
+  "cat": "elec",
+  "name": "Lens assembly",
+  "oem": "37211-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "LENS ASSY.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2138",
+  "cat": "elec",
+  "name": "Case assembly",
+  "oem": "37212-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CASE ASSY.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2139",
+  "cat": "elec",
+  "name": "Winker relay assembly (DENSO)",
+  "oem": "38300-K66-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RELAY ASSY., WINKER (DENSO)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2140",
+  "cat": "elec",
+  "name": "Tapping screw 3X14",
+  "oem": "90314-KVS-F22",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 3X14",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2141",
+  "cat": "elec",
+  "name": "Tapping screw 5X12",
+  "oem": "93903-35210",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 5X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2147",
+  "cat": "engine",
+  "name": "Adapter bolt 10MM",
+  "oem": "90003-KFL-710",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, ADAPTER, 10MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2148",
+  "cat": "engine",
+  "name": "Adapter bolt 10MM",
+  "oem": "90003-MY5-720",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, ADAPTER, 10MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2149",
+  "cat": "engine",
+  "name": "Hex. nut 10MM (LEFT HAND THREAD)",
+  "oem": "90301-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, HEX., 10MM (LEFT HAND THREAD)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2150",
+  "cat": "control",
+  "name": "Throttle cable assembly A",
+  "oem": "17910-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CABLE COMP. A, THROTTLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2151",
+  "cat": "control",
+  "name": "Throttle cable clamper",
+  "oem": "17913-K59-A10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLAMPER, THROTTLE CABLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2152",
+  "cat": "control",
+  "name": "Throttle cable assembly B",
+  "oem": "17920-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CABLE COMP. B, THROTTLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2153",
+  "cat": "engine",
+  "name": "E-ring 3MM",
+  "oem": "30158-GW3-980",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "E-RING, 3MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2154",
+  "cat": "brake",
+  "name": "Front stop switch sub cord",
+  "oem": "32105-K27-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SUB CORD, FR. STOP SWITCH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2155",
+  "cat": "control",
+  "name": "Starter switch unit (WATER PROOF)",
+  "oem": "35160-K12-V81",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SWITCH UNIT, STARTER (WATER PROOF)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2156",
+  "cat": "control",
+  "name": "Dimmer switch unit (TOYO)",
+  "oem": "35170-K93-N01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SWITCH UNIT, DIMMER (TOYO)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2159",
+  "cat": "control",
+  "name": "Winker switch unit (ASAHI)",
+  "oem": "35200-K66-V11",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SWITCH UNIT, WINKER (ASAH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2161",
+  "cat": "brake",
+  "name": "Rear brake cable assembly",
+  "oem": "43450-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CABLE COMP., RR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2162",
+  "cat": "brake",
+  "name": "Rear brake cable clamper",
+  "oem": "43455-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLAMPER, RR. BRAKE CABLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2165",
+  "cat": "engine",
+  "name": "Upper throttle housing",
+  "oem": "53167-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HOUSING, UPPER THROTTLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2166",
+  "cat": "engine",
+  "name": "Under throttle housing",
+  "oem": "53168-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HOUSING, UNDER THROTTLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2168",
+  "cat": "brake",
+  "name": "Brake lock lever assembly",
+  "oem": "53181-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "LEVER COMP., BRAKE LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2169",
+  "cat": "engine",
+  "name": "Lever return spring",
+  "oem": "53182-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING, LEVER RETURN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2170",
+  "cat": "brake",
+  "name": "Brake lock lever pivot pin",
+  "oem": "53183-K97-A10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIN, BRAKE LOCK LEVER PIVOT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2171",
+  "cat": "engine",
+  "name": "Handle lever pivot screw",
+  "oem": "90115-KVB-T00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, HANDLE LEVER PIVOT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2176",
+  "cat": "brake",
+  "name": "Front brake hose assembly A",
+  "oem": "45125-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HOSE COMP. A, FR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2177",
+  "cat": "brake",
+  "name": "Front brake pipe assembly A",
+  "oem": "45126-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIPE COMP. A, FR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2178",
+  "cat": "brake",
+  "name": "Front brake pipe assembly B",
+  "oem": "45127-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIPE COMP. B, FR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2179",
+  "cat": "brake",
+  "name": "Front brake hose assembly B",
+  "oem": "45128-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HOSE COMP. B, FR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2180",
+  "cat": "brake",
+  "name": "Brake hose clamper A",
+  "oem": "45156-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLAMPER A, BRAKE HOSE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2181",
+  "cat": "brake",
+  "name": "Brake hose clamper B",
+  "oem": "45157-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLAMPER B, BRAKE HOSE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2182",
+  "cat": "brake",
+  "name": "Front brake hose stay assembly",
+  "oem": "45158-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "STAY COMP., FR. BRAKE HOSE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2184",
+  "cat": "brake",
+  "name": "Front brake master cylinder sub assembly",
+  "oem": "45510-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CYLINDER SUB ASSY., FR. BRAKE MASTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2187",
+  "cat": "brake",
+  "name": "Master cylinder holder",
+  "oem": "45517-K44-V81",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HOLDER, MASTER CYLINDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2190",
+  "cat": "brake",
+  "name": "Master cylinder set (NISSIN)",
+  "oem": "45530-K03-M61",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CYLINDER SET, MASTER (NIS",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2191",
+  "cat": "brake",
+  "name": "Front master cylinder set",
+  "oem": "45530-KVS-M21",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CYLINDER SET, FR. MASTER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2193",
+  "cat": "brake",
+  "name": "Modulator assembly",
+  "oem": "57110-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "MODULATOR ASSY.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2194",
+  "cat": "brake",
+  "name": "Handle lever pivot bolt",
+  "oem": "90114-KGH-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, HANDLE LEVER PIVOT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2197",
+  "cat": "brake",
+  "name": "Internal circlip 18.8MM",
+  "oem": "90651-K03-M61",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CIRCLIP, INTERNAL, 18.8MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2203",
+  "cat": "brake",
+  "name": "Flange bolt 6X12",
+  "oem": "96001-0601207",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2206",
+  "cat": "body",
+  "name": "Steering handle pipe assembly",
+  "oem": "53100-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIPE COMP., STEERING HANDLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2207",
+  "cat": "control",
+  "name": "Grip end cover",
+  "oem": "53102-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, GRIP END",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2208",
+  "cat": "body",
+  "name": "Handle rear cover assembly (NHB25M poseidon black metallic)",
+  "oem": "53115-K1F-V00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER COMP., HANDLE RR. *NHB25M* (NHB25M POSEIDON BLACK METALLIC) *53115K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2209",
+  "cat": "body",
+  "name": "Front visor (B)",
+  "oem": "53204-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "VISOR, FR. (B)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2210",
+  "cat": "body",
+  "name": "Front handle cover (PB421M nighttide blue metallic)",
+  "oem": "53205-K1F-V00ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, FR. HANDLE *PB421M* (PB421M NIGHTTIDE BLUE METALLIC) *53205K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2211",
+  "cat": "body",
+  "name": "Front handle cover (R340C candy rosy red)",
+  "oem": "53205-K1F-V00ZG",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, FR. HANDLE *R340C* (R340C CANDY ROSY RED) *53205K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2212",
+  "cat": "body",
+  "name": "Handle cover garnish (R340C candy rosy red)",
+  "oem": "53207-K1F-V00ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GARNISH, HANDLE COVER *R340C* (R340C CANDY ROSY RED) *53207K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2213",
+  "cat": "body",
+  "name": "Handle cover garnish (PB421M nighttide blue metallic)",
+  "oem": "53207-K1F-V00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GARNISH, HANDLE COVER *PB421M* (PB421M NIGHTTIDE BLUE METALLIC) *53207K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2214",
+  "cat": "body",
+  "name": "Headlight bracket boot",
+  "oem": "61312-149-300",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOOT, HEADLIGHT BRACKET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2215",
+  "cat": "body",
+  "name": "Product emblem (SHINKO)",
+  "oem": "86150-KTJ-C60",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "EMBLEM, PRODUCT (SHINKO)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2216",
+  "cat": "body",
+  "name": "Flange bolt 10X48",
+  "oem": "90102-KZL-930",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 10X48",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2217",
+  "cat": "body",
+  "name": "Special screw 5MM",
+  "oem": "90104-KPH-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, SPECIAL, 5MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2218",
+  "cat": "body",
+  "name": "Special screw 6MM",
+  "oem": "90164-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, SPECIAL, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2219",
+  "cat": "body",
+  "name": "Spring nut 4MM",
+  "oem": "90302-K29-V80",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, SPRING, 4MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2221",
+  "cat": "body",
+  "name": "Flange nut 10MM (PT)",
+  "oem": "90304-K66-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, FLANGE, 10MM (PT)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2224",
+  "cat": "body",
+  "name": "Washer 9X17X1",
+  "oem": "90511-MCS-G50",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, 9X17X1",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2225",
+  "cat": "body",
+  "name": "Snap fitting clip (PO)",
+  "oem": "90666-K59-A11",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLIP, SNAP FITTING (PO)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2231",
+  "cat": "chassis",
+  "name": "Steering stem ball assembly",
+  "oem": "53210-KVR-C00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BALL ASSY., STEERING STEE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2235",
+  "cat": "chassis",
+  "name": "Steering stem ball assembly",
+  "oem": "53215-KVR-C00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BALL ASSY., STEERING STEE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2236",
+  "cat": "chassis",
+  "name": "Steering stem sub assembly",
+  "oem": "53219-K27-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "STEM SUB ASSY., STEERING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2238",
+  "cat": "chassis",
+  "name": "Flange bolt 10X40",
+  "oem": "95801-1004008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 10X40",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2239",
+  "cat": "body",
+  "name": "Front fender setting collar",
+  "oem": "61104-KCC-940",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR, FR. FENDER SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2240",
+  "cat": "body",
+  "name": "Front fender set (type 28 / type 4)",
+  "oem": "61110-K1F-V00ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "FENDER SET, FR. (W0L) *TYPE28* (WL) *TYPE4* (TYPE4 ) *61110K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2241",
+  "cat": "body",
+  "name": "Front top cover (NHB25M poseidon black metallic)",
+  "oem": "64302-K1F-V00ZH",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, FR. TOP *NHB25M* (NHB25M POSEIDON BLACK METALLIC) *64302K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2242",
+  "cat": "body",
+  "name": "Front garnish (NH1 black)",
+  "oem": "64304-K1F-V00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GARNISH, FR. *NH1* (NH1 BLACK) *64304K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2243",
+  "cat": "body",
+  "name": "Front upper cover set (B175M / PB421M nighttide blue metallic)",
+  "oem": "64310-K1F-V00ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER SET, FR. UPPER (WL) *B175M* (WL) *PB421M* (PB421M NIGHTTIDE BLUE METALLIC) *64310K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2244",
+  "cat": "body",
+  "name": "Front upper cover set (B175M / R340C candy rosy red)",
+  "oem": "64310-K1F-V00ZG",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER SET, FR. UPPER (WL) *B175M* (WL) *R340C* (R340C CANDY ROSY RED) *64310K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2245",
+  "cat": "body",
+  "name": "Emergency key protector",
+  "oem": "64337-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PROTECTOR, EMERGENCY KEY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2246",
+  "cat": "body",
+  "name": "Right front inner cover (NHB25M poseidon black metallic)",
+  "oem": "64421-K1F-V00ZH",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, R. FR. INNER *NHB25M* (NHB25M POSEIDON BLACK METALLIC) *64421K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2247",
+  "cat": "body",
+  "name": "Left front inner cover (NHB25M poseidon black metallic)",
+  "oem": "64431-K1F-V00ZH",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, L. FR. INNER *NHB25M* (NHB25M POSEIDON BLACK METALLIC) *64431K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2248",
+  "cat": "body",
+  "name": "Right front body cover set (type 1 / type 2)",
+  "oem": "64500-K1G-V30ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER SET, R. FR. BODY (WL) *TYPE1* (WL) *TYPE2* (TYPE2 ) *64500K1GV30*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2249",
+  "cat": "body",
+  "name": "Right front body cover set (type 1)",
+  "oem": "64500-K1G-V30ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER SET, R. FR. BODY (WL) *TYPE1* (WL) *TYPE1* (TYPE1 ) *64500K1GV30*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2250",
+  "cat": "body",
+  "name": "Left front body cover set (type 1 / type 2)",
+  "oem": "64600-K1G-V30ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER SET, L. FR. BODY (WL) *TYPE1* (WL) *TYPE2* (TYPE2 ) *64600K1GV30*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2251",
+  "cat": "body",
+  "name": "Left front body cover set (type 1)",
+  "oem": "64600-K1G-V30ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER SET, L. FR. BODY (WL) *TYPE1* (WL) *TYPE1* (TYPE1 ) *64600K1GV30*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2252",
+  "cat": "body",
+  "name": "Push rivet 6MM",
+  "oem": "90116-K0A-E11",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RIVET, PUSH, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2254",
+  "cat": "body",
+  "name": "Receiver stay",
+  "oem": "60180-K66-VG0",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "STAY, RECEIVER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2255",
+  "cat": "body",
+  "name": "Main pipe upper cover (NHB25M poseidon black metallic)",
+  "oem": "64330-K1F-V00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, MAIN PIPE UPPER *NHB25M* (NHB25M POSEIDON BLACK METALLIC) *64330K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2256",
+  "cat": "body",
+  "name": "Emergency key cover (NHB25M poseidon black metallic)",
+  "oem": "64335-K1F-V00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, EMERGENCY KEY *NHB25M* (NHB25M POSEIDON BLACK METALLIC) *64335K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2257",
+  "cat": "body",
+  "name": "Special screw 5MM",
+  "oem": "90103-KPH-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, SPECIAL, 5MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2258",
+  "cat": "body",
+  "name": "Body cover setting bolt",
+  "oem": "90107-KAN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, BODY COVER SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2260",
+  "cat": "body",
+  "name": "Tapping screw 5X16",
+  "oem": "93903-35320",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 5X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2261",
+  "cat": "body",
+  "name": "Right floor step (NH1 black)",
+  "oem": "64311-K1F-V00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "STEP, R. FLOOR *NH1* (NH1 BLACK) *64311K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2262",
+  "cat": "body",
+  "name": "Left floor step (NH1 black)",
+  "oem": "64321-K1F-V00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "STEP, L. FLOOR *NH1* (NH1 BLACK) *64321K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2263",
+  "cat": "body",
+  "name": "Right floor step side cover (NHB25M poseidon black metallic)",
+  "oem": "64410-K1F-V00ZG",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, R. FLOOR STEP SIDE (WOL) *NHB25M* (NHB25M POSEIDON BLACK METALLIC) *64410K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2264",
+  "cat": "body",
+  "name": "Left floor step side cover (NHB25M poseidon black metallic)",
+  "oem": "64420-K1F-V00ZG",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, L. FLOOR STEP SIDE (WOL) *NHB25M* (NHB25M POSEIDON BLACK METALLIC) *64420K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2265",
+  "cat": "body",
+  "name": "Under cover (NH1 black)",
+  "oem": "64530-K1F-V00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, UNDER *NH1* (NH1 BLACK) *64530K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2266",
+  "cat": "body",
+  "name": "Flange bolt 6MM",
+  "oem": "90112-KVG-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2267",
+  "cat": "body",
+  "name": "Bolt-washer 6X12",
+  "oem": "93404-0601207",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT-WASHER, 6X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2269",
+  "cat": "body",
+  "name": "Tapping screw 5X12",
+  "oem": "93903-35280",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 5X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2270",
+  "cat": "body",
+  "name": "Flange bolt 6X10",
+  "oem": "95701-0601008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2271",
+  "cat": "body",
+  "name": "Flange bolt 6X12",
+  "oem": "95701-0601207",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2273",
+  "cat": "body",
+  "name": "Pillion step click plate",
+  "oem": "50718-K27-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PLATE, PILLION STEP CLICK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2274",
+  "cat": "body",
+  "name": "Right pillion step arm",
+  "oem": "50720-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "ARM, R. PILLION STEP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2275",
+  "cat": "body",
+  "name": "Left pillion step arm",
+  "oem": "50730-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "ARM, L. PILLION STEP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2280",
+  "cat": "body",
+  "name": "Fuel lid catch assembly",
+  "oem": "16530-K27-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CATCH COMP., FUEL LID",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2281",
+  "cat": "body",
+  "name": "Center cover (R340C candy rosy red)",
+  "oem": "64340-K1F-V00ZF",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, CENTER *R340C* (R340C CANDY ROSY RED) *64340K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2282",
+  "cat": "body",
+  "name": "Center cover (PB421M nighttide blue metallic)",
+  "oem": "64340-K1F-V00ZG",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, CENTER *PB421M* (PB421M NIGHTTIDE BLUE METALLIC) *64340K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2283",
+  "cat": "body",
+  "name": "Lid seal",
+  "oem": "64406-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SEAL, LID",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2284",
+  "cat": "body",
+  "name": "Fuel lid assembly (R340C candy rosy red)",
+  "oem": "64430-K1F-V00ZE",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "LID COMP., FUEL *R340C* (R340C CANDY ROSY RED) *64430K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2285",
+  "cat": "body",
+  "name": "Fuel lid assembly (PB421M nighttide blue metallic)",
+  "oem": "64430-K1F-V00ZF",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "LID COMP., FUEL *PB421M* (PB421M NIGHTTIDE BLUE METALLIC) *64430K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2286",
+  "cat": "body",
+  "name": "Fuel lid opener spring",
+  "oem": "64451-K27-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING, FUEL LID OPENER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2287",
+  "cat": "body",
+  "name": "Fuel lid lock bar assembly",
+  "oem": "64452-K27-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BAR COMP., FUEL LID LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2288",
+  "cat": "control",
+  "name": "Fuel lid cable assembly",
+  "oem": "64455-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CABLE COMP., FUEL LID",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2290",
+  "cat": "body",
+  "name": "Right body cover set (B152M / type 2)",
+  "oem": "83550-K1G-V30ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER SET, R. BODY (WL) *B152M* (WL) *TYPE2* (TYPE2 ) *83550K1GV30*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2291",
+  "cat": "body",
+  "name": "Right body cover set (B152M / type 1)",
+  "oem": "83550-K1G-V30ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER SET, R. BODY (WL) *B152M* (WL) *TYPE1* (TYPE1 ) *83550K1GV30*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2292",
+  "cat": "body",
+  "name": "Left body cover set (B152M / type 2)",
+  "oem": "83650-K1G-V30ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER SET, L. BODY (WL) *B152M* (WL) *TYPE2* (TYPE2 ) *83650K1GV30*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2293",
+  "cat": "body",
+  "name": "Left body cover set (B152M / type 1)",
+  "oem": "83650-K1G-V30ZD",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER SET, L. BODY (WL) *B152M* (WL) *TYPE1* (TYPE1 ) *83650K1GV30*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2294",
+  "cat": "body",
+  "name": "Taillight upper cover (R340C candy rosy red)",
+  "oem": "83751-K1F-V00ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, TAILLIGHT UPPER *R340C* (R340C CANDY ROSY RED) *83751K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2295",
+  "cat": "body",
+  "name": "Taillight upper cover (PB421M nighttide blue metallic)",
+  "oem": "83751-K1F-V00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, TAILLIGHT UPPER *PB421M* (PB421M NIGHTTIDE BLUE METALLIC) *83751K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2296",
+  "cat": "body",
+  "name": "Rear garb rail cover (NH1 black)",
+  "oem": "84120-K1F-V00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, RR. GARB RAIL *NH1* (NH1 BLACK) *84120K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2297",
+  "cat": "body",
+  "name": "Tapping screw 4X16",
+  "oem": "93903-34420",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 4X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2298",
+  "cat": "chassis",
+  "name": "Right front fork assembly",
+  "oem": "51400-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "FORK ASSY., R. FR.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2299",
+  "cat": "chassis",
+  "name": "Front fork spring",
+  "oem": "51401-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING, FR. FORK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2300",
+  "cat": "chassis",
+  "name": "Front fork pipe assembly",
+  "oem": "51410-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIPE COMP., FR. FORK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2301",
+  "cat": "chassis",
+  "name": "Front rebound spring (SHOWA) (34.3N/MM, 3.5KGF/MM)",
+  "oem": "51411-K59-T11",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SPRING, FR. REBOUND (SHOWA) (34.3N/MM, 3.5KGF/MM)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2302",
+  "cat": "chassis",
+  "name": "Right front bottom case",
+  "oem": "51420-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CASE, R. FR. BOTTOM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2304",
+  "cat": "chassis",
+  "name": "Piston ring (KYB)",
+  "oem": "51437-KVG-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RING, PISTON (KYB)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2305",
+  "cat": "body",
+  "name": "Seat pipe",
+  "oem": "51440-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PIPE, SEAT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2306",
+  "cat": "chassis",
+  "name": "Snap ring (KYB)",
+  "oem": "51447-KVG-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RING, SNAP (KYB)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2307",
+  "cat": "chassis",
+  "name": "Front fork cap (KYB)",
+  "oem": "51454-K93-N02",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CAP, FR. FORK (KYB)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2308",
+  "cat": "chassis",
+  "name": "Snap ring (KYB)",
+  "oem": "51456-K93-N02",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RING, SNAP (KYB)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2310",
+  "cat": "chassis",
+  "name": "Left front fork assembly",
+  "oem": "51500-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "FORK ASSY., L. FR.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2311",
+  "cat": "chassis",
+  "name": "Left front bottom case",
+  "oem": "51520-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CASE, L. FR. BOTTOM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2312",
+  "cat": "chassis",
+  "name": "Oil bolt washer",
+  "oem": "52442-KA3-731",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WASHER, OIL BOLT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2313",
+  "cat": "chassis",
+  "name": "Socket bolt 10X25 (KYB)",
+  "oem": "90116-KVG-A31",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, SOCKET, 10X25 (KYB)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2314",
+  "cat": "chassis",
+  "name": "O-ring 16.8X2.4 (KYB)",
+  "oem": "91356-KVG-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, 16.8X2.4 (KYB)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2318",
+  "cat": "brake",
+  "name": "Bleeder screw",
+  "oem": "43352-K81-N01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, BLEEDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2323",
+  "cat": "brake",
+  "name": "Pin bolt",
+  "oem": "45131-K81-N01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, PIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2326",
+  "cat": "brake",
+  "name": "Left front caliper sub assembly (NISSIN)",
+  "oem": "45150-K93-N01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CALIPER SUB ASSY., L. FR. (NISSIN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2331",
+  "cat": "brake",
+  "name": "Flange bolt 8X25",
+  "oem": "90155-K1G-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 8X25",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2332",
+  "cat": "elec",
+  "name": "Front wheel speed sensor",
+  "oem": "38520-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SENSOR, FR. WHEEL SPEED",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2333",
+  "cat": "tyre",
+  "name": "Rim valve (VEE)",
+  "oem": "42753-K66-VE1",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "VALVE, RIM (VEE)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2334",
+  "cat": "chassis",
+  "name": "Front wheel axle",
+  "oem": "44301-KVG-950",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "AXLE, FR. WHEEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2336",
+  "cat": "chassis",
+  "name": "Front wheel side collar",
+  "oem": "44312-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR, FR. WHEEL SIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2337",
+  "cat": "chassis",
+  "name": "Front pulser ring",
+  "oem": "44515-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RING, FR. PULSER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2338",
+  "cat": "chassis",
+  "name": "Front distance collar",
+  "oem": "44620-KVB-910",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR, FR. DISTANCE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2339",
+  "cat": "chassis",
+  "name": "Front wheel sub assembly (NH303M mat axis gray metallic)",
+  "oem": "44650-K1F-V01ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WHEEL SUB ASSY., FR. *NH303M* (NH303M MAT AXIS GRAY METALLIC) *44650K1FV01*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2341",
+  "cat": "brake",
+  "name": "Front brake disk (GSK)",
+  "oem": "45351-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DISK, FR. BRAKE (GSK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2342",
+  "cat": "chassis",
+  "name": "Flange bolt 6X18 (NSHF)",
+  "oem": "90105-K77-V10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X18 (NSHF)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2343",
+  "cat": "chassis",
+  "name": "Disk bolt 6X17",
+  "oem": "90105-KZZ-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, DISK, 6X17",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2344",
+  "cat": "chassis",
+  "name": "Torx bolt 5X10",
+  "oem": "90131-K64-N10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, TORX, 5X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2345",
+  "cat": "chassis",
+  "name": "Flange nut 12MM (PT)",
+  "oem": "90306-K66-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, FLANGE, 12MM (PT)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2346",
+  "cat": "elec",
+  "name": "Harness clamp",
+  "oem": "90690-MEF-800",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLAMP, HARNESS",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2348",
+  "cat": "chassis",
+  "name": "Dust seal 21X32X5 (ARAI)",
+  "oem": "91251-KZR-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DUST SEAL, 21X32X5 (ARAI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2349",
+  "cat": "chassis",
+  "name": "Coupler clip (DARK BROWN)",
+  "oem": "91535-TA0-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLIP, COUPLER (DARK BROWN)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2352",
+  "cat": "chassis",
+  "name": "Rear wheel sub assembly (NH303M mat axis gray metallic)",
+  "oem": "42650-K1F-V01ZB",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "WHEEL SUB ASSY., RR. *NH303M* (NH303M MAT AXIS GRAY METALLIC) *42650K1FV01*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2354",
+  "cat": "brake",
+  "name": "Rear brake cam",
+  "oem": "43141-K29-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CAM, RR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2356",
+  "cat": "brake",
+  "name": "Rear brake arm",
+  "oem": "43410-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "ARM, RR. BRAKE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2361",
+  "cat": "chassis",
+  "name": "Rear wheel side collar",
+  "oem": "42311-KWN-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR, RR. WHEEL SIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2362",
+  "cat": "chassis",
+  "name": "Rear wheel side collar B",
+  "oem": "42312-KVG-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR B, RR. WHEEL SIDE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2363",
+  "cat": "chassis",
+  "name": "Swingarm assembly",
+  "oem": "52100-K27-V50",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SWINGARM ASSY.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2364",
+  "cat": "chassis",
+  "name": "Hex. nut 16MM",
+  "oem": "90305-K66-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, HEX., 16MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2365",
+  "cat": "chassis",
+  "name": "Internal circlip 40MM",
+  "oem": "90651-KZR-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CIRCLIP, INTERNAL, 40MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2366",
+  "cat": "chassis",
+  "name": "Internal circlip 40MM",
+  "oem": "94520-40000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CIRCLIP, INTERNAL, 40MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2368",
+  "cat": "chassis",
+  "name": "Dust seal 25X40X5",
+  "oem": "91252-KZR-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DUST SEAL, 25X40X5",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2369",
+  "cat": "chassis",
+  "name": "Dust seal 25X35X6 (ARAI)",
+  "oem": "91253-KZR-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DUST SEAL, 25X35X6 (ARAI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2371",
+  "cat": "chassis",
+  "name": "Flange bolt 10X40",
+  "oem": "95701-1004000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 10X40",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2372",
+  "cat": "body",
+  "name": "Light lens assembly",
+  "oem": "64335-KVG-V41",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "LENS ASSY., LIGHT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2373",
+  "cat": "body",
+  "name": "Double seat assembly (type 3)",
+  "oem": "77200-K1F-V00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SEAT COMP., DOUBLE *TYPE3* (TYPE3 ) *77200K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2375",
+  "cat": "body",
+  "name": "Seat catch assembly",
+  "oem": "77230-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CATCH COMP., SEAT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2376",
+  "cat": "control",
+  "name": "Seat lock cable assembly",
+  "oem": "77240-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CABLE COMP., SEAT LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2377",
+  "cat": "body",
+  "name": "Luggage box",
+  "oem": "81250-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOX, LUGGAGE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2378",
+  "cat": "body",
+  "name": "Luggage box plate",
+  "oem": "81251-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PLATE, LUGGAGE BOX",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2379",
+  "cat": "body",
+  "name": "Luggage box lamp cover",
+  "oem": "81253-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, LUGGAGE BOX LAMP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2380",
+  "cat": "body",
+  "name": "Rear grab rail (NH1 black)",
+  "oem": "84100-K1F-V00ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RAIL, RR. GRAB *NH1* (NH1 BLACK) *84100K1FV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2381",
+  "cat": "body",
+  "name": "Hole plug (NH1)",
+  "oem": "90656-GCC-000ZC",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PLUG, HOLE *NH1 *",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2382",
+  "cat": "body",
+  "name": "Bolt-washer 8X20",
+  "oem": "93406-0802007",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT-WASHER, 8X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2383",
+  "cat": "body",
+  "name": "Bolt-washer 8X50",
+  "oem": "93406-0805007",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT-WASHER, 8X50",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2386",
+  "cat": "body",
+  "name": "Flange bolt 6X12",
+  "oem": "95701-0601208",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X12",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2387",
+  "cat": "body",
+  "name": "Seal rubber",
+  "oem": "77115-K27-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RUBBER, SEAL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2388",
+  "cat": "engine",
+  "name": "Fuel pump unit",
+  "oem": "16700-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PUMP UNIT, FUEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2389",
+  "cat": "engine",
+  "name": "O-ring (P5)",
+  "oem": "16706-K0J-N01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING (P5)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2391",
+  "cat": "engine",
+  "name": "Fuel tank assembly",
+  "oem": "17510-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "TANK COMP., FUEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2393",
+  "cat": "engine",
+  "name": "Dust seal (TSUANG HINE I)",
+  "oem": "17518-GHB-603",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SEAL, DUST (TSUANG HINE I",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2394",
+  "cat": "engine",
+  "name": "Fuel tray",
+  "oem": "17524-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "TRAY, FUEL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2395",
+  "cat": "engine",
+  "name": "Fuel seal rubber",
+  "oem": "17527-K35-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RUBBER, FUEL SEAL",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2396",
+  "cat": "engine",
+  "name": "Fuel feed hose assembly",
+  "oem": "17531-K66-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HOSE COMP., FUEL FEED",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2397",
+  "cat": "engine",
+  "name": "Fuel pump O-ring (ARAI)",
+  "oem": "17572-GHB-601",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "O-RING, FUEL PUMP (ARAI)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2398",
+  "cat": "engine",
+  "name": "Fuel filler cap assembly",
+  "oem": "17620-K35-J02",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CAP COMP., FUEL FILLER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2399",
+  "cat": "engine",
+  "name": "Fuel filler cap packing",
+  "oem": "17632-383-832",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PACKING, FUEL FILLER CAP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2400",
+  "cat": "engine",
+  "name": "Silencer collar",
+  "oem": "18357-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR, SILENCER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2401",
+  "cat": "engine",
+  "name": "Fuel unit",
+  "oem": "37800-K66-VE1",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "FUEL UNIT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2402",
+  "cat": "elec",
+  "name": "Horn stay grommet",
+  "oem": "38119-MM8-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GROMMET, HORN STAY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2403",
+  "cat": "engine",
+  "name": "Bolt-washer 6X16",
+  "oem": "93401-0601608",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT-WASHER, 6X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2404",
+  "cat": "engine",
+  "name": "Vinyl tube 9X13X370",
+  "oem": "95003-2703731",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "TUBE, VINYL, 9X13X370",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2406",
+  "cat": "engine",
+  "name": "Air cleaner setting collar",
+  "oem": "17208-GR1-010",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR, AIR CLEANER SETTI",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2408",
+  "cat": "engine",
+  "name": "Air cleaner seal",
+  "oem": "17213-K36-J00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SEAL, AIR CLEANER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2409",
+  "cat": "engine",
+  "name": "Air cleaner duct",
+  "oem": "17215-K27-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "DUCT, AIR CLEANER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2410",
+  "cat": "engine",
+  "name": "Breather tube",
+  "oem": "17218-K59-A10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "TUBE, BREATHER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2411",
+  "cat": "engine",
+  "name": "Air cleaner case sub assembly",
+  "oem": "17225-K66-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CASE SUB ASSY., AIR CLEANER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2413",
+  "cat": "engine",
+  "name": "Air cleaner cover sub assembly",
+  "oem": "17245-K36-J00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER SUB ASSY., AIR CLEA",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2414",
+  "cat": "engine",
+  "name": "Air cleaner connecting tube",
+  "oem": "17253-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "TUBE, AIR CLEANER CONNECTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2415",
+  "cat": "engine",
+  "name": "Connecting tube band (46)",
+  "oem": "17254-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BAND, CONNECTING TUBE (46)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2416",
+  "cat": "engine",
+  "name": "Drain tube",
+  "oem": "17261-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "TUBE, DRAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2417",
+  "cat": "elec",
+  "name": "Air tempera sensor assembly",
+  "oem": "37880-KWW-C01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SENSOR ASSY., AIR TEMPERA",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2418",
+  "cat": "engine",
+  "name": "Clip nut 6MM",
+  "oem": "90305-GEE-710",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, CLIP, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2420",
+  "cat": "engine",
+  "name": "Tapping screw 5X20",
+  "oem": "93913-255J0",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 5X20",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2422",
+  "cat": "engine",
+  "name": "Tube clamp (D12)",
+  "oem": "95002-4120008",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLAMP, TUBE (D12)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2423",
+  "cat": "engine",
+  "name": "EX. pipe gasket",
+  "oem": "18291-GE2-921",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GASKET, EX. PIPE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2424",
+  "cat": "engine",
+  "name": "EX. muffler assembly",
+  "oem": "18300-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "MUFFLER COMP., EX.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2426",
+  "cat": "engine",
+  "name": "Muffler protector",
+  "oem": "18318-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "PROTECTOR, MUFFLER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2427",
+  "cat": "engine",
+  "name": "Cap nut 7MM",
+  "oem": "90304-MJ0-920",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, CAP, 7MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2428",
+  "cat": "engine",
+  "name": "Flange bolt 6X16",
+  "oem": "95701-0601602",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2429",
+  "cat": "engine",
+  "name": "Flange bolt 10X65",
+  "oem": "95701-1006507",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 10X65",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2430",
+  "cat": "elec",
+  "name": "Side stand switch assembly",
+  "oem": "35700-K66-VG1",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SWITCH ASSY., SIDE STAND",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2431",
+  "cat": "body",
+  "name": "Main stand assembly",
+  "oem": "50500-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "STAND COMP., MAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2432",
+  "cat": "body",
+  "name": "Main stand shaft",
+  "oem": "50503-K27-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SHAFT, MAIN STAND",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2433",
+  "cat": "chassis",
+  "name": "Stand stopper rubber",
+  "oem": "50505-GR1-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RUBBER, STAND STOPPER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2435",
+  "cat": "body",
+  "name": "Side stand bar assembly",
+  "oem": "50530-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BAR COMP., SIDE STAND",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2437",
+  "cat": "body",
+  "name": "Special bolt 6X16",
+  "oem": "90132-KYJ-960",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, SPECIAL, 6X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2438",
+  "cat": "body",
+  "name": "Flange nut 10MM (PT)",
+  "oem": "90307-K66-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, FLANGE, 10MM (PT)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2442",
+  "cat": "chassis",
+  "name": "Rear cushion assembly",
+  "oem": "52400-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CUSHION ASSY., RR.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2443",
+  "cat": "chassis",
+  "name": "Rubber bush (KYB)",
+  "oem": "52485-K81-N11",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BUSH, RUBBER (KYB)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2444",
+  "cat": "chassis",
+  "name": "Rubber bush collar",
+  "oem": "52486-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR, RUBBER BUSH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2447",
+  "cat": "elec",
+  "name": "Clamp cord",
+  "oem": "32920-KZR-901",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CORD, CLAMP",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2448",
+  "cat": "elec",
+  "name": "Rear combination light assembly",
+  "oem": "33700-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "LIGHT ASSY., RR. COMBINATION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2449",
+  "cat": "elec",
+  "name": "Tapping screw 4X16",
+  "oem": "93901-34410",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, TAPPING, 4X16",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2450",
+  "cat": "body",
+  "name": "License light assembly",
+  "oem": "33720-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "LIGHT ASSY., LICENSE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2451",
+  "cat": "body",
+  "name": "Holder",
+  "oem": "33721-K56-V51",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HOLDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2453",
+  "cat": "body",
+  "name": "Rear inner fender",
+  "oem": "80101-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "FENDER, RR. INNER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2454",
+  "cat": "body",
+  "name": "Reserve tank cover",
+  "oem": "80102-K27-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, RESERVE TANK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2455",
+  "cat": "body",
+  "name": "Splash guard",
+  "oem": "80103-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GUARD, SPLASH",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2456",
+  "cat": "body",
+  "name": "Rear inner fender seal",
+  "oem": "80108-KZR-600",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SEAL, RR. INNER FENDER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2457",
+  "cat": "body",
+  "name": "Rear fender A",
+  "oem": "80110-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "FENDER A, RR.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2458",
+  "cat": "body",
+  "name": "Rear upper fender set (type 1)",
+  "oem": "80200-K1G-V00ZA",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "FENDER SET, RR. UPPER (WL) *TYPE1* (TYPE1 ) *80200K1GV00*",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2459",
+  "cat": "body",
+  "name": "Special bolt 6X17",
+  "oem": "90085-MZ1-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, SPECIAL, 6X17",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2461",
+  "cat": "body",
+  "name": "Clip nut 5MM",
+  "oem": "90677-GBG-850",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, CLIP, 5MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2463",
+  "cat": "elec",
+  "name": "Battery box",
+  "oem": "50381-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOX, BATTERY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2464",
+  "cat": "elec",
+  "name": "Battery band",
+  "oem": "50382-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BAND, BATTERY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2466",
+  "cat": "elec",
+  "name": "Clip nut 6MM",
+  "oem": "90311-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "NUT, CLIP, 6MM",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2468",
+  "cat": "elec",
+  "name": "Engine control unit",
+  "oem": "30400-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CONTROL UNIT, ENGINE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2469",
+  "cat": "elec",
+  "name": "Engine control unit cover",
+  "oem": "30401-K59-A10",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, ENGINE CONTROL UNIT",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2470",
+  "cat": "elec",
+  "name": "Ignition coil assembly",
+  "oem": "30510-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COIL COMP., IGNITION",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2472",
+  "cat": "elec",
+  "name": "Noise su cap assembly",
+  "oem": "30700-K66-VE1",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CAP ASSY, NOISE SU",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2473",
+  "cat": "elec",
+  "name": "Wire harness",
+  "oem": "32100-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HARNESS, WIRE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2474",
+  "cat": "elec",
+  "name": "Accessory socket cover",
+  "oem": "32107-K41-N00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, ACCESSORY SOCKET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2476",
+  "cat": "elec",
+  "name": "Luggage box light assembly",
+  "oem": "34260-KVG-V41",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "LIGHT ASSY., LUGGAGE BOX",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2477",
+  "cat": "elec",
+  "name": "Handle lock switch assembly",
+  "oem": "35100-K66-VG1",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SWITCH ASSY., HANDLE LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2478",
+  "cat": "elec",
+  "name": "Handle lock switch assembly",
+  "oem": "35101-K66-VG1",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SWITCH COMP., HANDLE LOCK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2479",
+  "cat": "elec",
+  "name": "Fob assembly",
+  "oem": "35121-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "FOB ASSY.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2480",
+  "cat": "elec",
+  "name": "Smart control unit set",
+  "oem": "35141-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CONTROL UNIT SET, SMART",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2481",
+  "cat": "control",
+  "name": "Cable cover",
+  "oem": "35191-K53-D01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER, CABLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2482",
+  "cat": "elec",
+  "name": "Seat opener switch assembly",
+  "oem": "35193-K35-V32",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SWITCH ASSY., SEAT OPENER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2483",
+  "cat": "elec",
+  "name": "Emergency key set",
+  "oem": "35194-K35-V31",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "KEY SET, EMERGENCY",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2484",
+  "cat": "elec",
+  "name": "Horn assembly (HIGH)",
+  "oem": "38110-KPP-T01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HORN COMP. (HIGH)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2485",
+  "cat": "elec",
+  "name": "Horn setting collar",
+  "oem": "38112-K27-M00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR, HORN SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2487",
+  "cat": "elec",
+  "name": "Upper cover assembly",
+  "oem": "38255-K1F-V01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COVER COMP., UPPER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2488",
+  "cat": "elec",
+  "name": "Power relay assembly (MICRO)",
+  "oem": "38501-KVZ-631",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RELAY ASSY., POWER (MICRO",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2489",
+  "cat": "elec",
+  "name": "Power relay assembly (MICRO 5P) (HONDA LOCK)",
+  "oem": "38502-K59-A11",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RELAY COMP., POWER (MICRO 5P) (HONDA LOCK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2490",
+  "cat": "elec",
+  "name": "Buzzer assembly",
+  "oem": "38720-K66-V11",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BUZZER ASSY.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2491",
+  "cat": "elec",
+  "name": "Cap assembly",
+  "oem": "39602-K41-N21",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CAP ASSY.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2492",
+  "cat": "elec",
+  "name": "Socket assembly",
+  "oem": "39624-K41-N21",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SOCKET ASSY.",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2494",
+  "cat": "elec",
+  "name": "Battery CR2032",
+  "oem": "72148-S04-000",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BATTERY CR2032",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2495",
+  "cat": "elec",
+  "name": "Opener set screw",
+  "oem": "90104-K53-D01",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, OPENER SET",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2497",
+  "cat": "elec",
+  "name": "Coupler clip (BLACK)",
+  "oem": "91565-SEL-003",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CLIP, COUPLER (BLACK)",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2504",
+  "cat": "body",
+  "name": "Frame body assembly",
+  "oem": "50100-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BODY COMP., FRAME",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2505",
+  "cat": "control",
+  "name": "Valve cable guide assembly",
+  "oem": "50137-K1F-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "GUIDE COMP., VALVE CABLE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2506",
+  "cat": "chassis",
+  "name": "Engine hanger link assembly",
+  "oem": "50350-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "LINK ASSY., ENGINE HANGER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2507",
+  "cat": "chassis",
+  "name": "Link stopper rubber",
+  "oem": "50352-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RUBBER, LINK STOPPER",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2508",
+  "cat": "chassis",
+  "name": "Screen setting rubber",
+  "oem": "64216-GJ2-730",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "RUBBER, SCREEN SETTING",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2510",
+  "cat": "chassis",
+  "name": "Flange bolt 10X238",
+  "oem": "90106-GCC-C50",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 10X238",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2511",
+  "cat": "chassis",
+  "name": "Flange bolt 6X10",
+  "oem": "96001-0601007",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "BOLT, FLANGE, 6X10",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2512",
+  "cat": "engine",
+  "name": "Muffler protector collar",
+  "oem": "18316-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "COLLAR, MUFFLER PROTECTOR",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2513",
+  "cat": "engine",
+  "name": "Reserve tank cap",
+  "oem": "19104-KVB-900",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "CAP, RESERVE TANK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2514",
+  "cat": "engine",
+  "name": "Reserve drain tube",
+  "oem": "19110-K27-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "TUBE, RESERVE DRAIN",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2515",
+  "cat": "engine",
+  "name": "Reserve tank",
+  "oem": "19111-K66-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "TANK, RESERVE",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2516",
+  "cat": "engine",
+  "name": "Reserve tank hose",
+  "oem": "19118-K27-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "HOSE, RESERVE TANK",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
+ },
+ {
+  "id": "r2517",
+  "cat": "engine",
+  "name": "Special screw 5X13",
+  "oem": "90102-K27-V00",
+  "v": 1,
+  "alts": [],
+  "fits": [
+   "honda-airblade150"
+  ],
+  "tier": "genuine",
+  "price": null,
+  "note": "Honda Air Blade 150 catalogue (ACA150)",
+  "catalogue_name": "SCREW, SPECIAL, 5X13",
+  "askPrice": true,
+  "confirmed": "yes",
+  "added_by": "rti-12438-full-2026"
  }
 ];
 const ZONES = [
