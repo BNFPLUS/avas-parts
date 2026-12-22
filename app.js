@@ -12,18 +12,25 @@ const PART_BY_ID  = Object.fromEntries(PARTS.map(p => [p.id, p]));
 /* ---------- Verticals: bikes live in data.js; everything else (outboards,
    marine diesel, jet skis, generators, pumps, machinery) is in data-equip.js,
    which is only fetched when someone asks for it. Belts and impellers (BNF PLUS
-   stock, bnf: true) are in data-bnf.js, fetched the same way. ---------- */
+   stock, bnf: true) are in data-bnf.js, fetched the same way.
+   row: the picker row the button sits in. "fix" (What are you fixing?) is for
+   vehicles and machines; "product" (Browse by product) is for part types. A new
+   product category is one more line with row: "product". ---------- */
 const VERTICALS_UI = [
-  { id: "bikes",         name: "Bikes",                  unit: "bike",    pick: "model" },
-  { id: "outboards",     name: "Outboards",              unit: "engine",  pick: "engine" },
-  { id: "marine_diesel", name: "Marine diesel",          unit: "engine",  pick: "engine" },
-  { id: "jetski",        name: "Jet skis",               unit: "ski",     pick: "ski" },
-  { id: "generators",    name: "Generators",             unit: "set",     pick: "generator set" },
-  { id: "pumps",         name: "Pumps & power products", unit: "machine", pick: "pump or engine" },
-  { id: "machinery",     name: "Heavy machinery",        unit: "machine", pick: "machine" },
-  { id: "belts",         name: "Belts",                  unit: "belt",    pick: "size", bnf: true },
-  { id: "impellers",     name: "Impellers",              unit: "impeller", pick: "engine", bnf: true },
+  { id: "bikes",         name: "Bikes",                  unit: "bike",    pick: "model",          row: "fix" },
+  { id: "outboards",     name: "Outboards",              unit: "engine",  pick: "engine",         row: "fix" },
+  { id: "marine_diesel", name: "Marine diesel",          unit: "engine",  pick: "engine",         row: "fix" },
+  { id: "jetski",        name: "Jet skis",               unit: "ski",     pick: "ski",            row: "fix" },
+  { id: "generators",    name: "Generators",             unit: "set",     pick: "generator set",  row: "fix" },
+  { id: "pumps",         name: "Pumps & power products", unit: "machine", pick: "pump or engine", row: "fix" },
+  { id: "machinery",     name: "Heavy machinery",        unit: "machine", pick: "machine",        row: "fix" },
+  { id: "belts",         name: "Belts",                  unit: "belt",    pick: "size",           row: "product", bnf: true },
+  { id: "impellers",     name: "Impellers",              unit: "impeller", pick: "engine",        row: "product", bnf: true },
 ];
+const VERT_ROWS = { fix: "#vertChips", product: "#prodChips" };
+/* Bike models with pop 5 are marked "● common here" and listed first. pop is set
+   from the Maldives registration counts by model family (RTI 12438). */
+const COMMON_POP = 5;
 const VERT_BY_ID = Object.fromEntries(VERTICALS_UI.map(v => [v.id, v]));
 const EQ = { loaded: false, loading: null, failed: false, parts: [], models: [], cats: [] };
 const BN = { loaded: false, loading: null, failed: false, parts: [], groups: [], cats: [] };
@@ -303,10 +310,17 @@ const BNF_COPY = {
   },
 };
 
+/* The category buttons are built once; after that only aria-pressed changes.
+   Rebuilding them on every render dropped keyboard focus to the page body, so the next
+   Tab put the focus ring on Bikes. One state.vertical drives both rows, so
+   exactly one button across them is pressed. */
 function renderVerticals() {
-  $("#vertChips").innerHTML = VERTICALS_UI.map(v =>
-    `<button class="chip vchip" data-vertical="${v.id}" aria-pressed="${state.vertical === v.id}">${esc(v.name)}</button>`
-  ).join("");
+  for (const [row, sel] of Object.entries(VERT_ROWS)) {
+    const el = $(sel);
+    if (!el.childElementCount) el.innerHTML = VERTICALS_UI.filter(v => v.row === row).map(v =>
+      `<button type="button" class="chip vchip" data-vertical="${v.id}" aria-pressed="false">${esc(v.name)}</button>`).join("");
+  }
+  for (const b of $$(".vchip")) b.setAttribute("aria-pressed", String(b.dataset.vertical === state.vertical));
 }
 
 function renderHero() {
@@ -392,7 +406,7 @@ function renderPickers() {
   wrap.hidden = false;
   $("#modelChips").innerHTML = list
     .sort((a, b) => b.pop - a.pop || a.name.localeCompare(b.name))
-    .map(m => `<button class="chip${m.pop >= 5 ? " hotpick" : ""}" data-model="${m.id}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${m.cc}cc</span></button>`)
+    .map(m => `<button class="chip${m.pop >= COMMON_POP ? " hotpick" : ""}" data-model="${m.id}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${m.cc}cc</span></button>`)
     .join("");
 }
 

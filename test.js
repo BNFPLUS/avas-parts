@@ -22,6 +22,15 @@ const mdup = MODELS.map(m => m.id).filter((id, i, a) => a.indexOf(id) !== i);
 ok(!mdup.length, "duplicate model ids: " + mdup.join(", "));
 const badBrand = MODELS.filter(m => !BRANDS.includes(m.brand)).map(m => m.id);
 ok(!badBrand.length, "models with unknown brand: " + badBrand.join(", "));
+/* Model names are shown on the picker buttons: no source, dealer or catalogue notes in them. */
+const leakyName = MODELS.filter(m => /auto ?care|catalog|asia-direct|dealer|source|numbers\)/i.test(m.name)).map(m => m.name);
+ok(!leakyName.length, "model names with source/catalogue notes: " + leakyName.join(" | "));
+/* "● common here" is pop 5 (app.js COMMON_POP), set from the Maldives registration counts. */
+const common = (brand) => MODELS.filter(m => !m.vertical && m.brand === brand && m.pop >= 5).map(m => m.id);
+ok(["honda-moove-autocare", "honda-wave100-autocare", "honda-wave110i-th-2021", "honda-wave-alpha110-2017-2022", "honda-scoopy110-th-2012-2016", "honda-pcx160-th-2024"]
+   .every(id => common("Honda").includes(id)), "Honda big sellers (Moove, Wave 100, Wave 110i/Alpha, every Scoopy, PCX 160) are common here");
+ok(["nmax155", "aerox155", "exciter150", "mio125", "lc135"].every(id => common("Yamaha").includes(id)), "Yamaha NMAX, Aerox, Exciter, Mio/Fino and LC135 are common here");
+ok(!common("Honda").includes("honda-dream-autocare") && !common("Honda").includes("honda-click-autocare"), "low-volume Dream and Click are not common here");
 
 sec("Referential integrity");
 const mids = new Set(MODELS.map(m => m.id));
@@ -331,7 +340,7 @@ ok(parsunParts.every(p => p.fits.every(f => pids.has(f))), "Parsun parts fit onl
 ok(parsunDealerIds.every(id => parsunParts.some(p => p.fits.includes(id))), "every MotoX Parsun model with a parts list has parts");
 ok(["parsun-f130", "parsun-f300"].every(id => pids.has(id) && !parsunParts.some(p => p.fits.includes(id))), "Parsun F130 and F300 are empty engine entries");
 console.log(`  Parsun: ${parsun.length} models, ${parsunParts.length} parts`);
-ok(html.includes('id="vertChips"'), "index.html has the category picker");
+ok(html.includes('id="vertChips"') && html.includes('id="prodChips"'), "index.html has the category picker and the product row");
 
 sec("Mercury 115 FourStroke EFI (stock list)");
 const m115 = E.models.find(m => m.id === M115);

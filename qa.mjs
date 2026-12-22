@@ -73,7 +73,9 @@ ok(total > 100, `catalogue renders (${total} cards)`);
 ok(equipReqs.length === 0, "data-equip.js is not requested on the default bike page");
 ok(bnfReqs.length === 0, "data-bnf.js is not requested on the default bike page");
 ok(await page.locator('#vertChips [data-vertical="bikes"][aria-pressed="true"]').count() === 1, "category picker shows Bikes selected by default");
-ok(await page.locator("#vertChips [data-vertical]").count() === 9, "category picker lists 9 categories (7 + Belts, Impellers)");
+ok((await page.locator("#vertChips [data-vertical]").allTextContents()).join() === "Bikes,Outboards,Marine diesel,Jet skis,Generators,Pumps & power products,Heavy machinery",
+   "What are you fixing? lists the 7 vehicle and machine categories only");
+ok((await page.locator("#prodChips [data-vertical]").allTextContents()).join() === "Belts,Impellers", "Browse by product lists Belts and Impellers");
 ok(await page.locator(".eqcard").count() === 0 && !(await page.locator("#rNote").isVisible()), "no equipment cards or model note on the bike default");
 ok(await page.locator(".card .art, .card .nophoto, .card svg[role=img], .card img").count() === 0, "photoless cards have no image area, icon, drawing or stock image");
 ok(!/No photo yet/i.test(await page.locator("#grid, .grid").first().textContent()), "no 'No photo yet' label on cards");
@@ -623,6 +625,53 @@ const overflow2 = await page2.evaluate(() => document.documentElement.scrollWidt
 ok(overflow2 <= 1, `no horizontal overflow at 390px on an equipment page (${overflow2}px)`);
 await page2.close();
 
+/* ================= Category buttons: exactly one looks selected ================= */
+console.log("\nCategory buttons");
+{
+  const pg = await browser.newPage({ viewport: { width: 1400, height: 1000 } });
+  await guard(pg);
+  await pg.goto(url);
+  await pg.waitForTimeout(400);
+  /* Every unpressed button must keep the plain --rule border and no outline;
+     the pressed one is filled. Read after transitions settle. */
+  const looks = () => pg.waitForTimeout(250).then(() => pg.$$eval(".vchip", bs => bs.map(b => {
+    const cs = getComputedStyle(b);
+    return { id: b.dataset.vertical, pressed: b.getAttribute("aria-pressed") === "true",
+             border: cs.borderTopColor, fill: cs.backgroundColor, outline: cs.outlineStyle !== "none" && cs.outlineWidth !== "0px" };
+  })));
+  const plain = "rgb(198, 202, 194)", ink = "rgb(20, 24, 26)";
+  const oneSelected = (ls, id) => ls.filter(l => l.pressed).map(l => l.id).join() === id &&
+    ls.every(l => l.pressed ? l.fill === ink : l.border === plain && l.fill !== ink && !l.outline);
+  const ids = await pg.$$eval(".vchip", bs => bs.map(b => b.dataset.vertical));
+  const order = [...ids, "bikes", "belts", "impellers", "bikes", "impellers", "machinery", "belts"];
+  const bad = [];
+  for (const id of order) {
+    await pg.click(`.vchip[data-vertical="${id}"]`);
+    await pg.mouse.move(5, 5);                     // pointer off the row
+    if (!oneSelected(await looks(), id)) bad.push(id);
+  }
+  ok(!bad.length, `mouse: each of the ${ids.length} buttons, clicked in turn, is the only one that looks selected` + (bad.length ? " → " + bad.join(",") : ""));
+  await pg.click('.vchip[data-vertical="bikes"]');
+  await pg.click('.vchip[data-vertical="belts"]');
+  await pg.hover('.vchip[data-vertical="bikes"]');
+  const hov = (await looks()).find(l => l.id === "bikes");
+  ok(hov.border === plain, "hovering an unselected button does not darken its border");
+  await pg.mouse.move(5, 5);
+  ok(oneSelected(await looks(), "belts"), "after hovering Bikes and moving away, only Belts looks selected");
+  /* keyboard: Enter keeps focus on the chosen button; the red ring follows focus only */
+  await pg.focus('.vchip[data-vertical="outboards"]');
+  await pg.keyboard.press("Enter");
+  await pg.waitForTimeout(600);
+  const focused = await pg.evaluate(() => document.activeElement.dataset.vertical);
+  ok(focused === "outboards", `keyboard: focus stays on the chosen button after Enter (${focused})`);
+  await pg.keyboard.press("Tab");
+  const ls = await looks();
+  ok(ls.filter(l => l.outline).map(l => l.id).join() === "marine_diesel" && ls.filter(l => l.pressed).map(l => l.id).join() === "outboards" &&
+     ls.find(l => l.id === "bikes").border === plain && !ls.find(l => l.id === "bikes").outline,
+     "keyboard: Tab moves the focus ring to the next button; Bikes is not ringed");
+  await pg.close();
+}
+
 
 /* ================= Belts and impellers (BNF PLUS stock) ================= */
 console.log("\nBelts");
@@ -747,7 +796,8 @@ console.log("\nImpeller tags on engine parts");
   ok((await pg.locator("#rTitle").textContent()) === "Yanmar 6HYM-WET · impellers" && await pg.locator(".card").count() === 2, "?v=impellers&m=<engine> lists that engine's impellers");
   await pg.goto(url + "?v=belts");
   await pg.waitForSelector(".bnfcard", { timeout: 8000 });
-  ok(await pg.locator('#vertChips [data-vertical="belts"][aria-pressed="true"]').count() === 1, "?v=belts opens the Belts section");
+  ok(await pg.locator('#prodChips [data-vertical="belts"][aria-pressed="true"]').count() === 1 &&
+     await pg.locator('.vchip[aria-pressed="true"]').count() === 1, "?v=belts opens the Belts section, only Belts pressed");
   await pg.setViewportSize({ width: 390, height: 844 });
   await pg.waitForTimeout(300);
   ok(await pg.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth) <= 1, "no horizontal overflow at 390px on Belts");

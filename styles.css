@@ -149,7 +149,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: var(--ink); white-space: nowrap;
   transition: background .12s, border-color .12s, color .12s;
 }
-.chip:hover { border-color: var(--ink-2); }
+/* Hover tints the fill and leaves the border alone: a dark border on an unpressed
+   chip read as a second selection. Real pointers only, so a tap on a phone
+   cannot leave a sticky hover behind. */
+@media (hover: hover) {
+  .chip:not([aria-pressed="true"]):hover { background: var(--ground); }
+}
 .chip[aria-pressed="true"] {
   background: var(--ink); color: var(--ground); border-color: var(--ink);
 }
@@ -167,7 +172,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .chip.hotpick[aria-pressed="true"]::before { color: var(--ground); }
 
 /* Vertical picker — what are you fixing? Sits above Step 1. */
-.vrow { margin-bottom: 16px; }
+.vrow { margin-bottom: 12px; }
+/* Browse by product (belts, impellers, ...): its own row under the vehicles. */
+.prow { margin-bottom: 16px; }
 .vchip { font-weight: 600; padding: 7px 13px; }
 .loading { font-family: var(--f-mono); font-size: 12px; color: var(--ink-2); padding: 6px 0; display: inline-flex; gap: 8px; align-items: center; }
 .loading[role="status"]::before {

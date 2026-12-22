@@ -152,7 +152,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: var(--ink); white-space: nowrap;
   transition: background .12s, border-color .12s, color .12s;
 }
-.chip:hover { border-color: var(--ink-2); }
+/* Hover tints the fill and leaves the border alone: a dark border on an unpressed
+   chip read as a second selection. Real pointers only, so a tap on a phone
+   cannot leave a sticky hover behind. */
+@media (hover: hover) {
+  .chip:not([aria-pressed="true"]):hover { background: var(--ground); }
+}
 .chip[aria-pressed="true"] {
   background: var(--ink); color: var(--ground); border-color: var(--ink);
 }
@@ -170,7 +175,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .chip.hotpick[aria-pressed="true"]::before { color: var(--ground); }
 
 /* Vertical picker — what are you fixing? Sits above Step 1. */
-.vrow { margin-bottom: 16px; }
+.vrow { margin-bottom: 12px; }
+/* Browse by product (belts, impellers, ...): its own row under the vehicles. */
+.prow { margin-bottom: 16px; }
 .vchip { font-weight: 600; padding: 7px 13px; }
 .loading { font-family: var(--f-mono); font-size: 12px; color: var(--ink-2); padding: 6px 0; display: inline-flex; gap: 8px; align-items: center; }
 .loading[role="status"]::before {
@@ -684,6 +691,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
       <div class="chips vchips" id="vertChips" role="group" aria-label="What are you fixing?"></div>
     </div>
 
+    <div class="pickrow prow">
+      <div class="picklabel">Browse by product</div>
+      <div class="chips pchips" id="prodChips" role="group" aria-label="Browse by product"></div>
+    </div>
+
     <div class="pickrow">
       <div class="picklabel" id="step1Label">Step 1 — pick the make</div>
       <div class="chips" id="brandChips"></div>
@@ -1113,7 +1125,7 @@ const MODELS = [
   "id": "honda-airblade125-ad-2023",
   "brand": "Honda",
   "model": "Air Blade 125",
-  "name": "Air Blade 125 (2023+, Asia-direct)",
+  "name": "Air Blade 125 (2023+)",
   "market": "AD",
   "generation": "2023+ K2Z/K3A",
   "years": "2023–2026",
@@ -1151,7 +1163,7 @@ const MODELS = [
   "years": "2013–2015 (approx.)",
   "cc": 125,
   "seg": "auto",
-  "pop": 4,
+  "pop": 5,
   "old_id": "ab125",
   "catalogue_code": "ACA125CBFE_V 2014",
   "catalogue_url": "https://www.bike-parts-honda.com/honda-motorcycle/125-SCOOTER/AIR-BLADE/2014/ACA125CBFE_V/20741",
@@ -1198,7 +1210,7 @@ const MODELS = [
   "years": "2009–2013 (approx.)",
   "cc": 110,
   "seg": "underbone",
-  "pop": 4,
+  "pop": 5,
   "old_id": "wave110",
   "catalogue_code": "AFS110MSFB_TH 2011",
   "catalogue_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-MOTO/WAVE/2011/AFS110MSFB_TH/20680",
@@ -1221,7 +1233,7 @@ const MODELS = [
   "years": "2014–2020 (approx.)",
   "cc": 110,
   "seg": "underbone",
-  "pop": 4,
+  "pop": 5,
   "old_id": "wave110",
   "catalogue_code": "AFS110MSFJ_TH 2018",
   "catalogue_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-MOTO/WAVE/2018/AFS110MSFJ_TH/30827",
@@ -1245,7 +1257,7 @@ const MODELS = [
   "years": "2021–2026",
   "cc": 110,
   "seg": "underbone",
-  "pop": 4,
+  "pop": 5,
   "old_id": "wave110",
   "catalogue_code": "AFS110MSFM 2021",
   "catalogue_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-MOTO/WAVE/2021/AFS110MSFM/41963",
@@ -1265,13 +1277,13 @@ const MODELS = [
   "id": "honda-wave-alpha110-2017-2022",
   "brand": "Honda",
   "model": "Wave Alpha 110",
-  "name": "Wave 110 Alpha (Malaysia-spec catalogue)",
+  "name": "Wave 110 Alpha",
   "market": "MY",
   "generation": "2017-2022",
   "years": "2017–2022 (approx.)",
   "cc": 110,
   "seg": "underbone",
-  "pop": 4,
+  "pop": 5,
   "old_id": "wave110",
   "catalogue_code": "AFS110MDK 2019",
   "catalogue_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-MOTO/WAVE/2019/AFS110MDK/38408",
@@ -1294,7 +1306,7 @@ const MODELS = [
   "years": "2012–2016 (approx.)",
   "cc": 110,
   "seg": "auto",
-  "pop": 4,
+  "pop": 5,
   "old_id": "scoopy110",
   "catalogue_code": "ACF110SFE_TH 2014",
   "catalogue_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2014/ACF110SFE_TH/39404",
@@ -1516,7 +1528,7 @@ const MODELS = [
   "cc": 155,
   "years": "2015–2026",
   "seg": "auto",
-  "pop": 4,
+  "pop": 5,
   "market": "?",
   "generation": "?",
   "status": "legacy_unverified: needs Alia parts catalogue"
@@ -1528,7 +1540,7 @@ const MODELS = [
   "cc": 155,
   "years": "2017–2026",
   "seg": "auto",
-  "pop": 4,
+  "pop": 5,
   "market": "?",
   "generation": "?",
   "status": "legacy_unverified: needs Alia parts catalogue",
@@ -1541,7 +1553,7 @@ const MODELS = [
   "cc": 125,
   "years": "2016–2026",
   "seg": "auto",
-  "pop": 2,
+  "pop": 5,
   "market": "?",
   "generation": "?",
   "status": "legacy_unverified: needs Alia parts catalogue"
@@ -1553,7 +1565,7 @@ const MODELS = [
   "cc": 150,
   "years": "2015–2026",
   "seg": "underbone",
-  "pop": 3,
+  "pop": 5,
   "market": "?",
   "generation": "?",
   "status": "legacy_unverified: needs Alia parts catalogue"
@@ -1565,7 +1577,7 @@ const MODELS = [
   "cc": 135,
   "years": "2010–2024",
   "seg": "underbone",
-  "pop": 2,
+  "pop": 5,
   "market": "?",
   "generation": "?",
   "status": "legacy_unverified: needs Alia parts catalogue"
@@ -1633,7 +1645,7 @@ const MODELS = [
   "years": "2024–2026",
   "cc": 110,
   "seg": "auto",
-  "pop": 4,
+  "pop": 5,
   "catalogue_code": "ACF110CBTR_TH 2024",
   "catalogue_url": "https://www.bike-parts-honda.com/honda-motorcycle/110-SCOOTER/SCOOPY/2024/ACF110CBTR_TH/46880",
   "manual_url": null,
@@ -1660,7 +1672,7 @@ const MODELS = [
   "years": "2024–2025",
   "cc": 160,
   "seg": "auto",
-  "pop": 4,
+  "pop": 5,
   "catalogue_code": "WW160AR_TH 2024",
   "catalogue_url": "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/PCX/2024/WW160AR_TH/49416",
   "manual_url": null,
@@ -1685,7 +1697,7 @@ const MODELS = [
   "years": "2025–2026",
   "cc": 160,
   "seg": "auto",
-  "pop": 4,
+  "pop": 5,
   "catalogue_code": "ACA160CAFS 2025",
   "catalogue_url": "https://www.bike-parts-honda.com/honda-motorcycle/160-SCOOTER/AIR-BLADE/2025/ACA160CAFS/50160",
   "manual_url": null,
@@ -1791,7 +1803,7 @@ const MODELS = [
  {
   "id": "honda-wave100-autocare",
   "brand": "Honda",
-  "name": "Wave 100 (Auto Care numbers)",
+  "name": "Wave 100",
   "market": "?",
   "generation": "?",
   "years": "?",
@@ -1804,13 +1816,13 @@ const MODELS = [
   ],
   "catalogue_url": "https://autocare.mv",
   "note": "Only Auto Care retailer numbers; no fiche checked.",
-  "pop": 1,
+  "pop": 5,
   "status": "dealers-2026-11 draft: verify"
  },
  {
   "id": "honda-dream-autocare",
   "brand": "Honda",
-  "name": "Dream (Auto Care numbers)",
+  "name": "Dream 100",
   "market": "?",
   "generation": "?",
   "years": "?",
@@ -1828,7 +1840,7 @@ const MODELS = [
  {
   "id": "honda-click-autocare",
   "brand": "Honda",
-  "name": "Click 110i (Auto Care numbers)",
+  "name": "Click 110i",
   "market": "TH/VN",
   "generation": "?",
   "years": "?",
@@ -1846,7 +1858,7 @@ const MODELS = [
  {
   "id": "honda-moove-autocare",
   "brand": "Honda",
-  "name": "Moove (Auto Care numbers)",
+  "name": "Moove 110",
   "market": "TH",
   "generation": "?",
   "years": "?",
@@ -1859,7 +1871,7 @@ const MODELS = [
   ],
   "catalogue_url": "https://autocare.mv",
   "note": "Only Auto Care retailer numbers.",
-  "pop": 1,
+  "pop": 5,
   "status": "dealers-2026-11 draft: verify"
  }
 ];
@@ -19666,18 +19678,25 @@ const PART_BY_ID  = Object.fromEntries(PARTS.map(p => [p.id, p]));
 /* ---------- Verticals: bikes live in data.js; everything else (outboards,
    marine diesel, jet skis, generators, pumps, machinery) is in data-equip.js,
    which is only fetched when someone asks for it. Belts and impellers (BNF PLUS
-   stock, bnf: true) are in data-bnf.js, fetched the same way. ---------- */
+   stock, bnf: true) are in data-bnf.js, fetched the same way.
+   row: the picker row the button sits in. "fix" (What are you fixing?) is for
+   vehicles and machines; "product" (Browse by product) is for part types. A new
+   product category is one more line with row: "product". ---------- */
 const VERTICALS_UI = [
-  { id: "bikes",         name: "Bikes",                  unit: "bike",    pick: "model" },
-  { id: "outboards",     name: "Outboards",              unit: "engine",  pick: "engine" },
-  { id: "marine_diesel", name: "Marine diesel",          unit: "engine",  pick: "engine" },
-  { id: "jetski",        name: "Jet skis",               unit: "ski",     pick: "ski" },
-  { id: "generators",    name: "Generators",             unit: "set",     pick: "generator set" },
-  { id: "pumps",         name: "Pumps & power products", unit: "machine", pick: "pump or engine" },
-  { id: "machinery",     name: "Heavy machinery",        unit: "machine", pick: "machine" },
-  { id: "belts",         name: "Belts",                  unit: "belt",    pick: "size", bnf: true },
-  { id: "impellers",     name: "Impellers",              unit: "impeller", pick: "engine", bnf: true },
+  { id: "bikes",         name: "Bikes",                  unit: "bike",    pick: "model",          row: "fix" },
+  { id: "outboards",     name: "Outboards",              unit: "engine",  pick: "engine",         row: "fix" },
+  { id: "marine_diesel", name: "Marine diesel",          unit: "engine",  pick: "engine",         row: "fix" },
+  { id: "jetski",        name: "Jet skis",               unit: "ski",     pick: "ski",            row: "fix" },
+  { id: "generators",    name: "Generators",             unit: "set",     pick: "generator set",  row: "fix" },
+  { id: "pumps",         name: "Pumps & power products", unit: "machine", pick: "pump or engine", row: "fix" },
+  { id: "machinery",     name: "Heavy machinery",        unit: "machine", pick: "machine",        row: "fix" },
+  { id: "belts",         name: "Belts",                  unit: "belt",    pick: "size",           row: "product", bnf: true },
+  { id: "impellers",     name: "Impellers",              unit: "impeller", pick: "engine",        row: "product", bnf: true },
 ];
+const VERT_ROWS = { fix: "#vertChips", product: "#prodChips" };
+/* Bike models with pop 5 are marked "● common here" and listed first. pop is set
+   from the Maldives registration counts by model family (RTI 12438). */
+const COMMON_POP = 5;
 const VERT_BY_ID = Object.fromEntries(VERTICALS_UI.map(v => [v.id, v]));
 const EQ = { loaded: false, loading: null, failed: false, parts: [], models: [], cats: [] };
 const BN = { loaded: false, loading: null, failed: false, parts: [], groups: [], cats: [] };
@@ -19957,10 +19976,17 @@ const BNF_COPY = {
   },
 };
 
+/* The category buttons are built once; after that only aria-pressed changes.
+   Rebuilding them on every render dropped keyboard focus to the page body, so the next
+   Tab put the focus ring on Bikes. One state.vertical drives both rows, so
+   exactly one button across them is pressed. */
 function renderVerticals() {
-  $("#vertChips").innerHTML = VERTICALS_UI.map(v =>
-    `<button class="chip vchip" data-vertical="${v.id}" aria-pressed="${state.vertical === v.id}">${esc(v.name)}</button>`
-  ).join("");
+  for (const [row, sel] of Object.entries(VERT_ROWS)) {
+    const el = $(sel);
+    if (!el.childElementCount) el.innerHTML = VERTICALS_UI.filter(v => v.row === row).map(v =>
+      `<button type="button" class="chip vchip" data-vertical="${v.id}" aria-pressed="false">${esc(v.name)}</button>`).join("");
+  }
+  for (const b of $$(".vchip")) b.setAttribute("aria-pressed", String(b.dataset.vertical === state.vertical));
 }
 
 function renderHero() {
@@ -20046,7 +20072,7 @@ function renderPickers() {
   wrap.hidden = false;
   $("#modelChips").innerHTML = list
     .sort((a, b) => b.pop - a.pop || a.name.localeCompare(b.name))
-    .map(m => `<button class="chip${m.pop >= 5 ? " hotpick" : ""}" data-model="${m.id}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${m.cc}cc</span></button>`)
+    .map(m => `<button class="chip${m.pop >= COMMON_POP ? " hotpick" : ""}" data-model="${m.id}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${m.cc}cc</span></button>`)
     .join("");
 }
 
