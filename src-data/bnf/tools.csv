@@ -1,0 +1,10 @@
+sku,part_number,suffix,name,brand,category,type,description,size,id_mm,od_mm,width_mm,thread,xref,origin,uom,availability,list
+AUT1007,"255mm Filter Wrench ""NS""",,"255mm Filter Wrench ""NS""",,Tools,Filter,"255mm Filter Wrench ""NS"" (No.1)",,,,,,"No.1, LASEN Type 1, LASEN Filter Wrench Type 1, Oil Filter Strap Wrench 66-80mm, Oil Filter Chain Wrench 60-200mm, 255mm Filter Wrench ""NS"" (No.1)",,pcs,stock,office
+AUT1008,"275mm Filter Wrench ""NS""",,"275mm Filter Wrench ""NS""",,Tools,Filter,"275mm Filter Wrench ""NS"" (No.2)",,,,,,"No.2, Oil Filter Strap Wrench 76-96mm, LASEN Type 2, LASEN Filter Wrench Type 2, 275mm Filter Wrench ""NS"" (No.2)",,pcs,stock,office
+AUT1009,"350mm Filter Wrench ""NS""",,"350mm Filter Wrench ""NS""",,Tools,Filter,"350mm Filter Wrench ""NS"" (No.3)",,,,,,"No.3, Oil Filter Strap Wrench 96-116mm, 350mm Filter Wrench ""NS"" (No.3)",,pcs,stock,office
+AUT1010,"Filter Wrenches ""NS""",,"Filter Wrenches ""NS""",,Tools,Filter,"Filter Wrenches ""NS"" (No.4)",,,,,,"No.4, Oil Filter Chain Wrench 60-120mm, Filter Wrenches ""NS"" (No.4)",,pcs,stock,office
+AUT1011,"Filter Wrenches ""NS""",,"Filter Wrenches ""NS""",,Tools,Filter,"Filter Wrenches ""NS"" (No.5)",,,,,,"No.5, NS-5, NS Filter Wrench No.5, Oil Filter Chain Wrench 60-150mm",,pcs,stock,office
+AUT1012,Digital Caliper 500-153-30 -,,MITUTOYO Digital Caliper 500-153-30 -,MITUTOYO,Tools,Tool,"0-300mm, Blade, Thumb Roller, Data Output",,,,,,,,pcs,indent,office
+AUT1013,Digital Caliper 500-181-30 -,,MITUTOYO Digital Caliper 500-181-30 -,MITUTOYO,Tools,Tool,"0-150mm, Blade, w/o Data Output",,,,,,,,pcs,indent,office
+AUT1014,Digital Caliper 500-197-20 Mitutoyo,,Digital Caliper 500-197-20 Mitutoyo,MITUTOYO,Tools,Coolant,"6"", Coolant Proof IP67",,,,,,,,pcs,stock,office
+AUT1015,Digital Caliper 500-703-20 -,,MITUTOYO Digital Caliper 500-703-20 -,MITUTOYO,Tools,Lubricant,"0-200mm, Coolant Proof IP67",,,,,,,,pcs,indent,office

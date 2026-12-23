@@ -28,19 +28,31 @@ Aerox Alpha, Auto Care Honda numbers, Parsun outboards) is split two ways:
 `node tools/merge-dealers.js` merges the bike half into `data.js` (idempotent), and
 `tools/build-equip.js` reads the Parsun half into `data-equip.js`.
 
-### Belts and impellers from BNF PLUS stock (preview)
+### Browse by product: every BNF PLUS category (preview)
 
-Two more chips, **Belts** (550) and **Impellers** (63), list BNF PLUS stock from the
-price-free CSVs in `src-data/bnf/`. `node tools/build-bnf.js` (run after
-`tools/build-equip.js`) writes `data-bnf.js`. The builder refuses any price or cost column.
-The page lazy-loads that file when someone picks Belts or Impellers or types a search.
-Belts group by rib count (4PK, 6PK, 8PK, …) and section (A, B, M); deep links:
-`?v=belts&m=belts-8pk`, `?v=impellers&m=yanmar-6hym-wet`. Impeller cross-reference
-numbers are matched to engine parts by `tools/match-impeller-xref.js`, which compares
-whole numbers only and folds Cummins' trailing `00`. A matched engine part shows a
-BNF PLUS stock tag that links to the impeller. Ported BNF stock tags (22 equipment
-filters, 2 bike bearings) come from `src-data/bnf/bnf-tags.json`. Every belt and
-impeller is ask-for-price, with no photo and no source link.
+Twelve chips list BNF PLUS stock (12,382 items): Bearings, Oil seals, O-rings & X-rings,
+Filters, Belts, Mechanical seals, Lubricants & greases, Retaining rings, Impellers,
+Sealants & adhesives, Tools, Other & accessories. Every item is ask-for-price, with
+In stock / Order in only (QuickBooks qty on hand > 0), no photo and no source link.
+
+- `node tools/prep-bnf-src.js [inputs-dir]` turns the price-free Office stock extract
+  plus the PO 26-03 rows of the old master into `src-data/bnf/<category>.csv`, refreshes
+  belt / impeller availability, and logs exclusions, re-files and the SKU merge in
+  `src-data/bnf/cleanup.json`. Run it only when a new extract arrives.
+- `node tools/build-bnf.js` (after `tools/build-equip.js`) writes `data-bnf.js`:
+  belts and impellers as part objects, the ten other categories as compact row blocks
+  (`tools/bnf-catalogue.js` holds the type, size and title rules). It refuses price,
+  cost, quantity and internal columns.
+- The page lazy-loads `data-bnf.js` when someone picks a product chip or types a search.
+  A catalogue category has type chips, a filter box (number, brand, cross-reference, or a
+  size such as `25x52x15`), brand / material drop-downs, size drill-downs (bearing bore ›
+  OD › width, seal ID › OD › height, O-ring CS › ID, seal shaft, ring bore / shaft),
+  In stock only, and pages of 60 cards. Deep links: `?v=bearings&t=Tapered%20roller&d1=25`,
+  `?v=oil_seals&fq=35x72x10`, `?v=belts&m=belts-8pk`, `?v=impellers&m=yanmar-6hym-wet`.
+- Impeller cross-reference numbers are matched to engine parts by
+  `tools/match-impeller-xref.js` (whole numbers only; folds Cummins' trailing `00`). A
+  matched engine part shows a BNF PLUS stock tag that links to the impeller. Ported BNF
+  stock tags come from `src-data/bnf/bnf-tags.json`.
 
 ### RTI 12438 catalogue gaps (preview)
 

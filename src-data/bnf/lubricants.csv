@@ -1,0 +1,87 @@
+sku,part_number,suffix,name,brand,category,type,description,size,id_mm,od_mm,width_mm,thread,xref,origin,uom,availability,list
+AR0001,ARZOL MILAGE 15W/40 -,,ARZOL ARZOL MILAGE 15W/40 -,ARZOL,Lubricant,Oil,"Arzol Milage Diesel Engine Oil, Model Number: Api - Ci-4,Sea 15w-40",,,,,,API CI-4; 208 LTR,,pcs,indent,office
+AR0002,ARZOL MILAGE 15W/40 -,,ARZOL ARZOL MILAGE 15W/40 -,ARZOL,Lubricant,Oil,"Arzol Milage Diesel Engine Oil, Model Number: Api - Ci-4,Sea 15w-40",20 L,,,,,"API CI-4, 20 LTR, ARZOL MILAGE 15W/40 (API CI-4) - (20 LTR), ARZOL MILAGE 15W/40 -",,pcs,indent,office
+AR0003,ARZOL MILAGE 15W/40 -,,ARZOL ARZOL MILAGE 15W/40 -,ARZOL,Lubricant,Oil,"Arzol Milage Diesel Engine Oil, Model Number: Api - Ci-4,Sea 15w-40",,,,,,API CI-4; 5 LTR,,pcs,indent,office
+AR0004,ARZOL HYDRO AW 68 -,,ARZOL ARZOL HYDRO AW 68 -,ARZOL,Lubricant,Hydraulic Filter,"Heavy Vehicle Arzol Hydro Hydraulic Oil, Hhydro Aw 68",210 L,,,,,"210 LTR, ARZOL HYDRO AW 68 - (210 LTR), ARZOL HYDRO AW 68 -",,pcs,indent,office
+AR0006,SPL SP EP 2 GREASE - (18 KG),,Arabian SPL SPL SP EP 2 GREASE - (18 KG),Arabian SPL,Lubricant,Grease,"SP EP 2 Grease, 18kg Bucket",18 kg,,,,,"18 KG, SPL SP EP 2 GREASE -, SPL SP EP 2 GREASE - (18 KG)",,18 kg,indent,office
+AR0007,"ARZOL PACE 4-AT 10W/40 API SL, JASO MB -",,"ARZOL ARZOL PACE 4-AT 10W/40 API SL, JASO MB -",ARZOL,Lubricant,Oil,"Arzol Pace 4T, API SN, JASO MA2, 10w-30",800 ml,,,,,"800 ML, ARZOL PACE 4-AT 10W/40 API SL, JASO MB - (800 ML), JASO MB -",,pcs,indent,office
+AR0008,ARZOL ECO 4T 20W/50 -,,ARZOL ARZOL ECO 4T 20W/50 -,ARZOL,Lubricant,Oil,"Arzol Eco 4T, API SJ, JASO MA2, 20w-50",800 ml,,,,,"800 ML, ARZOL ECO 4T 20W/50 (API SL) - (800 ML), ARZOL ECO 4T 20W/50 -",,pcs,indent,office
+AR0009,ARZOL SYNPRO 5W/30 -,,ARZOL ARZOL SYNPRO 5W/30 -,ARZOL,Lubricant,Oil,ARZOL Synpro 5W30 Premium Technology Engine Oil for Cars 4ltr,4 L,,,,,"4 LTR, ARZOL SYNPRO 5W/30 (API SN, CF) - (4 LTR), ARZOL SYNPRO 5W/30 -",,pcs,indent,office
+AR0010,ARZOL,,SURE ARZOL,SURE FILTER,Lubricant,Transmission Fluid,Diesel Exhaust fluid,20 L,,,,,"20 LTR, ARZOL SURE BLU (20 LTR), ARZOL",,pcs,indent,office
+AR0011,ARZOL KOOL ON 150 -,,ARZOL ARZOL KOOL ON 150 -,ARZOL,Lubricant,Coolant,Arzol Coolants,20 L,,,,,"20 LTR, ARZOL KOOL ON 150 - (20 LTR), ARZOL KOOL ON 150 -",,pcs,indent,office
+AR0012,ARZOL KOOL ON 150 -,,ARZOL ARZOL KOOL ON 150 -,ARZOL,Lubricant,Coolant,Arzol Coolants,,,,,,4 LTR,,pcs,indent,office
+AR0017,ARZOL ATF D III - CTN,,ARZOL ARZOL ATF D III - CTN,ARZOL,Lubricant,Oil,Gear synthetic oil,,,,,,4X4LTR,,pcs,indent,office
+AR0018,ARZOL ATF D III - CTN,,ARZOL ARZOL ATF D III - CTN,ARZOL,Lubricant,Oil,Gear synthetic oil,1 L,,,,,"12X1LTR, ARZOL ATF D III - (12X1LTR) CTN, ARZOL ATF D III - CTN",,pcs,indent,office
+AR0020,ARZOL SYNPRO 15W/40 - CTN,,ARZOL ARZOL SYNPRO 15W/40 - CTN,ARZOL,Lubricant,Oil,"Arzol Synpro Synthetic Engine Oil, For Automobiles",4 L,,,,,"4X4 LTR, ARZOL SYNPRO 15W/40 (API SN) - (4X4 LTR) CTN, ARZOL SYNPRO 15W/40 - CTN",,pcs,indent,office
+BRIT001,BRITON:HT Grease Lithium 500g can,,BRITON BRITON:HT Grease Lithium 500g can,BRITON,Lubricant,Grease,Grease Lithium (500 g),500 g,,,,,HT Grease Lithium 500g can,,pcs,indent,office
+BRIT002,BRITON:HT Grease Lithium 15kg,,BRITON BRITON:HT Grease Lithium 15kg,BRITON,Lubricant,Grease,Grease Lithium (15 kg),15 kg,,,,,HT Grease Lithium 15kg,,pcs,indent,office
+BRIT003,BRITON:HT Grease Lithium 180 kgs Barrel,,BRITON BRITON:HT Grease Lithium 180 kgs Barrel,BRITON,Lubricant,Grease,Grease Lithium (180 kg),180 kg,,,,,HT Grease Lithium 180 kgs Barrel,,pcs,indent,office
+BRIT004,BRITON:HD68 200ltrs Berrel,,BRITON BRITON:HD68 200ltrs Berrel,BRITON,Lubricant,Hydraulic Oil,Hydraulic Oil (200 L),200 L,,,,,HD68 200ltrs Berrel,,pcs,indent,office
+BRIT005,SAE-40 5ltrs Can,,BRITON SAE-40 5ltrs Can,BRITON,Lubricant,Oil,Diesel Oil,5 L,,,,,SAE-40(CF) 5ltrs Can,,pcs,indent,office
+BRIT006,BRITON:SAE-80W90 5ltrs Can,,BRITON BRITON:SAE-80W90 5ltrs Can,BRITON,Lubricant,Gear Oil,Gear Oil (5 L),5 L,,,,,SAE-80W90 5ltrs Can,,pcs,indent,office
+BRIT007,SAE-90 5ltrs Can,,BRITON SAE-90 5ltrs Can,BRITON,Lubricant,Oil,Gear Oil,5 L,,,,,"GL4, SAE-90 (GL4) 5ltrs Can",,pcs,indent,office
+BRIT008,BRITON:SAE-15W40 200ltrs Berrel,,BRITON BRITON:SAE-15W40 200ltrs Berrel,BRITON,Lubricant,Lubricant,Diesel Oil (200 L),200 L,,,,,SAE-15W40 200ltrs Berrel,,pcs,indent,office
+BRIT009,BRITON:SAE-15W40 5ltrs Can,,BRITON BRITON:SAE-15W40 5ltrs Can,BRITON,Lubricant,Lubricant,Diesel Oil (5 L),5 L,,,,,SAE-15W40 5ltrs Can,,pcs,indent,office
+BRIT010,Fluid Dex III 5ltrs Can,,BRITON Fluid Dex III 5ltrs Can,BRITON,Lubricant,Oil,Automatic Transmission Oil,,,,,,,,pcs,indent,office
+BRIT011,BRITON:Fluid Dex III 1ltrs Can,,BRITON BRITON:Fluid Dex III 1ltrs Can,BRITON,Lubricant,ATF,Automatic Transmission Oil (1 L),1 L,,,,,Fluid Dex III 1ltrs Can,,pcs,indent,office
+BRIT012,BRITON:HD68 5ltrs Can,,BRITON BRITON:HD68 5ltrs Can,BRITON,Lubricant,Hydraulic Oil,Hydraulic Oil (5 L),5 L,,,,,HD68 5ltrs Can,,pcs,indent,office
+BRIT013,HD68 20ltrs Can,,BRITON HD68 20ltrs Can,BRITON,Lubricant,Hydraulic Filter,Hydraulic Oil,,,,,,,,pcs,indent,office
+BRIT014,SAE-80W90 20ltrs Can,,BRITON SAE-80W90 20ltrs Can,BRITON,Lubricant,Oil,Gear Oil,20 L,,,,,"GL4, SAE-80W90 (GL4) 20ltrs Can",,pcs,indent,office
+BRIT015,SAE-40 20ltrs Can,,BRITON SAE-40 20ltrs Can,BRITON,Lubricant,Oil,Diesel Oil,,,,,,,,pcs,indent,office
+BRIT016,SAE-15W40 20ltrs Can,,BRITON SAE-15W40 20ltrs Can,BRITON,Lubricant,Oil,Diesel Oil,20 L,,,,,"CF-4/SJ, SAE-15W40 (CF-4/SJ) 20ltrs Can",,pcs,indent,office
+BRIT017,SAE-90 20ltrs Can,,BRITON SAE-90 20ltrs Can,BRITON,Lubricant,Oil,Gear Oil,,,,,,GL4,,pcs,indent,office
+BRIT018,Diesel Oil SAE-50 CF 20ltrs Can,,BRITON Diesel Oil SAE-50 CF 20ltrs Can,BRITON,Lubricant,Oil,Diesel Oil,,,,,,,,pcs,indent,office
+BRIT019,Gear Oil SAE-80W90 20ltrs,,BRITON Gear Oil SAE-80W90 20ltrs,BRITON,Lubricant,Oil,Gear Oil,,,,,,GL4,,pcs,indent,office
+BRIT020,Hydraulic Oil AW-68 20ltrs Can,,BRITON Hydraulic Oil AW-68 20ltrs Can,BRITON,Lubricant,Hydraulic Filter,Hydraulic Oil,,,,,,,,pcs,indent,office
+BRIT021,Hydraulic Oil AW-68 205ltrs Berrel,,BRITON Hydraulic Oil AW-68 205ltrs Berrel,BRITON,Lubricant,,Hydraulic Oil (205 L),205 L,,,,,,,205 l,indent,office
+BRIT022,Brake Fluid - Dot 4 250ml,,BRITON Brake Fluid - Dot 4 250ml,BRITON,Lubricant,Brake Fluid,Brake Fluid,,,,,,,,pcs,indent,office
+BRIT023,Brake Fluid - Dot 4 500ml,,BRITON Brake Fluid - Dot 4 500ml,BRITON,Lubricant,Transmission Fluid,Brake Fluid,,,,,,,,pcs,indent,office
+BRIT024,Motor Oil 15W-40 Virgin 20ltrs,,BRITON Motor Oil 15W-40 Virgin 20ltrs,BRITON,Lubricant,Oil,Motor Oil,,,,,,,,pcs,indent,office
+BRIT025,Motor Oil 15W-40 Virgin 5ltrs,,BRITON Motor Oil 15W-40 Virgin 5ltrs,BRITON,Lubricant,,Motor Oil (5 L),5 L,,,,,,,5 l,indent,office
+BRIT026,Greasse Calcium,,BRITON Greasse Calcium,BRITON,Lubricant,Grease,Greasse Calcium,,,,,,,,pcs,indent,office
+BRIT027,Grease Calcium 15kg Can,,BRITON Grease Calcium 15kg Can,BRITON,Lubricant,Lubricant,Greasse Calcium (15 kg),15 kg,,,,,Grease Calcium BRITON 15kg Can,,pcs,indent,office
+BRIT028,Brake Fluid - Dot 3 250ml Bottle,,BRITON Brake Fluid - Dot 3 250ml Bottle,BRITON,Lubricant,Brake Fluid,Brake Fluid,,,,,,,,pcs,indent,office
+BRIT029,Hydraulic Oil - ISO 15 20ltrs,,BRITON Hydraulic Oil - ISO 15 20ltrs,BRITON,Lubricant,Hydraulic Filter,Hydraulic Oil,,,,,,,,pcs,indent,office
+BRIT030,Gear Oil SAE-85W90 20ltrs,,BRITON Gear Oil SAE-85W90 20ltrs,BRITON,Lubricant,Oil,Gear Oil,,,,,,,,pcs,indent,office
+BRIT031,Automatic Transmission Fluid DEX-III 20ltrs,,BRITON Automatic Transmission Fluid DEX-III 20ltrs,BRITON,Lubricant,Transmission Fluid,Automatic Transmission Fluid,,,,,,,,pcs,indent,office
+MO004,MOBIL DELVAC MODERN 15W/40 SUPER DEFENSE,,MOBIL MOBIL DELVAC MODERN 15W/40 SUPER DEFENSE,MOBIL,Lubricant,,Delvac Modern 15W-40 Super Defense,,,,,,"DELVAC MODERN 15W/40 SUPER DEFENSE, MOBIL DELVAC MODERN 15W/40 SUPER DEFENSE",USA,pcs,indent,office
+MO005,MOBIL SUPER 1000X2 15W40 4Ltrs,,MOBIL MOBIL SUPER 1000X2 15W40 4Ltrs,MOBIL,Lubricant,Engine Oil,Super 15W-40 (1000 x 2),1000 x 2,,,,,"SUPER 1000X2 15W40 4Ltrs, MOBIL SUPER 1000X2 15W40 4Ltrs",USA,4 l,indent,office
+MO006,MOBIL SUPER 2000X2 5W30 4Ltrs,,MOBIL MOBIL SUPER 2000X2 5W30 4Ltrs,MOBIL,Lubricant,Engine Oil,Super 5W-30 (2000 x 2),2000 x 2,,,,,"SUPER 2000X2 5W30 4Ltrs, MOBIL SUPER 2000X2 5W30 4Ltrs",USA,4 l,indent,office
+MO022,MOBIL SUPER EVERYDAY PROTECTION 10W30,,MOBIL MOBIL SUPER EVERYDAY PROTECTION 10W30,MOBIL,Lubricant,,Super Everyday Protection 10W-30,,,,,,"SUPER EVERYDAY PROTECTION 10W30, MOBIL SUPER EVERYDAY PROTECTION 10W30",USA,pcs,indent,office
+MO034,MOBIL MULTIPURPOSE ATF SG CTN 4LTR,,MOBIL MOBIL MULTIPURPOSE ATF SG CTN 4LTR,MOBIL,Lubricant,,Multipurpose ATF (4 L),4 L,,,,,"MULTIPURPOSE ATF SG CTN 4LTR, MOBIL MULTIPURPOSE ATF SG CTN 4LTR",USA,4 l,indent,office
+PER09128,Permatex 09128 Copper Anti-seize Lubricant,,Permatex 09128 Copper Anti-seize Lubricant,PERMATEX,Lubricant,Oil,"Copper Anti-seize Lubricant, 8 oz.",,,,,,,,pcs,stock,office
+PER22058,Permatex 22058 Tune-UP,,Permatex 22058 Tune-UP,PERMATEX,Lubricant,Grease,"Dielectric Tune Up Grease, 3 oz.",,,,,,,,pcs,indent,office
+PER24125,Permatex 24125 Ceramic Extreme Brake Parts Lubricant,,Permatex 24125 Ceramic Extreme Brake Parts Lubricant,PERMATEX,Lubricant,Oil,"Ceramic Extreme Brake Parts Lubricant, 8 oz.",,,,,,,,pcs,stock,office
+PER31163,Permatex 31163 Copper Anti-Seize Lubricant,,Permatex 31163 Copper Anti-Seize Lubricant,PERMATEX,Lubricant,Oil,"Copper Anti-Seize Lubricant, 16 oz.",,,,,,,,pcs,stock,office
+PER77124,Permatex 77124 Nickel Anti-Seize Lubricant,,Permatex 77124 Nickel Anti-Seize Lubricant,PERMATEX,Lubricant,Oil,"Nickel Anti-Seize Lubricant, 8 oz.",,,,,,,,pcs,stock,office
+PER80078,Permatex 80078 Anti-Seize Lubricant,,Permatex 80078 Anti-Seize Lubricant,PERMATEX,Lubricant,Oil,"Anti-Seize Lubricant, 8 oz.",,,,,,,,pcs,stock,office
+PER80208,Permatex 80208 Anti Seize Lubrican,,Permatex 80208 Anti Seize Lubrican,PERMATEX,Lubricant,Oil,"Anti Seize Lubricant, 16 oz.",,,,,,,,pcs,stock,office
+PER81950,Permatex 81950 Ultra Slick,,Permatex 81950 Ultra Slick,PERMATEX,Lubricant,,"Engine Assembly Lube, 4 oz. , Red",,,,,,,,pcs,indent,office
+SGR1001,LGMT 2 Grease 400g,,SKF LGMT 2 Grease 400g,SKF,Lubricant,Lubricant,General purpose industrial and automotive (400 g),400 g,,,,,LGMT 2 SKF Grease 400g,Sweden,pcs,indent,office
+SGR1002,LGHP 2/0,. 4,SKF LGHP 2/0 . 4,SKF,Lubricant,Grease,High performance polyurea grease (400g cartridge),400g cartridge,,,,,LGHP 2 SKF Grease 400g,Sweden,pcs,indent,office
+SGR1003,LGLT 2 Grease 180g,,SKF LGLT 2 Grease 180g,SKF,Lubricant,Lubricant,"Low temperature, extremely high speed (180 g)",180 g,,,,,LGLT 2 SKF Grease 180g,Sweden,pcs,stock,office
+SGR1004,LGEP 2/0,. 4,SKF LGEP 2/0 . 4,SKF,Lubricant,Lubricant,Extreme pressure (400g cartridge),400g cartridge,,,,,LGEP 2 SKF Grease 400g,Sweden,pcs,indent,office
+SGR1005,LGET 2,,SKF LGET 2,SKF,Lubricant,Grease,Extreme temperature,,,,,,,Sweden,pcs,indent,office
+SGR1006,LGFP 2 Grease 400g,,SKF LGFP 2 Grease 400g,SKF,Lubricant,Lubricant,Food compatible (400 g),400 g,,,,,LGFP 2 SKF Grease 400g,Sweden,pcs,indent,office
+SGR1007,LGGB 2/0,. 4,SKF LGGB 2/0 . 4,SKF,Lubricant,Grease,"Biodegradable, low toxicity 3",400g cartridge,,,,,,Sweden,pcs,stock,office
+SGR1008,LGMT 3/0,. 4,SKF LGMT 3/0 . 4,SKF,Lubricant,Lubricant,General purpose industrial and automotive (400g cartridge),400g cartridge,,,,,LGMT 3 SKF Grease 400g,Sweden,pcs,stock,office
+SGR1009,LGWA 2/0,. 4,SKF LGWA 2/0 . 4,SKF,Lubricant,Lubricant,Wide temperature extreme pressure (400g cartridge),400g cartridge,,,,,LGWA 2 SKF Grease 400g,Sweden,pcs,indent,office
+SGR1010,LGFQ 2,,SKF LGFQ 2,SKF,Lubricant,Grease,Food compatible High load,,,,,,,Sweden,pcs,indent,office
+SGR1011,LGED 2,,SKF LGED 2,SKF,Lubricant,Grease,Food compatible High temperature Harsh environment,,,,,,,Sweden,pcs,indent,office
+SGR1012,LGMT 2/1,,SKF LGMT 2/1,SKF,Lubricant,Lubricant,General purpose industrial and automotive (1kg cartridge),1kg cartridge,,,,,LGMT 2 SKF Grease 1kg,Sweden,pcs,indent,office
+SGR1013,LGHP 2 Grease 1kg,,SKF LGHP 2 Grease 1kg,SKF,Lubricant,Grease,High performance polyurea grease (1 kg),1 kg,,,,,LGHP 2 SKF Grease 1kg,Sweden,pcs,indent,office
+SGR1014,LGET 2,,SKF LGET 2,SKF,Lubricant,Grease,Extreme temperature,,,,,,,Sweden,pcs,indent,office
+SGR1015,LGFP 2 Grease 1kg,,SKF LGFP 2 Grease 1kg,SKF,Lubricant,Lubricant,Food compatible (1 kg),1 kg,,,,,LGFP 2 SKF Grease 1kg,Sweden,pcs,indent,office
+SGR1016,LGFQ 2,,SKF LGFQ 2,SKF,Lubricant,Grease,Food compatible High load,,,,,,,Sweden,pcs,indent,office
+SGR1017,LGMT 2/5,,SKF LGMT 2/5,SKF,Lubricant,Lubricant,General purpose industrial and automotive (5kg pail),5kg pail,,,,,LGMT 2 SKF Grease 5Kg,Sweden,pcs,stock,office
+SGR1018,XHP222 Grease 1kg,,MOBIL XHP222 Grease 1kg,MOBIL,Lubricant,Lubricant,High Temperature (1 kg),1 kg,,,,,XHP222 Mobil Grease 1kg,USA,pcs,stock,office
+SGR1019,LGHP 2/18 SKF Grease 18kg,,SKF LGHP 2/18 SKF Grease 18kg,SKF,Lubricant,Grease,"High performance, high temperature grease (18 kg)",18 kg,,,,,"LGHP 2/18 Grease 18kg, LGHP 2/18 SKF Grease 18kg",Sweden,18 kg,indent,office
+SGR1020,LGMT 3/1 SKF Grease 1kg,,SKF LGMT 3/1 SKF Grease 1kg,SKF,Lubricant,Lubricant,General purpose industrial and automotive (1 kg),1 kg,,,,,"LGMT 3/1 Grease 1kg, LGMT 3/1 SKF Grease 1kg",Sweden,1 kg,indent,office
+SGR1021,LGHP 2/5 Grease 5kg,,SKF LGHP 2/5 Grease 5kg,SKF,Lubricant,Grease,"High performance, high temperature grease (5 kg)",5 kg,,,,,LGHP 2/5 SKF Grease 5kg,Sweden,pcs,indent,office
+SGR1022,LGFG 2/0,. 4,SKF LGFG 2/0 . 4,SKF,Lubricant,Grease,General purpose food grade grease (400g cartridge),400g cartridge,,,,,LGFG 2/0.4 SKF Grease 400g,Sweden,pcs,indent,office
+SHL001,Shell Helix HX5 20W-50 1L,,SHELL Shell Helix HX5 20W-50 1L,SHELL,Lubricant,Oil,SHELL Premium multigrade motor oil,,,,,,,,pcs,stock,office
+SHL002,Shell Helix HX5 20W-50 4L,,SHELL Shell Helix HX5 20W-50 4L,SHELL,Lubricant,Oil,SHELL Premium multigrade motor oil,,,,,,,,pcs,stock,office
+SHL003,Shell Rimula R,,SHELL Shell Rimula R,SHELL,Lubricant,Oil,SHELL Heavy Duty Diesel Engine Oil,,,,,,,,pcs,indent,office
+SHL004,Shell Spirax S2 G 90 4L,,SHELL Shell Spirax S2 G 90 4L,SHELL,Lubricant,Oil,SHELL High Quality API GL-4 Oil for Manual Transmissions and Gear Sets,,,,,,,,pcs,stock,office
+SHL005,Shell Advance 4T AX3 20W-50 1L,,SHELL Shell Advance 4T AX3 20W-50 1L,SHELL,Lubricant,Oil,SHELL 4 Stroke Motorcycle engine oil,,,,,,,,pcs,stock,office
+WIN0012,Winkel W150210-1,,WINKEL Winkel W150210-1,WINKEL,Lubricant,Grease,"Silicone Grease, 1kg",1 kg,,,,,"W150210-1, Winkel W150210-1",Germany,1 kg,indent,office

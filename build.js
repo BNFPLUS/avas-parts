@@ -23,7 +23,7 @@ const app  = read("app.js");
    app.js sees the EQUIP global and skips the request. */
 let equip = "";
 try { equip = read("data-equip.js"); } catch { console.warn("data-equip.js missing — run node tools/build-equip.js; bundling bikes only"); }
-/* Belts and impellers (BNF PLUS stock), lazy-loaded the same way. */
+/* BNF PLUS products (belts, impellers and the catalogue categories), lazy-loaded the same way. */
 let bnf = "";
 try { bnf = read("data-bnf.js"); } catch { console.warn("data-bnf.js missing — run node tools/build-bnf.js; bundling without belts and impellers"); }
 /* Optional — only exists once import-images.js has been run. */
@@ -111,6 +111,16 @@ if (bnf) {
   const B = new Function(bnf + "\nreturn BNF;")();
   const priced = B.parts.filter(p => p.price !== null || p.askPrice !== true || Object.keys(p).some(k => /price_|cost|bin|rop/i.test(k)));
   if (priced.length) fail("belts / impellers must be price:null + askPrice:true with no price fields: " + priced.slice(0, 5).map(p => p.id).join(", "));
+  /* Catalogue blocks: rows are arrays with a 0/1 stock flag and no price slot;
+     app.js gives every item price:null + askPrice:true. Nothing money-like in
+     any block, any key or any row. */
+  for (const c of B.cv || []) {
+    const keys = Object.keys(c).filter(k => /price|cost|margin|purchase|qty|location|site|source|edited/i.test(k));
+    if (keys.length) fail(`catalogue ${c.id} carries a forbidden key: ${keys.join(", ")}`);
+    const bad = c.rows.filter(r => (r[5] !== 0 && r[5] !== 1) || r.some(x => typeof x === "string" && (/\b(MVR|USD)\s*\d|\$\s*\d/.test(x) || /\b(price|cost|margin)\b/i.test(x))));
+    if (bad.length) fail(`catalogue ${c.id}: price-like text or a non 0/1 stock flag on ${bad.slice(0, 5).map(r => r[0]).join(", ")}`);
+  }
+  if (!/price: null, askPrice: true/.test(app.match(/function expandCatalogue[\s\S]*?\n}\n/) || "")) fail("app.js expandCatalogue must set price: null, askPrice: true");
 }
 
 /* No counter view and no staff data in dist. */

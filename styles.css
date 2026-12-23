@@ -191,6 +191,32 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 @keyframes spin { to { transform: rotate(360deg); } }
 
+/* Catalogue categories (bearings, seals, filters …): Step 2 is a filter box,
+   drop-downs for brand and size, and In stock only. */
+.facets { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; }
+.facets .fq { flex: 1 1 280px; max-width: 460px; }
+.facets .fq input {
+  width: 100%; min-height: 36px; padding: 6px 11px; border: 1px solid var(--rule); border-radius: var(--r);
+  background: var(--panel); color: var(--ink); font: 14px var(--f-body);
+}
+.facets .fq input:focus { outline: 2px solid var(--hot); outline-offset: 1px; border-color: var(--ink); }
+.fsel { display: flex; flex-direction: column; gap: 3px; }
+.fsel > span { font-family: var(--f-mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.fsel select {
+  min-height: 36px; max-width: 190px; padding: 6px 8px; border: 1px solid var(--rule); border-radius: var(--r);
+  background: var(--panel); color: var(--ink); font: 13.5px var(--f-body);
+}
+.fsel.on select { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.fchips { display: flex; flex-wrap: wrap; gap: 6px; }
+.fgrp .chip { min-height: 36px; }
+.chip.zero { color: var(--ink-3); border-style: dashed; }
+.fclear { align-self: center; }
+.work.norail { grid-template-columns: 1fr; }
+.work.norail .rail { display: none; }
+.grid .more { grid-column: 1 / -1; display: flex; justify-content: center; padding: 8px 0 4px; }
+.morebtn { min-height: 42px; padding: 0 18px; font-size: 12.5px; color: var(--ink); border-color: var(--ink); }
+.morebtn .k { color: var(--ink-3); }
+
 /* ============ RESULTS LAYOUT ============ */
 .work { display: grid; grid-template-columns: 208px 1fr; gap: 24px; padding-bottom: 60px; }
 /* grid children default to min-width:auto, which lets the scrolling category
@@ -612,6 +638,18 @@ button { font: inherit; color: inherit; cursor: pointer; }
     overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: thin;
   }
   .vchips .chip, #brandChips .chip, #modelChips .chip { flex-shrink: 0; }
+  /* twelve product categories: two rows that scroll sideways together */
+  #prodChips {
+    display: grid; grid-auto-flow: column; grid-template-rows: repeat(2, auto); justify-content: start;
+    overflow-x: auto; padding-bottom: 6px; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: thin;
+  }
+  .facets { gap: 8px; }
+  .facets .fq { flex-basis: 100%; max-width: none; }
+  .facets .fq input { min-height: 44px; font-size: 16px; }   /* 16px: no iOS zoom on focus */
+  .fsel { flex: 1 1 calc(33% - 8px); min-width: 96px; }
+  .fsel select { max-width: none; width: 100%; min-height: 44px; font-size: 16px; }
+  .fgrp { flex-basis: 100%; }
+  .fgrp .chip { min-height: 44px; }
   .chip { min-height: 44px; padding: 0 13px; display: inline-flex; align-items: center; }
   .catbtn { min-height: 44px; padding: 0 12px; align-items: center; }
   .clearbtn { min-height: 36px; padding: 0 12px; }

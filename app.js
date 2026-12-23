@@ -11,8 +11,9 @@ const PART_BY_ID  = Object.fromEntries(PARTS.map(p => [p.id, p]));
 
 /* ---------- Verticals: bikes live in data.js; everything else (outboards,
    marine diesel, jet skis, generators, pumps, machinery) is in data-equip.js,
-   which is only fetched when someone asks for it. Belts and impellers (BNF PLUS
-   stock, bnf: true) are in data-bnf.js, fetched the same way.
+   which is only fetched when someone asks for it. BNF PLUS products (bnf: true:
+   belts, impellers and the catalogue categories, cat: true) are in data-bnf.js,
+   fetched the same way.
    row: the picker row the button sits in. "fix" (What are you fixing?) is for
    vehicles and machines; "product" (Browse by product) is for part types. A new
    product category is one more line with row: "product". ---------- */
@@ -24,8 +25,28 @@ const VERTICALS_UI = [
   { id: "generators",    name: "Generators",             unit: "set",     pick: "generator set",  row: "fix" },
   { id: "pumps",         name: "Pumps & power products", unit: "machine", pick: "pump or engine", row: "fix" },
   { id: "machinery",     name: "Heavy machinery",        unit: "machine", pick: "machine",        row: "fix" },
+  { id: "bearings",      name: "Bearings",               unit: "bearing", pick: "type", row: "product", bnf: true, cat: true,
+    hint: "6204 2RS, 30205 or a size such as 25x52x15 (bore × OD × width)" },
+  { id: "oil_seals",     name: "Oil seals",              unit: "seal",    pick: "type", row: "product", bnf: true, cat: true,
+    hint: "a size such as 35x72x10 (ID × OD × height)" },
+  { id: "o_rings",       name: "O-rings & X-rings",      unit: "ring",    pick: "type", row: "product", bnf: true, cat: true,
+    hint: "BS-112, AS-010, P20 or ID × CS such as 20x2.5" },
+  { id: "filters",       name: "Filters",                unit: "filter",  pick: "type", row: "product", bnf: true, cat: true,
+    hint: "the filter number or a cross-reference, such as LF3349 or 1R-0762" },
   { id: "belts",         name: "Belts",                  unit: "belt",    pick: "size",           row: "product", bnf: true },
+  { id: "mech_seals",    name: "Mechanical seals",       unit: "seal",    pick: "type", row: "product", bnf: true, cat: true,
+    hint: "the seal number (108-20, MG1/109-22) or the shaft size" },
+  { id: "lubricants",    name: "Lubricants & greases",   unit: "product", pick: "type", row: "product", bnf: true, cat: true,
+    hint: "15W-40, ATF, LGMT 2 or grease" },
+  { id: "retaining_rings", name: "Retaining rings",      unit: "ring",    pick: "type", row: "product", bnf: true, cat: true,
+    hint: "RTW-20 (internal, for a bore) or STW-20 (external, for a shaft)" },
   { id: "impellers",     name: "Impellers",              unit: "impeller", pick: "engine",        row: "product", bnf: true },
+  { id: "sealants",      name: "Sealants & adhesives",   unit: "product", pick: "type", row: "product", bnf: true, cat: true,
+    hint: "threadlocker, RTV, epoxy or the Permatex number" },
+  { id: "tools",         name: "Tools",                  unit: "tool",    pick: "type", row: "product", bnf: true, cat: true,
+    hint: "caliper or filter wrench" },
+  { id: "other",         name: "Other & accessories",    unit: "item",    pick: "type", row: "product", bnf: true, cat: true,
+    hint: "lock nut, gloves or the part number" },
 ];
 const VERT_ROWS = { fix: "#vertChips", product: "#prodChips" };
 /* Bike models with pop 5 are marked "● common here" and listed first. pop is set
@@ -36,7 +57,12 @@ const EQ = { loaded: false, loading: null, failed: false, parts: [], models: [],
 const BN = { loaded: false, loading: null, failed: false, parts: [], groups: [], cats: [] };
 const isEq = (p) => !!p.vertical;
 const isBnfV = (v) => !!(VERT_BY_ID[v] && VERT_BY_ID[v].bnf);
-const isBnf = (p) => !!p.sku;                 // a belt or impeller row from BNF PLUS stock
+const isBnf = (p) => !!p.sku;                 // a BNF PLUS stock row (belt, impeller or catalogue item)
+/* Catalogue categories (bearings, oil seals, …): type chips, size drill-downs,
+   an in-category filter and pages of PAGE cards instead of Step 1 / Step 2. */
+const isCatV = (v) => !!(VERT_BY_ID[v] && VERT_BY_ID[v].cat);
+const CATV = {};                              // vertical id → compact block from data-bnf.js
+const PAGE = 60;
 /* What a part is listed under: a belt group (8PK, A section) or the machines it fits. */
 const partModels = (p) => p.grp ? [p.grp] : p.fits;
 const store = (v) => isBnfV(v) ? BN : EQ;
@@ -48,6 +74,9 @@ const state = {
   model: null,
   cat: null,
   q: "",
+  f: {},          // catalogue filters: t type, b brand, e material / seal, d1 d2 d3 sizes, stock
+  fq: "",         // catalogue in-category filter text
+  limit: PAGE,    // cards shown in a paged list
   cart: JSON.parse(localStorage.getItem("avas.cart") || "{}"),
   /* which machine an equipment line was added for, so the WhatsApp order says it */
   ctx: JSON.parse(localStorage.getItem("avas.cartctx") || "{}"),
@@ -170,12 +199,22 @@ function bnfHaystack(p) {
   const v = VERT_BY_ID[p.vertical], g = p.grp && MODEL_BY_ID[p.grp];
   return [
     p.name, p.oem, squash(p.oem), p.sku, p.alt_sku || "", p.brand, p.size || "",
+    p.type || "", p.e || "", p.desc || "", p.d ? dimKeys(p).join(" ") : "",
     (p.alts || []).join(" "), (p.alts || []).map(squash).join(" "),
     g ? `${g.name} ${g.title || ""}` : "",
     p.fits.map(id => MODEL_BY_ID[id] ? eqModelText(MODEL_BY_ID[id]) : "").join(" "),
     CAT_BY_ID[p.cat] ? CAT_BY_ID[p.cat].name : "", v ? v.name : "",
     "bnf plus stock",
   ].join(" ").toLowerCase();
+}
+
+/* "25x52x15" for a bearing; an O-ring also answers to ID × CS ("20x2.5"). */
+function dimKeys(p) {
+  const [a, b, c] = p.d;
+  if (!a) return [];
+  const k = [b && c ? `${a}x${b}x${c}` : b ? `${a}x${b}` : `${a}`];
+  if (c && CATV[p.vertical] && CATV[p.vertical].sizeStyle === "oring") k.push(`${a}x${c}`);
+  return k;
 }
 
 const qTerms = () => { const q = state.q.trim().toLowerCase(); return q ? q.split(/\s+/) : []; };
@@ -213,12 +252,157 @@ function pool() {
 
 function results() {
   const terms = qTerms();
+  if (isCatV(state.vertical) && !terms.length) return BN.loaded ? catFilter(catItems(state.vertical)) : [];
   return pool().filter(p => {
     if (!inScope(p, terms)) return false;
     if (state.cat && p.cat !== state.cat) return false;
     if (terms.length && !termsMatch(p, terms)) return false;
     return true;
   });
+}
+
+/* ---------- Catalogue categories: filters, size drill-downs, paging ---------- */
+const CAT_ITEMS = {};
+const catItems = (v) => CAT_ITEMS[v] || (CAT_ITEMS[v] = BN.parts.filter(p => p.vertical === v));
+const near = (a, b) => Math.abs(a - b) < 0.051;
+/* In-category filter: words match the number, brand, type, size text and cross
+   refs; a size such as 25x52x15 or 20x2.5 matches the dimensions exactly (text
+   only for an item without recorded dimensions). */
+function catQuery() {
+  return state.fq.trim().toLowerCase().split(/\s+/).filter(Boolean).map(t =>
+    /^\d+(\.\d+)?([x*×]\d+(\.\d+)?){1,2}$/.test(t) ? { t, n: t.split(/[x*×]/).map(Number) } : { t });
+}
+function sizeHit(p, n) {
+  const [a, b, c] = p.d;
+  if (n.length === 3) return near(a, n[0]) && near(b, n[1]) && near(c, n[2]);
+  return near(a, n[0]) && (near(b, n[1]) || near(c, n[1]));
+}
+const FKEYS = ["t", "b", "e", "d1", "d2", "d3", "stock"];
+function catFilter(items, skip) {
+  const f = state.f, q = catQuery();
+  const di = { d1: 0, d2: 1, d3: 2 };
+  const want = FKEYS.filter(k => k !== skip && f[k]);
+  return items.filter(p => want.every(k =>
+      k === "t" ? p.type === f.t : k === "b" ? p.brand === f.b : k === "e" ? p.e === f.e :
+      k === "stock" ? p.stock > 0 : near(p.d[di[k]], +f[k])) &&
+    q.every(x => x.n && p.d[0] ? sizeHit(p, x.n) : p._h.includes(x.t) || (x.t.length > 2 && p._h.includes(squash(x.t)))));
+}
+const catFiltered = () => FKEYS.some(k => state.f[k]) || !!state.fq.trim();
+const countBy = (list, f) => list.reduce((o, p) => { const k = f(p); if (k !== "" && k != null) o[k] = (o[k] || 0) + 1; return o; }, {});
+const fmtNum = (n) => String(+n);
+const plural = (n, unit) => `${n.toLocaleString("en-US")} ${n === 1 ? unit : unit + "s"}`;
+
+/* The list the grid shows. A catalogue category, or a search that reaches the
+   catalogue (thousands of seals and bearings), is paged; a search ranks the
+   exact number or stock no. first. Everything else renders in full as before. */
+function listing() {
+  let r = results();
+  const q = state.q.trim().toLowerCase();
+  const paged = isCatV(state.vertical) || (!!q && r.some(p => CATV[p.vertical]));
+  if (paged && q) {
+    const k = squash(q);
+    const rank = (p) => (p.sku && p.sku.toLowerCase() === q) || squash(p.oem.toLowerCase()) === k ? 0 : squash(p.oem.toLowerCase()).startsWith(k) ? 1 : 2;
+    r = r.map((p, i) => [rank(p), i, p]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
+  }
+  return { r, paged };
+}
+function moreHTML(left) {
+  return left > 0 ? `<div class="more"><button class="clearbtn morebtn" data-more="1">Show ${Math.min(PAGE, left)} more <span class="k">· ${left.toLocaleString("en-US")} left</span></button></div>` : "";
+}
+function gridHTML(r, paged) {
+  if (!paged) return r.map(cardHTML).join("");
+  return r.slice(0, state.limit).map(cardHTML).join("") + moreHTML(r.length - state.limit);
+}
+/* "Show more": add the next page under the cards already there. */
+function showMore() {
+  const { r } = listing(), from = state.limit;
+  state.limit += PAGE;
+  const more = $("#grid .more");
+  if (more) more.remove();
+  $("#grid").insertAdjacentHTML("beforeend", r.slice(from, state.limit).map(cardHTML).join("") + moreHTML(r.length - state.limit));
+  $("#rCount").textContent = countText(r.length, true);
+}
+function countText(n, paged) {
+  const v = VERT_BY_ID[state.vertical];
+  const unit = isBnfV(state.vertical) && !state.q.trim() ? v.unit : "part";
+  return plural(n, unit) + (paged && n > state.limit ? ` · showing ${state.limit.toLocaleString("en-US")}` : "");
+}
+
+/* Step 1: the category's types. Step 2: in-category filter, brand, material or
+   seal, size drop-downs and In stock only. Counts follow the other filters. */
+function renderCatPickers() {
+  const c = CATV[state.vertical], items = catItems(state.vertical), f = state.f;
+  const tc = countBy(catFilter(items, "t"), p => p.type);
+  const all = Object.values(tc).reduce((a, b) => a + b, 0);
+  $("#brandChips").innerHTML = `<button class="chip" data-ft="" aria-pressed="${!f.t}">All types<span class="cc">${all}</span></button>` +
+    c.types.map(t => `<button class="chip${tc[t] ? "" : " zero"}" data-ft="${esc(t)}" aria-pressed="${f.t === t}">${esc(t)}<span class="cc">${tc[t] || 0}</span></button>`).join("");
+  $("#modelRow").hidden = true; $("#modelChips").innerHTML = "";
+
+  const box = $("#facets");
+  if (box.dataset.v !== c.id) {
+    const unit = VERT_BY_ID[c.id].unit;
+    box.innerHTML = `<div class="fq"><input id="fq" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search"
+        placeholder="Filter ${esc(c.name.toLowerCase())}: ${esc(VERT_BY_ID[c.id].hint || "number or size")}" aria-label="Filter ${esc(c.name.toLowerCase())} by number, size or brand"></div>` +
+      c.facets.map(([k, label]) => k === "e"
+        ? `<div class="fsel fgrp"><span>${esc(label)}</span><div class="fchips" role="group" aria-label="${esc(label)}" data-fchips="e"></div></div>`
+        : `<label class="fsel"><span>${esc(label)}</span><select data-fk="${k}" aria-label="${esc(label)}"></select></label>`).join("") +
+      `<button type="button" class="chip fstock" data-fstock="1" aria-pressed="false">In stock only<span class="cc"></span></button>
+       <button type="button" class="clearbtn fclear" data-fclear="1">Clear filters</button>`;
+    box.dataset.v = c.id;
+    $("#fq").value = state.fq;
+    $("#facetLabel").textContent = c.facets.some(([k]) => k[0] === "d") ? `Step 2 — narrow by number, size or brand` : `Step 2 — narrow it down`;
+    box.dataset.unit = unit;
+  }
+  $("#facetRow").hidden = false;
+  for (const [k, label] of c.facets) {
+    const counts = countBy(catFilter(items, k), p => k === "b" ? p.brand : k === "e" ? p.e : p.d[+k[1] - 1] || "");
+    if (f[k] && !counts[f[k]]) counts[f[k]] = 0;
+    if (k === "e") {
+      $('[data-fchips="e"]').innerHTML = c.ev.filter(Boolean).map(x =>
+        `<button type="button" class="chip${counts[x] ? "" : " zero"}" data-fe="${esc(x)}" aria-pressed="${f.e === x}">${esc(x)}<span class="cc">${counts[x] || 0}</span></button>`).join("");
+      continue;
+    }
+    const keys = Object.keys(counts).sort(k === "b" ? (a, b) => a.localeCompare(b) : (a, b) => a - b);
+    const sel = $(`select[data-fk="${k}"]`);
+    sel.innerHTML = `<option value="">${k === "b" ? "All brands" : "Any"}</option>` +
+      keys.map(x => `<option value="${esc(x)}"${String(f[k] || "") === x ? " selected" : ""}>${esc(k === "b" ? x : fmtNum(x))} (${counts[x]})</option>`).join("");
+    sel.closest(".fsel").classList.toggle("on", !!f[k]);
+  }
+  const inStock = catFilter(items, "stock").filter(p => p.stock > 0).length;
+  const st = $("[data-fstock]");
+  st.setAttribute("aria-pressed", String(!!f.stock));
+  st.querySelector(".cc").textContent = inStock;
+  $("[data-fclear]").hidden = !catFiltered();
+}
+function hideFacets() {
+  $("#facetRow").hidden = true;
+  if ($("#facets").dataset.v) { $("#facets").innerHTML = ""; $("#facets").dataset.v = ""; }
+}
+function setFilter(k, v) {
+  if (v) state.f[k] = v; else delete state.f[k];
+  state.limit = PAGE;
+  render();
+}
+
+function renderCatResults() {
+  const { r } = listing();
+  const v = VERT_BY_ID[state.vertical];
+  /* "Bearings · Deep groove ball · bore 25 mm": the heading says what is applied. */
+  const c = CATV[state.vertical], f = state.f;
+  const bits = [f.t, f.b, f.e, ...["d1", "d2", "d3"].filter(k => f[k]).map(k => `${c.dims[+k[1] - 1].toLowerCase()} ${fmtNum(f[k])} mm`)].filter(Boolean);
+  $("#rTitle").textContent = bits.length ? `${v.name} · ${bits.join(" · ")}` : `All ${v.name.toLowerCase()}`;
+  $("#rCount").textContent = countText(r.length, true);
+  $("#clearBtn").hidden = !catFiltered();
+  $("#rNote").hidden = true;
+  if (!r.length) {
+    $("#grid").innerHTML = `<div class="empty" style="grid-column:1/-1">
+      <h3>No ${esc(v.unit)}s match these filters</h3>
+      <p>Clear a size or the filter text, or send us the number on the old part and we will find it.</p>
+      <button class="clearbtn" data-fclear="1">Clear filters</button>
+    </div>`;
+    return;
+  }
+  $("#grid").innerHTML = gridHTML(r, true);
 }
 
 /* ---------- Interchange: other part numbers doing the same job ---------- */
@@ -249,10 +433,39 @@ function integrateBnf() {
   B.groups.forEach(g => { MODEL_BY_ID[g.id] = g; });
   Object.values(B.models).forEach(m => { if (!MODEL_BY_ID[m.id]) MODEL_BY_ID[m.id] = m; });
   B.cats.forEach(c => { CAT_BY_ID[c.id] = c; });
-  B.parts.forEach(p => { p._h = bnfHaystack(p); PART_BY_ID[p.id] = p; });
-  BN.parts = B.parts; BN.groups = B.groups; BN.cats = B.cats;
+  const cv = expandCatalogue(B);
+  B.parts.concat(cv).forEach(p => { p._h = bnfHaystack(p); PART_BY_ID[p.id] = p; });
+  BN.parts = B.parts.concat(cv); BN.groups = B.groups;
+  BN.cats = B.cats.concat((B.cv || []).map(c => CAT_BY_ID[c.cat]));
   BN.loaded = true; BN.failed = false;
   linkBnf();
+}
+
+/* Catalogue rows → part objects. Every item is ask-for-price (price:null,
+   askPrice:true), no photo, no link; stock is the public 0/1 flag.
+   Row layout: tools/bnf-catalogue.js. */
+function expandCatalogue(B) {
+  const out = [];
+  for (const c of B.cv || []) {
+    CATV[c.id] = c;
+    CAT_BY_ID[c.cat] = { id: c.cat, name: c.name };
+    if (VERT_BY_ID[c.id]) Object.assign(VERT_BY_ID[c.id], { name: c.name, unit: c.unit });
+    for (const r of c.rows) {
+      const [sku, oem, b, t, n, k, d1 = 0, d2 = 0, d3 = 0, e = 0, size = "", alts = "", desc = ""] = r;
+      out.push({
+        id: sku.toLowerCase(), vertical: c.id, cat: c.cat, sku, oem, brand: c.brands[b] || "",
+        type: c.types[t], name: c.names[n] || c.types[t], d: [d1, d2, d3], e: c.ev[e] || "",
+        size: size || catSize(c, d1, d2, d3), alts: alts ? alts.split(",") : [], desc,
+        fits: [], tier: "brand", price: null, askPrice: true, ...(k ? { stock: 1 } : { stock: 0, orderIn: true }),
+      });
+    }
+  }
+  return out;
+}
+function catSize(c, a, b, d) {
+  if (!a) return "";
+  if (c.sizeStyle === "oring") return `ID ${a} × CS ${d} mm` + (b ? ` (OD ${b})` : "");
+  return (b && d ? `${a} × ${b} × ${d}` : `${a}`) + " mm";
 }
 
 /* Engine parts whose number a BNF impeller cross-references get the impeller
@@ -333,6 +546,14 @@ function renderHero() {
     if ($("#step2Label").innerHTML !== BIKE_COPY.step2) $("#step2Label").innerHTML = BIKE_COPY.step2;
     return;
   }
+  if (v.cat) {
+    const n = BN.loaded ? catItems(state.vertical).length : 0;
+    $("#lede").textContent = `${v.name} from BNF PLUS stock${n ? ` (${n.toLocaleString("en-US")} ${v.unit}s)` : ""}. ` +
+      `Pick the type, narrow it by size or brand, or filter by the number on the old part: ${v.hint}. ` +
+      (onlineCheckoutOn() ? "We confirm every price before you pay." : "Every price is confirmed on WhatsApp.");
+    $("#step1Label").textContent = "Step 1 — pick the type";
+    return;
+  }
   const copy = BNF_COPY[state.vertical];
   if (copy) {
     $("#lede").textContent = copy.lede + " " + (onlineCheckoutOn() ? "We confirm every price before you pay." : "Every price is confirmed on WhatsApp.");
@@ -403,6 +624,8 @@ function byEngineSize(a, b) {
 
 /* ---------- Render: brand + model pickers ---------- */
 function renderPickers() {
+  if (isCatV(state.vertical) && BN.loaded) return renderCatPickers();
+  hideFacets();
   if (state.vertical !== "bikes") return renderEqPickers();
   $("#brandChips").innerHTML = BRANDS.filter(b => MODELS.some(m => m.brand === b)).map(b =>
     `<button class="chip" data-brand="${esc(b)}" aria-pressed="${state.brand === b}">${esc(b)}</button>`
@@ -421,6 +644,10 @@ function renderPickers() {
 /* ---------- Render: category rail ---------- */
 function renderRail() {
   const terms = qTerms();
+  /* A catalogue category has its own type chips and filters; the rail steps aside. */
+  const norail = isCatV(state.vertical) && !terms.length;
+  $(".work").classList.toggle("norail", norail);
+  if (norail) { $("#catWrap").innerHTML = ""; return; }
   const base = pool().filter(p => inScope(p, terms) && (!terms.length || termsMatch(p, terms)));
   const counts = {};
   base.forEach(p => { counts[p.cat] = (counts[p.cat] || 0) + 1; });
@@ -521,16 +748,16 @@ function bnfCardHTML(p) {
   }).join("") + (p.fits.length > 4 ? `<span class="fitchip">+${p.fits.length - 4} more</span>` : "");
   return `<article class="card eqcard bnfcard" data-vert="${esc(p.vertical)}">
     ${artHTML(p)}
-    <div class="eqtag">${esc(v ? v.name : "")} · ${esc(g ? g.name : CAT_BY_ID[p.cat] ? CAT_BY_ID[p.cat].name : "")}</div>
+    <div class="eqtag">${esc(v ? v.name : "")} · ${esc(g ? g.name : p.type || (CAT_BY_ID[p.cat] ? CAT_BY_ID[p.cat].name : ""))}</div>
     <div class="cardtop">
       <h3 class="cardname">${esc(p.name)}</h3>
-      <span class="tier brand">${esc(p.brand)}</span>
+      ${p.brand ? `<span class="tier brand">${esc(p.brand)}</span>` : ""}
     </div>
     ${eqPlateHTML(p.oem)}
     ${p.size ? `<div class="sizeline">${esc(p.size)}</div>` : ""}
     ${fitNames ? `<div class="ribbon">${fitNames}</div>` : ""}
     <div class="refs"><div class="bnfline"><b>BNF PLUS stock</b> ${esc(p.sku)}</div></div>
-    <button class="moreb" data-detail="${esc(p.id)}">${p.vertical === "impellers" ? "Cross-reference &amp; fitment →" : "Size &amp; details →"}</button>
+    <button class="moreb" data-detail="${esc(p.id)}">${p.vertical === "impellers" ? "Cross-reference &amp; fitment →" : p.vertical === "filters" ? "Size &amp; cross-reference →" : "Size &amp; details →"}</button>
     <div class="cardfoot">
       <div>
         ${priceHTML(p)}
@@ -637,10 +864,11 @@ function renderResults() {
     $("#rNote").hidden = true;
     $("#catWrap").innerHTML = "";
     $("#grid").innerHTML = `<div class="empty" style="grid-column:1/-1"><h3>${failed ? "Could not load this catalogue" : "Loading the catalogue…"}</h3>
-      <p>${failed ? "Check your connection and pick the category again." : isBnfV(state.vertical) ? "Every belt and impeller in BNF PLUS stock." : "Part numbers for every engine and machine we cover."}</p></div>`;
+      <p>${failed ? "Check your connection and pick the category again." : isBnfV(state.vertical) ? "Every BNF PLUS stock item: belts, impellers, bearings, seals, filters and more." : "Part numbers for every engine and machine we cover."}</p></div>`;
     return;
   }
-  const r = results();
+  if (isCatV(state.vertical) && !state.q.trim()) return renderCatResults();
+  const { r, paged } = listing();
   const m = state.model ? MODEL_BY_ID[state.model] : null;
   const vu = VERT_BY_ID[state.vertical], bnfV = isBnfV(state.vertical);
   let title = "All parts";
@@ -651,8 +879,10 @@ function renderResults() {
   if (state.q.trim()) title = `“${state.q.trim()}”`;
 
   $("#rTitle").textContent = title;
-  const unit = bnfV && !state.q.trim() ? vu.unit : "part";
-  $("#rCount").textContent = `${r.length} ${r.length === 1 ? unit : unit + "s"}`;
+  $("#rCount").textContent = paged ? countText(r.length, true) : (() => {
+    const unit = bnfV && !state.q.trim() ? vu.unit : "part";
+    return `${r.length} ${r.length === 1 ? unit : unit + "s"}`;
+  })();
   $("#clearBtn").hidden = !(state.brand || state.model || state.cat || state.q.trim());
   renderModelNote();
 
@@ -668,7 +898,7 @@ function renderResults() {
     </div>`;
     return;
   }
-  $("#grid").innerHTML = r.map(cardHTML).join("");
+  $("#grid").innerHTML = gridHTML(r, paged);
 }
 
 /* An engine we sell for but have no confirmed parts list for: no invented
@@ -726,9 +956,14 @@ function openEqDetail(p) {
 function openBnfDetail(p) {
   const v = VERT_BY_ID[p.vertical], g = p.grp && MODEL_BY_ID[p.grp];
   const row = (k, val) => val ? `<div class="altrow"><span>${esc(val)}</span><span class="tag">${esc(k)}</span></div>` : "";
+  const c = CATV[p.vertical];
+  const eLabel = c && (c.facets.find(([k]) => k === "e") || [])[1];
   const facts = [
     row("size", p.size),
-    row("type", g ? g.title || g.name : CAT_BY_ID[p.cat] ? CAT_BY_ID[p.cat].name : ""),
+    ...(c && p.d ? c.dims.map((lab, i) => p.d[i] ? row(lab === "Nominal" ? "bore / shaft" : lab.toLowerCase(), fmtNum(p.d[i]) + " mm") : "") : []),
+    row("type", g ? g.title || g.name : p.type ? `${p.type}` : CAT_BY_ID[p.cat] ? CAT_BY_ID[p.cat].name : ""),
+    row(eLabel ? eLabel.toLowerCase() : "", p.e),
+    row("details", p.desc),
     row("brand", p.brand),
     row("BNF PLUS stock no.", p.sku + (p.alt_sku ? " / " + p.alt_sku : "")),
   ].join("");
@@ -753,7 +988,7 @@ function openBnfDetail(p) {
     </div>
     <div class="dsec"><h4>Size &amp; type</h4><div class="altlist">${facts}</div></div>
     ${fitSec}
-    <div class="dsec"><h4>${p.vertical === "impellers" ? "Cross-reference numbers" : "Also sold as"}</h4>${altBlock}</div>
+    <div class="dsec"><h4>${p.vertical === "impellers" || p.vertical === "filters" ? "Cross-reference numbers" : "Also sold as"}</h4>${altBlock}</div>
     <div class="dsec">
       <h4>Price</h4>
       ${priceHTML(p)}
@@ -1227,6 +1462,9 @@ function render() {
 
 /* ---------- Deep links: ?v=outboards&m=<model-id>&q=… ---------- */
 const BOOT_PARAMS = new URLSearchParams(location.search);
+/* Catalogue filters in the URL: t type, br brand, e material / seal, d1 d2 d3
+   sizes, in=1 in stock only, fq the in-category filter text. */
+const FPARAMS = { t: "t", b: "br", e: "e", d1: "d1", d2: "d2", d3: "d3", stock: "in" };
 let urlTouched = ["v", "m", "b", "q"].some(k => BOOT_PARAMS.has(k));
 function syncURL() {
   if (!urlTouched && state.vertical === "bikes") return;   // the bike default never touches the URL
@@ -1236,6 +1474,10 @@ function syncURL() {
   if (state.model) ps.set("m", state.model);
   else if (state.brand) ps.set("b", state.brand);
   if (state.q.trim() && BOOT_PARAMS.has("q")) ps.set("q", state.q.trim());
+  if (isCatV(state.vertical)) {
+    for (const [k, name] of Object.entries(FPARAMS)) if (state.f[k]) ps.set(name, k === "stock" ? "1" : state.f[k]);
+    if (state.fq.trim()) ps.set("fq", state.fq.trim());
+  }
   for (const k of ["checkout", "api"]) if (BOOT_PARAMS.has(k)) ps.set(k, BOOT_PARAMS.get(k));
   const qs = ps.toString();
   try { history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash); } catch {}
@@ -1255,6 +1497,10 @@ function applyDeepLink() {
     render();
   };
   if (v && VERT_BY_ID[v]) state.vertical = v;
+  if (isCatV(state.vertical)) {
+    for (const [k, name] of Object.entries(FPARAMS)) if (ps.get(name)) state.f[k] = k === "stock" ? true : ps.get(name);
+    state.fq = ps.get("fq") || "";
+  }
   const wide = (q && q.trim().length >= 2) || (m && !MODEL_BY_ID[m] && !isBnfV(state.vertical));
   if (wide) { ensureFor(state.vertical); loadAll().then(apply); }
   else if (state.vertical !== "bikes") { ensureFor(state.vertical); loadFor(state.vertical).then(apply, () => {}); }
@@ -1266,6 +1512,7 @@ function chooseVertical(v) {
   if (v === state.vertical && vertReady(v)) return;
   state.vertical = v;
   state.brand = state.model = state.cat = null;
+  state.f = {}; state.fq = ""; state.limit = PAGE;
   if (v !== "bikes") ensureFor(v);
   render();
 }
@@ -1275,6 +1522,7 @@ function showImpeller(sku) {
   closeDrawers();
   state.vertical = "impellers";
   state.brand = state.model = state.cat = null;
+  state.f = {}; state.fq = ""; state.limit = PAGE;
   state.q = sku; $("#q").value = sku;
   ensureFor("impellers");
   render();
@@ -1282,8 +1530,13 @@ function showImpeller(sku) {
 }
 
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-imp],[data-vertical],[data-brand],[data-model],[data-cat],[data-add],[data-detail],[data-q],[data-clear],[data-close]");
+  const t = e.target.closest("[data-imp],[data-vertical],[data-brand],[data-model],[data-cat],[data-add],[data-detail],[data-q],[data-clear],[data-close],[data-ft],[data-fe],[data-fstock],[data-fclear],[data-more]");
   if (!t) return;
+  if (t.dataset.ft !== undefined) return setFilter("t", state.f.t === t.dataset.ft ? "" : t.dataset.ft);
+  if (t.dataset.fe !== undefined) return setFilter("e", state.f.e === t.dataset.fe ? "" : t.dataset.fe);
+  if (t.dataset.fstock) return setFilter("stock", !state.f.stock);
+  if (t.dataset.fclear) { state.f = {}; state.fq = ""; if ($("#fq")) $("#fq").value = ""; return setFilter("t", ""); }
+  if (t.dataset.more) return showMore();
   if (t.dataset.imp) {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;   // new tab: let the link work
     e.preventDefault();
@@ -1307,7 +1560,8 @@ document.addEventListener("click", (e) => {
   } else if (t.dataset.q) {
     const [id, q] = t.dataset.q.split("|"); setQty(id, +q);
   } else if (t.dataset.clear) {
-    state.brand = state.model = state.cat = null; state.q = ""; $("#q").value = ""; render();
+    state.brand = state.model = state.cat = null; state.q = ""; $("#q").value = "";
+    state.f = {}; state.fq = ""; state.limit = PAGE; hideFacets(); render();
   } else if (t.dataset.close !== undefined) {
     closeDrawers();
   }
@@ -1321,7 +1575,7 @@ if (matchMedia("(max-width: 640px)").matches) $("#q").placeholder = "Part number
    a belt size like 8PK1440 is found from any page. */
 let eqSearchT;
 $("#q").addEventListener("input", (e) => {
-  state.q = e.target.value; renderRail(); renderResults();
+  state.q = e.target.value; state.limit = PAGE; renderRail(); renderResults();
   if (!(EQ.loaded && BN.loaded) && state.q.trim().length >= 2) {
     clearTimeout(eqSearchT);
     eqSearchT = setTimeout(() => loadAll().then(() => { renderRail(); renderResults(); }), 250);
@@ -1345,7 +1599,19 @@ function syncAddressField() {
 $("#coDestination").addEventListener("change", syncAddressField);
 syncAddressField();
 $("#clearBtn").addEventListener("click", () => {
-  state.brand = state.model = state.cat = null; state.q = ""; $("#q").value = ""; render();
+  state.brand = state.model = state.cat = null; state.q = ""; $("#q").value = "";
+  state.f = {}; state.fq = ""; state.limit = PAGE; hideFacets(); render();
+});
+/* Catalogue filters: typing filters the category instantly (pickers keep focus:
+   only their options and counts are redrawn); a drop-down sets one size. */
+document.addEventListener("input", (e) => {
+  if (e.target.id !== "fq") return;
+  state.fq = e.target.value; state.limit = PAGE;
+  renderCatPickers(); renderResults(); syncURL();
+});
+document.addEventListener("change", (e) => {
+  const k = e.target.dataset && e.target.dataset.fk;
+  if (k) setFilter(k, e.target.value);
 });
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeDrawers();

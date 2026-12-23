@@ -683,9 +683,9 @@ vm.runInContext(fs.readFileSync("data-bnf.js", "utf8") + "\n;globalThis.__B = BN
 const B = bctx.__B;
 const BELTS = B.parts.filter(p => p.vertical === "belts"), IMPS = B.parts.filter(p => p.vertical === "impellers");
 const csvRows = (f) => fs.readFileSync(f, "utf8").trim().split("\n").length - 1;
-ok(csvRows("src-data/bnf/belts.csv") === 550 && BELTS.length === 550, `Belts lists all 550 belts.csv rows (${BELTS.length})`);
+ok(csvRows("src-data/bnf/belts.csv") === 551 && BELTS.length === 551, `Belts lists all 551 belts.csv rows: 550 Office belts + BLT505 re-filed from Other (${BELTS.length})`);
 ok(csvRows("src-data/bnf/impellers.csv") === 64 && IMPS.length === 63, `Impellers lists 63 of 64 rows (${IMPS.length})`);
-ok(!IMPS.some(p => p.sku === "IMP1080") && !/G1010/.test(JSON.stringify(B)), "IMP1080 (Sherwood G1010 pump) is skipped");
+ok(!IMPS.some(p => p.sku === "IMP1080") && !/G1010/.test(JSON.stringify(B.parts)), "IMP1080 (Sherwood G1010 pump) is not listed among impellers");
 for (const f of ["src-data/bnf/belts.csv", "src-data/bnf/impellers.csv"])
   ok(!/price|cost/i.test(fs.readFileSync(f, "utf8").split("\n")[0]), `${f} has no price / cost column`);
 ok(B.parts.every(p => p.price === null && p.askPrice === true), "every belt and impeller is price:null + askPrice:true");
@@ -697,7 +697,11 @@ ok(!/price_mvr|price_note/.test(fs.readFileSync("data-bnf.js", "utf8") + fs.read
 ok(B.parts.every(p => !p.img && !A.IMAGES[p.id] && A.artHTML(p) === ""), "belts and impellers have no photo and render no image area");
 ok(B.parts.every(p => !("src" in p) && !p.sources && !p.source_url && !p.catalogue_url), "belts and impellers ship no source or catalogue url");
 ok(B.parts.every(p => (p.stock === 1 && !p.orderIn) || (p.stock === 0 && p.orderIn === true)), "availability is a 0/1 flag: In stock or Order in");
-ok(BELTS.filter(p => p.orderIn).length === 95 && IMPS.filter(p => p.orderIn).length === 17, "indent rows show Order in (95 belts, 17 impellers)");
+ok(BELTS.filter(p => p.orderIn).length === 99 && IMPS.filter(p => p.orderIn).length === 17, "Order in from current Office quantities (99 belts, 17 impellers)");
+const avOf = (f, sku) => (fs.readFileSync(f, "utf8").split(/\r?\n/).find(l => l.startsWith(sku + ",")) || "").split(",").pop();
+ok(["BLT335", "BLT302", "BLT121"].every(s => BELTS.find(p => p.sku === s).orderIn) && avOf("src-data/bnf/belts.csv", "BLT335") === "indent" &&
+   !IMPS.find(p => p.sku === "IMP1020").orderIn && IMPS.find(p => p.sku === "IMP1024").orderIn,
+   "stock refreshed from Office: BLT335 / BLT302 / BLT121 now Order in; IMP1020 in stock, IMP1024 Order in");
 const bid = new Set(B.parts.map(p => p.id));
 ok(bid.size === B.parts.length && !PARTS.some(p => bid.has(p.id)) && !E.parts.some(p => bid.has(p.id)), "belt / impeller ids are unique across the site");
 const G = Object.fromEntries(B.groups.map(g => [g.id, g]));
@@ -736,6 +740,140 @@ ok(app.includes('"data-bnf.js"') && !html.includes('src="data-bnf.js"'), "data-b
   ok(find("125613-42762").sort().join() === "IMP1002,IMP1043", "search 125613-42762 (Yanmar OEM xref) finds IMP1043 and IMP1002");
   ok(find("3897337").join() === "IMP1036" && find("6593").join() === "IMP1014", "search 3897337 / 6593 (OEM xrefs) find the BNF impeller");
   ok(find("6HYM").sort().join() === "IMP1002,IMP1043", "search 6HYM finds the impellers matched to the Yanmar 6HYM");
+}
+
+sec("BNF PLUS catalogue categories (data-bnf.js cv)");
+{
+  const CV = Object.fromEntries((B.cv || []).map(c => [c.id, c]));
+  const WANT = { bearings: 3282, oil_seals: 4699, o_rings: 1982, filters: 1280, mech_seals: 265, lubricants: 86,
+    retaining_rings: 83, sealants: 77, tools: 9, other: 5 };
+  const FILE = { bearings: "bearings", oil_seals: "oil-seals", o_rings: "o-rings", filters: "filters", mech_seals: "mechanical-seals",
+    lubricants: "lubricants", retaining_rings: "retaining-rings", sealants: "sealants", tools: "tools", other: "other" };
+  ok(Object.keys(CV).join() === Object.keys(WANT).join(), "ten catalogue blocks in order: " + Object.keys(CV).join(", "));
+  for (const [id, n] of Object.entries(WANT))
+    ok(CV[id] && CV[id].rows.length === n && csvRows(`src-data/bnf/${FILE[id]}.csv`) === n, `${id}: ${n} items, one per src-data/bnf/${FILE[id]}.csv row (${CV[id] ? CV[id].rows.length : 0})`);
+  const total = Object.values(CV).reduce((a, c) => a + c.rows.length, 0) + BELTS.length + IMPS.length;
+  ok(total === 12382, `all BNF PLUS items listed once: 11,768 catalogue + 551 belts + 63 impellers = 12,382 (${total})`);
+
+  // Cleanup log: inputs, exclusions, re-files, PO 26-03 merge.
+  const CL = JSON.parse(fs.readFileSync("src-data/bnf/cleanup.json", "utf8"));
+  ok(CL.inputs.office === 11144 && CL.inputs.po2603 === 1240 && CL.inputs.master === 12384 && CL.inputs.overlapBySku === 11144,
+     "inputs: 11,144 Office + 1,240 PO 26-03 (old master 12,384; every Office SKU also in the master, Office row used)");
+  ok(CL.inputs.po2603ByCategory["Oil Seal"] === 954 && CL.inputs.po2603ByCategory["O-Ring"] === 267 && CL.inputs.po2603ByCategory.Filter === 19 && Object.keys(CL.inputs.po2603ByCategory).length === 3, "PO 26-03: 954 oil seals, 267 X-rings, 19 filters");
+  const allSkus = new Set([...Object.values(CV).flatMap(c => c.rows.map(r => r[0])), ...B.parts.map(p => p.sku)]);
+  ok(CL.excluded.map(e => e.sku).sort().join() === "0,OFFICE01" && !allSkus.has("0") && !allSkus.has("OFFICE01"), "Plastic Bag (0) and Office Stationery (OFFICE01) are excluded");
+  ok(allSkus.size === 12382, "no SKU is listed twice (" + allSkus.size + ")");
+  const where = {};
+  for (const c of Object.values(CV)) for (const r of c.rows) where[r[0]] = c.id;
+  for (const p of B.parts) where[p.sku] = p.vertical;
+  const inCat = (cat, skus) => skus.every(s => where[s] === cat);
+  ok(CL.moved.length === 61, `61 re-filed items logged (${CL.moved.length})`);
+  ok(inCat("bearings", ["BGC1520", "BGC1521", "BGC1545", "BCC1240", "BCC1753", "BCC1067", "BCC1241", "BCC1754", "BCC1755", "BCC1063", "BGC1528", "BGC1537", "BCC1065"]),
+     "bearings filed under Other / Mechanical Seal / Filter are now Bearings (NSK ceramic, BCC1240 …, BCC1065 HC211-32)");
+  ok(inCat("sealants", ["PER09101", "PER14600", "PER25218", "PER82190", "PER20545", "PER52345", "PER24105", "PER81182", "PER82180"]),
+     "Permatex / Devcon epoxies, glue, hand cleaners and gasket makers are Sealants & adhesives");
+  ok(inCat("tools", ["AUT1007", "AUT1008", "AUT1009", "AUT1010", "AUT1011", "AUT1014", "AUT1015", "AUT1012", "AUT1013"]), "filter wrenches and all Mitutoyo calipers are Tools (9)");
+  ok(inCat("lubricants", ["AR0004", "BRIT013", "BRIT020", "BRIT029", "PER81950"]), "hydraulic oils filed under Filter, and Ultra Slick assembly lube, are Lubricants");
+  ok(inCat("filters", ["FIL2111", "FIL2115", "FIL2116", "FIL2117"]) && inCat("mech_seals", ["MHS021", "MHS044", "MHS045"]) && where.BLT505 === "belts",
+     "FIL2111 / FIL2115–2117 → Filters; MHS021, MHS044 / MHS045 (208 seals) → Mechanical seals; BLT505 → Belts");
+  ok(inCat("other", ["BGC1751", "SAT5012", "PER85310", "PER85315", "IMP1080"]) && inCat("bearings", ["OSL4774", "OSL4775", "FASB"]),
+     "Other & accessories: KM17 lock nut, starter motor, gloves, IMP1080 pump; OSL4774 / OSL4775 / FASB stay Bearings");
+
+  // Stock: PO 26-03 rows are all Order in; flags are 0/1 and match the source rows.
+  const csvAll = Object.values(FILE).flatMap(f => require("./tools/bnf-catalogue").parseCSV(fs.readFileSync(`src-data/bnf/${f}.csv`, "utf8")));
+  ok(csvAll.filter(r => r.list === "po26-03").length === 1240 && csvAll.filter(r => r.list === "po26-03").every(r => r.availability === "indent"), "all 1,240 PO 26-03 items are Order in");
+  const rowBy = Object.fromEntries(Object.values(CV).flatMap(c => c.rows.map(r => [r[0], r])));
+  ok(csvAll.every(r => rowBy[r.sku] && rowBy[r.sku][5] === (r.availability === "stock" ? 1 : 0)), "every item's stock flag matches its source row (qty > 0 → In stock)");
+  const stockN = Object.values(CV).reduce((a, c) => a + c.rows.filter(r => r[5] === 1).length, 0);
+  ok(stockN === 7594, `catalogue: 7,594 in stock, 4,174 order in (${stockN})`);
+
+  // The app's own expansion: price:null + askPrice:true, no photo, ids unique.
+  const ectx = { console, CAT_BY_ID: {}, VERT_BY_ID: {} };
+  vm.createContext(ectx);
+  const grab = (re, what) => { const m = app.match(re); ok(m, `app.js defines ${what}`); return m ? m[0] : ""; };
+  vm.runInContext(["const CATV = {};", grab(/function expandCatalogue[\s\S]*?\n}\n/, "expandCatalogue()"), grab(/function catSize[\s\S]*?\n}\n/, "catSize()"),
+    "globalThis.__X = expandCatalogue; globalThis.__CATV = CATV;"].join("\n"), ectx);
+  const X = ectx.__X(B);
+  ok(X.length === 11768, `expandCatalogue gives 11,768 parts (${X.length})`);
+  ok(X.every(p => p.price === null && p.askPrice === true && (p.stock === 1 ? !p.orderIn : p.stock === 0 && p.orderIn === true)), "every catalogue item: price null, askPrice true, In stock or Order in");
+  ok(X.every(p => !Object.keys(p).some(k => /cost|margin|purchase|qty|location|site|source|edited|img|url/i.test(k) || (k === "price" && p[k] !== null) || (/price/i.test(k) && k !== "price" && k !== "askPrice"))), "no price, cost, quantity, location, source, photo or url field on any item");
+  ok(X.every(p => !p.img && !A.IMAGES[p.id] && A.artHTML(p) === ""), "catalogue items have no photo and render no image area");
+  const xid = new Set(X.map(p => p.id));
+  ok(xid.size === X.length && ![...PARTS, ...E.parts, ...B.parts].some(p => xid.has(p.id)), "catalogue ids are unique and never clash with site, belt or impeller ids");
+  const xBy = Object.fromEntries(X.map(p => [p.sku, p]));
+  ok(xBy.BRG0136.name === "Deep groove ball bearing" && xBy.BRG0136.oem === "6302 2RS" && xBy.BRG0136.size === "15 × 42 × 13 mm" && xBy.BRG0136.e === "Sealed (RS, DDU, LLU)",
+     "BRG0136: deep groove ball bearing 6302 2RS, 15 × 42 × 13 mm, sealed");
+  ok(xBy.OSL1005.type === "TC double lip" && xBy.OSL1005.size === "10 × 16 × 4 mm" && xBy.OSL5194.type === "PU hydraulic (UN)" && xBy.OSL5194.orderIn,
+     "oil seals: OSL1005 TC 10 × 16 × 4 mm; PO 26-03 OSL5194 is a PU hydraulic seal, Order in");
+  ok(xBy.ORN1002.type === "BS" && xBy.ORN1002.size === "ID 1.07 × CS 1.27 mm (OD 3.61)" && xBy.ORN2701.e === "FKM (Viton)" && xBy.XRN1064.type === "X-rings",
+     "O-rings: BS-002 ID × CS; ORN2701 is FKM; XRN1064 is an X-ring");
+  ok(xBy.MHS008.oem === '1 1/2"' && xBy.MHS008.d[0] === 38.1 && xBy.MHS044.oem === "208-35" && xBy.MHS044.d[0] === 35,
+     'mechanical seals: Glory 11/2" reads 1 1/2" shaft 38.1 mm (not the list\'s 139.7); MHS044 is seal 208-35 on a 35 mm shaft');
+  ok(xBy.RTR0049.type === "Internal (bore)" && xBy.RTR0049.d[0] === 10 && CV.retaining_rings.types.join() === "Internal (bore),External (shaft)", "retaining rings: internal / external, RTW-10 on a 10 mm bore");
+  ok(xBy.FIL2366.type === "Fuel" && xBy.FIL2366.orderIn && xBy.FIL1413.alts.includes("LF3610"), "filters: LASEN FIL2366 (PO 26-03) is a fuel filter, Order in; FIL1413 cross-refs include LF3610");
+  ok(xBy.PER24210.type === "Threadlockers" && xBy.PER25218.type === "Hand cleaners & car care" && xBy.SGR1001.type === "Grease" && xBy.BRIT031.type === "ATF & transmission",
+     "consumables by family: threadlocker, hand cleaner, grease, ATF");
+  const tc = (id) => CV[id].types.map(t => `${t} ${CV[id].rows.filter(r => CV[id].types[r[3]] === t).length}`).join(", ");
+  console.log("  bearings: " + tc("bearings"));
+  console.log("  o-rings: " + tc("o_rings"));
+
+  // Search, filters, size drill-down and paging: the app's own functions.
+  const sctx = { console, VERT_BY_ID: Object.fromEntries(Object.keys(WANT).map(id => [id, { name: CV[id].name, unit: CV[id].unit }])),
+    CAT_BY_ID: {}, MODEL_BY_ID: {}, isEq: (p) => !!p.vertical, CATV: ectx.__CATV };
+  vm.createContext(sctx);
+  vm.runInContext([grab(/const squash = [^\n]+/, "squash()"), grab(/function eqModelText[\s\S]*?\n}\n/, "eqModelText()"),
+    grab(/function bnfHaystack[\s\S]*?\n}\n/, "bnfHaystack()"), grab(/function dimKeys[\s\S]*?\n}\n/, "dimKeys()"),
+    "let state = { q: '', f: {}, fq: '', limit: 60, vertical: 'bearings' }; const PAGE = 60;",
+    grab(/const qTerms = [^\n]+/, "qTerms()"), grab(/const termsMatch = [\s\S]*?;\n/, "termsMatch()"),
+    grab(/const near = [^\n]+/, "near()"), grab(/function catQuery[\s\S]*?\n}\n/, "catQuery()"), grab(/function sizeHit[\s\S]*?\n}\n/, "sizeHit()"),
+    grab(/const FKEYS = [^\n]+/, "FKEYS"), grab(/function catFilter[\s\S]*?\n}\n/, "catFilter()"), grab(/function moreHTML[\s\S]*?\n}\n/, "moreHTML()"),
+    "globalThis.__ctx = { state, catFilter, termsMatch, qTerms, moreHTML };"].join("\n"), sctx);
+  const S = sctx.__ctx;
+  const ALL = X.map(p => ({ ...p, _h: sctx.bnfHaystack(p) }));
+  const items = (v) => ALL.filter(p => p.vertical === v);
+  const run = (v, f = {}, fq = "") => { S.state.vertical = v; S.state.f = f; S.state.fq = fq; return S.catFilter(items(v)); };
+  const find = (q) => { S.state.q = q; const t = S.qTerms(); return ALL.filter(p => S.termsMatch(p, t)).map(p => p.sku); };
+  const expect = (v, pred) => items(v).filter(pred).length;
+  ok(run("bearings", { d1: "25" }).length === expect("bearings", p => p.d[0] === 25) && run("bearings", { d1: "25" }).length === 193, "Bearings › bore 25 mm: 193 bearings");
+  ok(run("bearings", { d1: "25", d2: "52", d3: "15" }).every(p => p.d.join() === "25,52,15") && run("bearings", { d1: "25", d2: "52", d3: "15" }).length === expect("bearings", p => p.d.join() === "25,52,15"),
+     "bore × OD × width drill-down 25 / 52 / 15 lists exactly the 25 × 52 × 15 bearings");
+  ok(run("bearings", {}, "25x52x15").length === expect("bearings", p => p.d.join() === "25,52,15"), "typing 25x52x15 filters by size the same way");
+  ok(run("bearings", { t: "Deep groove ball", e: "Sealed (RS, DDU, LLU)", b: "SKF" }).every(p => p.type === "Deep groove ball" && p.brand === "SKF" && p.e.startsWith("Sealed")), "type + seal + brand filters combine");
+  ok(run("bearings", { stock: true }).length === 2134 && run("bearings", { stock: true }).every(p => p.stock === 1), "In stock only: 2,134 bearings");
+  ok(run("bearings", {}, "6204 2rs").length > 0 && run("bearings", {}, "6204 2rs").every(p => /6204/.test(p.oem) && /2RS/i.test(p.oem)), "in-category text: 6204 2rs");
+  ok(run("oil_seals", {}, "35x72x10").map(p => p.sku).length >= 1 && run("oil_seals", {}, "35x72x10").every(p => p.d.join() === "35,72,10"), "Oil seals: 35x72x10 finds only 35 × 72 × 10 seals");
+  ok(run("oil_seals", { d1: "35", d2: "72" }).every(p => p.d[0] === 35 && p.d[1] === 72) && run("oil_seals", { d1: "35", d2: "72" }).length === expect("oil_seals", p => p.d[0] === 35 && p.d[1] === 72),
+     "Oil seals: ID 35 › OD 72 drill-down");
+  ok(run("o_rings", {}, "17x1.2").map(p => p.sku).includes("ORN2261") && run("o_rings", {}, "17x1.2").every(p => p.d[0] === 17 && (p.d[2] === 1.2 || p.d[1] === 1.2)), "O-rings: 17x1.2 matches ID 17 × CS 1.2 (ORN2261)");
+  ok(run("o_rings", { e: "FKM (Viton)" }).length === expect("o_rings", p => p.e === "FKM (Viton)") && run("o_rings", { t: "X-rings" }).length === 267, "O-rings: FKM filter; X-rings 267");
+  ok(run("retaining_rings", { t: "Internal (bore)" }).length === 39 && run("retaining_rings", { t: "External (shaft)", d1: "20" }).every(p => p.oem === "STW-20"), "Retaining rings: 39 internal; external 20 mm is STW-20");
+  ok(run("mech_seals", { d1: "20" }).length > 0 && run("mech_seals", { d1: "20" }).every(p => p.d[0] === 20), "Mechanical seals: shaft 20 mm");
+  ok(run("filters", { t: "Oil" }, "lf3349").length > 0, "Filters: oil + LF3349 (cross-reference) finds a filter");
+  ok(find("6204").filter(s => where[s] === "bearings").length >= 20 && find("BRG0136").join() === "BRG0136", "global search: 6204 finds the bearings; a stock no. finds one item");
+  ok(find("35x72x10").length >= 1 && find("BS-112").some(s => where[s] === "o_rings") && find("1R-0762").some(s => where[s] === "filters"), "global search: 35x72x10, BS-112, 1R-0762");
+  ok(/Show 60 more/.test(S.moreHTML(3222)) && /3,222 left/.test(S.moreHTML(3222)) && S.moreHTML(0) === "" && /Show 5 more/.test(S.moreHTML(5)), "paging: Show 60 more (N left), nothing when all are shown");
+  ok(/r\.slice\(0, state\.limit\)/.test(app) && /const PAGE = 60;/.test(app), "a paged list renders PAGE (60) cards at a time");
+}
+
+sec("No BNF PLUS price anywhere (tracked files and dist)");
+{
+  const { execSync } = require("child_process");
+  const tracked = execSync("git ls-files src-data/bnf data-bnf.js tools/prep-bnf-src.js tools/bnf-catalogue.js tools/build-bnf.js", { encoding: "utf8" }).trim().split("\n")
+    .concat(["data-bnf.js", ...fs.readdirSync("src-data/bnf").map(f => "src-data/bnf/" + f)]).filter((f, i, a) => a.indexOf(f) === i && fs.existsSync(f));
+  for (const f of tracked.filter(f => f.endsWith(".csv")))
+    ok(!/price|cost|margin|purchase|qty|quantity|location|\bsite\b|source|edited/i.test(fs.readFileSync(f, "utf8").split(/\r?\n/)[0]), `${f}: header has no price / cost / margin / qty / internal column`);
+  const bnfText = fs.readFileSync("data-bnf.js", "utf8") + fs.readFileSync("src-data/bnf/cleanup.json", "utf8") +
+    tracked.filter(f => f.startsWith("src-data/bnf/")).map(f => fs.readFileSync(f, "utf8")).join("\n");
+  ok(!/"(price|cost|margin|purchase|sale_price|price_mvr|cost_price|qty|qty_on_hand)[a-z_]*"\s*:\s*-?\d/i.test(bnfText), "no numeric price / cost / margin / qty key in the BNF data");
+  ok(!/\b(MVR|USD)\s*\d|\bRf\.?\s*\d+\.\d\d\b/.test(bnfText), "no MVR / USD amount in data-bnf.js or src-data/bnf");
+  ok(!/Sale Price|Cost Price|Margin %|Last Purchase|Purchase History|Qty On Hand|Last Edited|Edited By/.test(bnfText), "no price, quantity or internal column name in data-bnf.js or src-data/bnf");
+  if (fs.existsSync("dist/avas-parts.html")) {
+    const dist = fs.readFileSync("dist/avas-parts.html", "utf8");
+    const i = dist.indexOf("var BNF="), j = dist.indexOf(";\n", i);
+    const seg = i >= 0 ? dist.slice(i, j) : "";
+    ok(seg.length > 500000 && !/"price"\s*:\s*\d|price_|"cost"|"margin"|\b(MVR|USD)\s*\d/.test(seg), "dist: the inlined BNF data has no price field and no currency amount");
+    ok(!/Sale Price|Cost Price|Margin %|Purchase History|Qty On Hand/i.test(dist), "dist: no price or quantity column name");
+  }
 }
 
 sec("Impeller cross-reference matcher (tools/match-impeller-xref.js)");
