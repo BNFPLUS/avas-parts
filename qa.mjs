@@ -437,7 +437,7 @@ console.log("\nBack to bikes");
 await page.click('[data-vertical="bikes"]');
 await page.waitForTimeout(300);
 ok(await page.locator(".eqcard").count() === 0 && await page.locator(".card").count() === total, `bike catalogue restored (${total} cards)`);
-ok((await page.locator("#lede").textContent()).includes("Every scooter on these islands"), "bike copy restored");
+ok((await page.locator("#lede").textContent()).trim() === "" && !(await page.locator("#lede").isVisible()), "bike copy restored (empty, hidden lede)");
 await page.click('[data-brand="Honda"]');
 await page.waitForTimeout(250);
 await page.click(`[data-model="${WAVE}"]`);

@@ -135,6 +135,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
   margin: 0 0 22px; max-width: 54ch;
   color: var(--ink-2); font-size: 15.5px;
 }
+.hero p.lede:empty { display: none; }
+.hero h1:has(+ p.lede:empty) { margin-bottom: 22px; }
 
 /* Brand + model pickers */
 .pickrow { margin-bottom: 14px; }
@@ -651,6 +653,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .kicker { flex-wrap: wrap; gap: 4px 8px; letter-spacing: .1em; line-height: 1.5; }
   .kicker::after { display: none; }
   .hero p.lede { font-size: 15px; margin-bottom: 18px; }
+  .hero h1:has(+ p.lede:empty) { margin-bottom: 18px; }
 
   /* --- pickers: thumb-sized chips; categories scroll in one row --- */
   .vchips, #brandChips, #modelChips {
@@ -746,11 +749,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   <section class="hero">
     <div class="kicker">Maldives · free delivery in Malé, Hulhumalé &amp; to boats · <span class="dv">އަވަސް</span></div>
     <h1>Find the part that<br><em>actually fits</em>.</h1>
-    <p class="lede" id="lede">
-      Every scooter on these islands runs ASEAN-spec parts, and one wrong digit in a part
-      number means a wasted ferry trip. Pick your bike, and we will show you the exact
-      number, what it interchanges with, and what it costs.
-    </p>
+    <p class="lede" id="lede"></p>
 
     <div class="pickrow vrow">
       <div class="picklabel">What are you fixing?</div>
