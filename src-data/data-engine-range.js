@@ -7,8 +7,10 @@
                 Every model in these four verticals must have an entry; the
                 builder stops if one is missing.
    RANGE_MODELS engines sold or common in the Maldives that have no confirmed
-                public parts list yet. They ship with zero parts; the site asks
-                for a price and the engine serial. No part numbers are invented.
+                public parts list. Their parts are researched service numbers in
+                src-data/data-zero-parts.js (all "verify by engine serial"); a
+                range model with no rows there ships as an empty entry and the
+                site asks for a price and the engine serial.
 
    size   numeric sort key: hp (outboards, lower bound of a range), litres
           (marine diesel, diesel generator sets), kVA (Honda inverter
@@ -51,7 +53,7 @@ const MODEL_META = {
   "yamaha-f40a-2008":                ["F40A 40 hp (2008+)", 40, "hp", 1],
   "yamaha-f50-2006":                 ["F50 50 hp (2006+)", 50, "hp", 1],
   "yamaha-f115-2014":                ["F115 115 hp (2014+)", 115, "hp", 1],
-  "yamaha-f150-f175-2.7-2.8l":       ["F150 / F175 2.7–2.8L 150–175 hp", 150, "hp", 1],
+  "yamaha-f150-f175-2.7-2.8l":       ["F150 / F175 2.7–2.8L 150–175 hp", 150, "hp", 1, ["F175G", "F175"]],
   "yamaha-f200-f225-v6-3.3l":        ["F200 / F225 V6 3.3L 200–225 hp", 200, "hp", 1],
   "yamaha-f250-v6-3.3l":             ["F225 / F250 V6 3.3L 225–250 hp", 225, "hp", 1],
   "yamaha-f250-f300-v6-4.2l-2010":   ["F250 / F300 V6 4.2L 250–300 hp (2010+)", 250, "hp", 1],
@@ -62,6 +64,13 @@ const MODEL_META = {
   "cummins-marine-qsc8-3": ["QSC8.3 8.3L", 8.3, "L", 0, ["Marine"]],
   "cummins-marine-qsl":    ["QSL9 8.9L", 8.9, "L", 0, ["Marine", "QSL"]],
   "cummins-marine-qsm":    ["QSM11 10.8L", 10.8, "L", 0, ["Marine", "QSM"]],
+  /* Small Yanmar diesels (RTI 12438). Their size is an approximate
+     displacement, used only so Step 2 lists them smallest first (SB12 12 hp,
+     2T ~22 hp, 3TM ~39 hp, 4CH; the 4CH is the 6CH block with 4 cylinders). */
+  "yanmar-sb12":       ["SB12 / SP12", 0.5, "L", 0, ["SB12", "SP12"]],
+  "yanmar-2t":         ["2T", 1.0, "L", 0, ["2TG"]],
+  "yanmar-3tm":        ["3TM / 3TMG", 1.5, "L", 0, ["3TMG"]],
+  "yanmar-4ch":        ["4CH series", 3.9, "L", 0, ["4CHE", "4CHE3", "4CH-ST"]],
   "yanmar-6ch-hte3":   ["6CH-HTE3", 5.8, "L", 0],
   "yanmar-6ha2m-wdt":  ["6HA2M-WDT", 11.1, "L", 0],
   "yanmar-6ha2m-wht":  ["6HA2M-WHT", 11.1, "L", 0],
@@ -70,9 +79,12 @@ const MODEL_META = {
   "yanmar-6aym-wst":   ["6AYM-WST", 20.4, "L", 0],
 
   /* ---- Jet skis (size = engine cc) ---- */
-  "yamaha-waverunner-vx-1050-tr1-2015":     ["WaveRunner VX TR-1 1050 (2015)", 1049, "cc", 0, ["V1"]],
-  "yamaha-waverunner-jetblaster-2022":      ["WaveRunner JetBlaster TR-1 1050 (2022+)", 1049, "cc", 0],
-  "yamaha-waverunner-fx-1.8l-ho-svho-2009": ["WaveRunner FX 1.8L HO / SVHO", 1812, "cc", 0, ["FX Cruiser"]],
+  "yamaha-waverunner-vx-1050-tr1-2015":     ["WaveRunner VX 1050 (TR-1)", 1049, "cc", 0, ["VX 1050", "V1", "TR-1"]],
+  "yamaha-waverunner-vx-cruiser-1050":      ["WaveRunner VX Cruiser 1050", 1049, "cc", 0, ["VX Cruiser", "TR-1"]],
+  "yamaha-waverunner-vx-deluxe-1050":       ["WaveRunner VX Deluxe 1050", 1049, "cc", 0, ["VX Deluxe", "TR-1"]],
+  "yamaha-waverunner-jetblaster-2022":      ["WaveRunner JetBlaster TR-1 1050 (2022+)", 1049, "cc", 0, ["Jet Blaster", "Jet Blaster Pro"]],
+  "yamaha-waverunner-jetblaster-pro-1050":  ["WaveRunner Jet Blaster Pro 1050", 1049, "cc", 0, ["JetBlaster Pro", "Jet Blaster", "TR-1"]],
+  "yamaha-waverunner-fx-1.8l-ho-svho-2009": ["WaveRunner FX SVHO 1800", 1812, "cc", 0, ["FX 1800", "FX SVHO", "FX Cruiser", "1.8L HO"]],
   "yamaha-waverunner-vx-1.8l-ho-2016":      ["WaveRunner VX 1.8L HO (2016–2020)", 1812, "cc", 0, ["VX Cruiser"]],
   "seadoo-spark-900ace-2014":               ["Spark 900 ACE (2014+)", 899, "cc", 0],
   "seadoo-gti-130-170-1630ace-2020":        ["GTI 130 / 170 1630 ACE (2020+)", 1630, "cc", 0],
@@ -136,10 +148,11 @@ const MODEL_META = {
   "honda-eu70is-generator": ["EU70is inverter generator", 7, "kVA", 0],
 };
 
-/* [id, vertical, brand, name, size, unit, family] — empty model entries. */
+/* [id, vertical, brand, name, size, unit, family, search aliases?] — empty model entries. */
 const RANGE_MODELS = [
-  /* Mercury, Hassan Marine range (SeaPro, Verado V10, Avator). SeaPro 115 stays
-     empty: the 115 stock list is confirmed for the FourStroke 2.1L 115 only. */
+  /* Mercury, Hassan Marine range (SeaPro, Verado V10, Avator). The 115 stock
+     list is confirmed for the FourStroke 2.1L 115 only; SeaPro 115 shares just
+     the researched numbers from src-data/data-zero-parts.js, to verify. */
   ["mercury-seapro-15",      "outboards", "Mercury", "SeaPro 15 hp",            15, "hp", 2],
   ["mercury-seapro-25",      "outboards", "Mercury", "SeaPro 25 hp",            25, "hp", 2],
   ["mercury-seapro-60",      "outboards", "Mercury", "SeaPro 60 hp",            60, "hp", 2],
@@ -162,12 +175,12 @@ const RANGE_MODELS = [
   ["yamaha-f6",           "outboards", "Yamaha", "F6 6 hp",          6, "hp", 1],
   ["yamaha-f15",          "outboards", "Yamaha", "F15 15 hp",       15, "hp", 1],
   ["yamaha-f25",          "outboards", "Yamaha", "F25 25 hp",       25, "hp", 1],
-  ["yamaha-f60",          "outboards", "Yamaha", "F60 60 hp",       60, "hp", 1],
+  ["yamaha-f60",          "outboards", "Yamaha", "F60 60 hp",       60, "hp", 1, ["FT60", "FT60J"]],
   ["yamaha-f80",          "outboards", "Yamaha", "F80 80 hp",       80, "hp", 1],
   ["yamaha-f100",         "outboards", "Yamaha", "F100 100 hp",    100, "hp", 1],
   ["yamaha-f350",         "outboards", "Yamaha", "F350 350 hp",    350, "hp", 1],
-  ["yamaha-v8-f400",      "outboards", "Yamaha", "V8 F400 400 hp", 400, "hp", 1],
-  ["yamaha-xto-450",      "outboards", "Yamaha", "XTO 450 hp",     450, "hp", 1],
+  ["yamaha-v8-f400",      "outboards", "Yamaha", "V8 F400 400 hp", 400, "hp", 1, ["F400"]],
+  ["yamaha-xto-450",      "outboards", "Yamaha", "XTO 450 hp",     450, "hp", 1, ["XTO", "F450"]],
 
   /* Suzuki, MTCC outboard range not covered by an existing group. DF200A is the
      inline-4, not the DF200 V6 3.6L group; DF250AP is kept apart from the
@@ -199,8 +212,24 @@ const RANGE_MODELS = [
   ["caterpillar-c18-marine", "marine_diesel", "Caterpillar", "C18 18.1L", 18.1, "L", 0],
   ["caterpillar-c32-marine", "marine_diesel", "Caterpillar", "C32 32.1L", 32.1, "L", 0],
 
+  /* Small Yanmar diesels common in the Maldives fleet (RTI 12438) with no
+     published parts list found; size is an approximate displacement (sort only). */
+  ["yanmar-2te", "marine_diesel", "Yanmar", "2TE", 1.0, "L", 0],
+  ["yanmar-2sm", "marine_diesel", "Yanmar", "2SM", 1.3, "L", 0],
+  ["yanmar-3sm", "marine_diesel", "Yanmar", "3SM", 1.9, "L", 0],
+
   /* Yamaha WaveRunners on Alia with a 1.9L engine; the 1.8L parts are not
      re-pointed to them. */
-  ["yamaha-waverunner-fx-1.9l-ho",        "jetski", "Yamaha", "WaveRunner FX 1.9L HO",        1898, "cc", 0],
-  ["yamaha-waverunner-vx-cruiser-1.9l-ho","jetski", "Yamaha", "WaveRunner VX Cruiser 1.9L HO", 1898, "cc", 0],
+  ["yamaha-waverunner-fx-1.9l-ho",        "jetski", "Yamaha", "WaveRunner FX Series 1900",     1898, "cc", 0, ["FX 1900", "FX 1.9L HO"]],
+  ["yamaha-waverunner-vx-cruiser-1.9l-ho","jetski", "Yamaha", "WaveRunner VX Cruiser HO 1900", 1898, "cc", 0, ["VX Cruiser HO", "VX 1900", "1.9L HO"]],
 ];
+
+/* Trim models that take the same service parts as an engine already listed.
+   source id -> target ids; tools/build-equip.js adds the targets to every part
+   that fits the source. Targets are real models (DEALER_MARINE_MODELS), not
+   RANGE_MODELS, so they ship with parts. */
+const SHARE_FITS = {
+  /* VX Cruiser and VX Deluxe 1050 run the same TR-1 1049 cc engine as the VX 1050. */
+  "yamaha-waverunner-vx-1050-tr1-2015": ["yamaha-waverunner-vx-cruiser-1050", "yamaha-waverunner-vx-deluxe-1050"],
+  "yamaha-waverunner-jetblaster-2022":  ["yamaha-waverunner-jetblaster-pro-1050"],
+};

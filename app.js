@@ -10,22 +10,32 @@ const CAT_BY_ID   = Object.fromEntries(CATS.map(c => [c.id, c]));
 const PART_BY_ID  = Object.fromEntries(PARTS.map(p => [p.id, p]));
 
 /* ---------- Verticals: bikes live in data.js; everything else (outboards,
-   marine diesel, jet skis, generators, pumps, machinery) is in data-equip.js,
+   marine diesel, jet skis, generators, pumps, machinery, appliances & tools) is in data-equip.js,
    which is only fetched when someone asks for it. Belts and impellers (BNF PLUS
-   stock, bnf: true) are in data-bnf.js, fetched the same way. Diving (FKM
-   O-rings in scuba sizes, also BNF PLUS stock) is in data-dive.js. ---------- */
+   stock, bnf: true) are in data-bnf.js, fetched the same way. Diving (FKM O-rings in scuba sizes, also BNF PLUS
+   stock) is in data-dive.js.
+   row: the picker row the button sits in. "fix" (What are you fixing?) is for
+   vehicles and machines; "product" (Browse by product) is for part types. A new
+   product category is one more line with row: "product". ---------- */
 const VERTICALS_UI = [
-  { id: "bikes",         name: "Bikes",                  unit: "bike",    pick: "model" },
-  { id: "outboards",     name: "Outboards",              unit: "engine",  pick: "engine" },
-  { id: "marine_diesel", name: "Marine diesel",          unit: "engine",  pick: "engine" },
-  { id: "jetski",        name: "Jet skis",               unit: "ski",     pick: "ski" },
-  { id: "generators",    name: "Generators",             unit: "set",     pick: "generator set" },
-  { id: "pumps",         name: "Pumps & power products", unit: "machine", pick: "pump or engine" },
-  { id: "machinery",     name: "Heavy machinery",        unit: "machine", pick: "machine" },
-  { id: "belts",         name: "Belts",                  unit: "belt",    pick: "size", bnf: true },
-  { id: "impellers",     name: "Impellers",              unit: "impeller", pick: "engine", bnf: true },
-  { id: "diving",        name: "Diving",                 unit: "O-ring",  pick: "use", bnf: true, dive: true },
+  { id: "bikes",         name: "Bikes",                  unit: "bike",    pick: "model",          row: "fix" },
+  { id: "outboards",     name: "Outboards",              unit: "engine",  pick: "engine",         row: "fix" },
+  { id: "marine_diesel", name: "Marine diesel",          unit: "engine",  pick: "engine",         row: "fix" },
+  { id: "jetski",        name: "Jet skis",               unit: "ski",     pick: "ski",            row: "fix" },
+  { id: "generators",    name: "Generators",             unit: "set",     pick: "generator set",  row: "fix" },
+  { id: "pumps",         name: "Pumps & power products", unit: "machine", pick: "pump or engine", row: "fix" },
+  { id: "machinery",     name: "Heavy machinery",        unit: "machine", pick: "machine",        row: "fix" },
+  { id: "appliances",    name: "Appliances & tools",     unit: "machine", pick: "model",          row: "fix",
+    ask: ["model number", "model number from the rating label"],
+    lede: "Power tools, washing machines and air conditioners. Pick the make and the model, and we will show you the exact number from the maker's parts list and what to check before you order." },
+  { id: "belts",         name: "Belts",                  unit: "belt",    pick: "size",           row: "product", bnf: true },
+  { id: "impellers",     name: "Impellers",              unit: "impeller", pick: "engine",        row: "product", bnf: true },
+  { id: "diving",        name: "Diving",                 unit: "O-ring",  pick: "use",            row: "product", bnf: true, dive: true },
 ];
+const VERT_ROWS = { fix: "#vertChips", product: "#prodChips" };
+/* Bike models with pop 5 are marked "● common here" and listed first. pop is set
+   from the Maldives registration counts by model family (RTI 12438). */
+const COMMON_POP = 5;
 const VERT_BY_ID = Object.fromEntries(VERTICALS_UI.map(v => [v.id, v]));
 const EQ = { loaded: false, loading: null, failed: false, parts: [], models: [], cats: [] };
 const BN = { loaded: false, loading: null, failed: false, parts: [], groups: [], cats: [] };
@@ -71,7 +81,9 @@ function cartTotals(lines) {
 function parsePN(oem) {
   const p = String(oem).split("-");
   if (p.length === 3) {
-    if (/^\d{5}$/.test(p[0])) {
+    /* Honda: 5-digit group, 3-character family. Suzuki 5-5-3 numbers
+       (12100-05200-050) share the shape but are not Honda numbers. */
+    if (/^\d{5}$/.test(p[0]) && /^[A-Z0-9]{3}$/.test(p[1])) {
       return { style: "honda", segs: [
         { val: p[0], lab: "group",  cls: "g" },
         { val: p[1], lab: "family", cls: "f" },
@@ -230,7 +242,7 @@ function sameJob(part) {
    A <script> tag, not fetch(): it has to work from file:// too. */
 function integrateEquip() {
   const E = EQUIP;
-  E.verticals.forEach(v => { if (VERT_BY_ID[v.id]) Object.assign(VERT_BY_ID[v.id], { name: v.name, unit: v.unit }); });
+  E.verticals.forEach(v => { if (VERT_BY_ID[v.id]) Object.assign(VERT_BY_ID[v.id], { name: v.name, unit: v.unit, types: v.types }, v.brands ? { brands: v.brands } : {}); });
   E.models.forEach(m => { MODEL_BY_ID[m.id] = m; });
   E.cats.forEach(c => { CAT_BY_ID[c.id] = c; });
   E.parts.forEach(p => { p._h = eqHaystack(p); PART_BY_ID[p.id] = p; });
@@ -330,10 +342,17 @@ const DIVE_SAFETY = "Regulators, first and second stages, BCD inflators and othe
   "This list is only FKM O-rings for seals you can replace yourself: tank neck, valve face, port plugs, hose and inflator ends. " +
   "If you need a service kit or you are not sure of the size, ask us.";
 
+/* The category buttons are built once; after that only aria-pressed changes.
+   Rebuilding them on every render dropped keyboard focus to the page body, so the next
+   Tab put the focus ring on Bikes. One state.vertical drives both rows, so
+   exactly one button across them is pressed. */
 function renderVerticals() {
-  $("#vertChips").innerHTML = VERTICALS_UI.map(v =>
-    `<button class="chip vchip" data-vertical="${v.id}" aria-pressed="${state.vertical === v.id}">${esc(v.name)}</button>`
-  ).join("");
+  for (const [row, sel] of Object.entries(VERT_ROWS)) {
+    const el = $(sel);
+    if (!el.childElementCount) el.innerHTML = VERTICALS_UI.filter(v => v.row === row).map(v =>
+      `<button type="button" class="chip vchip" data-vertical="${v.id}" aria-pressed="false">${esc(v.name)}</button>`).join("");
+  }
+  for (const b of $$(".vchip")) b.setAttribute("aria-pressed", String(b.dataset.vertical === state.vertical));
 }
 
 function renderHero() {
@@ -355,12 +374,13 @@ function renderHero() {
     return;
   }
   if ($("#step1Label").innerHTML !== BIKE_COPY.step1) $("#step1Label").innerHTML = BIKE_COPY.step1;
-  $("#lede").textContent =
+  $("#lede").textContent = (v.lede ? v.lede + " " :
     `One wrong digit means the wrong part on the next boat. Pick the make and the ${v.pick}, ` +
     `and we will show you the exact number from the maker's catalogue ` +
-    `and what to check before you order. ` +
+    `and what to check before you order. `) +
     (onlineCheckoutOn() ? `We confirm every price before you pay.` : `Every price is confirmed on WhatsApp.`);
   $("#step2Label").textContent = `Step 2 — pick the ${v.pick}`;
+  if (v.types) $("#step2Label").insertAdjacentHTML("beforeend", ` <span style="color:var(--hot)">●</span> = common here`);
 }
 
 /* Step 2 entries for a vertical: engines / machines, belt groups, or the
@@ -391,9 +411,12 @@ function renderEqPickers() {
     return;
   }
   const models = pickerModels(state.vertical).sort(byEngineSize);
-  /* belt types keep their own order (ribbed first); makes go A–Z */
+  /* belt types keep their own order (ribbed first); makes go A–Z unless the
+     vertical sets its own make order (appliances: priority makes first) */
   const brands = [...new Set(models.map(m => m.brand))];
-  if (!bnf || state.vertical === "impellers") brands.sort();
+  const order = VERT_BY_ID[state.vertical].brands;
+  if (order) brands.sort((a, b) => (order.indexOf(a) + 1 || Infinity) - (order.indexOf(b) + 1 || Infinity) || a.localeCompare(b));
+  else if (!bnf || state.vertical === "impellers") brands.sort();
   $("#brandChips").innerHTML = brands.map(b =>
     `<button class="chip" data-brand="${esc(b)}" aria-pressed="${state.brand === b}">${esc(b)}</button>`
   ).join("");
@@ -404,10 +427,15 @@ function renderEqPickers() {
   const count = {};
   st.parts.forEach(p => { if (p.vertical === state.vertical) partModels(p).forEach(id => { count[id] = (count[id] || 0) + 1; }); });
   const noun = (n) => bnf ? (n === 1 ? VERT_BY_ID[state.vertical].unit : VERT_BY_ID[state.vertical].unit + "s") : "parts";
-  $("#modelChips").innerHTML = list
-    .sort(byEngineSize)
-    .map(m => `<button class="chip" data-model="${esc(m.id)}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${count[m.id] || 0} ${noun(count[m.id] || 0)}</span></button>`)
-    .join("");
+  const types = VERT_BY_ID[state.vertical].types;
+  const chip = (m) => `<button class="chip${types && m.common ? " hotpick" : ""}" data-model="${esc(m.id)}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${count[m.id] || 0} ${noun(count[m.id] || 0)}</span></button>`;
+  if (!types) { $("#modelChips").innerHTML = list.sort(byEngineSize).map(chip).join(""); return; }
+  /* Heavy machinery: the make's machines under machine-type headings, in the
+     vertical's type order; "common here" machines first within each type. */
+  $("#modelChips").innerHTML = types.map(t => {
+    const ms = list.filter(m => m.machine_type === t).sort((a, b) => (b.common ? 1 : 0) - (a.common ? 1 : 0) || byEngineSize(a, b));
+    return ms.length ? `<div class="mtype">${esc(t)}</div>${ms.map(chip).join("")}` : "";
+  }).join("");
 }
 
 /* Step 2 engines: smallest first (hp, litres, kVA or cc from m.size), then
@@ -431,7 +459,7 @@ function renderPickers() {
   wrap.hidden = false;
   $("#modelChips").innerHTML = list
     .sort((a, b) => b.pop - a.pop || a.name.localeCompare(b.name))
-    .map(m => `<button class="chip${m.pop >= 5 ? " hotpick" : ""}" data-model="${m.id}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${m.cc}cc</span></button>`)
+    .map(m => `<button class="chip${m.pop >= COMMON_POP ? " hotpick" : ""}" data-model="${m.id}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${m.cc}cc</span></button>`)
     .join("");
 }
 
@@ -463,6 +491,10 @@ function stockLine(p) {
 const SERIAL_HINT = /serial|frame no|engine code|variant|\bhull\b|type range|verify engine/i;
 const needsSerial = (p) => SERIAL_HINT.test(p.note || "");
 const unverified = (p) => p.tier === "genuine-unverified";
+/* verifyFits: machines a merged number (or a zero-parts fill) is still to be
+   confirmed on, though it may be confirmed on others. Flagged only while one of
+   those machines is selected. */
+const fitToVerify = (p) => !!(state.model && p.verifyFits && p.verifyFits.includes(state.model));
 const eqModelName = (m) => `${m.brand} ${m.name}`;
 
 function eqPlateHTML(oem) {
@@ -470,7 +502,7 @@ function eqPlateHTML(oem) {
 }
 
 function eqFlagsHTML(p) {
-  return (unverified(p) ? `<span class="unver">Number to be confirmed — verify</span>` : "") +
+  return (unverified(p) || fitToVerify(p) ? `<span class="unver">Number to be confirmed — verify</span>` : "") +
     (needsSerial(p) ? `<span class="serialnote">Check frame/serial number</span>` : "");
 }
 
@@ -513,9 +545,13 @@ function refsDetailHTML(p) {
     const i = PART_BY_ID[sku.toLowerCase()];
     return `<div class="altrow"><span>${impRef(sku).replace(/ · [^<]*$/, "")}${i ? ` · ${esc(i.brand)} ${esc(i.oem)}` : ""}</span><span class="tag">${i ? esc(partAvail(i)) : ""}</span></div>`;
   }).join("");
+  /* filter_equiv: BNF PLUS lists the item against this number as a cross-
+     reference, not under the same number. More than one item: list them all. */
+  const skuLabel = p.bnf && p.bnf.kind === "filter_equiv" ? "Cross-reference:" : "Same number:";
+  const showRows = p.bnf && (!p.bnf.sku || ms.length > 1);
   return `<div class="dsec"><h4>BNF PLUS stock</h4>
-    ${p.bnf ? `<p class="hint"><b>${p.bnf.sku ? "Same number:" : `For ${esc(p.bnf.designation || "")}:`}</b> ${p.bnf.sku ? bnfSummary(p.bnf) : `${ms.length} matching item${ms.length === 1 ? "" : "s"}`}</p>
-      ${p.bnf.sku ? "" : `<div class="altlist">${rows}</div>${ms.length > 8 ? `<p class="hint">+${ms.length - 8} more matching items</p>` : ""}`}` : ""}
+    ${p.bnf ? `<p class="hint"><b>${p.bnf.sku ? skuLabel : `For ${esc(p.bnf.designation || "")}:`}</b> ${p.bnf.sku ? bnfSummary(p.bnf) : `${ms.length} matching item${ms.length === 1 ? "" : "s"}`}</p>
+      ${showRows ? `<div class="altlist">${rows}</div>${ms.length > 8 ? `<p class="hint">+${ms.length - 8} more matching items</p>` : ""}` : ""}` : ""}
     ${imps ? `<p class="hint"><b>Impellers that cross-reference this number:</b></p><div class="altlist">${imps}</div>` : ""}
     <p class="hint">BNF PLUS prices are not public. ${askPriceHint()}.</p>
   </div>`;
@@ -684,11 +720,13 @@ function renderResults() {
 /* An engine we sell for but have no confirmed parts list for: no invented
    numbers, just ask for a price with the serial. */
 function emptyModelHTML(m) {
-  const txt = `Hi, I need parts for a ${eqModelName(m)}. Engine serial number: `;
+  /* what to send: [button / message label, full wording]; engines by default */
+  const [what, serial] = (VERT_BY_ID[m.vertical] && VERT_BY_ID[m.vertical].ask) || ["engine serial", "engine serial number"];
+  const txt = `Hi, I need parts for a ${eqModelName(m)}. ${serial[0].toUpperCase() + serial.slice(1)}: `;
   return `<div class="empty emptymodel" style="grid-column:1/-1">
       <h3>Ask for a price</h3>
-      <p>We have no confirmed part numbers for the ${esc(eqModelName(m))} on the site yet. Send us the engine serial number and the part you need, and we will find the right part and price it.</p>
-      <a class="clearbtn" id="askEngine" href="${esc(waURL(txt))}" target="_blank" rel="noopener">Send the engine serial on WhatsApp</a>
+      <p>We have no confirmed part numbers for the ${esc(eqModelName(m))} on the site yet. Send us the ${esc(serial)} and the part you need, and we will find the right part and price it.</p>
+      <a class="clearbtn" id="askEngine" href="${esc(waURL(txt))}" target="_blank" rel="noopener">Send the ${esc(what)} on WhatsApp</a>
     </div>`;
 }
 
@@ -711,6 +749,8 @@ function openEqDetail(p) {
       ${eqPlateHTML(p.oem)}
       <p class="hint" style="margin-top:6px">${unverified(p)
         ? `<span class="unver">Number to be confirmed — verify</span> The source lists this number with a doubt. We confirm it before we order.`
+        : fitToVerify(p)
+        ? `<span class="unver">Number to be confirmed — verify</span> The fit on this engine is still to be confirmed. We check it before we order.`
         : "Printed exactly as the maker's catalogue shows it."}</p>
       ${needsSerial(p) ? `<p class="hint"><span class="serialnote">Check frame/serial number</span> The fit depends on the serial, frame or engine code. Send it with your order.</p>` : ""}
       ${p.catalogue_name ? `<p class="hint">Catalogue name: ${esc(p.catalogue_name)}</p>` : ""}
