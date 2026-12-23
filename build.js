@@ -26,6 +26,9 @@ try { equip = read("data-equip.js"); } catch { console.warn("data-equip.js missi
 /* BNF PLUS products (belts, impellers and the catalogue categories), lazy-loaded the same way. */
 let bnf = "";
 try { bnf = read("data-bnf.js"); } catch { console.warn("data-bnf.js missing — run node tools/build-bnf.js; bundling without belts and impellers"); }
+/* Diving (FKM O-rings, BNF PLUS stock), lazy-loaded the same way. */
+let dive = "";
+try { dive = read("data-dive.js"); } catch { console.warn("data-dive.js missing — run node tools/build-dive.js; bundling without diving"); }
 /* Optional — only exists once import-images.js has been run. */
 let images = "";
 try { images = read("images.js"); } catch { images = "const IMAGES = {};"; }
@@ -54,7 +57,7 @@ html = html
   .replace(/<link href="https:\/\/fonts\.googleapis\.com[^>]*>\s*/g, "")
   .replace(/<link rel="stylesheet" href="styles\.css">/, () => `<style>\n${css}\n</style>`)
   .replace(/<script src="data\.js"><\/script>\s*<script src="images\.js"><\/script>\s*<script src="art\.js"><\/script>\s*<script src="app\.js"><\/script>/,
-           () => `<script>\n${data}\n${equip}\n${bnf}\n${images}\n${art}\n${app}\n</script>`);
+           () => `<script>\n${data}\n${equip}\n${bnf}\n${dive}\n${images}\n${art}\n${app}\n</script>`);
 
 /* Sanity: nothing external may remain */
 const external = [...html.matchAll(/(?:src|href)="(https?:\/\/[^"]+)"/g)].map(m => m[1]);
@@ -121,6 +124,11 @@ if (bnf) {
     if (bad.length) fail(`catalogue ${c.id}: price-like text or a non 0/1 stock flag on ${bad.slice(0, 5).map(r => r[0]).join(", ")}`);
   }
   if (!/price: null, askPrice: true/.test(app.match(/function expandCatalogue[\s\S]*?\n}\n/) || "")) fail("app.js expandCatalogue must set price: null, askPrice: true");
+}
+if (dive) {
+  const D = new Function(dive + "\nreturn DIVE;")();
+  const priced = D.parts.filter(p => p.price !== null || p.askPrice !== true || Object.keys(p).some(k => /price_|cost|bin|rop/i.test(k)));
+  if (priced.length) fail("dive O-rings must be price:null + askPrice:true with no price fields: " + priced.slice(0, 5).map(p => p.id).join(", "));
 }
 
 /* No counter view and no staff data in dist. */

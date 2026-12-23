@@ -10,10 +10,11 @@ const CAT_BY_ID   = Object.fromEntries(CATS.map(c => [c.id, c]));
 const PART_BY_ID  = Object.fromEntries(PARTS.map(p => [p.id, p]));
 
 /* ---------- Verticals: bikes live in data.js; everything else (outboards,
-   marine diesel, jet skis, generators, pumps, machinery) is in data-equip.js,
+   marine diesel, jet skis, generators, pumps, machinery, appliances & tools) is in data-equip.js,
    which is only fetched when someone asks for it. BNF PLUS products (bnf: true:
    belts, impellers and the catalogue categories, cat: true) are in data-bnf.js,
-   fetched the same way.
+   fetched the same way. Diving (FKM O-rings in scuba sizes, also BNF PLUS
+   stock) is in data-dive.js.
    row: the picker row the button sits in. "fix" (What are you fixing?) is for
    vehicles and machines; "product" (Browse by product) is for part types. A new
    product category is one more line with row: "product". ---------- */
@@ -25,6 +26,9 @@ const VERTICALS_UI = [
   { id: "generators",    name: "Generators",             unit: "set",     pick: "generator set",  row: "fix" },
   { id: "pumps",         name: "Pumps & power products", unit: "machine", pick: "pump or engine", row: "fix" },
   { id: "machinery",     name: "Heavy machinery",        unit: "machine", pick: "machine",        row: "fix" },
+  { id: "appliances",    name: "Appliances & tools",     unit: "machine", pick: "model",          row: "fix",
+    ask: ["model number", "model number from the rating label"],
+    lede: "Power tools, washing machines and air conditioners. Pick the make and the model, and we will show you the exact number from the maker's parts list and what to check before you order." },
   { id: "bearings",      name: "Bearings",               unit: "bearing", pick: "type", row: "product", bnf: true, cat: true,
     hint: "6204 2RS, 30205 or a size such as 25x52x15 (bore × OD × width)" },
   { id: "oil_seals",     name: "Oil seals",              unit: "seal",    pick: "type", row: "product", bnf: true, cat: true,
@@ -47,6 +51,7 @@ const VERTICALS_UI = [
     hint: "caliper or filter wrench" },
   { id: "other",         name: "Other & accessories",    unit: "item",    pick: "type", row: "product", bnf: true, cat: true,
     hint: "lock nut, gloves or the part number" },
+  { id: "diving",        name: "Diving",                 unit: "O-ring",  pick: "use",            row: "product", bnf: true, dive: true },
 ];
 const VERT_ROWS = { fix: "#vertChips", product: "#prodChips" };
 /* Bike models with pop 5 are marked "● common here" and listed first. pop is set
@@ -55,9 +60,11 @@ const COMMON_POP = 5;
 const VERT_BY_ID = Object.fromEntries(VERTICALS_UI.map(v => [v.id, v]));
 const EQ = { loaded: false, loading: null, failed: false, parts: [], models: [], cats: [] };
 const BN = { loaded: false, loading: null, failed: false, parts: [], groups: [], cats: [] };
+const DV = { loaded: false, loading: null, failed: false, parts: [], groups: [], cats: [] };
 const isEq = (p) => !!p.vertical;
 const isBnfV = (v) => !!(VERT_BY_ID[v] && VERT_BY_ID[v].bnf);
-const isBnf = (p) => !!p.sku;                 // a BNF PLUS stock row (belt, impeller or catalogue item)
+const isDiveV = (v) => !!(VERT_BY_ID[v] && VERT_BY_ID[v].dive);
+const isBnf = (p) => !!p.sku;                 // a BNF PLUS stock row (belt, impeller, catalogue item or dive O-ring)
 /* Catalogue categories (bearings, oil seals, …): type chips, size drill-downs,
    an in-category filter and pages of PAGE cards instead of Step 1 / Step 2. */
 const isCatV = (v) => !!(VERT_BY_ID[v] && VERT_BY_ID[v].cat);
@@ -65,7 +72,7 @@ const CATV = {};                              // vertical id → compact block f
 const PAGE = 60;
 /* What a part is listed under: a belt group (8PK, A section) or the machines it fits. */
 const partModels = (p) => p.grp ? [p.grp] : p.fits;
-const store = (v) => isBnfV(v) ? BN : EQ;
+const store = (v) => isDiveV(v) ? DV : isBnfV(v) ? BN : EQ;
 const vertReady = (v) => v === "bikes" || store(v).loaded;
 
 const state = {
@@ -192,16 +199,19 @@ function eqHaystack(p) {
   ].join(" ").toLowerCase();
 }
 
-/* Belts and impellers: the number as printed and squashed ("8PK 1440" and
-   "8PK1440"), stock number, brand, size, cross-reference numbers, the belt
-   group and any engine an impeller cross-references to. */
+/* Belts, impellers and dive O-rings: the number as printed and squashed
+   ("8PK 1440" and "8PK1440"), stock number, brand, size, cross-reference
+   numbers, the belt or dive group, any engine an impeller cross-references to,
+   and an O-ring's use and search words ("12.42x1.78", "yoke", "tank neck"). */
 function bnfHaystack(p) {
   const v = VERT_BY_ID[p.vertical], g = p.grp && MODEL_BY_ID[p.grp];
   return [
     p.name, p.oem, squash(p.oem), p.sku, p.alt_sku || "", p.brand, p.size || "",
     p.type || "", p.e || "", p.desc || "", p.d ? dimKeys(p).join(" ") : "",
     (p.alts || []).join(" "), (p.alts || []).map(squash).join(" "),
-    g ? `${g.name} ${g.title || ""}` : "",
+    p.use || "", p.material || "", p.find || "",
+    /* a dive O-ring's own use is searched, not its group ("DIN and yoke …") */
+    g && !p.use ? `${g.name} ${g.title || ""}` : "",
     p.fits.map(id => MODEL_BY_ID[id] ? eqModelText(MODEL_BY_ID[id]) : "").join(" "),
     CAT_BY_ID[p.cat] ? CAT_BY_ID[p.cat].name : "", v ? v.name : "",
     "bnf plus stock",
@@ -242,7 +252,7 @@ function inScope(p, terms) {
 }
 
 function pool() {
-  const extra = (EQ.loaded ? EQ.parts : []).concat(BN.loaded ? BN.parts : []);
+  const extra = (EQ.loaded ? EQ.parts : []).concat(BN.loaded ? BN.parts : [], DV.loaded ? DV.parts : []);
   if (!extra.length) return PARTS;
   if (state.vertical === "bikes") return PARTS.concat(extra);
   /* current vertical first, then the rest of the equipment, then bikes */
@@ -301,7 +311,7 @@ function listing() {
   const paged = isCatV(state.vertical) || (!!q && r.some(p => CATV[p.vertical]));
   if (paged && q) {
     const k = squash(q);
-    const rank = (p) => (p.sku && p.sku.toLowerCase() === q) || squash(p.oem.toLowerCase()) === k ? 0 : squash(p.oem.toLowerCase()).startsWith(k) ? 1 : 2;
+    const rank = (p) => (p.sku && p.sku.toLowerCase() === q) || squash((p.oem || "").toLowerCase()) === k ? 0 : squash((p.oem || "").toLowerCase()).startsWith(k) ? 1 : 2;
     r = r.map((p, i) => [rank(p), i, p]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
   }
   return { r, paged };
@@ -416,7 +426,7 @@ function sameJob(part) {
    A <script> tag, not fetch(): it has to work from file:// too. */
 function integrateEquip() {
   const E = EQUIP;
-  E.verticals.forEach(v => { if (VERT_BY_ID[v.id]) Object.assign(VERT_BY_ID[v.id], { name: v.name, unit: v.unit, types: v.types }); });
+  E.verticals.forEach(v => { if (VERT_BY_ID[v.id]) Object.assign(VERT_BY_ID[v.id], { name: v.name, unit: v.unit, types: v.types }, v.brands ? { brands: v.brands } : {}); });
   E.models.forEach(m => { MODEL_BY_ID[m.id] = m; });
   E.cats.forEach(c => { CAT_BY_ID[c.id] = c; });
   E.parts.forEach(p => { p._h = eqHaystack(p); PART_BY_ID[p.id] = p; });
@@ -439,6 +449,18 @@ function integrateBnf() {
   BN.cats = B.cats.concat((B.cv || []).map(c => CAT_BY_ID[c.cat]));
   BN.loaded = true; BN.failed = false;
   linkBnf();
+  dedupeDive();
+}
+
+/* The scuba FKM O-rings are in BNF PLUS stock too, so the O-rings catalogue
+   carries the same SKUs as Diving. Diving's card (use, material, group) wins;
+   the plain catalogue duplicate is dropped from the list once both are loaded. */
+function dedupeDive() {
+  if (!(BN.loaded && DV.loaded)) return;
+  const ids = new Set(DV.parts.map(p => p.id));
+  BN.parts = BN.parts.filter(p => !(p.cat && p.vertical !== "diving" && ids.has(p.id)));
+  for (const k in CAT_ITEMS) delete CAT_ITEMS[k];
+  DV.parts.forEach(p => { PART_BY_ID[p.id] = p; });
 }
 
 /* Catalogue rows → part objects. Every item is ask-for-price (price:null,
@@ -466,6 +488,17 @@ function catSize(c, a, b, d) {
   if (!a) return "";
   if (c.sizeStyle === "oring") return `ID ${a} × CS ${d} mm` + (b ? ` (OD ${b})` : "");
   return (b && d ? `${a} × ${b} × ${d}` : `${a}`) + " mm";
+}
+/* Dive O-ring groups (Tank neck, valve face, …) act as Step 1 picks. */
+function integrateDive() {
+  const D = DIVE;
+  D.verticals.forEach(v => { if (VERT_BY_ID[v.id]) Object.assign(VERT_BY_ID[v.id], { name: v.name, unit: v.unit }); });
+  D.groups.forEach(g => { MODEL_BY_ID[g.id] = g; });
+  D.cats.forEach(c => { CAT_BY_ID[c.id] = c; });
+  D.parts.forEach(p => { p._h = bnfHaystack(p); PART_BY_ID[p.id] = p; });
+  DV.parts = D.parts; DV.groups = D.groups; DV.cats = D.cats;
+  DV.loaded = true; DV.failed = false;
+  dedupeDive();
 }
 
 /* Engine parts whose number a BNF impeller cross-references get the impeller
@@ -500,9 +533,10 @@ function lazyScript(st, file, has, integrate) {
 }
 const loadEquip = () => lazyScript(EQ, "data-equip.js", () => typeof EQUIP !== "undefined", integrateEquip);
 const loadBnf = () => lazyScript(BN, "data-bnf.js", () => typeof BNF !== "undefined", integrateBnf);
-const loadFor = (v) => isBnfV(v) ? loadBnf() : loadEquip();
-/* A search looks everywhere: equipment, belts and impellers. */
-const loadAll = () => Promise.allSettled([loadEquip(), loadBnf()]);
+const loadDive = () => lazyScript(DV, "data-dive.js", () => typeof DIVE !== "undefined", integrateDive);
+const loadFor = (v) => isDiveV(v) ? loadDive() : isBnfV(v) ? loadBnf() : loadEquip();
+/* A search looks everywhere: equipment, belts, impellers and dive O-rings. */
+const loadAll = () => Promise.allSettled([loadEquip(), loadBnf(), loadDive()]);
 
 function ensureFor(v) {
   if (vertReady(v)) return;
@@ -523,7 +557,15 @@ const BNF_COPY = {
     lede: "Flexible impellers from BNF PLUS stock. Type the impeller number or the engine maker's number from the old part, such as 125613-42762 or 3897337. Where that number matches an engine part we list, the engine is shown.",
     step1: "Step 1 — pick the engine make (matched impellers)", step2: "Step 2 — pick the engine",
   },
+  diving: {
+    lede: "FKM (Viton) O-rings in standard scuba sizes, from BNF PLUS stock. Pick where the O-ring goes, or type the size: AS568-014, 014, 12.42x1.78.",
+    step1: "Pick where the O-ring goes", step2: "",
+  },
 };
+/* Shown on the Diving section, above the O-rings. */
+const DIVE_SAFETY = "Regulators, first and second stages, BCD inflators and other life-support parts must be serviced by a certified technician. " +
+  "This list is only FKM O-rings for seals you can replace yourself: tank neck, valve face, port plugs, hose and inflator ends. " +
+  "If you need a service kit or you are not sure of the size, ask us.";
 
 /* The category buttons are built once; after that only aria-pressed changes.
    Rebuilding them on every render dropped keyboard focus to the page body, so the next
@@ -540,6 +582,9 @@ function renderVerticals() {
 
 function renderHero() {
   const v = VERT_BY_ID[state.vertical];
+  const safety = $("#diveNote");
+  safety.hidden = !isDiveV(state.vertical);
+  if (!safety.hidden && !safety.textContent) safety.innerHTML = `<b>Safety</b> ${esc(DIVE_SAFETY)}`;
   if (state.vertical === "bikes") {
     if ($("#lede").innerHTML !== BIKE_COPY.lede) $("#lede").innerHTML = BIKE_COPY.lede;
     if ($("#step1Label").innerHTML !== BIKE_COPY.step1) $("#step1Label").innerHTML = BIKE_COPY.step1;
@@ -562,10 +607,10 @@ function renderHero() {
     return;
   }
   if ($("#step1Label").innerHTML !== BIKE_COPY.step1) $("#step1Label").innerHTML = BIKE_COPY.step1;
-  $("#lede").textContent =
+  $("#lede").textContent = (v.lede ? v.lede + " " :
     `One wrong digit means the wrong part on the next boat. Pick the make and the ${v.pick}, ` +
     `and we will show you the exact number from the maker's catalogue ` +
-    `and what to check before you order. ` +
+    `and what to check before you order. `) +
     (onlineCheckoutOn() ? `We confirm every price before you pay.` : `Every price is confirmed on WhatsApp.`);
   $("#step2Label").textContent = `Step 2 — pick the ${v.pick}`;
   if (v.types) $("#step2Label").insertAdjacentHTML("beforeend", ` <span style="color:var(--hot)">●</span> = common here`);
@@ -589,10 +634,22 @@ function renderEqPickers() {
     wrap.hidden = true; $("#modelChips").innerHTML = "";
     return;
   }
+  /* Diving: the use groups are the only pick, straight away. */
+  if (isDiveV(state.vertical)) {
+    const n = (id) => DV.parts.filter(p => p.grp === id).length;
+    $("#brandChips").innerHTML = DV.groups.map(g =>
+      `<button class="chip" data-model="${esc(g.id)}" aria-pressed="${state.model === g.id}">${esc(g.name)}<span class="cc">${n(g.id)} O-ring${n(g.id) === 1 ? "" : "s"}</span></button>`
+    ).join("");
+    wrap.hidden = true; $("#modelChips").innerHTML = "";
+    return;
+  }
   const models = pickerModels(state.vertical).sort(byEngineSize);
-  /* belt types keep their own order (ribbed first); makes go A–Z */
+  /* belt types keep their own order (ribbed first); makes go A–Z unless the
+     vertical sets its own make order (appliances: priority makes first) */
   const brands = [...new Set(models.map(m => m.brand))];
-  if (!bnf || state.vertical === "impellers") brands.sort();
+  const order = VERT_BY_ID[state.vertical].brands;
+  if (order) brands.sort((a, b) => (order.indexOf(a) + 1 || Infinity) - (order.indexOf(b) + 1 || Infinity) || a.localeCompare(b));
+  else if (!bnf || state.vertical === "impellers") brands.sort();
   $("#brandChips").innerHTML = brands.map(b =>
     `<button class="chip" data-brand="${esc(b)}" aria-pressed="${state.brand === b}">${esc(b)}</button>`
   ).join("");
@@ -655,7 +712,7 @@ function renderRail() {
   $("#catWrap").innerHTML =
     `<button class="catbtn" data-cat="" aria-pressed="${!state.cat}">
        <span>All parts</span><span class="k">${base.length}</span></button>` +
-    CATS.concat(EQ.cats, BN.cats).filter(c => counts[c.id]).map(c =>
+    CATS.concat(EQ.cats, BN.cats, DV.cats).filter(c => counts[c.id]).map(c =>
       `<button class="catbtn" data-cat="${c.id}" aria-pressed="${state.cat === c.id}">
          <span>${esc(c.name)}</span><span class="k">${counts[c.id]}</span></button>`
     ).join("");
@@ -755,6 +812,7 @@ function bnfCardHTML(p) {
     </div>
     ${eqPlateHTML(p.oem)}
     ${p.size ? `<div class="sizeline">${esc(p.size)}</div>` : ""}
+    ${p.use ? `<div class="useline">${esc(p.use)}</div>` : ""}
     ${fitNames ? `<div class="ribbon">${fitNames}</div>` : ""}
     <div class="refs"><div class="bnfline"><b>BNF PLUS stock</b> ${esc(p.sku)}</div></div>
     <button class="moreb" data-detail="${esc(p.id)}">${p.vertical === "impellers" ? "Cross-reference &amp; fitment →" : p.vertical === "filters" ? "Size &amp; cross-reference →" : "Size &amp; details →"}</button>
@@ -864,7 +922,7 @@ function renderResults() {
     $("#rNote").hidden = true;
     $("#catWrap").innerHTML = "";
     $("#grid").innerHTML = `<div class="empty" style="grid-column:1/-1"><h3>${failed ? "Could not load this catalogue" : "Loading the catalogue…"}</h3>
-      <p>${failed ? "Check your connection and pick the category again." : isBnfV(state.vertical) ? "Every BNF PLUS stock item: belts, impellers, bearings, seals, filters and more." : "Part numbers for every engine and machine we cover."}</p></div>`;
+      <p>${failed ? "Check your connection and pick the category again." : isDiveV(state.vertical) ? "FKM O-rings in standard scuba sizes." : isBnfV(state.vertical) ? "Every BNF PLUS stock item: belts, impellers, bearings, seals, filters and more." : "Part numbers for every engine and machine we cover."}</p></div>`;
     return;
   }
   if (isCatV(state.vertical) && !state.q.trim()) return renderCatResults();
@@ -872,7 +930,7 @@ function renderResults() {
   const m = state.model ? MODEL_BY_ID[state.model] : null;
   const vu = VERT_BY_ID[state.vertical], bnfV = isBnfV(state.vertical);
   let title = "All parts";
-  if (state.vertical !== "bikes") title = bnfV ? `All ${vu.name.toLowerCase()}` : `${vu.name} · all parts`;
+  if (state.vertical !== "bikes") title = vu.dive ? "FKM O-rings for diving" : bnfV ? `All ${vu.name.toLowerCase()}` : `${vu.name} · all parts`;
   if (m) title = m.title || (bnfV ? `${m.brand} ${m.name} · ${vu.name.toLowerCase()}` : `${m.brand} ${m.name}`);
   else if (state.brand) title = state.vertical === "bikes" ? state.brand : `${state.brand} ${VERT_BY_ID[state.vertical].name.toLowerCase()}`;
   if (state.cat && CAT_BY_ID[state.cat]) title += ` · ${CAT_BY_ID[state.cat].name}`;
@@ -904,11 +962,13 @@ function renderResults() {
 /* An engine we sell for but have no confirmed parts list for: no invented
    numbers, just ask for a price with the serial. */
 function emptyModelHTML(m) {
-  const txt = `Hi, I need parts for a ${eqModelName(m)}. Engine serial number: `;
+  /* what to send: [button / message label, full wording]; engines by default */
+  const [what, serial] = (VERT_BY_ID[m.vertical] && VERT_BY_ID[m.vertical].ask) || ["engine serial", "engine serial number"];
+  const txt = `Hi, I need parts for a ${eqModelName(m)}. ${serial[0].toUpperCase() + serial.slice(1)}: `;
   return `<div class="empty emptymodel" style="grid-column:1/-1">
       <h3>Ask for a price</h3>
-      <p>We have no confirmed part numbers for the ${esc(eqModelName(m))} on the site yet. Send us the engine serial number and the part you need, and we will find the right part and price it.</p>
-      <a class="clearbtn" id="askEngine" href="${esc(waURL(txt))}" target="_blank" rel="noopener">Send the engine serial on WhatsApp</a>
+      <p>We have no confirmed part numbers for the ${esc(eqModelName(m))} on the site yet. Send us the ${esc(serial)} and the part you need, and we will find the right part and price it.</p>
+      <a class="clearbtn" id="askEngine" href="${esc(waURL(txt))}" target="_blank" rel="noopener">Send the ${esc(what)} on WhatsApp</a>
     </div>`;
 }
 
@@ -960,6 +1020,8 @@ function openBnfDetail(p) {
   const eLabel = c && (c.facets.find(([k]) => k === "e") || [])[1];
   const facts = [
     row("size", p.size),
+    row("use", p.use),
+    row("material", p.material),
     ...(c && p.d ? c.dims.map((lab, i) => p.d[i] ? row(lab === "Nominal" ? "bore / shaft" : lab.toLowerCase(), fmtNum(p.d[i]) + " mm") : "") : []),
     row("type", g ? g.title || g.name : p.type ? `${p.type}` : CAT_BY_ID[p.cat] ? CAT_BY_ID[p.cat].name : ""),
     row(eLabel ? eLabel.toLowerCase() : "", p.e),
@@ -987,6 +1049,7 @@ function openBnfDetail(p) {
       <p class="hint" style="margin-top:6px">As printed on the BNF PLUS stock list.</p>
     </div>
     <div class="dsec"><h4>Size &amp; type</h4><div class="altlist">${facts}</div></div>
+    ${isDiveV(p.vertical) ? `<div class="dsec"><p class="hint" style="margin:0">${esc(DIVE_SAFETY)}</p></div>` : ""}
     ${fitSec}
     <div class="dsec"><h4>${p.vertical === "impellers" || p.vertical === "filters" ? "Cross-reference numbers" : "Also sold as"}</h4>${altBlock}</div>
     <div class="dsec">
@@ -1492,7 +1555,8 @@ function applyDeepLink() {
     if (model) {
       /* ?v=impellers&m=<engine> lists the impellers for that engine, not the engine page */
       if (!isBnfV(state.vertical)) state.vertical = model.vertical || "bikes";
-      state.brand = model.brand; state.model = m;
+      /* Diving picks a group directly; there is no make to show. */
+      state.brand = isDiveV(state.vertical) ? null : model.brand; state.model = m;
     } else if (b) state.brand = b;
     render();
   };
@@ -1570,13 +1634,14 @@ document.addEventListener("click", (e) => {
 /* Phones have no "/" shortcut and less room: keep the search hint short. */
 if (matchMedia("(max-width: 640px)").matches) $("#q").placeholder = "Part number, model or what it does…";
 
-/* Typing a query pulls in the equipment catalogue and the belts / impellers
-   (debounced) so a part number like 6CE-WS24A-00, an engine code like KTA19 or
-   a belt size like 8PK1440 is found from any page. */
+/* Typing a query pulls in the equipment catalogue, the belts / impellers and
+   the dive O-rings (debounced) so a part number like 6CE-WS24A-00, an engine
+   code like KTA19, a belt size like 8PK1440 or an O-ring like AS-014 is found
+   from any page. */
 let eqSearchT;
 $("#q").addEventListener("input", (e) => {
   state.q = e.target.value; state.limit = PAGE; renderRail(); renderResults();
-  if (!(EQ.loaded && BN.loaded) && state.q.trim().length >= 2) {
+  if (!(EQ.loaded && BN.loaded && DV.loaded) && state.q.trim().length >= 2) {
     clearTimeout(eqSearchT);
     eqSearchT = setTimeout(() => loadAll().then(() => { renderRail(); renderResults(); }), 250);
   }
