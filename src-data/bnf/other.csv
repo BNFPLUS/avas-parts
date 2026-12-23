@@ -1,0 +1,6 @@
+sku,part_number,suffix,name,brand,category,type,description,size,id_mm,od_mm,width_mm,thread,xref,origin,uom,availability,list
+BGC1751,KM17,,KM17,,Other,,Lock Nut (85 x 110 x 16),85 x 110 x 16,85,110,16,,,,pcs,stock,office
+IMP1080,G1010 Rubber Impeller Pump,,SHERWOOD G1010 Rubber Impeller Pump,SHERWOOD,Other,Impeller,Rubber Impeller Pump,,,,,,"IMP1065, Sherwood G1010 Rubber Impeller Pump",,pcs,indent,office
+PER85310,Permatex 85310 Mechanics Gloves,,Permatex 85310 Mechanics Gloves,PERMATEX,Other,,"Mechanics Gloves, Large, 1 Pair",,,,,,,,pcs,stock,office
+PER85315,Permatex 85315 Mechanics Gloves,,Permatex 85315 Mechanics Gloves,PERMATEX,Other,,"Mechanics Gloves, XL, 1 Pair",,,,,,,,pcs,stock,office
+SAT5012,Starting Motor 0000154897,,YANMAR Starting Motor 0000154897,YANMAR,Other,,Starter Motor for Diesel Engine,,,,,,,,pcs,indent,office

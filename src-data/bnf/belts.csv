@@ -162,7 +162,7 @@ BLT423,,8PK 1200,MITSUSMI 8PK 1200,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,12
 BLT254,,4PK 2420,MITSUSMI 4PK 2420,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,2420 mm · 4 ribs (PK),,,,,,pcs,low
 BLT253,,4PK 2400,MITSUSMI 4PK 2400,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,2400 mm · 4 ribs (PK),,,,,,pcs,low
 BLT424,,8PK 1210,MITSUSMI 8PK 1210,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1210 mm · 8 ribs (PK),,,,,,pcs,low
-BLT335,,6PK 1620,MITSUSMI 6PK 1620,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1620 mm · 6 ribs (PK),,,,,,pcs,low
+BLT335,,6PK 1620,MITSUSMI 6PK 1620,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1620 mm · 6 ribs (PK),,,,,,pcs,indent
 BLT422,,8PK 1180,MITSUSMI 8PK 1180,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1180 mm · 8 ribs (PK),,,,"8PK1180, 8K465",,pcs,low
 BLT333,,6PK 1580,MITSUSMI 6PK 1580,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1580 mm · 6 ribs (PK),,,,"6PK1580, 6K622",,pcs,low
 BLT332,,6PK 1570,MITSUSMI 6PK 1570,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1570 mm · 6 ribs (PK),,,,"6PK1570, 6K618",,pcs,low
@@ -240,7 +240,7 @@ BLT229,,4PK 1880,MITSUSMI 4PK 1880,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,18
 BLT230,,4PK 1890,MITSUSMI 4PK 1890,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1890 mm · 4 ribs (PK),,,,,,pcs,low
 BLT231,,4PK 1900,MITSUSMI 4PK 1900,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1900 mm · 4 ribs (PK),,,,,,pcs,low
 BLT233,,4PK 1920,MITSUSMI 4PK 1920,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1920 mm · 4 ribs (PK),,,,,,pcs,low
-BLT302,,6PK 1210,MITSUSMI 6PK 1210,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1210 mm · 6 ribs (PK),,,,"6PK1210, 6K476",,pcs,low
+BLT302,,6PK 1210,MITSUSMI 6PK 1210,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1210 mm · 6 ribs (PK),,,,"6PK1210, 6K476",,pcs,indent
 BLT303,,6PK 1220,MITSUSMI 6PK 1220,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1220 mm · 6 ribs (PK),,,,,,pcs,low
 BLT304,,6PK 1230,MITSUSMI 6PK 1230,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1230 mm · 6 ribs (PK),,,,,,pcs,stock
 BLT305,,6PK 1250,MITSUSMI 6PK 1250,MITSUSMI,Belt,V-Ribbed Belt,V-Ribbed Belt,,1250 mm · 6 ribs (PK),,,,,,pcs,low
@@ -477,7 +477,7 @@ BLT122,,B48 Classical V-belts,MITSUSMI B48 Classical V-belts,MITSUSMI,Belt,V-Bel
 BLT013,,MPMF1225,MITSUBOSHI MPMF1225,MITSUBOSHI,Belt,Cogged V-Belt,Cogged V-Belt,Raw Edge V-Belt MITSUBOSHI,,,,,,Japan,pcs,low
 BLT123,,B49 Classical V-belts,MITSUSMI B49 Classical V-belts,MITSUSMI,Belt,V-Belt,V-Belt,Classical V-belts Mitsusmi CH,B-section · 49,,,,,,pcs,stock
 BLT032,,3L310,MITSUBOSHI 3L310,MITSUBOSHI,Belt,V-Belt,V-Belt,Standard V-Belt MITSUBOSHI,Timing L · 3,,,,3L310,Japan,pcs,stock
-BLT121,,B47 Classical V-belts,MITSUSMI B47 Classical V-belts,MITSUSMI,Belt,V-Belt,V-Belt,Classical V-belts Mitsusmi CH,B-section · 47,,,,,,pcs,low
+BLT121,,B47 Classical V-belts,MITSUSMI B47 Classical V-belts,MITSUSMI,Belt,V-Belt,V-Belt,Classical V-belts Mitsusmi CH,B-section · 47,,,,,,pcs,indent
 BLT118,,B44 Classical V-belts,MITSUSMI B44 Classical V-belts,MITSUSMI,Belt,V-Belt,V-Belt,Classical V-belts Mitsusmi CH,B-section · 44,,,,,,pcs,indent
 BLT119,,B45 Classical V-belts,MITSUSMI B45 Classical V-belts,MITSUSMI,Belt,V-Belt,V-Belt,Classical V-belts Mitsusmi CH,B-section · 45,,,,,,pcs,indent
 BLT120,,B46 Classical V-belts,MITSUSMI B46 Classical V-belts,MITSUSMI,Belt,V-Belt,V-Belt,Classical V-belts Mitsusmi CH,B-section · 46,,,,,,pcs,stock
@@ -549,3 +549,4 @@ BLT054,,A19 Classical V-belts,MITSUSMI A19 Classical V-belts,MITSUSMI,Belt,V-Bel
 BLT055,,A20 Classical V-belts,MITSUSMI A20 Classical V-belts,MITSUSMI,Belt,V-Belt,V-Belt,Classical V-belts Mitsusmi CH,A-section · 20,,,,,,pcs,stock
 BLT056,,A21 Classical V-belts,MITSUSMI A21 Classical V-belts,MITSUSMI,Belt,V-Belt,V-Belt,Classical V-belts Mitsusmi CH,A-section · 21,,,,,,pcs,stock
 BLT052,,A17 Classical V-belts,MITSUSMI A17 Classical V-belts,MITSUSMI,Belt,V-Belt,V-Belt,Classical V-belts Mitsusmi CH,A-section · 17,,,,,,pcs,stock
+BLT505,,3M258 480mm,MITSUSMI 3M258 480mm,MITSUSMI,Belt,V-Belt,Belt 3M258,,480 mm,,,,3M258,,pcs,indent

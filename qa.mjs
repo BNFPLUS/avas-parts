@@ -82,7 +82,9 @@ ok(!(await page.locator("#diveNote").isVisible()), "the diving safety note is no
 ok(await page.locator('#vertChips [data-vertical="bikes"][aria-pressed="true"]').count() === 1, "category picker shows Bikes selected by default");
 ok((await page.locator("#vertChips [data-vertical]").allTextContents()).join("|") === "Bikes|Cars & vans|Pick-ups, trucks & buses|Electric bikes & three-wheelers|Outboards|Marine diesel|Jet skis|Generators|Pumps & power products|Heavy machinery|Appliances & tools",
    "What are you fixing? lists the 11 vehicle and machine categories: the three Wave 2 groups after Bikes, Appliances & tools after Heavy machinery");
-ok((await page.locator("#prodChips [data-vertical]").allTextContents()).join() === "Belts,Impellers,Diving", "Browse by product lists Belts, Impellers and Diving");
+ok((await page.locator("#prodChips [data-vertical]").allTextContents()).join() ===
+   "Bearings,Oil seals,O-rings & X-rings,Filters,Belts,Mechanical seals,Lubricants & greases,Retaining rings,Impellers,Sealants & adhesives,Tools,Other & accessories,Diving",
+   "Browse by product lists the 12 BNF PLUS categories and Diving");
 ok(await page.locator(".eqcard").count() === 0 && !(await page.locator("#rNote").isVisible()), "no equipment cards or model note on the bike default");
 ok(await page.locator(".card .art, .card .nophoto, .card svg[role=img], .card img").count() === 0, "photoless cards have no image area, icon, drawing or stock image");
 ok(!/No photo yet/i.test(await page.locator("#grid, .grid").first().textContent()), "no 'No photo yet' label on cards");
@@ -336,6 +338,9 @@ for (const v of VERTS) {
   ok(brands > 0 && models > 0 && cards > 0, `${v}: make chips (${brands}), model chips (${models}), cards (${cards})`);
   ok(ask === cards && wrongV === 0, `${v}: every card is ask-for-price and from this category`);
   ok(rail >= 2, `${v}: category rail lists categories (${rail - 1})`);
+  ok(await page.locator("#catWrap .catbtn .k").count() === 0 &&
+     await page.locator("#catWrap .catbtn").evaluateAll(els => els.every(e => !/\d\s*$/.test(e.textContent.trim()))),
+     `${v}: sidebar category buttons show no count numbers`);
 }
 ok(equipReqs.length - reqsBefore === 1, `data-equip.js loaded once, on demand (${equipReqs.length - reqsBefore} request)`);
 
@@ -520,6 +525,9 @@ const apRail = await page.locator("#catWrap .catbtn").evaluateAll(els => els.map
 ok(apRail.length > 0 && apRail.every(c => c.startsWith("a_")) &&
    await page.evaluate((r) => r.every(c => EQ.parts.some(p => p.vertical === "appliances" && p.cat === c)), apRail),
    `appliances category rail lists only appliance categories with parts (${apRail.join(", ")})`);
+ok(await page.locator("#catWrap .catbtn .k").count() === 0 &&
+   await page.locator("#catWrap .catbtn").evaluateAll(els => els.length > 0 && els.every(e => !/\d\s*$/.test(e.textContent.trim()))),
+   "appliances: sidebar category buttons show no count numbers");
 await page.click('#brandChips [data-brand="Daikin"]');
 await page.waitForTimeout(150);
 await page.click('#modelChips [data-model="daikin-ftke-ftkf-split"]');
@@ -751,8 +759,8 @@ console.log("\nBelts");
   await pg.click('[data-vertical="belts"]');
   await pg.waitForSelector(".bnfcard", { timeout: 8000 });
   ok(reqs.join() === "data-bnf.js", `Belts loads only data-bnf.js (${reqs.join(", ")})`);
-  ok(await pg.locator(".card").count() === 550 && (await pg.locator("#rCount").textContent()) === "550 belts", "Belts lists 550 belts");
-  ok(await pg.locator(".card:has(.price .asklab)").count() === 550, "every belt reads Ask for price");
+  ok(await pg.locator(".card").count() === 551 && (await pg.locator("#rCount").textContent()) === "551 belts", "Belts lists 551 belts");
+  ok(await pg.locator(".card:has(.price .asklab)").count() === 551, "every belt reads Ask for price");
   ok(await pg.locator(".card .art, .card img").count() === 0, "belt cards have no photo area");
   ok((await pg.locator("#brandChips").innerText()).split("\n").join("|") === "V-ribbed (PK)|Classical V|Raw edge & cogged|Timing & metric", "Step 1 lists the belt types, ribbed first");
   ok((await pg.locator("#step1Label").textContent()).includes("belt type") && (await pg.locator("#step2Label").textContent()).includes("size"), "step labels talk about belt type and size");
@@ -789,7 +797,8 @@ console.log("\nBelts");
   await pg.waitForTimeout(400);
   ok(await pg.locator(".card").count() === 63 && (await pg.locator("#rCount").textContent()) === "63 impellers", "Impellers lists 63 impellers");
   ok(await pg.locator(".card:has(.price .asklab)").count() === 63 && await pg.locator(".card .art, .card img").count() === 0, "every impeller: Ask for price, no photo");
-  ok(await pg.evaluate(() => !PART_BY_ID.imp1080), "IMP1080 (Sherwood G1010 pump) is not listed");
+  ok(await pg.evaluate(() => !BN.parts.some(p => p.vertical === "impellers" && p.sku === "IMP1080") && PART_BY_ID.imp1080.vertical === "other"),
+     "IMP1080 (Sherwood G1010 pump) is not listed among impellers; it is under Other & accessories");
   const impChips = await pg.locator(".bnfcard", { hasText: "IMP1043" }).locator(".fitchip").allTextContents();
   ok(impChips.join() === "Yanmar 6HYM-WET", `IMP1043 shows its matched engine (${impChips.join(", ")})`);
   await pg.screenshot({ path: path.join(shots, "14-impellers.png") });
@@ -797,6 +806,139 @@ console.log("\nBelts");
   await pg.waitForTimeout(250);
   ok((await pg.locator(".card [data-detail]").evaluateAll(els => els.map(e => PART_BY_ID[e.dataset.detail].sku))).sort().join() === "IMP1036,IMP1037", "Impellers › Cummins lists IMP1036 and IMP1037");
   await pg.close();
+}
+
+/* ================= BNF PLUS catalogue categories ================= */
+console.log("\nBNF PLUS catalogue categories");
+{
+  const pg = await browser.newPage({ viewport: { width: 1360, height: 1000 } });
+  pg.on("pageerror", e => errors.push("pageerror(cat): " + e.message));
+  pg.on("console", m => { if (m.type() === "error") errors.push("console(cat): " + m.text()); });
+  await pg.goto(url);
+  await pg.waitForTimeout(400);
+  const t0 = Date.now();
+  await pg.click('[data-vertical="bearings"]');
+  await pg.waitForSelector(".bnfcard", { timeout: 15000 });
+  const loadMs = Date.now() - t0;
+  ok(loadMs < 5000, `Bearings: data-bnf.js loaded and 60 cards drawn in ${loadMs} ms (file://)`);
+  const rc = async () => (await pg.locator("#rCount").textContent()).trim();
+  const cards = () => pg.locator(".card").count();
+  ok(await rc() === "3,282 bearings · showing 60" && await cards() === 60, `Bearings: 3,282 bearings, 60 cards drawn (${await rc()})`);
+  ok(await pg.locator(".card:has(.price .asklab)").count() === 60 && await pg.locator(".bnfcard .stockline", { hasText: /In stock|Order in/ }).count() === 60,
+     "every bearing card: Ask for price and In stock / Order in");
+  ok(await pg.locator(".card .art, .card img").count() === 0 && !/\b(MVR|USD)\s*\d/.test(await pg.locator("#grid").innerText()), "no photo, no price on bearing cards");
+  ok(!(await pg.locator(".rail").isVisible()) && await pg.locator("#facetRow").isVisible() && await pg.locator("#modelRow").isHidden(), "catalogue page: filter row shown, rail and Step 2 models hidden");
+  ok((await pg.locator("#brandChips [data-ft]").allTextContents()).map(t => t.replace(/\d+$/, "")).slice(0, 4).join("|") === "All types|Deep groove ball|Miniature & ceramic|Angular contact ball",
+     "Step 1 lists the bearing types");
+
+  // Size drill-down: bore 25 → OD 52 → width 15.
+  await pg.selectOption('select[data-fk="d1"]', "25");
+  ok(await rc() === "193 bearings · showing 60" && pg.url().includes("v=bearings&d1=25"), `bore 25 mm: 193 bearings, ?v=bearings&d1=25 (${await rc()})`);
+  const odOpts = await pg.locator('select[data-fk="d2"] option').allTextContents();
+  ok(odOpts.length > 3 && odOpts.some(o => /^52 \(\d+\)$/.test(o)), "OD drop-down now lists only ODs with a 25 mm bore, with counts");
+  await pg.selectOption('select[data-fk="d2"]', "52");
+  await pg.selectOption('select[data-fk="d3"]', "15");
+  const want = await pg.evaluate(() => BN.parts.filter(p => p.vertical === "bearings" && p.d.join() === "25,52,15").length);
+  const sizes = await pg.locator(".bnfcard .sizeline").allTextContents();
+  ok(sizes.length === want && sizes.every(s => s === "25 × 52 × 15 mm"), `bore 25 › OD 52 › width 15: ${want} bearings, all 25 × 52 × 15 mm`);
+  ok((await pg.locator("#rTitle").textContent()) === "Bearings · bore 25 mm · od 52 mm · width 15 mm", "heading names the applied sizes");
+  await pg.click('[data-fe="Sealed (RS, DDU, LLU)"]');
+  ok((await pg.locator(".bnfcard .plate .val").allTextContents()).every(t => /RS|DDU|LLU|NSE|RZ|LU|VV/i.test(t)), "Seal / shield: sealed only");
+  await pg.screenshot({ path: path.join(shots, "20-bearings-drilldown.png") });
+  await pg.click("[data-fclear]");
+  ok(await rc() === "3,282 bearings · showing 60" && !pg.url().includes("d1="), "Clear filters returns all 3,282 bearings");
+
+  // Paging.
+  await pg.click("[data-more]");
+  ok(await cards() === 120 && await rc() === "3,282 bearings · showing 120" && /3,162 left/.test(await pg.locator("[data-more]").textContent()), "Show 60 more: 120 cards, 3,162 left");
+
+  // In-category filter keeps focus while typing.
+  await pg.click('[data-ft="Tapered roller"]');
+  await pg.click("#fq");
+  await pg.keyboard.type("30205");
+  ok(await pg.evaluate(() => document.activeElement && document.activeElement.id === "fq") &&
+     (await pg.locator(".bnfcard .plate .val").allTextContents()).every(t => t.includes("30205")) && await cards() > 0, "typing 30205 filters tapered rollers and keeps the focus in the box");
+
+  // Drawer + cart.
+  const bid = await pg.locator(".card [data-detail]").first().getAttribute("data-detail");
+  await pg.click(`[data-detail="${bid}"]`);
+  await pg.waitForTimeout(300);
+  const dBody = await pg.locator("#detailBody").textContent();
+  ok(/bore/.test(dBody) && /od/.test(dBody) && /BNF PLUS stock no\./.test(dBody) && /Ask for price/.test(dBody) && !/undefined|NaN|\bnull\b/.test(dBody) &&
+     (await outsideLinks(pg, "#detail")).length === 0, "bearing drawer: bore / OD / width, stock no., Ask for price; no outside link");
+  await pg.click("#detailBody [data-add]");
+  await pg.waitForTimeout(200);
+  await pg.click("#detail [data-close]");
+  await pg.click("#cartOpen");
+  await pg.waitForTimeout(250);
+  const cLine = await pg.locator("#cartBody .line").last().textContent();
+  ok(/BNF PLUS stock B/.test(cLine) && /price to confirm/.test(cLine), "bearing cart line: BNF PLUS stock no., price to confirm");
+  await pg.click("#cart [data-close]");
+
+  // Oil seals: search and filter.
+  await pg.click('[data-vertical="oil_seals"]');
+  await pg.waitForSelector(".bnfcard");
+  ok(await rc() === "4,699 seals · showing 60" && await pg.locator("#fq").inputValue() === "", "Oil seals: 4,699 seals (Office + PO 26-03); filters reset");
+  await pg.fill("#fq", "35x72x10");
+  const os = await pg.locator(".bnfcard .sizeline").allTextContents();
+  ok(os.length > 0 && os.every(s => s === "35 × 72 × 10 mm"), `oil seals 35x72x10: ${os.length} seals, all 35 × 72 × 10 mm`);
+  await pg.fill("#fq", "");
+  await pg.selectOption('select[data-fk="d1"]', "35");
+  await pg.click('[data-ft="PU hydraulic (UN)"]');
+  ok((await pg.locator(".bnfcard .eqtag").allTextContents()).every(t => /PU hydraulic/.test(t)) && (await pg.locator(".bnfcard .sizeline").allTextContents()).every(s => s.startsWith("35 × ")),
+     "Oil seals › PU hydraulic › ID 35");
+  await pg.click('[data-ft="PU hydraulic (UN)"]');
+  await pg.selectOption('select[data-fk="b"]', "NOK");
+  ok((await pg.locator(".bnfcard .tier").allTextContents()).every(t => t === "NOK") && await cards() > 0, "brand drop-down: NOK only");
+  await pg.screenshot({ path: path.join(shots, "21-oil-seals-filter.png") });
+
+  // Every category: total, paging, ask for price, stock line.
+  const TOTAL = { bearings: "3,282 bearings", oil_seals: "4,699 seals", o_rings: "1,982 rings", filters: "1,280 filters", mech_seals: "265 seals",
+    lubricants: "86 products", retaining_rings: "83 rings", sealants: "77 products", tools: "9 tools", other: "5 items" };
+  for (const [v, txt] of Object.entries(TOTAL)) {
+    await pg.click(`[data-vertical="${v}"]`);
+    await pg.waitForSelector(".bnfcard");
+    const n = await cards(), c = await rc();
+    const askOk = await pg.locator(".card:has(.price .asklab)").count() === n && await pg.locator(".bnfcard .stockline", { hasText: /In stock|Order in/ }).count() === n;
+    ok(c.startsWith(txt) && n === Math.min(60, parseInt(txt.replace(/,/g, ""))) && askOk, `${v}: ${c}; ${n} cards, all Ask for price + In stock / Order in`);
+  }
+  await pg.click('[data-vertical="o_rings"]');
+  await pg.click('[data-ft="X-rings"]');
+  ok(await rc() === "267 rings · showing 60", "O-rings › X-rings: 267 (PO 26-03)");
+
+  // Deep link and global search.
+  await pg.goto(url + "?v=bearings&t=Tapered%20roller&d1=25");
+  await pg.waitForSelector(".bnfcard");
+  ok((await pg.locator("#rTitle").textContent()) === "Bearings · Tapered roller · bore 25 mm" && await pg.locator('[data-ft="Tapered roller"][aria-pressed="true"]').count() === 1 &&
+     await pg.locator('select[data-fk="d1"]').inputValue() === "25", "deep link ?v=bearings&t=Tapered roller&d1=25 restores the filters");
+  await pg.goto(url);
+  await pg.fill("#q", "35x72x10");
+  await pg.waitForSelector(".bnfcard", { timeout: 8000 });
+  await pg.waitForTimeout(300);
+  ok((await pg.locator(".bnfcard .eqtag").allTextContents()).some(t => /Oil seals/.test(t)), "search 35x72x10 from the Bikes page finds oil seals");
+  await pg.fill("#q", "XRN1064");
+  await pg.waitForTimeout(300);
+  ok((await pg.locator(".card [data-detail]").first().getAttribute("data-detail")) === "xrn1064", "search by an X-ring stock no. puts it first");
+  await pg.fill("#q", "seal");
+  await pg.waitForTimeout(300);
+  ok(await cards() <= 61 && /showing 60/.test(await rc()) && await pg.locator("[data-more]").count() === 1, `a search that reaches thousands of seals is paged (${await rc()})`);
+  await pg.close();
+
+  // Mobile.
+  const mp = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  mp.on("pageerror", e => errors.push("pageerror(cat-m): " + e.message));
+  await mp.goto(url + "?v=o_rings");
+  await mp.waitForSelector(".bnfcard", { timeout: 15000 });
+  const over = await mp.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  ok(over <= 1, `390px O-rings: no horizontal overflow (${over}px)`);
+  const pc = await mp.evaluate(() => { const e = document.querySelector("#prodChips"); return { rows: new Set([...e.children].map(c => c.offsetTop)).size, scroll: e.scrollWidth > e.clientWidth }; });
+  ok(pc.rows === 2 && pc.scroll, "390px: the 12 product chips sit in two rows that scroll sideways");
+  const fqBox = await mp.locator("#fq").boundingBox(), selBox = await mp.locator('select[data-fk="d3"]').boundingBox();
+  ok(fqBox.height >= 44 && selBox.height >= 44 && await mp.locator("#fq").evaluate(e => getComputedStyle(e).fontSize) === "16px", "390px: filter box and drop-downs are thumb-sized, 16px text");
+  await mp.click('[data-fe="FKM (Viton)"]');
+  ok((await mp.locator(".bnfcard .cardname").allTextContents()).every(t => /FKM/.test(t)), "390px: material FKM");
+  await mp.screenshot({ path: path.join(shots, "m390-22-o-rings.png") });
+  await mp.close();
 }
 
 console.log("\nBelt and impeller search from the default page");
@@ -905,13 +1047,14 @@ console.log("\nDive O-ring search from the default page");
     await pg.waitForFunction(() => typeof DV !== "undefined" && DV.loaded, null, { timeout: 8000 }).catch(() => {});
     await pg.waitForTimeout(350);
     const got = await pg.locator(".card [data-detail]").evaluateAll(els => els.map(e => PART_BY_ID[e.dataset.detail].sku || PART_BY_ID[e.dataset.detail].id));
-    const dive = got.filter(s => /^ORN/.test(s));
+    const diveIds = await pg.locator(".card [data-detail]").evaluateAll(els => els.filter(e => PART_BY_ID[e.dataset.detail].vertical === "diving").map(e => PART_BY_ID[e.dataset.detail].sku));
+    const dive = got.filter(s => diveIds.includes(s));
     ok(want.every(w => got.includes(w)) && (!only || dive.sort().join() === [...want].sort().join()),
        `search "${q}" on the Bikes page finds ${want.join(" + ")} (${dive.join(", ")}; ${got.length} result${got.length === 1 ? "" : "s"})`);
   };
   await finds("AS-014", ["ORN2700"], true);
   await finds("AS014", ["ORN2700"], true);
-  await finds("014", ["ORN2700"], true);
+  await finds("as568-014", ["ORN2700"], true);   // bare "014" matches hundreds of catalogue O-rings, paged 60 at a time
   await finds("12.42", ["ORN2700"], true);
   await finds("12.42x1.78", ["ORN2700"], true);
   await finds("ORN2700", ["ORN2700"], true);
@@ -1458,16 +1601,28 @@ console.log("\nSidebar category rail: no count numbers");
   const ids = await pg.$$eval(".vchip", bs => bs.map(b => b.dataset.vertical));
   const bad = [];
   let rows = 0;
+  let catVs = 0;
   for (const v of ids) {
     await pg.click(`.vchip[data-vertical="${v}"]`);
+    /* A BNF PLUS catalogue category (bearings, oil seals, …) hides the rail until
+       someone searches inside it; search its first item's number to bring it up. */
+    await pg.waitForFunction((v) => vertReady(v), v, { timeout: 15000 });
+    if (await pg.evaluate((v) => isCatV(v), v)) {
+      catVs++;
+      ok(await pg.locator("#catWrap .catbtn").count() === 0, `${v}: catalogue category opens with the rail stepped aside`);
+      const term = await pg.evaluate((v) => catItems(v)[0].oem || catItems(v)[0].sku, v);
+      await pg.fill("#q", term);
+    }
     await pg.waitForFunction(() => document.querySelectorAll("#catWrap .catbtn").length > 0, null, { timeout: 8000 });
     await pg.waitForTimeout(150);
     const r = await pg.locator("#catWrap .catbtn").evaluateAll(bs => bs.map(b => ({ t: b.textContent.trim(), spans: b.querySelectorAll("span").length, k: b.querySelectorAll(".k").length })));
     rows += r.length;
     for (const x of r) if (x.k || x.spans !== 1 || /\d+$/.test(x.t)) bad.push(`${v}: "${x.t}"`);
     if (!r.some(x => x.t === "All parts")) bad.push(`${v}: no All parts row`);
+    if (await pg.inputValue("#q")) await pg.fill("#q", "");
   }
   ok(!bad.length && rows > ids.length, `no sidebar category row shows a count, in any of the ${ids.length} categories (${rows} rows)` + (bad.length ? " → " + bad.slice(0, 5).join("; ") : ""));
+  ok(ids.length === 24 && catVs === 10, `the rail check covered all 24 category chips: 11 vehicle/machine (with the 3 Wave 2 groups), the 12 BNF PLUS product categories (10 catalogue + belts and impellers) and Diving (${ids.length}, ${catVs} catalogue)`);
   await pg.click('.vchip[data-vertical="bikes"]');
   await pg.fill("#q", "oil filter");
   await pg.waitForTimeout(800);
@@ -1490,10 +1645,10 @@ console.log("\nZero drops against origin/site (in the browser)");
 {
   const { execFileSync } = await import("child_process");
   let get = null;
-  /* origin/site as it was when this branch was cut (merge-base) */
+  /* current origin/site: everything live must still be on the page */
   try {
-    const base = execFileSync("git", ["merge-base", "HEAD", "origin/site"], { cwd: dir, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
-    console.log(`  comparing with origin/site at the branch point ${base.slice(0, 7)}`);
+    const base = execFileSync("git", ["rev-parse", "origin/site"], { cwd: dir, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+    console.log(`  comparing with origin/site at ${base.slice(0, 7)}`);
     get = (f) => execFileSync("git", ["show", base + ":" + f], { cwd: dir, encoding: "utf8", maxBuffer: 1 << 28 });
   } catch { console.log("  origin/site not available; skipped"); }
   if (get) {
@@ -1504,19 +1659,26 @@ console.log("\nZero drops against origin/site (in the browser)");
     vm.runInContext("globalThis.__O = {EQUIP, BNF, DIVE};", c);
     const parts = [...c.__D.PARTS, ...c.__O.EQUIP.parts, ...c.__O.BNF.parts, ...c.__O.DIVE.parts].map(p => [p.id, p.oem, (p.fits || []).join(), p.tier || "", p.bnf ? p.bnf.sku || p.bnf.designation || "" : ""]);
     const models = [...c.__D.MODELS, ...c.__O.EQUIP.models, ...c.__O.DIVE.groups].map(m => m.id);
+    const cvRows = (c.__O.BNF.cv || []).flatMap(b => b.rows.map(r => [r[0], r[1], b.id]));
     const verts = [...new Set([...c.__O.EQUIP.verticals.map(v => v.id), ...c.__O.BNF.verticals.map(v => v.id), ...c.__O.DIVE.verticals.map(v => v.id)])];
     const pg = await browser.newPage();
     await guard(pg);
     await pg.goto(url);
     await pg.evaluate(() => loadAll());
     await pg.waitForFunction(() => EQ.loaded && BN.loaded && DV.loaded && W2.loaded, null, { timeout: 15000 });
-    const res = await pg.evaluate(({ parts, models, verts }) => ({
+    const res = await pg.evaluate(({ parts, models, verts, cvRows }) => ({
       lostP: parts.filter(([id, oem, fits, tier, tag]) => { const p = PART_BY_ID[id]; return !p || p.oem !== oem || fits.split(",").filter(Boolean).some(f => !p.fits.includes(f)) || (p.tier || "") !== tier ||
         (p.bnf ? p.bnf.sku || p.bnf.designation || "" : "") !== tag; }).map(x => x[0]),
       lostM: models.filter(id => !MODEL_BY_ID[id]),
       lostV: verts.filter(v => !document.querySelector(`.vchip[data-vertical="${v}"]`)),
       w2: [W2.models.length, W2.parts.length],
-    }), { parts, models, verts });
+      /* read each category's own list; as on origin/site, the 12 FKM O-rings that
+         are also dive O-rings (dedupeDive) are listed once, under Diving */
+      lostC: (() => { const have = new Set(cvRows.map(x => x[2]).filter((v, i, a) => a.indexOf(v) === i).flatMap(v => catItems(v).map(p => `${p.sku}|${p.oem}|${p.vertical}`)));
+        const dive = new Set(DV.parts.map(p => p.sku));
+        return cvRows.filter(([sku, oem, v]) => !have.has(`${sku}|${oem}|${v}`) && !(v === "o_rings" && dive.has(sku))).map(x => x[0]); })(),
+    }), { parts, models, verts, cvRows });
+    ok(cvRows.length > 10000 && !res.lostC.length, `every origin/site BNF PLUS catalogue item is on the page in its category (${cvRows.length}; lost ${res.lostC.slice(0, 5).join(", ") || "none"})`);
     ok(!res.lostP.length, `the page still has every origin/site part with its number, fits, verify tier and BNF tag (${parts.length}; lost ${res.lostP.slice(0, 5).join(", ") || "none"})`);
     ok(!res.lostM.length && !res.lostV.length, `every origin/site model (${models.length}) and category chip (${verts.length}) is still on the page`);
     ok(res.w2.join() === "52,206", `plus the 52 Wave 2 models and 206 part lines (${res.w2.join(", ")})`);

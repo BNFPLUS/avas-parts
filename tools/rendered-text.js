@@ -2,8 +2,9 @@
 
    Rendered: part and model names, notes, notices, catalogue labels, cross-
    reference numbers and lookup tables in data.js, data-equip.js, data-bnf.js
-   (belts / impellers, BNF PLUS stock tags), data-dive.js (dive O-rings) and
-   data-wave2.js (Wave 2 vehicles: generations, fits text, what we quote), plus the
+   (belts / impellers, the catalogue categories, BNF PLUS stock tags),
+   data-dive.js (dive O-rings) and data-wave2.js (Wave 2 vehicles:
+   generations, fits text, what we quote), plus the
    UI copy in app.js (string and template literals) and index.html (markup,
    minus <link>/<script src> tags and xmlns). Not rendered, so not scanned:
    source_url, sources, catalogue_url, manual_url, sheesha_url, EQUIP.urls,
@@ -155,6 +156,12 @@ function renderedDomainHits(root = path.join(__dirname, "..")) {
     Object.values(B.xparts).forEach(x => fields(x, `data-bnf.js xparts ${x.id}`, labelRe, hits));
     walk(B.verticals, "data-bnf.js verticals", labelRe, hits);
     walk(B.cats, "data-bnf.js cats", labelRe, hits);
+    /* Catalogue categories: names, types, titles, brands, facet values and every
+       row's text (number, size, cross refs, description) are rendered. */
+    for (const c of B.cv || []) {
+      for (const k of ["name", "unit", "types", "names", "brands", "ev", "dims", "facets"]) walk(c[k], `data-bnf.js cv ${c.id}.${k}`, labelRe, hits);
+      c.rows.forEach(r => walk(r.filter(x => typeof x === "string"), `data-bnf.js cv ${c.id} ${r[0]}`, labelRe, hits));
+    }
   }
   if (V) {
     V.parts.forEach(p => fields(p, `data-dive.js parts ${p.id}`, labelRe, hits));
