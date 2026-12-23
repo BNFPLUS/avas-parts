@@ -64,6 +64,8 @@ const bnfReqs = [];
 page.on("request", r => { if (r.url().includes("data-bnf.js")) bnfReqs.push(r.url()); });
 const diveReqs = [];
 page.on("request", r => { if (r.url().includes("data-dive.js")) diveReqs.push(r.url()); });
+const w2Reqs = [];
+page.on("request", r => { if (r.url().includes("data-wave2.js")) w2Reqs.push(r.url()); });
 
 await page.goto(url);
 await page.waitForTimeout(900);
@@ -75,10 +77,11 @@ ok(total > 100, `catalogue renders (${total} cards)`);
 ok(equipReqs.length === 0, "data-equip.js is not requested on the default bike page");
 ok(bnfReqs.length === 0, "data-bnf.js is not requested on the default bike page");
 ok(diveReqs.length === 0, "data-dive.js is not requested on the default bike page");
+ok(w2Reqs.length === 0, "data-wave2.js is not requested on the default bike page");
 ok(!(await page.locator("#diveNote").isVisible()), "the diving safety note is not shown on the bike default");
 ok(await page.locator('#vertChips [data-vertical="bikes"][aria-pressed="true"]').count() === 1, "category picker shows Bikes selected by default");
-ok((await page.locator("#vertChips [data-vertical]").allTextContents()).join() === "Bikes,Outboards,Marine diesel,Jet skis,Generators,Pumps & power products,Heavy machinery,Appliances & tools",
-   "What are you fixing? lists the 8 vehicle and machine categories only, Appliances & tools after Heavy machinery");
+ok((await page.locator("#vertChips [data-vertical]").allTextContents()).join("|") === "Bikes|Cars & vans|Pick-ups, trucks & buses|Electric bikes & three-wheelers|Outboards|Marine diesel|Jet skis|Generators|Pumps & power products|Heavy machinery|Appliances & tools",
+   "What are you fixing? lists the 11 vehicle and machine categories: the three Wave 2 groups after Bikes, Appliances & tools after Heavy machinery");
 ok((await page.locator("#prodChips [data-vertical]").allTextContents()).join() === "Belts,Impellers,Diving", "Browse by product lists Belts, Impellers and Diving");
 ok(await page.locator(".eqcard").count() === 0 && !(await page.locator("#rNote").isVisible()), "no equipment cards or model note on the bike default");
 ok(await page.locator(".card .art, .card .nophoto, .card svg[role=img], .card img").count() === 0, "photoless cards have no image area, icon, drawing or stock image");
@@ -1243,6 +1246,282 @@ async function fillCheckout(pg, phone, destination = "Hulhumalé", address = "Bl
   await pg.selectOption("#coDestination", destination);
   await pg.fill("#coAddress", address);
   await pg.fill("#coNotes", "Wave 125i 2019");
+}
+
+/* ================= RTI 12438 Wave 2 vehicles ================= */
+console.log("\nRTI 12438 Wave 2: Cars & vans, Pick-ups, trucks & buses, Electric bikes & three-wheelers");
+{
+  const pg = await browser.newPage({ viewport: { width: 1400, height: 1000 } });
+  await guard(pg);
+  const werr = [];
+  pg.on("pageerror", e => werr.push(e.message));
+  pg.on("console", m => { if (m.type() === "error") werr.push(m.text()); });
+  const reqs = [];
+  pg.on("request", r => { if (r.url().includes("data-wave2.js")) reqs.push(r.url()); });
+  const chips = (sel) => pg.locator(`${sel} [data-model], ${sel} [data-gen]`).evaluateAll(els => els.map(e => e.dataset.model || e.dataset.gen));
+  const heads = () => pg.locator("#modelChips .mtype").evaluateAll(els => els.map(e => e.textContent));
+  const w2cards = '.card[data-vert="cars_vans"], .card[data-vert="trucks"], .card[data-vert="electric"]';
+  /* a make chip toggles, so only click it when it is not already picked */
+  const pick = async (b, m) => {
+    if (await pg.locator(`#brandChips [data-brand="${b}"][aria-pressed="true"]`).count() === 0) await pg.click(`#brandChips [data-brand="${b}"]`);
+    await pg.click(`#modelChips [data-model="${m}"]`);
+    await pg.waitForTimeout(150);
+  };
+  const noPrice = async (what) => {
+    const n = await pg.locator(w2cards).count();
+    const ask = await pg.locator(`${w2cards.split(", ").map(s => s + ":has(.price .asklab)").join(", ")}`).count();
+    ok(n === ask && await pg.locator(".card .price .amt").count() === 0 && !/MVR\s*\d/.test(await pg.locator("#grid").textContent()),
+       `${what}: every card is Ask for price, no price shown (${n} cards)`);
+  };
+  await pg.goto(url);
+  await pg.waitForTimeout(300);
+  ok(reqs.length === 0, "data-wave2.js is not loaded until a Wave 2 group or a search needs it");
+
+  /* Cars & vans: make -> model -> generation */
+  await pg.click('#vertChips [data-vertical="cars_vans"]');
+  await pg.waitForSelector("#brandChips [data-brand]", { timeout: 8000 });
+  ok(reqs.length === 1, "Cars & vans loads data-wave2.js once, on demand");
+  ok(await pg.locator('#vertChips [data-vertical="cars_vans"][aria-pressed="true"]').count() === 1, "Cars & vans is pressed under What are you fixing?");
+  ok((await pg.locator("#brandChips [data-brand]").allTextContents()).join() === "Daihatsu,Honda,Mazda,Mitsubishi,Nissan,Suzuki,Toyota", "Step 1 lists the car and van makes A–Z");
+  ok(/Most ambulances here are Hiace or LiteAce \/ TownAce vans/.test(await pg.locator("#lede").textContent()), "the Cars & vans intro says ambulances take the van parts");
+  ok(await pg.locator("#rTitle").textContent() === "Cars & vans · all parts" && await pg.locator(w2cards).count() === 165, "no make picked: all 165 car and van parts");
+  await pg.click('#brandChips [data-brand="Toyota"]');
+  await pg.waitForTimeout(200);
+  ok((await heads()).join("|") === "Cars / jeeps|Vans & ambulances", `Toyota models sit under Cars / jeeps and Vans & ambulances (${(await heads()).join(", ")})`);
+  const tChips = await chips("#modelChips");
+  ok(tChips[0] === "toyota-aqua" && tChips[1] === "toyota-vitz" && tChips.includes("toyota-hiace") && tChips.length === 10, "most registered first: Aqua, then Vitz; 10 Toyota car / van models");
+  ok(await pg.locator('#modelChips [data-model="toyota-vitz"].hotpick').count() === 1 && await pg.locator('#modelChips [data-model="toyota-prius-zvw30"].hotpick').count() === 0,
+     "Vitz (906 registrations) is common here, Prius (60) is not");
+  ok(!(await pg.locator("#genRow").isVisible()), "Step 3 stays hidden until a model is picked");
+  await pg.click('#modelChips [data-model="toyota-vitz"]');
+  await pg.waitForTimeout(200);
+  ok(await pg.locator("#genRow").isVisible() && /generation or chassis code/.test(await pg.locator("#step3Label").textContent()), "Step 3 — pick the generation or chassis code appears");
+  ok((await chips("#genChips")).join() === "toyota-vitz-g1,toyota-vitz-g2,toyota-vitz-g3,toyota-vitz-g4", "Vitz shows its 4 generations / chassis groups");
+  ok(await pg.locator(w2cards).count() === 21 && /NSP130, NHP130, KSP130/.test(await pg.locator("#rNote").textContent()), "Vitz: 21 parts and its chassis codes in the model note");
+  await pg.click('#genChips [data-gen="toyota-vitz-g3"]');
+  await pg.waitForTimeout(200);
+  ok(await pg.locator(w2cards).count() === 5 && await pg.locator("#rTitle").textContent() === "Toyota Vitz / Yaris (XP90 / XP130) · XP130 NCP131 (1.5)", "picking XP130 NCP131 narrows to its 5 parts and names it in the title");
+  ok(await pg.locator(".card .genline").evaluateAll(els => els.every(e => /XP130 NCP131 \(1\.5\)/.test(e.textContent) && /NCP131/.test(e.textContent))), "every card names its generation and the chassis it fits");
+  ok(/[?&]g=toyota-vitz-g3/.test(pg.url()) && /m=toyota-vitz/.test(pg.url()), "the URL keeps the model and generation");
+  ok(await pg.locator('#catWrap .catbtn').count() >= 2, "the rail lists this generation's part types");
+  await noPrice("Vitz NCP131");
+  await pg.click('#genChips [data-gen="toyota-vitz-g3"]');
+  await pg.waitForTimeout(150);
+  ok(await pg.locator(w2cards).count() === 21, "clicking the generation again shows the whole model");
+  await pg.screenshot({ path: path.join(shots, "w2-01-vitz.png") });
+
+  /* verify marks */
+  await pg.click('#brandChips [data-brand="Mazda"]');
+  await pg.click('#modelChips [data-model="mazda-demio-mazda2"]');
+  await pg.waitForTimeout(200);
+  ok(await pg.locator(w2cards).count() === 9 && await pg.locator(".card .unver").count() === 2, "Mazda Demio: 9 parts, the 2 verify parts carry the verify mark");
+  const fil = pg.locator(".card", { hasText: "FIL1309" }).first();
+  ok(/FIL1309 · OSK/.test(await fil.locator(".bnfline").textContent()) && /in stock|order in/.test(await fil.locator(".bnfline").textContent()),
+     "BNF PLUS stock tag shows the SKU, brand and In stock / Order in");
+  ok(!/MVR|price|cost|qty|\b\d+ pcs/i.test(await pg.locator(".card .bnfline").allTextContents().then(t => t.join(" "))), "no price, cost or quantity in any stock tag");
+  await pg.click('#brandChips [data-brand="Daihatsu"]');
+  await pg.click('#modelChips [data-model="daihatsu-mira-es"]');
+  await pg.waitForTimeout(200);
+  ok(await pg.locator(w2cards).count() === 2 && await pg.locator(".card .unver").count() === 2, "verify-only Mira e:S still shows its 2 parts, both marked verify");
+  await pg.locator(".card .moreb").first().click();
+  await pg.waitForTimeout(250);
+  ok(/not yet confirmed against a published catalogue/.test(await pg.locator("#detailBody").textContent()) && /Chassis:/.test(await pg.locator("#detailBody").textContent()),
+     "a verify part's drawer explains the mark and lists the chassis codes");
+  await pg.click("#detail [data-close]");
+  /* bnf_review matches are never tags */
+  for (const [b, m] of [["Nissan", "nissan-note-e12"], ["Nissan", "nissan-serena"], ["Toyota", "toyota-corolla"], ["Toyota", "toyota-noah-voxy"]]) {
+    await pick(b, m);
+    ok(!/FIL2078|FIL1757|FIL1758/.test(await pg.locator("#grid").textContent()), `${m}: no review-only BNF match (FIL2078 / FIL1757 / FIL1758) shown`);
+  }
+  ok(await pg.locator(".card", { hasText: "AY100-NS004" }).locator(".bnfline").count() === 0, "AY100-NS004 has no BNF tag");
+
+  /* add to order: the line says which vehicle and generation */
+  await pick("Toyota", "toyota-hiace");
+  await pg.click('#genChips [data-gen="toyota-hiace-g1"]');
+  await pg.waitForTimeout(150);
+  await pg.locator(".card .addbtn").first().click();
+  await pg.click("#cartOpen");
+  await pg.waitForTimeout(300);
+  ok(/For Toyota Hiace \/ Regius Ace \(H200\) KDH200 \/ KDH205 \(diesel\)/.test(await pg.locator("#cartBody").textContent()) && /price to confirm/.test(await pg.locator("#cartBody").textContent()),
+     "an added Hiace part says which van and generation it is for, price to confirm");
+  await pg.click("#cart [data-close]");
+  await pg.evaluate(() => { state.cart = {}; saveCart(); });
+
+  /* Pick-ups, trucks & buses */
+  await pg.click('#vertChips [data-vertical="trucks"]');
+  await pg.waitForSelector("#brandChips [data-brand]");
+  ok(reqs.length === 1, "switching between Wave 2 groups does not reload data-wave2.js");
+  await pg.click('#brandChips [data-brand="Toyota"]');
+  await pg.waitForTimeout(150);
+  ok((await heads()).join("|") === "Pick-ups|Buses / minibuses" && (await chips("#modelChips")).join() === "toyota-dyna,toyota-coaster", "Toyota: Dyna under Pick-ups, Coaster under Buses / minibuses");
+  await pg.click('#modelChips [data-model="toyota-dyna"]');
+  await pg.waitForTimeout(150);
+  ok((await chips("#genChips")).length === 5 && await pg.locator(w2cards).count() === 19, "Dyna: 5 chassis groups, 19 parts");
+  await pg.click('#brandChips [data-brand="Mazda"]');
+  await pg.waitForTimeout(150);
+  ok(await pg.locator('#modelChips [data-model="mazda-titan"] .cc').textContent() === "ask for price", "Mazda Titan's chip says ask for price, not 0 parts");
+  await pg.click('#modelChips [data-model="mazda-titan"]');
+  await pg.waitForTimeout(200);
+  const titan = await pg.locator("#grid").textContent();
+  ok(/Ask for a price/.test(titan) && /chassis number/.test(titan) && await pg.locator(".askview .asklist li").count() >= 2 && !(await pg.locator("#genRow").isVisible()),
+     "Mazda Titan opens the Ask-for-price view: parts we quote and the chassis number");
+  ok(/^https:\/\/wa\.me\/960\d+\?text=/.test(await pg.locator("#askEngine").getAttribute("href")) && /Mazda%20Titan/.test(await pg.locator("#askEngine").getAttribute("href")), "its WhatsApp button names the Titan");
+
+  /* Electric bikes & three-wheelers */
+  await pg.click('#vertChips [data-vertical="electric"]');
+  await pg.waitForSelector("#brandChips [data-brand]");
+  await pg.waitForTimeout(150);
+  ok(await pg.locator(".askcard").count() === 19 && await pg.locator(".card:not(.askcard)").count() === 0, "Electric: 19 Ask-for-price model cards, no part cards");
+  ok(await pg.locator("#rCount").textContent() === "19 models to quote", "the count reads 19 models to quote");
+  ok(/publish no parts lists/.test(await pg.locator("#lede").textContent()) && /photo of the old part or the frame number/.test(await pg.locator("#lede").textContent()), "the Electric intro asks for the model and a photo or frame number");
+  await noPrice("Electric list");
+  await pg.screenshot({ path: path.join(shots, "w2-02-electric.png") });
+  await pg.click('#brandChips [data-brand="Zhiwalk"]');
+  await pg.waitForTimeout(150);
+  ok((await heads()).join("|") === "Electric two-wheelers|Three-wheelers" && await pg.locator(".askcard").count() === 2, "Zhiwalk: two-wheeler and three-wheeler headings, 2 cards");
+  await pg.locator('.askcard [data-pick="zhiwalk-e2w"]').click();
+  await pg.waitForTimeout(250);
+  const zv = await pg.locator(".askview").textContent();
+  ok(["Brake pads or brake shoes (front and rear)", "Tyres and tubes", "Battery and charger", "Controller / throttle"].every(t => zv.includes(t)), "Zhiwalk Ask-for-price view lists brakes, tyres and tubes, battery and charger, controller");
+  ok(/Send the make, model and a photo of the old part or the frame\/serial number/.test(zv), "and asks for the make, model and a photo of the old part or the frame/serial number");
+  ok(await pg.locator("#rCount").textContent() === "Ask for price", "the header count reads Ask for price, not 0 parts");
+  ok(/Send the photo or frame number on WhatsApp/.test(await pg.locator("#askEngine").textContent()) && /frame%2Fserial%20number/.test(await pg.locator("#askEngine").getAttribute("href")), "WhatsApp button for the photo or frame number");
+  await pg.screenshot({ path: path.join(shots, "w2-03-ask.png") });
+  for (const [b, m, t] of [["Weihai Ceylon", "weihai-ceylon-ims304", "Three-wheelers"], ["Lvtong", "lvtong-buggy", "Buggies / golf carts"], ["Yamaha", "yamaha-golf", "Buggies / golf carts"]]) {
+    await pg.click(`#brandChips [data-brand="${b}"]`);
+    await pg.waitForTimeout(100);
+    const h = await heads();
+    await pg.click(`#modelChips [data-model="${m}"]`);
+    await pg.waitForTimeout(150);
+    ok(h.includes(t) && await pg.locator(".askview .asklist li").count() >= 2 && /photo of the old part/.test(await pg.locator(".askview").textContent()), `${m}: under ${t}, Ask-for-price view with what we quote`);
+  }
+
+  /* search from the default page */
+  const sp = await browser.newPage({ viewport: { width: 1400, height: 1000 } });
+  await guard(sp);
+  sp.on("pageerror", e => werr.push(e.message));
+  await sp.goto(url);
+  await sp.waitForTimeout(300);
+  const search = async (q) => { await sp.fill("#q", q); await sp.waitForTimeout(700); return sp.locator(w2cards).count(); };
+  ok(await search("Hiace") === 12, "search \"Hiace\" from the bike page finds the 12 Hiace parts");
+  ok(await search("AY100-NS004") === 7 && await search("AY100NS004") === 7, "OEM number AY100-NS004 is found with or without the dash (7 lines)");
+  ok(await search("KDH200") === 5, "chassis code KDH200 finds the Hiace diesel parts");
+  ok(await search("FIL2078") === 0, "review-only FIL2078 finds no Wave 2 part");
+  ok(await search("zhiwalk") === 2 && await sp.locator(".askcard").count() === 2, "search \"zhiwalk\" shows its 2 Ask-for-price models");
+  await sp.locator('.askcard [data-pick="zhiwalk-tr11"]').click();
+  await sp.waitForTimeout(300);
+  ok(await sp.locator('#vertChips [data-vertical="electric"][aria-pressed="true"]').count() === 1 && await sp.locator('#modelChips [data-model="zhiwalk-tr11"][aria-pressed="true"]').count() === 1 &&
+     await sp.locator(".askview").count() === 1 && await sp.locator("#q").inputValue() === "", "its card opens the TR11 Ask-for-price view under Electric bikes & three-wheelers");
+  await sp.close();
+
+  /* deep link */
+  await pg.goto(url + "?v=cars_vans&m=toyota-vitz&g=toyota-vitz-g3");
+  await pg.waitForSelector('#genChips [data-gen="toyota-vitz-g3"][aria-pressed="true"]', { timeout: 8000 });
+  ok(await pg.locator(w2cards).count() === 5, "deep link ?v=cars_vans&m=toyota-vitz&g=… opens the NCP131 parts");
+
+  /* mobile */
+  await pg.setViewportSize({ width: 390, height: 844 });
+  await pg.waitForTimeout(200);
+  ok(await pg.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth) <= 1, "no horizontal overflow at 390px on the generation picker");
+  await pg.goto(url + "?v=electric&m=aima-e2w");
+  await pg.waitForSelector(".askview", { timeout: 8000 });
+  ok(await pg.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth) <= 1, "no horizontal overflow at 390px on the Ask-for-price view");
+  await pg.screenshot({ path: path.join(shots, "w2-04-ask-390.png") });
+  await pg.setViewportSize({ width: 1400, height: 1000 });
+
+  /* the single-file bundle carries Wave 2 inline */
+  const dp = await browser.newPage({ viewport: { width: 1400, height: 1000 } });
+  await guard(dp);
+  const dreq = [];
+  dp.on("request", r => { if (/data-[a-z0-9]+\.js/.test(r.url())) dreq.push(r.url()); });
+  dp.on("pageerror", e => werr.push("dist: " + e.message));
+  await dp.goto("file://" + path.join(dir, "dist", "avas-parts.html"));
+  await dp.waitForTimeout(400);
+  await dp.click('#vertChips [data-vertical="trucks"]');
+  await dp.waitForTimeout(200);
+  ok(await dp.locator('.card[data-vert="trucks"]:not(.askcard)').count() === 41 && await dp.locator('.askcard[data-askmodel="mazda-titan"]').count() === 1 && dreq.length === 0,
+     "dist/avas-parts.html: Pick-ups, trucks & buses shows its 41 parts and the Mazda Titan Ask-for-price card, with no extra request");
+  await dp.fill("#q", "NCP131");
+  await dp.waitForTimeout(400);
+  ok(await dp.locator('.card[data-vert="cars_vans"]').count() === 5, "dist: search NCP131 works offline");
+  await dp.close();
+  ok(werr.length === 0, "Wave 2 pages raise no JS errors" + (werr.length ? " → " + werr.join(" | ") : ""));
+  await pg.close();
+}
+
+console.log("\nSidebar category rail: no count numbers");
+{
+  const pg = await browser.newPage({ viewport: { width: 1400, height: 1000 } });
+  await guard(pg);
+  await pg.goto(url);
+  await pg.waitForTimeout(300);
+  const ids = await pg.$$eval(".vchip", bs => bs.map(b => b.dataset.vertical));
+  const bad = [];
+  let rows = 0;
+  for (const v of ids) {
+    await pg.click(`.vchip[data-vertical="${v}"]`);
+    await pg.waitForFunction(() => document.querySelectorAll("#catWrap .catbtn").length > 0, null, { timeout: 8000 });
+    await pg.waitForTimeout(150);
+    const r = await pg.locator("#catWrap .catbtn").evaluateAll(bs => bs.map(b => ({ t: b.textContent.trim(), spans: b.querySelectorAll("span").length, k: b.querySelectorAll(".k").length })));
+    rows += r.length;
+    for (const x of r) if (x.k || x.spans !== 1 || /\d+$/.test(x.t)) bad.push(`${v}: "${x.t}"`);
+    if (!r.some(x => x.t === "All parts")) bad.push(`${v}: no All parts row`);
+  }
+  ok(!bad.length && rows > ids.length, `no sidebar category row shows a count, in any of the ${ids.length} categories (${rows} rows)` + (bad.length ? " → " + bad.slice(0, 5).join("; ") : ""));
+  await pg.click('.vchip[data-vertical="bikes"]');
+  await pg.fill("#q", "oil filter");
+  await pg.waitForTimeout(800);
+  const sr = await pg.locator("#catWrap .catbtn").allTextContents();
+  ok(sr.length > 2 && sr.every(t => !/\d\s*$/.test(t.trim())), `a site-wide search rail lists names only (${sr.length} rows)`);
+  await pg.fill("#q", "");
+  await pg.click('.vchip[data-vertical="outboards"]');
+  await pg.waitForSelector("#catWrap .catbtn");
+  const firstCat = await pg.locator("#catWrap .catbtn[data-cat]:not([data-cat=''])").first();
+  const catId = await firstCat.getAttribute("data-cat");
+  const all = await pg.locator(".card").count();
+  await firstCat.click();
+  await pg.waitForTimeout(200);
+  const some = await pg.locator(".card").count();
+  ok(some > 0 && some < all && await pg.locator(`.card`).evaluateAll((cs) => cs.length) === some, `a category row still filters (${catId}: ${some} of ${all} cards)`);
+  await pg.close();
+}
+
+console.log("\nZero drops against origin/site (in the browser)");
+{
+  const { execFileSync } = await import("child_process");
+  let get = null;
+  /* origin/site as it was when this branch was cut (merge-base) */
+  try {
+    const base = execFileSync("git", ["merge-base", "HEAD", "origin/site"], { cwd: dir, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+    console.log(`  comparing with origin/site at the branch point ${base.slice(0, 7)}`);
+    get = (f) => execFileSync("git", ["show", base + ":" + f], { cwd: dir, encoding: "utf8", maxBuffer: 1 << 28 });
+  } catch { console.log("  origin/site not available; skipped"); }
+  if (get) {
+    const vm = await import("vm");
+    const c = {}; vm.createContext(c);
+    vm.runInContext(get("data.js") + "\n;globalThis.__D = {MODELS, PARTS};", c);
+    for (const f of ["data-equip.js", "data-bnf.js", "data-dive.js"]) vm.runInContext(get(f), c);
+    vm.runInContext("globalThis.__O = {EQUIP, BNF, DIVE};", c);
+    const parts = [...c.__D.PARTS, ...c.__O.EQUIP.parts, ...c.__O.BNF.parts, ...c.__O.DIVE.parts].map(p => [p.id, p.oem, (p.fits || []).join(), p.tier || "", p.bnf ? p.bnf.sku || p.bnf.designation || "" : ""]);
+    const models = [...c.__D.MODELS, ...c.__O.EQUIP.models, ...c.__O.DIVE.groups].map(m => m.id);
+    const verts = [...new Set([...c.__O.EQUIP.verticals.map(v => v.id), ...c.__O.BNF.verticals.map(v => v.id), ...c.__O.DIVE.verticals.map(v => v.id)])];
+    const pg = await browser.newPage();
+    await guard(pg);
+    await pg.goto(url);
+    await pg.evaluate(() => loadAll());
+    await pg.waitForFunction(() => EQ.loaded && BN.loaded && DV.loaded && W2.loaded, null, { timeout: 15000 });
+    const res = await pg.evaluate(({ parts, models, verts }) => ({
+      lostP: parts.filter(([id, oem, fits, tier, tag]) => { const p = PART_BY_ID[id]; return !p || p.oem !== oem || fits.split(",").filter(Boolean).some(f => !p.fits.includes(f)) || (p.tier || "") !== tier ||
+        (p.bnf ? p.bnf.sku || p.bnf.designation || "" : "") !== tag; }).map(x => x[0]),
+      lostM: models.filter(id => !MODEL_BY_ID[id]),
+      lostV: verts.filter(v => !document.querySelector(`.vchip[data-vertical="${v}"]`)),
+      w2: [W2.models.length, W2.parts.length],
+    }), { parts, models, verts });
+    ok(!res.lostP.length, `the page still has every origin/site part with its number, fits, verify tier and BNF tag (${parts.length}; lost ${res.lostP.slice(0, 5).join(", ") || "none"})`);
+    ok(!res.lostM.length && !res.lostV.length, `every origin/site model (${models.length}) and category chip (${verts.length}) is still on the page`);
+    ok(res.w2.join() === "52,206", `plus the 52 Wave 2 models and 206 part lines (${res.w2.join(", ")})`);
+    await pg.close();
+  }
 }
 
 console.log("\nOnline checkout (flag on)");

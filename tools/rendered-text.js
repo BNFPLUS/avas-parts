@@ -2,7 +2,8 @@
 
    Rendered: part and model names, notes, notices, catalogue labels, cross-
    reference numbers and lookup tables in data.js, data-equip.js, data-bnf.js
-   (belts / impellers, BNF PLUS stock tags) and data-dive.js (dive O-rings), plus the
+   (belts / impellers, BNF PLUS stock tags), data-dive.js (dive O-rings) and
+   data-wave2.js (Wave 2 vehicles: generations, fits text, what we quote), plus the
    UI copy in app.js (string and template literals) and index.html (markup,
    minus <link>/<script src> tags and xmlns). Not rendered, so not scanned:
    source_url, sources, catalogue_url, manual_url, sheesha_url, EQUIP.urls,
@@ -27,7 +28,7 @@ const ALLOWED = /^(?:(?:[a-z0-9-]+\.)*avas\.parts|bearing\.wiki|wa\.me|https:\/\
    cats) are rendered whole. */
 const FIELDS = ["name", "note", "notice", "catalogue_name", "catalogue", "engine", "kind",
   "model_number", "aka", "alts", "oem", "years", "size", "unit", "units", "tagline", "hours", "email",
-  "use", "material", "brand", "title"];
+  "use", "material", "brand", "title", "fitText", "machine_type", "chassis"];
 
 function load(root) {
   const ctx = {};
@@ -39,7 +40,9 @@ function load(root) {
   if (fs.existsSync(bnf)) vm.runInContext(fs.readFileSync(bnf, "utf8") + "\n;globalThis.__B = BNF;", ctx);
   const dive = path.join(root, "data-dive.js");
   if (fs.existsSync(dive)) vm.runInContext(fs.readFileSync(dive, "utf8") + "\n;globalThis.__V = DIVE;", ctx);
-  return { D: ctx.__D, E: ctx.__E, B: ctx.__B || null, V: ctx.__V || null };
+  const w2 = path.join(root, "data-wave2.js");
+  if (fs.existsSync(w2)) vm.runInContext(fs.readFileSync(w2, "utf8") + "\n;globalThis.__W = WAVE2;", ctx);
+  return { D: ctx.__D, E: ctx.__E, B: ctx.__B || null, V: ctx.__V || null, W: ctx.__W || null };
 }
 
 /* Second-level labels of every host the internal URL data points at. */
@@ -133,7 +136,7 @@ function uiCopy(root) {
 }
 
 function renderedDomainHits(root = path.join(__dirname, "..")) {
-  const { D, E, B, V } = load(root);
+  const { D, E, B, V, W } = load(root);
   const labels = siteLabels(D, E).map(l => l.replace(/[-.]/g, "[-. ]?"));
   const labelRe = new RegExp(`\\b(?:${labels.join("|")})\\b`, "gi");
   const hits = [];
@@ -158,6 +161,13 @@ function renderedDomainHits(root = path.join(__dirname, "..")) {
     V.groups.forEach(g => walk(g, `data-dive.js groups ${g.id}`, labelRe, hits));
     walk(V.verticals, "data-dive.js verticals", labelRe, hits);
     walk(V.cats, "data-dive.js cats", labelRe, hits);
+  }
+  if (W) {
+    /* Wave 2: names, notes, generations, fits text, what we quote, BNF tags */
+    W.parts.forEach(p => { fields(p, `data-wave2.js parts ${p.id}`, labelRe, hits); if (p.bnf) walk(p.bnf, `data-wave2.js parts ${p.id}.bnf`, labelRe, hits); });
+    W.models.forEach(m => { fields(m, `data-wave2.js models ${m.id}`, labelRe, hits); walk(m.gens || [], `data-wave2.js models ${m.id}.gens`, labelRe, hits); walk(m.ask || {}, `data-wave2.js models ${m.id}.ask`, labelRe, hits); });
+    walk(W.verticals, "data-wave2.js verticals", labelRe, hits);
+    walk(W.cats, "data-wave2.js cats", labelRe, hits);
   }
   /* BNF PLUS stock tags on site parts are rendered too. */
   [...D.PARTS, ...E.parts].forEach(p => { if (p.bnf) walk(p.bnf, `${p.vertical ? "data-equip.js" : "data.js"} ${p.id}.bnf`, labelRe, hits); });

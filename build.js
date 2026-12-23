@@ -29,6 +29,9 @@ try { bnf = read("data-bnf.js"); } catch { console.warn("data-bnf.js missing —
 /* Diving (FKM O-rings, BNF PLUS stock), lazy-loaded the same way. */
 let dive = "";
 try { dive = read("data-dive.js"); } catch { console.warn("data-dive.js missing — run node tools/build-dive.js; bundling without diving"); }
+/* RTI 12438 Wave 2 vehicles (cars, vans, trucks, electric), lazy-loaded the same way. */
+let wave2 = "";
+try { wave2 = read("data-wave2.js"); } catch { console.warn("data-wave2.js missing — run node tools/build-wave2.js; bundling without Wave 2 vehicles"); }
 /* Optional — only exists once import-images.js has been run. */
 let images = "";
 try { images = read("images.js"); } catch { images = "const IMAGES = {};"; }
@@ -57,7 +60,7 @@ html = html
   .replace(/<link href="https:\/\/fonts\.googleapis\.com[^>]*>\s*/g, "")
   .replace(/<link rel="stylesheet" href="styles\.css">/, () => `<style>\n${css}\n</style>`)
   .replace(/<script src="data\.js"><\/script>\s*<script src="images\.js"><\/script>\s*<script src="art\.js"><\/script>\s*<script src="app\.js"><\/script>/,
-           () => `<script>\n${data}\n${equip}\n${bnf}\n${dive}\n${images}\n${art}\n${app}\n</script>`);
+           () => `<script>\n${data}\n${equip}\n${bnf}\n${dive}\n${wave2}\n${images}\n${art}\n${app}\n</script>`);
 
 /* Sanity: nothing external may remain */
 const external = [...html.matchAll(/(?:src|href)="(https?:\/\/[^"]+)"/g)].map(m => m[1]);
@@ -119,6 +122,13 @@ if (dive) {
   const D = new Function(dive + "\nreturn DIVE;")();
   const priced = D.parts.filter(p => p.price !== null || p.askPrice !== true || Object.keys(p).some(k => /price_|cost|bin|rop/i.test(k)));
   if (priced.length) fail("dive O-rings must be price:null + askPrice:true with no price fields: " + priced.slice(0, 5).map(p => p.id).join(", "));
+}
+
+if (wave2) {
+  const W = new Function(wave2 + "\nreturn WAVE2;")();
+  const priced = W.parts.filter(p => p.price !== null || p.askPrice !== true || Object.keys(p).some(k => /price_|cost|bin|rop|evidence|source/i.test(k)));
+  if (priced.length) fail("Wave 2 parts must be price:null + askPrice:true with no price or source fields: " + priced.slice(0, 5).map(p => p.id).join(", "));
+  if (/FIL2078|FIL1757|FIL1758/.test(wave2)) fail("data-wave2.js carries a review-only BNF match (FIL2078 / FIL1757 / FIL1758)");
 }
 
 /* No counter view and no staff data in dist. */

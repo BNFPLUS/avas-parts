@@ -1,0 +1,3825 @@
+{
+ "note": "RTI 12438 Wave 2 vehicle catalogues. Written by node tools/build-wave2.js --import from the research package. Price-free: no BNF PLUS prices, costs or quantities, no evidence or source fields.",
+ "models": [
+  {
+   "id": "nissan-note-e13",
+   "make": "Nissan",
+   "name": "Note / Note Aura (E13)",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 1073,
+   "rti": {
+    "Cars / jeeps": 1073
+   },
+   "chassis": [
+    "E13",
+    "FE13",
+    "SNE13",
+    "FSNE13"
+   ],
+   "note": "The E13 Note is sold in the Maldives mostly as the e-POWER hybrid. Only the cabin filter is confirmed from a published fitment table; oil and air filters for the E13 are ask-for-price until the chassis list is checked.",
+   "generations": [
+    {
+     "name": "E13 e-POWER (2020–)",
+     "chassis": [
+      "E13",
+      "FE13",
+      "SNE13",
+      "FSNE13"
+     ],
+     "parts": [
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "AY684-NS032",
+       "fits": "E13 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mazda-demio-mazda2",
+   "make": "Mazda",
+   "name": "Demio / Mazda2 (DE / DJ)",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 1058,
+   "rti": {
+    "Cars / jeeps": 1058
+   },
+   "chassis": [
+    "DE3FS",
+    "DEJFS",
+    "DE5FS",
+    "DE3AS",
+    "DJ3FS",
+    "DJLFS",
+    "DJLAS",
+    "DJ5FS",
+    "DJ3AS"
+   ],
+   "generations": [
+    {
+     "name": "DE (2007–2014)",
+     "chassis": [
+      "DE3FS",
+      "DEJFS",
+      "DE5FS",
+      "DE3AS"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "B6Y1-14-302A",
+       "fits": "DE3FS, DE5FS, DE3AS",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1309",
+         "brand": "OSK",
+         "pn": "O-8307",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "ZJ01-13-Z40",
+       "fits": "DE3FS, DE5FS, DE3AS",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1066",
+         "brand": "OSK",
+         "pn": "A-8555",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "D651-61-J6X",
+       "fits": "DE standard type",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "drive_belt",
+       "name": "Drive belt",
+       "oem": "ZJ38-15-909C",
+       "fits": "DE (V-belt with water pump & alternator)",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "D0YN-33-28ZB",
+       "fits": "Mazda2 DE export",
+       "verify": true,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "DJ (2014–2019)",
+     "chassis": [
+      "DJ3FS",
+      "DJLFS",
+      "DJLAS",
+      "DJ5FS",
+      "DJ3AS"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "B6Y1-14-302A",
+       "fits": "DJ3FS, DJ3AS (1.3 P3)",
+       "verify": true,
+       "bnf": [
+        {
+         "sku": "FIL1309",
+         "brand": "OSK",
+         "pn": "O-8307",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "PE01-14-302B",
+       "fits": "Mazda2 DJ export (cartridge)",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "P501-13-3A0",
+       "fits": "DJ / Mazda2 DJ",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "D09W-61-J6X",
+       "fits": "DJ standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyota-aqua",
+   "make": "Toyota",
+   "name": "Aqua (NHP10)",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 1041,
+   "rti": {
+    "Cars / jeeps": 1041
+   },
+   "chassis": [
+    "NHP10",
+    "NHP10H"
+   ],
+   "generations": [
+    {
+     "name": "NHP10 (2011–2021)",
+     "chassis": [
+      "NHP10",
+      "NHP10H"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-21060",
+       "fits": "NHP10",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-10003",
+       "fits": "NHP10",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1243",
+         "brand": "OSK",
+         "pn": "O-1636",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01265",
+       "fits": "NHP10",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01272",
+       "fits": "NHP10 (iridium)",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-52320",
+       "fits": "NHP10",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_rear",
+       "name": "Brake pads / shoes, rear",
+       "oem": "04495-52120",
+       "fits": "NHP10 (shoe)",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-52040",
+       "fits": "NHP10",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nissan-note-e12",
+   "make": "Nissan",
+   "name": "Note (E12 / e-POWER HE12)",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 987,
+   "rti": {
+    "Cars / jeeps": 987
+   },
+   "chassis": [
+    "E12",
+    "NE12",
+    "SNE12",
+    "HE12"
+   ],
+   "generations": [
+    {
+     "name": "E12 (2012–2020)",
+     "chassis": [
+      "E12",
+      "NE12",
+      "SNE12"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "AY100-NS004",
+       "fits": "E12, NE12",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "AY684-NS018",
+       "fits": "E12 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "HE12 e-POWER (2016–2020)",
+     "chassis": [
+      "HE12"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "AY100-NS004",
+       "fits": "HE12 HR12DE range extender",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "AY684-NS018",
+       "fits": "E12/HE12 standard type",
+       "verify": true,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyota-vitz",
+   "make": "Toyota",
+   "name": "Vitz / Yaris (XP90 / XP130)",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 906,
+   "rti": {
+    "Cars / jeeps": 905,
+    "Ambulances": 1
+   },
+   "chassis": [
+    "NSP130",
+    "NHP130",
+    "KSP130",
+    "NSP135",
+    "SCP90",
+    "KSP90",
+    "NCP131"
+   ],
+   "generations": [
+    {
+     "name": "XP130 (2010–2020) NSP130 / KSP130 / NSP135",
+     "chassis": [
+      "NSP130",
+      "KSP130",
+      "NSP135"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-21030",
+       "fits": "NSP130",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-23030",
+       "fits": "KSP130",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "04152-40060",
+       "fits": "NSP130, KSP130",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1322",
+         "brand": "OSK",
+         "pn": "O-N1646",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01253",
+       "fits": "NSP130",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01191",
+       "fits": "KSP130",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-52260",
+       "fits": "NSP130, KSP130",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_rear",
+       "name": "Brake pads / shoes, rear",
+       "oem": "04495-52100",
+       "fits": "NSP130, KSP130 (shoe)",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-52040",
+       "fits": "XP130 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "XP130 NHP130 hybrid",
+     "chassis": [
+      "NHP130"
+     ],
+     "parts": [
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-52040",
+       "fits": "NHP130",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "XP130 NCP131 (1.5)",
+     "chassis": [
+      "NCP131"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-21050",
+       "fits": "NCP131",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1612",
+         "brand": "OSK",
+         "pn": "A-1417",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-10003",
+       "fits": "NCP131",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1243",
+         "brand": "OSK",
+         "pn": "O-1636",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01243",
+       "fits": "NCP131",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-52310",
+       "fits": "NCP131",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-52040",
+       "fits": "XP130 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "XP90 (2005–2010) SCP90 / KSP90",
+     "chassis": [
+      "SCP90",
+      "KSP90"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-23030",
+       "fits": "SCP90, KSP90",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-10003",
+       "fits": "SCP90",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1243",
+         "brand": "OSK",
+         "pn": "O-1636",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "04152-40060",
+       "fits": "KSP90",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1322",
+         "brand": "OSK",
+         "pn": "O-N1646",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01233",
+       "fits": "SCP90",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01191",
+       "fits": "KSP90",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-52180",
+       "fits": "SCP90, KSP90",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-52020",
+       "fits": "XP90",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "honda-fit",
+   "make": "Honda",
+   "name": "Fit / Jazz (GE / GP / GK / GR)",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 902,
+   "rti": {
+    "Cars / jeeps": 902
+   },
+   "chassis": [
+    "GP5",
+    "GK3",
+    "GE6",
+    "GR3",
+    "GP1",
+    "GR1"
+   ],
+   "generations": [
+    {
+     "name": "GE / GP1 (2007–2013)",
+     "chassis": [
+      "GE6",
+      "GE7",
+      "GE8",
+      "GE9",
+      "GP1",
+      "GP4"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "15400-RTA-003",
+       "fits": "GE6–GE9",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1656",
+         "brand": "OSK",
+         "pn": "O-62",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17220-RB0-000",
+       "fits": "GE6–GE9",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "12290-RB1-003",
+       "fits": "GE (NGK IZFR6K13)",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "drive_belt",
+       "name": "Drive belt",
+       "oem": "38920-RB0-004",
+       "fits": "GE (compressor belt)",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "80291-TF0-941",
+       "fits": "GE auto air-con",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "80291-TF0-003",
+       "fits": "GE manual air-con",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "GK / GP5 (2013–2020)",
+     "chassis": [
+      "GK3",
+      "GK4",
+      "GK5",
+      "GK6",
+      "GP5",
+      "GP6"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "15400-RTA-004",
+       "fits": "GK3–GK6, GP5",
+       "verify": true,
+       "bnf": [
+        {
+         "sku": "FIL1656",
+         "brand": "OSK",
+         "pn": "O-62",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17220-5R0-008",
+       "fits": "GK, GP5",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "80291-T5A-J01",
+       "fits": "GK, GP5",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "GR / GS (2020–)",
+     "chassis": [
+      "GR1",
+      "GR2",
+      "GR3",
+      "GR4",
+      "GR5",
+      "GR6",
+      "GS4"
+     ],
+     "parts": [
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "80292-TZA-J01",
+       "fits": "GR, GS",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nissan-march",
+   "make": "Nissan",
+   "name": "March / Micra (K12 / K13)",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 586,
+   "rti": {
+    "Cars / jeeps": 586
+   },
+   "chassis": [
+    "K13",
+    "NK13",
+    "AK12"
+   ],
+   "generations": [
+    {
+     "name": "K13 (2010–)",
+     "chassis": [
+      "K13",
+      "NK13"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "AY100-NS004",
+       "fits": "K13, NK13",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "AY120-NS045",
+       "fits": "K13",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "AY684-NS018",
+       "fits": "K13 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "K12 (2002–2010)",
+     "chassis": [
+      "AK12",
+      "BK12",
+      "K12",
+      "YK12"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "AY100-NS005",
+       "fits": "AK12, K12",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1263",
+         "brand": "OSK",
+         "pn": "O-3153",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "AY120-NS032",
+       "fits": "AK12, K12",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1762",
+         "brand": "OSK",
+         "pn": "A-N3757U",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "22401-8H314",
+       "fits": "AK12, K12",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "AY040-NS110",
+       "fits": "K12",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "27891-AX025",
+       "fits": "K12",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suzuki-swift",
+   "make": "Suzuki",
+   "name": "Swift (ZC / ZD)",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 569,
+   "rti": {
+    "Cars / jeeps": 569
+   },
+   "chassis": [
+    "ZC83S",
+    "ZC72S",
+    "ZC53S",
+    "ZC33S"
+   ],
+   "generations": [
+    {
+     "name": "ZC83S / ZC13S / ZC43S / ZC53S (2017–2023)",
+     "chassis": [
+      "ZC83S",
+      "ZC13S",
+      "ZC43S",
+      "ZC53S",
+      "ZD83S",
+      "ZD53S"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "16510-84M00",
+       "fits": "ZC43S, ZC53S, ZC83S",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "13780-81PA0",
+       "fits": "ZC83S",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "95861-81P00",
+       "fits": "ZC13/83, ZC43/53 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "ZC72S (2010–2017)",
+     "chassis": [
+      "ZC72S",
+      "ZD72S"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "13780-71L00",
+       "fits": "ZC72S, ZD72S",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "95861-71L00",
+       "fits": "ZC72, ZD72 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nissan-dayz",
+   "make": "Nissan",
+   "name": "Dayz / Dayz Roox (B21 / B4x)",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 615,
+   "rti": {
+    "Cars / jeeps": 615
+   },
+   "chassis": [
+    "B21W",
+    "B43W",
+    "B44W",
+    "B45W"
+   ],
+   "generations": [
+    {
+     "name": "B21W (2013–2019)",
+     "chassis": [
+      "B21W",
+      "B21A"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "AY100-NS035",
+       "fits": "B21W Dayz, B21A Dayz Roox",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "AY684-NS025-02",
+       "fits": "B21 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "B43W–B48W (2019–)",
+     "chassis": [
+      "B43W",
+      "B44W",
+      "B45W",
+      "B46W",
+      "B47W"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "AY100-NS004",
+       "fits": "B43W–B48W",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "AY684-NS031",
+       "fits": "B43/46 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyota-corolla",
+   "make": "Toyota",
+   "name": "Corolla / Corolla Axio / Fielder",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 353,
+   "rti": {
+    "Cars / jeeps": 352,
+    "Ambulances": 1
+   },
+   "chassis": [
+    "AE91",
+    "AE100",
+    "NZE121",
+    "NZE141",
+    "NZE161"
+   ],
+   "generations": [
+    {
+     "name": "AE91 (late 1980s)",
+     "chassis": [
+      "AE91"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-74020",
+       "fits": "AE91",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1531",
+         "brand": "OSK",
+         "pn": "A-1211",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-03001",
+       "fits": "AE91",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1243",
+         "brand": "OSK",
+         "pn": "O-1636",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "fuel_filter",
+       "name": "Fuel filter",
+       "oem": "23300-19145",
+       "fits": "AE91",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01153",
+       "fits": "AE91",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "timing_belt",
+       "name": "Timing belt",
+       "oem": "13568-15041",
+       "fits": "AE91",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-17070",
+       "fits": "AE91",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "NZE121 Fielder (2000–2006)",
+     "chassis": [
+      "NZE121",
+      "NZE124"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-22020",
+       "fits": "NZE121",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-10003",
+       "fits": "NZE121",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1243",
+         "brand": "OSK",
+         "pn": "O-1636",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01164",
+       "fits": "NZE121",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-12580",
+       "fits": "NZE121",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-12010",
+       "fits": "NZE121 manual air-con",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "NZE141 Axio / Fielder (2006–2012)",
+     "chassis": [
+      "NZE141",
+      "NZE144"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-21050",
+       "fits": "NZE141",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1612",
+         "brand": "OSK",
+         "pn": "A-1417",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-10003",
+       "fits": "NZE141",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1243",
+         "brand": "OSK",
+         "pn": "O-1636",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01247",
+       "fits": "NZE141",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-52260",
+       "fits": "NZE141",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-52020",
+       "fits": "NZE141 manual air-con",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "NZE161 Axio / Fielder (2012–)",
+     "chassis": [
+      "NZE161",
+      "NZE164"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-21050",
+       "fits": "NZE161",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1612",
+         "brand": "OSK",
+         "pn": "A-1417",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-10003",
+       "fits": "NZE161",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1243",
+         "brand": "OSK",
+         "pn": "O-1636",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01243",
+       "fits": "NZE161",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-12640",
+       "fits": "NZE161",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-52040",
+       "fits": "NZE161",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "daihatsu-mira-es",
+   "make": "Daihatsu",
+   "name": "Mira e:S (LA250 / LA350)",
+   "group": "cars",
+   "status": "catalogue_verify",
+   "registrations": 342,
+   "rti": {
+    "Cars / jeeps": 342
+   },
+   "chassis": [
+    "LA250S",
+    "LA350S",
+    "LA300S"
+   ],
+   "note": "Cabin filters for the Mira e:S are dealer options only, so none is listed.",
+   "generations": [
+    {
+     "name": "LA350S / LA360S (2017–)",
+     "chassis": [
+      "LA350S",
+      "LA360S"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-B2090",
+       "fits": "LA350S, LA360S",
+       "verify": true,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "LA300S / LA310S (2011–2017)",
+     "chassis": [
+      "LA300S",
+      "LA310S"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-B2050",
+       "fits": "LA300S, LA310S",
+       "verify": true,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyota-yaris-xp210",
+   "make": "Toyota",
+   "name": "Yaris / Yaris Cross (XP210)",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 292,
+   "rti": {
+    "Cars / jeeps": 292
+   },
+   "chassis": [
+    "MXPH10",
+    "MXPK11",
+    "MXPJ10",
+    "KSP210"
+   ],
+   "generations": [
+    {
+     "name": "XP210 (2020–)",
+     "chassis": [
+      "MXPH10",
+      "MXPK11",
+      "MXPJ10",
+      "KSP210",
+      "MXPA10",
+      "MXPB10"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-10009",
+       "fits": "MXPH10, MXPH15 hybrid",
+       "verify": true,
+       "bnf": [
+        {
+         "sku": "FIL2056",
+         "brand": "OSK",
+         "pn": "O-1900S",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-28020",
+       "fits": "Yaris / Yaris Cross XP210",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "honda-n-one",
+   "make": "Honda",
+   "name": "N-One (JG1 / JG3)",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 231,
+   "rti": {
+    "Cars / jeeps": 231
+   },
+   "chassis": [
+    "JG1",
+    "JG3"
+   ],
+   "generations": [
+    {
+     "name": "JG1 / JG2 (2012–2020)",
+     "chassis": [
+      "JG1",
+      "JG2"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "15400-RTA-004",
+       "fits": "JG1, JG2",
+       "verify": true,
+       "bnf": [
+        {
+         "sku": "FIL1656",
+         "brand": "OSK",
+         "pn": "O-62",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17220-R9G-003",
+       "fits": "JG1, JG2 non-turbo",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "80291-TY0-941",
+       "fits": "JG1/2",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "JG3 / JG4 (2020–)",
+     "chassis": [
+      "JG3",
+      "JG4"
+     ],
+     "parts": [
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "80292-TTA-941",
+       "fits": "JG3/4 (until 2025)",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyota-premio",
+   "make": "Toyota",
+   "name": "Premio / Allion (NZT260) and older Carina / Corona",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 199,
+   "rti": {
+    "Cars / jeeps": 199
+   },
+   "chassis": [
+    "AT170",
+    "AT192",
+    "NZT260"
+   ],
+   "note": "Most registrations in this family are older Carina/Corona AT170 and AT192; no parts page was found for those, so they stay ask-for-price.",
+   "generations": [
+    {
+     "name": "NZT260 Premio / Allion (2007–)",
+     "chassis": [
+      "NZT260"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-21050",
+       "fits": "NZT260",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1612",
+         "brand": "OSK",
+         "pn": "A-1417",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-10003",
+       "fits": "NZT260",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1243",
+         "brand": "OSK",
+         "pn": "O-1636",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01247",
+       "fits": "NZT260",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-02220",
+       "fits": "NZT260",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-52040",
+       "fits": "NZT260",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suzuki-alto",
+   "make": "Suzuki",
+   "name": "Alto (HA25 / HA36)",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 125,
+   "rti": {
+    "Cars / jeeps": 122,
+    "Vans": 3
+   },
+   "chassis": [
+    "HA25S",
+    "HA36S"
+   ],
+   "generations": [
+    {
+     "name": "HA36S (2014–2021)",
+     "chassis": [
+      "HA36S",
+      "HA36V"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "16510-84M00",
+       "fits": "HA36S",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "95860-74P00",
+       "fits": "HA36 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "HA25S (2009–2014)",
+     "chassis": [
+      "HA25S",
+      "HA25V"
+     ],
+     "parts": [
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "95860-58J00",
+       "fits": "HA25 (2009–2013)",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyota-prius-zvw30",
+   "make": "Toyota",
+   "name": "Prius (ZVW30)",
+   "group": "cars",
+   "status": "catalogue",
+   "registrations": 60,
+   "rti": {
+    "Cars / jeeps": 60
+   },
+   "chassis": [
+    "ZVW30"
+   ],
+   "generations": [
+    {
+     "name": "ZVW30 (2009–2015)",
+     "chassis": [
+      "ZVW30"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-37020",
+       "fits": "ZVW30",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "04152-37010",
+       "fits": "ZVW30",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1322",
+         "brand": "OSK",
+         "pn": "O-N1646",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01253",
+       "fits": "ZVW30",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-47060",
+       "fits": "ZVW30",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-30040",
+       "fits": "ZVW30",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suzuki-carry",
+   "make": "Suzuki",
+   "name": "Carry truck (DA16T / DA63T)",
+   "group": "trucks",
+   "status": "catalogue",
+   "registrations": 1024,
+   "rti": {
+    "Pick-ups": 994,
+    "Trucks / lorries": 30
+   },
+   "chassis": [
+    "DA16T",
+    "DA63T",
+    "DC51T"
+   ],
+   "generations": [
+    {
+     "name": "DA16T (2013–)",
+     "chassis": [
+      "DA16T"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "16510-81403",
+       "fits": "DA16T R06A",
+       "verify": true,
+       "bnf": [
+        {
+         "sku": "FIL1243",
+         "brand": "OSK",
+         "pn": "O-1636",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "95860-81A10",
+       "fits": "DA16 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "DA63T (2002–2013)",
+     "chassis": [
+      "DA63T",
+      "DA62T",
+      "DA65T"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "16510-81404",
+       "fits": "DA63T",
+       "verify": true,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyota-dyna",
+   "make": "Toyota",
+   "name": "Dyna / ToyoAce (and Hino Dutro)",
+   "group": "trucks",
+   "status": "catalogue",
+   "registrations": 1494,
+   "rti": {
+    "Pick-ups": 987,
+    "Trucks / lorries": 506,
+    "Vans": 1
+   },
+   "chassis": [
+    "KDY231",
+    "XZC605",
+    "LY212",
+    "TRY230",
+    "XZU605"
+   ],
+   "note": "Hino Dutro shares the XZU/XZC platform with the Dyna; Dutro parts are listed only where the Dyna page applies, otherwise ask-for-price.",
+   "generations": [
+    {
+     "name": "KDY220 / KDY231 (diesel)",
+     "chassis": [
+      "KDY220",
+      "KDY230",
+      "KDY231"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-68030",
+       "fits": "KDY220",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1419",
+         "brand": "OSK",
+         "pn": "A-1304",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-20003",
+       "fits": "KDY220",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1244",
+         "brand": "OSK",
+         "pn": "O-1637",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "timing_belt",
+       "name": "Timing belt",
+       "oem": "13568-39015",
+       "fits": "KDY220",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-25060",
+       "fits": "KDY220",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "TRY220 / TRY230 (petrol)",
+     "chassis": [
+      "TRY230",
+      "TRY220"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-68020",
+       "fits": "TRY230",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1419",
+         "brand": "OSK",
+         "pn": "A-1304",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "04152-38010",
+       "fits": "TRY230",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1566",
+         "brand": "OSK",
+         "pn": "O-N9701",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01191",
+       "fits": "TRY230",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-25040",
+       "fits": "TRY230",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "LY220 / LY230",
+     "chassis": [
+      "LY220",
+      "LY230",
+      "LY212",
+      "LY211",
+      "LY132"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-56050",
+       "fits": "LY220, LY230",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-30002",
+       "fits": "LY220, LY230",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1246",
+         "brand": "OSK",
+         "pn": "O-1640",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "timing_belt",
+       "name": "Timing belt",
+       "oem": "13568-59066",
+       "fits": "LY220, LY230",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-25040",
+       "fits": "LY220, LY230",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "XZU3xx / XZU4xx",
+     "chassis": [
+      "XZU301",
+      "XZU347",
+      "XZU411"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-78020",
+       "fits": "XZU411",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1022",
+         "brand": "OSK",
+         "pn": "A-2604",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "15613-89105",
+       "fits": "XZU301, XZU347, XZU411",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1257",
+         "brand": "OSK",
+         "pn": "O-2209",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-37060",
+       "fits": "XZU301",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "XKC655",
+     "chassis": [
+      "XKC655"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-78080",
+       "fits": "XKC655",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1614",
+         "brand": "OSK",
+         "pn": "A-N1809UF",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "15613-E0080",
+       "fits": "XKC655",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1456",
+         "brand": "OSK",
+         "pn": "O-2179",
+         "stock": "In stock"
+        },
+        {
+         "sku": "FIL1303",
+         "brand": "OSK",
+         "pn": "O-8211",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "fuel_filter",
+       "name": "Fuel filter",
+       "oem": "23390-78221",
+       "fits": "XKC655",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1126",
+         "brand": "OSK",
+         "pn": "F-2230",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-37220",
+       "fits": "XKC655",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "daihatsu-hijet-truck",
+   "make": "Daihatsu",
+   "name": "Hijet Truck (S500P / S510P)",
+   "group": "trucks",
+   "status": "catalogue",
+   "registrations": 336,
+   "rti": {
+    "Pick-ups": 327,
+    "Trucks / lorries": 8,
+    "Vans": 1
+   },
+   "chassis": [
+    "S500P",
+    "S510P",
+    "S201P",
+    "S211P"
+   ],
+   "generations": [
+    {
+     "name": "S500P / S510P (2014–)",
+     "chassis": [
+      "S500P",
+      "S510P"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "15601-B2030",
+       "fits": "S500P, S510P KF",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-B2120",
+       "fits": "S500P, S510P",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "88568-B2060",
+       "fits": "S500/510 (standard on some grades)",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isuzu-elf",
+   "make": "Isuzu",
+   "name": "Elf / N-Series (NJR85 / NKR85 / NHR)",
+   "group": "trucks",
+   "status": "catalogue_verify",
+   "registrations": 691,
+   "rti": {
+    "Trucks / lorries": 421,
+    "Pick-ups": 270
+   },
+   "chassis": [
+    "NJR85A",
+    "NKR85A",
+    "NHR69E",
+    "NHR85A"
+   ],
+   "note": "Isuzu publishes no public parts fiche for these trucks; confirm with the chassis number.",
+   "generations": [
+    {
+     "name": "NJR85 / NKR85 / NHR85 (4JJ1)",
+     "chassis": [
+      "NJR85A",
+      "NKR85A",
+      "NHR85A",
+      "NPR85A"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "8-98018-858-0",
+       "fits": "4JJ1 engine (NJR85, NKR85, NHR85)",
+       "verify": true,
+       "bnf": [
+        {
+         "sku": "FIL1478",
+         "brand": "OSK",
+         "pn": "O-N6774",
+         "stock": "In stock"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mitsubishi-canter",
+   "make": "Mitsubishi Fuso",
+   "name": "Canter (FBA / FE / FB)",
+   "group": "trucks",
+   "status": "catalogue_verify",
+   "registrations": 516,
+   "rti": {
+    "Trucks / lorries": 306,
+    "Pick-ups": 210
+   },
+   "chassis": [
+    "FBA20",
+    "FBA00",
+    "FEA50",
+    "FEB50"
+   ],
+   "generations": [
+    {
+     "name": "FBA20 (2010–)",
+     "chassis": [
+      "FBA20"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "QC000001",
+       "fits": "FBA20",
+       "verify": true,
+       "bnf": [
+        {
+         "sku": "FIL1555",
+         "brand": "OSK",
+         "pn": "O-N7101E",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "ML242293",
+       "fits": "FBA20 (2010.10–)",
+       "verify": true,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nissan-atlas",
+   "make": "Nissan",
+   "name": "Atlas / Atlas F24",
+   "group": "trucks",
+   "status": "catalogue",
+   "registrations": 200,
+   "rti": {
+    "Pick-ups": 176,
+    "Trucks / lorries": 23,
+    "Vans": 1
+   },
+   "chassis": [
+    "SZ2F24",
+    "SQ2F24",
+    "SZ1F24"
+   ],
+   "generations": [
+    {
+     "name": "F24 (SZ2F24, ZD30 diesel)",
+     "chassis": [
+      "SZ2F24",
+      "SQ2F24",
+      "SZ1F24"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "AY120-NS052",
+       "fits": "SZ2F24",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "AY110-NS002",
+       "fits": "SZ2F24",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1901",
+         "brand": "OSK",
+         "pn": "O-N3158",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "AY040-NS135",
+       "fits": "SZ2F24",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "F23 (H4F23 petrol)",
+     "chassis": [
+      "H4F23"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "AY120-NS014",
+       "fits": "H4F23",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1044",
+         "brand": "OSK",
+         "pn": "A-5621",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "AY100-NS006",
+       "fits": "H4F23",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "AY040-NS077",
+       "fits": "H4F23",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mazda-titan",
+   "make": "Mazda",
+   "name": "Titan (LHR / LJR / WH / WG)",
+   "group": "trucks",
+   "status": "ask_for_price",
+   "registrations": 296,
+   "rti": {
+    "Trucks / lorries": 181,
+    "Pick-ups": 113,
+    "Buses / minibuses": 2
+   },
+   "chassis": [
+    "LHR85A",
+    "LJR85A"
+   ],
+   "note": "Later Titan trucks are Isuzu Elf based; no public parts fiche found. Ask for price with the chassis number.",
+   "consumables": [
+    "Oil, fuel and air filters",
+    "Brake shoes or pads",
+    "Fan and drive belts"
+   ],
+   "ask": "Send the make, model and chassis number (for example LHR85A), or a photo of the old part.",
+   "generations": []
+  },
+  {
+   "id": "toyota-liteace-cr",
+   "make": "Toyota",
+   "name": "LiteAce / TownAce (CR / KR)",
+   "group": "vans",
+   "status": "catalogue",
+   "registrations": 438,
+   "rti": {
+    "Vans": 294,
+    "Ambulances": 139,
+    "Pick-ups": 3,
+    "Buses / minibuses": 1,
+    "Trucks / lorries": 1
+   },
+   "chassis": [
+    "CR42V",
+    "CR52V",
+    "KR42V",
+    "CR41V"
+   ],
+   "generations": [
+    {
+     "name": "CR42V / CR52V (diesel)",
+     "chassis": [
+      "CR42V",
+      "CR52V",
+      "CR41V"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-55020",
+       "fits": "CR42V, CR52V",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-30003",
+       "fits": "CR42V, CR52V",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1772",
+         "brand": "OSK",
+         "pn": "O-1642",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "timing_belt",
+       "name": "Timing belt",
+       "oem": "13568-69066",
+       "fits": "CR42V, CR52V",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-28420",
+       "fits": "CR42V",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-28360",
+       "fits": "CR52V",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "KR42V (petrol)",
+     "chassis": [
+      "KR42V"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-35020",
+       "fits": "KR42V",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL2250",
+         "brand": "OSK",
+         "pn": "A-1377",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-10002",
+       "fits": "KR42V",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "fuel_filter",
+       "name": "Fuel filter",
+       "oem": "23030-79035",
+       "fits": "KR42V",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01091",
+       "fits": "KR42V",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-28420",
+       "fits": "KR42V",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suzuki-every",
+   "make": "Suzuki",
+   "name": "Every van (DA17V / DA64V)",
+   "group": "vans",
+   "status": "catalogue",
+   "registrations": 370,
+   "rti": {
+    "Vans": 364,
+    "Cars / jeeps": 6
+   },
+   "chassis": [
+    "DA17V",
+    "DA64V",
+    "DR17V"
+   ],
+   "note": "NV100 Clipper DR17V is the Nissan-badged Every.",
+   "generations": [
+    {
+     "name": "DA17V (2015–)",
+     "chassis": [
+      "DA17V",
+      "DA17W",
+      "DR17V"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "16510-84M00",
+       "fits": "DA17V",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "13780-64P00",
+       "fits": "DA17V, DA17W",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "95861-64P00",
+       "fits": "DA17 (2015–2022) standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "DA64V (2005–2015)",
+     "chassis": [
+      "DA64V",
+      "DA64W",
+      "DR64V"
+     ],
+     "parts": [
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "95861-68H00",
+       "fits": "DA64 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "daihatsu-hijet-cargo",
+   "make": "Daihatsu",
+   "name": "Hijet Cargo (S321V / S331V)",
+   "group": "vans",
+   "status": "catalogue_verify",
+   "registrations": 190,
+   "rti": {
+    "Vans": 190
+   },
+   "chassis": [
+    "S321V",
+    "S331V"
+   ],
+   "generations": [
+    {
+     "name": "S321V / S331V (2007–2021)",
+     "chassis": [
+      "S321V",
+      "S331V"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "15601-B2030",
+       "fits": "S321V",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-B5010",
+       "fits": "S321V, S331V",
+       "verify": true,
+       "bnf": []
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-B5020",
+       "fits": "S321V, S331V (alternate)",
+       "verify": true,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyota-hiace",
+   "make": "Toyota",
+   "name": "Hiace / Regius Ace (H200)",
+   "group": "vans",
+   "status": "catalogue",
+   "registrations": 353,
+   "rti": {
+    "Vans": 177,
+    "Ambulances": 169,
+    "Buses / minibuses": 7
+   },
+   "chassis": [
+    "TRH200V",
+    "KDH200R",
+    "TRH201L",
+    "TRH221L"
+   ],
+   "note": "Hiace ambulances use the same H200 service parts; confirm the chassis code (TRH2xx / KDH2xx / LH2xx).",
+   "generations": [
+    {
+     "name": "KDH200 / KDH205 (diesel)",
+     "chassis": [
+      "KDH200R",
+      "KDH200L",
+      "KDH201V",
+      "KDH205V"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-67040",
+       "fits": "KDH200V, KDH205V",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-20003",
+       "fits": "KDH200V, KDH205V",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1244",
+         "brand": "OSK",
+         "pn": "O-1637",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "fuel_filter",
+       "name": "Fuel filter",
+       "oem": "23390-0L010",
+       "fits": "KDH200V, KDH205V",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1180",
+         "brand": "OSK",
+         "pn": "F-MF197S",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "timing_belt",
+       "name": "Timing belt",
+       "oem": "13568-39015",
+       "fits": "KDH200V",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-26420",
+       "fits": "KDH200V",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "TRH200 / TRH211 / TRH221 (petrol)",
+     "chassis": [
+      "TRH200V",
+      "TRH201L",
+      "TRH221L",
+      "TRH211K"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-54110",
+       "fits": "TRH211K",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1010",
+         "brand": "OSK",
+         "pn": "A-1376",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "04152-38010",
+       "fits": "TRH211K",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1566",
+         "brand": "OSK",
+         "pn": "O-N9701",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01191",
+       "fits": "TRH211K, TRH112V",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-26420",
+       "fits": "TRH211K",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "TRH112V (H100 petrol)",
+     "chassis": [
+      "TRH112V"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-54100",
+       "fits": "TRH112V",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1007",
+         "brand": "OSK",
+         "pn": "A-1222S",
+         "stock": "In stock"
+        },
+        {
+         "sku": "FIL1010",
+         "brand": "OSK",
+         "pn": "A-1376",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-20003",
+       "fits": "TRH112V",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1244",
+         "brand": "OSK",
+         "pn": "O-1637",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "fuel_filter",
+       "name": "Fuel filter",
+       "oem": "23030-75010",
+       "fits": "TRH112V",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyota-townace-s402",
+   "make": "Toyota",
+   "name": "TownAce / LiteAce (S402 / S412)",
+   "group": "vans",
+   "status": "catalogue",
+   "registrations": 198,
+   "rti": {
+    "Vans": 130,
+    "Pick-ups": 45,
+    "Ambulances": 20,
+    "Cars / jeeps": 3
+   },
+   "chassis": [
+    "S402M",
+    "S402U",
+    "S412M"
+   ],
+   "note": "The S402/S412 is built by Daihatsu (Gran Max platform); only the cabin filter is confirmed.",
+   "generations": [
+    {
+     "name": "S402 / S412 (2008–)",
+     "chassis": [
+      "S402M",
+      "S402U",
+      "S403M",
+      "S412M"
+     ],
+     "parts": [
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "88568-B2021",
+       "fits": "S402–S413",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "88568-B2020",
+       "fits": "S402–S413 (alternate)",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nissan-serena",
+   "make": "Nissan",
+   "name": "Serena (C25 / C26 / C27)",
+   "group": "vans",
+   "status": "catalogue",
+   "registrations": 172,
+   "rti": {
+    "Vans": 143,
+    "Cars / jeeps": 29
+   },
+   "chassis": [
+    "HFC27",
+    "GFC27",
+    "C25",
+    "C26"
+   ],
+   "generations": [
+    {
+     "name": "C25 (2005–2010)",
+     "chassis": [
+      "C25",
+      "CC25",
+      "CNC25"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "AY120-NS001",
+       "fits": "C25 MR20DE",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "AY100-NS004",
+       "fits": "C25",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "AY684-NS009",
+       "fits": "C25",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "C26 / C27 (2010–2022)",
+     "chassis": [
+      "C26",
+      "HC26",
+      "HFC26",
+      "GFC27",
+      "HFC27",
+      "GC27"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "AY100-NS004",
+       "fits": "C26, C27",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "AY684-NS009",
+       "fits": "C26, C27 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nissan-nv200",
+   "make": "Nissan",
+   "name": "NV200 Vanette (VM20)",
+   "group": "vans",
+   "status": "catalogue",
+   "registrations": 135,
+   "rti": {
+    "Vans": 133,
+    "Cars / jeeps": 2
+   },
+   "chassis": [
+    "VM20"
+   ],
+   "generations": [
+    {
+     "name": "VM20 (2009–)",
+     "chassis": [
+      "VM20",
+      "M20"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "AY100-NS004",
+       "fits": "VM20, M20",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "AY120-NS045",
+       "fits": "VM20, M20",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "AY684-NS008",
+       "fits": "M20 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyota-noah-voxy",
+   "make": "Toyota",
+   "name": "Noah / Voxy (60 / 70 / 80)",
+   "group": "vans",
+   "status": "catalogue",
+   "registrations": 117,
+   "rti": {
+    "Vans": 102,
+    "Cars / jeeps": 14,
+    "Ambulances": 1
+   },
+   "chassis": [
+    "ZRR80G",
+    "ZRR70W",
+    "ZRR70G"
+   ],
+   "generations": [
+    {
+     "name": "ZRR70 (2007–2014)",
+     "chassis": [
+      "ZRR70W",
+      "ZRR70G",
+      "ZRR75W",
+      "ZRR75G"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-21050",
+       "fits": "ZRR70W, ZRR70G",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1612",
+         "brand": "OSK",
+         "pn": "A-1417",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "04152-37010",
+       "fits": "ZRR70W, ZRR70G",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1322",
+         "brand": "OSK",
+         "pn": "O-N1646",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01253",
+       "fits": "ZRR70",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-42160",
+       "fits": "ZRR70",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-30040",
+       "fits": "ZRR70/75",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "AZR60 (2001–2007)",
+     "chassis": [
+      "AZR60G",
+      "AZR65G"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-22020",
+       "fits": "AZR60G",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-10004",
+       "fits": "AZR60G",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL2201",
+         "brand": "OSK",
+         "pn": "O-1639",
+         "stock": "Order in"
+        }
+       ]
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "90919-01221",
+       "fits": "AZR60G",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-28010",
+       "fits": "AZR60/65",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "ZRR80 (2014–2022)",
+     "chassis": [
+      "ZRR80G",
+      "ZRR80W",
+      "ZRR85G"
+     ],
+     "parts": [
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "87139-28020",
+       "fits": "ZRR80/85 standard type",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mitsubishi-minicab",
+   "make": "Mitsubishi",
+   "name": "Minicab van / truck (U61 / U62)",
+   "group": "vans",
+   "status": "catalogue",
+   "registrations": 103,
+   "rti": {
+    "Vans": 57,
+    "Pick-ups": 46
+   },
+   "chassis": [
+    "U61V",
+    "U61T",
+    "U62T"
+   ],
+   "generations": [
+    {
+     "name": "U61V / U62T (1999–2014)",
+     "chassis": [
+      "U61V",
+      "U61T",
+      "U62T",
+      "U62V"
+     ],
+     "parts": [
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "MD134953",
+       "fits": "U61V, U62T",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "MR316495",
+       "fits": "U61V, U62T",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "spark_plug",
+       "name": "Spark plug",
+       "oem": "MD358200",
+       "fits": "U61V, U62T",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "MR493173",
+       "fits": "U61V, U62T",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "cabin_filter",
+       "name": "Cabin filter (clean air filter)",
+       "oem": "MN157891",
+       "fits": "U62T",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyota-coaster",
+   "make": "Toyota",
+   "name": "Coaster (bus)",
+   "group": "buses",
+   "status": "catalogue",
+   "registrations": 50,
+   "rti": {
+    "Buses / minibuses": 41,
+    "Pick-ups": 5,
+    "Ambulances": 4
+   },
+   "chassis": [
+    "HZB50",
+    "XZB50",
+    "BB"
+   ],
+   "generations": [
+    {
+     "name": "HZB50 (1HZ diesel)",
+     "chassis": [
+      "HZB50"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-68020",
+       "fits": "HZB50",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1419",
+         "brand": "OSK",
+         "pn": "A-1304",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "90915-30002",
+       "fits": "HZB50",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1246",
+         "brand": "OSK",
+         "pn": "O-1640",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "timing_belt",
+       "name": "Timing belt",
+       "oem": "13568-19195",
+       "fits": "HZB50",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-36030",
+       "fits": "HZB50",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    },
+    {
+     "name": "XZB50 (N04C diesel)",
+     "chassis": [
+      "XZB50"
+     ],
+     "parts": [
+      {
+       "type": "air_filter",
+       "name": "Air filter",
+       "oem": "17801-58030",
+       "fits": "XZB50",
+       "verify": false,
+       "bnf": []
+      },
+      {
+       "type": "oil_filter",
+       "name": "Oil filter",
+       "oem": "15613-78020",
+       "fits": "XZB50",
+       "verify": false,
+       "bnf": [
+        {
+         "sku": "FIL1456",
+         "brand": "OSK",
+         "pn": "O-2179",
+         "stock": "In stock"
+        }
+       ]
+      },
+      {
+       "type": "brake_pads_front",
+       "name": "Brake pads, front",
+       "oem": "04465-36080",
+       "fits": "XZB50",
+       "verify": false,
+       "bnf": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zhiwalk-e2w",
+   "make": "Zhiwalk",
+   "name": "electric two-wheeler (ZJ1 / Z31 / Z2)",
+   "group": "e2w",
+   "status": "ask_for_price",
+   "registrations": 2332,
+   "rti": {
+    "Electric two-wheelers": 2321,
+    "Three-wheelers": 5,
+    "Buggies / golf carts": 4,
+    "Cars / jeeps": 1,
+    "Trucks / lorries": 1
+   },
+   "model_codes": [
+    "ZJ1",
+    "Z31",
+    "Z2",
+    "Z7",
+    "ZXL",
+    "Z8"
+   ],
+   "consumables": [
+    "Brake pads or brake shoes (front and rear)",
+    "Tyres and tubes",
+    "Drive belt (belt-drive models)",
+    "Battery and charger",
+    "Controller / throttle"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "aima-e2w",
+   "make": "Aima",
+   "name": "electric two-wheeler",
+   "group": "e2w",
+   "status": "ask_for_price",
+   "registrations": 1087,
+   "rti": {
+    "Electric two-wheelers": 1078,
+    "Three-wheelers": 9
+   },
+   "model_codes": [
+    "TDR2012Z",
+    "AM-MALAN",
+    "MALANT300",
+    "TIGERS5",
+    "MALAN",
+    "A526"
+   ],
+   "consumables": [
+    "Brake pads or brake shoes",
+    "Tyres and tubes",
+    "Battery and charger",
+    "Controller / throttle"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "eoncell-e2w",
+   "make": "Eoncell",
+   "name": "electric two-wheeler (J6 / Lady / M6)",
+   "group": "e2w",
+   "status": "ask_for_price",
+   "registrations": 627,
+   "rti": {
+    "Electric two-wheelers": 625,
+    "Buggies / golf carts": 1,
+    "Three-wheelers": 1
+   },
+   "model_codes": [
+    "J6",
+    "LADY",
+    "M6",
+    "B02-10INCH",
+    "X9",
+    "TTX-12INCH"
+   ],
+   "consumables": [
+    "Brake pads or brake shoes",
+    "Tyres and tubes",
+    "Battery and charger"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "sanya-e2w",
+   "make": "Sanya",
+   "name": "electric two-wheeler",
+   "group": "e2w",
+   "status": "ask_for_price",
+   "registrations": 229,
+   "rti": {
+    "Electric two-wheelers": 229
+   },
+   "model_codes": [
+    "SY8-XLY72",
+    "SY8-XL72",
+    "SY8-UV60",
+    "SY12-XW72",
+    "SY10-RJ72",
+    "SY8-YC72"
+   ],
+   "consumables": [
+    "Brake pads or brake shoes",
+    "Tyres and tubes",
+    "Battery and charger"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "luyuan-e2w",
+   "make": "Luyuan",
+   "name": "electric two-wheeler",
+   "group": "e2w",
+   "status": "ask_for_price",
+   "registrations": 181,
+   "rti": {
+    "Electric two-wheelers": 181
+   },
+   "model_codes": [
+    "MKK",
+    "S30",
+    "MYY",
+    "MS31",
+    "S70",
+    "MB5LEAD"
+   ],
+   "consumables": [
+    "Brake pads or brake shoes",
+    "Tyres and tubes",
+    "Battery and charger"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "sunra-e2w",
+   "make": "Sunra",
+   "name": "electric scooter (Grace / Crystal)",
+   "group": "e2w",
+   "status": "ask_for_price",
+   "registrations": 163,
+   "rti": {
+    "Electric two-wheelers": 151,
+    "Three-wheelers": 12
+   },
+   "model_codes": [
+    "GRACE",
+    "CRYSTAL-2",
+    "KINGKONG",
+    "KINGKONK",
+    "SUNRA"
+   ],
+   "consumables": [
+    "Brake pads or brake shoes",
+    "Tyres and tubes",
+    "Battery and charger"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "apple-tdr-e2w",
+   "make": "Apple (TDR)",
+   "name": "electric two-wheeler",
+   "group": "e2w",
+   "status": "ask_for_price",
+   "registrations": 114,
+   "rti": {
+    "Electric two-wheelers": 114
+   },
+   "model_codes": [
+    "TDR-22",
+    "TDR-30",
+    "TDR-27",
+    "TDR-29",
+    "TDR-28",
+    "TDR-26"
+   ],
+   "consumables": [
+    "Brake pads or brake shoes",
+    "Tyres and tubes",
+    "Battery and charger"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "dynamic-horse-e2w",
+   "make": "Dynamic Horse",
+   "name": "electric two-wheeler",
+   "group": "e2w",
+   "status": "ask_for_price",
+   "registrations": 102,
+   "rti": {
+    "Electric two-wheelers": 102
+   },
+   "model_codes": [
+    "BR200509224",
+    "H8"
+   ],
+   "consumables": [
+    "Brake pads or brake shoes",
+    "Tyres and tubes",
+    "Battery and charger"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "weihai-ceylon-ims304",
+   "make": "Weihai Ceylon",
+   "name": "IM-S304 electric three-wheeler",
+   "group": "3w",
+   "status": "ask_for_price",
+   "registrations": 1091,
+   "rti": {
+    "Three-wheelers": 1052,
+    "Electric two-wheelers": 32,
+    "Trucks / lorries": 7
+   },
+   "model_codes": [
+    "IM-S304",
+    "IM1.5-S304",
+    "IM1.5S304",
+    "IM-1.5S304",
+    "LL-V04"
+   ],
+   "consumables": [
+    "Brake shoes or pads",
+    "Tyres and tubes",
+    "Rear axle / differential oil",
+    "Battery pack and charger",
+    "Controller"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "longqi-lqsk",
+   "make": "Longqi",
+   "name": "LQSK electric cargo three-wheeler",
+   "group": "3w",
+   "status": "ask_for_price",
+   "registrations": 856,
+   "rti": {
+    "Three-wheelers": 830,
+    "Electric two-wheelers": 22,
+    "Trucks / lorries": 4
+   },
+   "model_codes": [
+    "LQSK",
+    "AMT500DQZ"
+   ],
+   "consumables": [
+    "Brake shoes",
+    "Tyres and tubes",
+    "Rear axle oil",
+    "Battery pack and charger",
+    "Controller"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "kavaki-kv150zh",
+   "make": "Kavaki",
+   "name": "KV150ZH cargo three-wheeler",
+   "group": "3w",
+   "status": "ask_for_price",
+   "registrations": 702,
+   "rti": {
+    "Three-wheelers": 593,
+    "Trucks / lorries": 95,
+    "Electric two-wheelers": 12,
+    "Buggies / golf carts": 2
+   },
+   "model_codes": [
+    "KV150ZH-XJG",
+    "KV-XJG",
+    "KV180ZH-XJG",
+    "KV160-A",
+    "KV150-XJG",
+    "KV150ZHXJG"
+   ],
+   "consumables": [
+    "Brake shoes",
+    "Tyres and tubes",
+    "Rear axle oil",
+    "Battery pack and charger (electric versions)"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "zhiwalk-tr11",
+   "make": "Zhiwalk",
+   "name": "TR11 electric three-wheeler",
+   "group": "3w",
+   "status": "ask_for_price",
+   "registrations": 487,
+   "rti": {
+    "Three-wheelers": 481,
+    "Trucks / lorries": 6
+   },
+   "model_codes": [
+    "TR11.5",
+    "TR11.8",
+    "TR11.6",
+    "TR11.1"
+   ],
+   "consumables": [
+    "Brake shoes",
+    "Tyres and tubes",
+    "Battery pack and charger",
+    "Controller"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "dayun-dy1000",
+   "make": "Dayun",
+   "name": "DY1000 / DY1500 electric cargo three-wheeler",
+   "group": "3w",
+   "status": "ask_for_price",
+   "registrations": 482,
+   "rti": {
+    "Three-wheelers": 475,
+    "Trucks / lorries": 5,
+    "Pick-ups": 1,
+    "Buggies / golf carts": 1
+   },
+   "model_codes": [
+    "DY1000DQZ-20D",
+    "DY1000DQZ-29",
+    "DY1500DQZ",
+    "DY1000DQZ-29C",
+    "DY800DQZ-20D"
+   ],
+   "consumables": [
+    "Brake shoes",
+    "Tyres and tubes",
+    "Rear axle oil",
+    "Battery pack and charger"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "eoncell-etr",
+   "make": "Eoncell",
+   "name": "ETR electric three-wheeler",
+   "group": "3w",
+   "status": "ask_for_price",
+   "registrations": 232,
+   "rti": {
+    "Three-wheelers": 230,
+    "Trucks / lorries": 2
+   },
+   "model_codes": [
+    "ETR1.5*1M",
+    "ETR1",
+    "ETR1.8*1.2M",
+    "ETR-1",
+    "ETR-002"
+   ],
+   "consumables": [
+    "Brake shoes",
+    "Tyres and tubes",
+    "Battery pack and charger"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "syd-c06",
+   "make": "SYD",
+   "name": "electric three-wheeler (C06 / Q10)",
+   "group": "3w",
+   "status": "ask_for_price",
+   "registrations": 229,
+   "rti": {
+    "Three-wheelers": 188,
+    "Electric two-wheelers": 40,
+    "Trucks / lorries": 1
+   },
+   "model_codes": [
+    "SYD-C06",
+    "SYD-Q10",
+    "SYD-C06PLUS",
+    "MB2",
+    "SYDC06",
+    "NC03"
+   ],
+   "consumables": [
+    "Brake shoes",
+    "Tyres and tubes",
+    "Battery pack and charger"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "suzuki-df-3w",
+   "make": "Suzuki",
+   "name": "DF004 / DF005 three-wheeler or buggy (model unidentified)",
+   "group": "3w",
+   "status": "ask_for_price",
+   "registrations": 292,
+   "rti": {
+    "Three-wheelers": 266,
+    "Buggies / golf carts": 26
+   },
+   "model_codes": [
+    "DF005",
+    "DF004",
+    "DF905",
+    "LB-HF-003",
+    "LB-HF003",
+    "DF904"
+   ],
+   "consumables": [
+    "Brake shoes",
+    "Tyres and tubes"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "dongguan-lbhd",
+   "make": "Dongguan",
+   "name": "LB-HD electric cargo three-wheeler",
+   "group": "3w",
+   "status": "ask_for_price",
+   "registrations": 233,
+   "rti": {
+    "Three-wheelers": 232,
+    "Trucks / lorries": 1
+   },
+   "model_codes": [
+    "LB-HD004G",
+    "LB-HD003G",
+    "LB-HD005G",
+    "LB-HD002G",
+    "LB-HD001G"
+   ],
+   "consumables": [
+    "Brake shoes",
+    "Tyres and tubes",
+    "Battery pack and charger"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "lvtong-buggy",
+   "make": "Lvtong",
+   "name": "electric buggy / golf cart",
+   "group": "buggy",
+   "status": "ask_for_price",
+   "registrations": 417,
+   "rti": {
+    "Cars / jeeps": 209,
+    "Buggies / golf carts": 101,
+    "Three-wheelers": 100,
+    "Trucks / lorries": 7
+   },
+   "model_codes": [
+    "LT-A2.H8",
+    "LT-S14.C",
+    "LT-A4+2",
+    "LT-A4",
+    "LT-A2.GC",
+    "LT-A627.6PLUS2"
+   ],
+   "consumables": [
+    "Brake shoes or pads",
+    "Tyres",
+    "Battery pack and charger",
+    "Controller"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  },
+  {
+   "id": "yamaha-golf",
+   "make": "Yamaha",
+   "name": "golf cart / buggy (JY3 / JY9)",
+   "group": "buggy",
+   "status": "ask_for_price",
+   "registrations": 130,
+   "rti": {
+    "Three-wheelers": 72,
+    "Buggies / golf carts": 57,
+    "Cars / jeeps": 1
+   },
+   "model_codes": [
+    "JY3",
+    "JY9",
+    "JN7",
+    "JY3-130558"
+   ],
+   "consumables": [
+    "Brake shoes",
+    "Tyres",
+    "Battery pack and charger (electric)",
+    "Oil and air filter, spark plug, drive belt (petrol)"
+   ],
+   "ask": "Send the make, model and a photo of the old part or the frame/serial number.",
+   "generations": []
+  }
+ ]
+}

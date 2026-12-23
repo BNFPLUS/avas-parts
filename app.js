@@ -13,12 +13,22 @@ const PART_BY_ID  = Object.fromEntries(PARTS.map(p => [p.id, p]));
    marine diesel, jet skis, generators, pumps, machinery, appliances & tools) is in data-equip.js,
    which is only fetched when someone asks for it. Belts and impellers (BNF PLUS
    stock, bnf: true) are in data-bnf.js, fetched the same way. Diving (FKM O-rings in scuba sizes, also BNF PLUS
-   stock) is in data-dive.js.
+   stock) is in data-dive.js. Cars & vans, Pick-ups, trucks & buses and Electric
+   bikes & three-wheelers (RTI 12438 Wave 2, w2: true) are in data-wave2.js.
    row: the picker row the button sits in. "fix" (What are you fixing?) is for
    vehicles and machines; "product" (Browse by product) is for part types. A new
    product category is one more line with row: "product". ---------- */
 const VERTICALS_UI = [
   { id: "bikes",         name: "Bikes",                  unit: "bike",    pick: "model",          row: "fix" },
+  { id: "cars_vans",     name: "Cars & vans",            unit: "vehicle", pick: "model",          row: "fix", w2: true,
+    ask: ["chassis number", "chassis number"],
+    lede: "Cars, jeeps, vans and ambulances. Pick the make, the model and the generation or chassis code, and we will show you the filter, spark plug, belt and brake pad numbers for it. Most ambulances here are Hiace or LiteAce / TownAce vans, so they take the van parts." },
+  { id: "trucks",        name: "Pick-ups, trucks & buses", unit: "vehicle", pick: "model",        row: "fix", w2: true,
+    ask: ["chassis number", "chassis number"],
+    lede: "Pick-ups, light trucks and buses. Pick the make, the model and the chassis code, and we will show you the filter, spark plug, belt and brake pad numbers for it." },
+  { id: "electric",      name: "Electric bikes & three-wheelers", unit: "vehicle", pick: "model", row: "fix", w2: true,
+    ask: ["photo or frame number", "frame/serial number"],
+    lede: "Electric scooters, cargo three-wheelers and buggies. These makers publish no parts lists, so we quote every part by hand: pick the make and the model, then send us the model and a photo of the old part or the frame number." },
   { id: "outboards",     name: "Outboards",              unit: "engine",  pick: "engine",         row: "fix" },
   { id: "marine_diesel", name: "Marine diesel",          unit: "engine",  pick: "engine",         row: "fix" },
   { id: "jetski",        name: "Jet skis",               unit: "ski",     pick: "ski",            row: "fix" },
@@ -40,19 +50,24 @@ const VERT_BY_ID = Object.fromEntries(VERTICALS_UI.map(v => [v.id, v]));
 const EQ = { loaded: false, loading: null, failed: false, parts: [], models: [], cats: [] };
 const BN = { loaded: false, loading: null, failed: false, parts: [], groups: [], cats: [] };
 const DV = { loaded: false, loading: null, failed: false, parts: [], groups: [], cats: [] };
+const W2 = { loaded: false, loading: null, failed: false, parts: [], models: [], cats: [] };
+/* Wave 2 generations (chassis codes) by id: Step 3 picks and the line on each part. */
+const GEN_BY_ID = {};
 const isEq = (p) => !!p.vertical;
 const isBnfV = (v) => !!(VERT_BY_ID[v] && VERT_BY_ID[v].bnf);
 const isDiveV = (v) => !!(VERT_BY_ID[v] && VERT_BY_ID[v].dive);
+const isW2V = (v) => !!(VERT_BY_ID[v] && VERT_BY_ID[v].w2);
 const isBnf = (p) => !!p.sku;                 // a belt, impeller or dive O-ring row from BNF PLUS stock
 /* What a part is listed under: a belt group (8PK, A section) or the machines it fits. */
 const partModels = (p) => p.grp ? [p.grp] : p.fits;
-const store = (v) => isDiveV(v) ? DV : isBnfV(v) ? BN : EQ;
+const store = (v) => isW2V(v) ? W2 : isDiveV(v) ? DV : isBnfV(v) ? BN : EQ;
 const vertReady = (v) => v === "bikes" || store(v).loaded;
 
 const state = {
   vertical: "bikes",
   brand: null,
   model: null,
+  gen: null,       // Wave 2 generation / chassis code (Step 3)
   cat: null,
   q: "",
   cart: JSON.parse(localStorage.getItem("avas.cart") || "{}"),
@@ -188,6 +203,15 @@ function bnfHaystack(p) {
   ].join(" ").toLowerCase();
 }
 
+/* Wave 2 parts: the equipment haystack plus the part's own generation, its
+   chassis codes and fits text ("NCP131", "KDH200", "E12, NE12"). */
+function w2Haystack(p) {
+  const g = GEN_BY_ID[p.gen];
+  return [eqHaystack(p), g ? `${g.name} ${g.chassis.join(" ")}` : "", p.fitText || ""].join(" ").toLowerCase();
+}
+/* Ask-for-price Wave 2 models (no parts list) are found by make, name, model codes and type. */
+const w2ModelHay = (m) => [eqModelText(m), VERT_BY_ID[m.vertical] ? VERT_BY_ID[m.vertical].name : "", "ask for price"].join(" ").toLowerCase();
+
 const qTerms = () => { const q = state.q.trim().toLowerCase(); return q ? q.split(/\s+/) : []; };
 const termsMatch = (p, terms) => terms.every(t =>
   p._h.includes(t) || (isEq(p) && t.length > 2 && p._h.includes(squash(t))));
@@ -207,13 +231,13 @@ function inScope(p, terms) {
   }
   if (global) return true;
   if (p.vertical !== state.vertical) return false;
-  if (state.model) return partModels(p).includes(state.model);
+  if (state.model) return partModels(p).includes(state.model) && (!state.gen || p.gen === state.gen);
   if (state.brand) return partModels(p).some(id => MODEL_BY_ID[id] && MODEL_BY_ID[id].brand === state.brand);
   return true;
 }
 
 function pool() {
-  const extra = (EQ.loaded ? EQ.parts : []).concat(BN.loaded ? BN.parts : [], DV.loaded ? DV.parts : []);
+  const extra = (EQ.loaded ? EQ.parts : []).concat(BN.loaded ? BN.parts : [], DV.loaded ? DV.parts : [], W2.loaded ? W2.parts : []);
   if (!extra.length) return PARTS;
   if (state.vertical === "bikes") return PARTS.concat(extra);
   /* current vertical first, then the rest of the equipment, then bikes */
@@ -276,6 +300,20 @@ function integrateDive() {
   DV.loaded = true; DV.failed = false;
 }
 
+/* Wave 2 vehicles: makes and models, each model's generations, part types. */
+function integrateWave2() {
+  const W = WAVE2;
+  W.verticals.forEach(v => { if (VERT_BY_ID[v.id]) Object.assign(VERT_BY_ID[v.id], { name: v.name, unit: v.unit, types: v.types }); });
+  W.models.forEach(m => {
+    MODEL_BY_ID[m.id] = m;
+    (m.gens || []).forEach(g => { GEN_BY_ID[g.id] = { ...g, model: m.id }; });
+  });
+  W.cats.forEach(c => { CAT_BY_ID[c.id] = c; });
+  W.parts.forEach(p => { p._h = w2Haystack(p); PART_BY_ID[p.id] = p; });
+  W2.parts = W.parts; W2.models = W.models; W2.cats = W.cats;
+  W2.loaded = true; W2.failed = false;
+}
+
 /* Engine parts whose number a BNF impeller cross-references get the impeller
    SKUs (p.bnfImp), shown as a stock tag linking to the Impellers listing. */
 function linkBnf() {
@@ -309,9 +347,10 @@ function lazyScript(st, file, has, integrate) {
 const loadEquip = () => lazyScript(EQ, "data-equip.js", () => typeof EQUIP !== "undefined", integrateEquip);
 const loadBnf = () => lazyScript(BN, "data-bnf.js", () => typeof BNF !== "undefined", integrateBnf);
 const loadDive = () => lazyScript(DV, "data-dive.js", () => typeof DIVE !== "undefined", integrateDive);
-const loadFor = (v) => isDiveV(v) ? loadDive() : isBnfV(v) ? loadBnf() : loadEquip();
-/* A search looks everywhere: equipment, belts, impellers and dive O-rings. */
-const loadAll = () => Promise.allSettled([loadEquip(), loadBnf(), loadDive()]);
+const loadWave2 = () => lazyScript(W2, "data-wave2.js", () => typeof WAVE2 !== "undefined", integrateWave2);
+const loadFor = (v) => isW2V(v) ? loadWave2() : isDiveV(v) ? loadDive() : isBnfV(v) ? loadBnf() : loadEquip();
+/* A search looks everywhere: equipment, belts, impellers, dive O-rings and Wave 2 vehicles. */
+const loadAll = () => Promise.allSettled([loadEquip(), loadBnf(), loadDive(), loadWave2()]);
 
 function ensureFor(v) {
   if (vertReady(v)) return;
@@ -386,6 +425,7 @@ function renderHero() {
 /* Step 2 entries for a vertical: engines / machines, belt groups, or the
    engines BNF impellers cross-reference to. */
 function pickerModels(v) {
+  if (isW2V(v)) return W2.models.filter(m => m.vertical === v);
   if (!isBnfV(v)) return EQ.models.filter(m => m.vertical === v);
   const ids = new Set(BN.parts.filter(p => p.vertical === v).flatMap(partModels));
   return [...ids].map(id => MODEL_BY_ID[id]).filter(Boolean);
@@ -428,7 +468,9 @@ function renderEqPickers() {
   st.parts.forEach(p => { if (p.vertical === state.vertical) partModels(p).forEach(id => { count[id] = (count[id] || 0) + 1; }); });
   const noun = (n) => bnf ? (n === 1 ? VERT_BY_ID[state.vertical].unit : VERT_BY_ID[state.vertical].unit + "s") : "parts";
   const types = VERT_BY_ID[state.vertical].types;
-  const chip = (m) => `<button class="chip${types && m.common ? " hotpick" : ""}" data-model="${esc(m.id)}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${count[m.id] || 0} ${noun(count[m.id] || 0)}</span></button>`;
+  /* Wave 2 models with no parts list say so instead of "0 parts". */
+  const cc = (m) => m.ask ? "ask for price" : `${count[m.id] || 0} ${noun(count[m.id] || 0)}`;
+  const chip = (m) => `<button class="chip${types && m.common ? " hotpick" : ""}" data-model="${esc(m.id)}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${cc(m)}</span></button>`;
   if (!types) { $("#modelChips").innerHTML = list.sort(byEngineSize).map(chip).join(""); return; }
   /* Heavy machinery: the make's machines under machine-type headings, in the
      vertical's type order; "common here" machines first within each type. */
@@ -446,8 +488,24 @@ function byEngineSize(a, b) {
   return (n(a) - n(b)) || ((a.fam || 0) - (b.fam || 0)) || a.name.localeCompare(b.name, "en", { numeric: true });
 }
 
+/* Step 3 (Wave 2): the picked model's generations / chassis codes. */
+function renderGens() {
+  const row = $("#genRow"), m = state.model && MODEL_BY_ID[state.model];
+  if (!isW2V(state.vertical) || !W2.loaded || !m || !m.gens) { row.hidden = true; $("#genChips").innerHTML = ""; return; }
+  row.hidden = false;
+  const n = (id) => W2.parts.filter(p => p.gen === id).length;
+  $("#genChips").innerHTML = m.gens.map(g =>
+    `<button class="chip" data-gen="${esc(g.id)}" aria-pressed="${state.gen === g.id}" title="${esc(g.chassis.join(", "))}">${esc(g.name)}<span class="cc">${n(g.id)} part${n(g.id) === 1 ? "" : "s"}</span></button>`
+  ).join("");
+}
+
 /* ---------- Render: brand + model pickers ---------- */
 function renderPickers() {
+  renderMakeModel();
+  renderGens();
+}
+
+function renderMakeModel() {
   if (state.vertical !== "bikes") return renderEqPickers();
   $("#brandChips").innerHTML = BRANDS.filter(b => MODELS.some(m => m.brand === b)).map(b =>
     `<button class="chip" data-brand="${esc(b)}" aria-pressed="${state.brand === b}">${esc(b)}</button>`
@@ -463,19 +521,16 @@ function renderPickers() {
     .join("");
 }
 
-/* ---------- Render: category rail ---------- */
+/* ---------- Render: category rail ----------
+   Names only: the rail shows which categories have parts here, never how many. */
 function renderRail() {
   const terms = qTerms();
-  const base = pool().filter(p => inScope(p, terms) && (!terms.length || termsMatch(p, terms)));
-  const counts = {};
-  base.forEach(p => { counts[p.cat] = (counts[p.cat] || 0) + 1; });
+  const here = new Set(pool().filter(p => inScope(p, terms) && (!terms.length || termsMatch(p, terms))).map(p => p.cat));
 
   $("#catWrap").innerHTML =
-    `<button class="catbtn" data-cat="" aria-pressed="${!state.cat}">
-       <span>All parts</span><span class="k">${base.length}</span></button>` +
-    CATS.concat(EQ.cats, BN.cats, DV.cats).filter(c => counts[c.id]).map(c =>
-      `<button class="catbtn" data-cat="${c.id}" aria-pressed="${state.cat === c.id}">
-         <span>${esc(c.name)}</span><span class="k">${counts[c.id]}</span></button>`
+    `<button class="catbtn" data-cat="" aria-pressed="${!state.cat}"><span>All parts</span></button>` +
+    CATS.concat(EQ.cats, BN.cats, DV.cats, W2.cats).filter(c => here.has(c.id)).map(c =>
+      `<button class="catbtn" data-cat="${c.id}" aria-pressed="${state.cat === c.id}"><span>${esc(c.name)}</span></button>`
     ).join("");
 }
 
@@ -587,6 +642,31 @@ function bnfCardHTML(p) {
   </article>`;
 }
 
+/* Wave 2: the generation a part line is for, and the chassis it fits. */
+function genLineHTML(p) {
+  const g = p.gen && GEN_BY_ID[p.gen];
+  if (!g) return "";
+  return `<div class="genline"><b>${esc(g.name)}</b>${p.fitText ? ` · fits ${esc(p.fitText)}` : ""}</div>`;
+}
+
+/* An ask-for-price Wave 2 model (no parts list) in a list or search: what we
+   quote, and a button to the full Ask-for-price view. */
+function askCardHTML(m) {
+  const v = VERT_BY_ID[m.vertical];
+  const items = m.ask.items.map(i => i.replace(/^./, c => c.toLowerCase())).join(", ");
+  return `<article class="card eqcard askcard" data-vert="${esc(m.vertical)}" data-askmodel="${esc(m.id)}">
+    <div class="eqtag">${esc(v ? v.name : "")} · ${esc(m.machine_type || "")}</div>
+    <div class="cardtop">
+      <h3 class="cardname">${esc(eqModelName(m))}</h3>
+    </div>
+    <div class="useline">No parts list published. We quote ${esc(items)}.</div>
+    <button class="moreb" data-pick="${esc(m.id)}">What to send for a quote →</button>
+    <div class="cardfoot">
+      <div>${priceHTML({ askPrice: true })}</div>
+    </div>
+  </article>`;
+}
+
 function eqCardHTML(p) {
   const v = VERT_BY_ID[p.vertical];
   /* the selected machine first, so it never hides behind "+N more" */
@@ -607,6 +687,7 @@ function eqCardHTML(p) {
     ${eqPlateHTML(p.oem)}
     ${eqFlagsHTML(p)}
     <div class="ribbon">${fitNames}</div>
+    ${genLineHTML(p)}
     ${refsHTML(p)}
     <button class="moreb" data-detail="${esc(p.id)}">Fitment &amp; notes →</button>
     <div class="cardfoot">
@@ -667,6 +748,9 @@ function renderModelNote() {
   if (m.engine) bits.push(`<span><b>Engine</b> ${esc(m.engine)}</span>`);
   /* Engines carry hp / litres in the name; size there is only a sort key. */
   if (typeof m.size === "string") bits.push(`<span><b>Size</b> ${esc(m.size)}</span>`);
+  /* Wave 2: the chassis codes of the picked generation, or of the whole model */
+  const g = state.gen && GEN_BY_ID[state.gen];
+  if (m.chassis) bits.push(`<span><b>Chassis</b> ${esc((g ? g.chassis : m.chassis).join(", "))}</span>`);
   if (m.catalogue) bits.push(`<span><b>Catalogue</b> ${esc(m.catalogue)}</span>`);
   const note = m.note ? `<div class="mnote-note">${SERIAL_HINT.test(m.note) || /unverified|nearest/i.test(m.note) ? `<span class="serialnote">Check frame/serial number</span> ` : ""}${esc(m.note)}</div>` : "";
   /* Plain text only: no catalogue, product-page or source links. */
@@ -683,7 +767,7 @@ function renderResults() {
     $("#rNote").hidden = true;
     $("#catWrap").innerHTML = "";
     $("#grid").innerHTML = `<div class="empty" style="grid-column:1/-1"><h3>${failed ? "Could not load this catalogue" : "Loading the catalogue…"}</h3>
-      <p>${failed ? "Check your connection and pick the category again." : isDiveV(state.vertical) ? "FKM O-rings in standard scuba sizes." : isBnfV(state.vertical) ? "Every belt and impeller in BNF PLUS stock." : "Part numbers for every engine and machine we cover."}</p></div>`;
+      <p>${failed ? "Check your connection and pick the category again." : isDiveV(state.vertical) ? "FKM O-rings in standard scuba sizes." : isBnfV(state.vertical) ? "Every belt and impeller in BNF PLUS stock." : isW2V(state.vertical) ? "Part numbers for every car, van, truck and electric vehicle we cover." : "Part numbers for every engine and machine we cover."}</p></div>`;
     return;
   }
   const r = results();
@@ -693,19 +777,23 @@ function renderResults() {
   if (state.vertical !== "bikes") title = vu.dive ? "FKM O-rings for diving" : bnfV ? `All ${vu.name.toLowerCase()}` : `${vu.name} · all parts`;
   if (m) title = m.title || (bnfV ? `${m.brand} ${m.name} · ${vu.name.toLowerCase()}` : `${m.brand} ${m.name}`);
   else if (state.brand) title = state.vertical === "bikes" ? state.brand : `${state.brand} ${VERT_BY_ID[state.vertical].name.toLowerCase()}`;
+  if (m && state.gen && GEN_BY_ID[state.gen]) title += ` · ${GEN_BY_ID[state.gen].name}`;
   if (state.cat && CAT_BY_ID[state.cat]) title += ` · ${CAT_BY_ID[state.cat].name}`;
   if (state.q.trim()) title = `“${state.q.trim()}”`;
 
   $("#rTitle").textContent = title;
   const unit = bnfV && !state.q.trim() ? vu.unit : "part";
-  $("#rCount").textContent = `${r.length} ${r.length === 1 ? unit : unit + "s"}`;
-  $("#clearBtn").hidden = !(state.brand || state.model || state.cat || state.q.trim());
+  const asks = askModels();
+  $("#rCount").textContent = m && m.ask ? "Ask for price" : (r.length || !asks.length ? `${r.length} ${r.length === 1 ? unit : unit + "s"}` : "") +
+    (asks.length ? `${r.length ? " · " : ""}${asks.length} model${asks.length === 1 ? "" : "s"} to quote` : "");
+  $("#clearBtn").hidden = !(state.brand || state.model || state.gen || state.cat || state.q.trim());
   renderModelNote();
 
-  if (!r.length && m && state.vertical !== "bikes" && !bnfV && !state.q.trim() && !EQ.parts.some(p => p.fits.includes(m.id))) {
+  if (!r.length && m && state.vertical !== "bikes" && !bnfV && !state.q.trim() && !store(state.vertical).parts.some(p => p.fits.includes(m.id))) {
     $("#grid").innerHTML = emptyModelHTML(m);
     return;
   }
+  if (!r.length && asks.length) { $("#grid").innerHTML = asks.map(askCardHTML).join(""); return; }
   if (!r.length) {
     $("#grid").innerHTML = `<div class="empty" style="grid-column:1/-1">
       <h3>Nothing matches that yet</h3>
@@ -714,7 +802,23 @@ function renderResults() {
     </div>`;
     return;
   }
-  $("#grid").innerHTML = r.map(cardHTML).join("");
+  $("#grid").innerHTML = r.map(cardHTML).join("") + asks.map(askCardHTML).join("");
+}
+
+/* Ask-for-price Wave 2 models shown as cards: a search that names them, or a
+   Wave 2 category / make with no model picked. Never under a part category. */
+function askModels() {
+  if (!W2.loaded || state.cat || state.model) return [];
+  const terms = qTerms();
+  const asks = W2.models.filter(m => m.ask);
+  if (terms.length) {
+    const global = !state.brand;
+    return asks.filter(m => (global || (m.vertical === state.vertical && m.brand === state.brand)) &&
+      terms.every(t => w2ModelHay(m).includes(t)));
+  }
+  if (!isW2V(state.vertical)) return [];
+  return asks.filter(m => m.vertical === state.vertical && (!state.brand || m.brand === state.brand))
+    .sort((a, b) => a.size - b.size);
 }
 
 /* An engine we sell for but have no confirmed parts list for: no invented
@@ -722,6 +826,7 @@ function renderResults() {
 function emptyModelHTML(m) {
   /* what to send: [button / message label, full wording]; engines by default */
   const [what, serial] = (VERT_BY_ID[m.vertical] && VERT_BY_ID[m.vertical].ask) || ["engine serial", "engine serial number"];
+  if (m.ask) return askViewHTML(m, what, serial);
   const txt = `Hi, I need parts for a ${eqModelName(m)}. ${serial[0].toUpperCase() + serial.slice(1)}: `;
   return `<div class="empty emptymodel" style="grid-column:1/-1">
       <h3>Ask for a price</h3>
@@ -730,12 +835,27 @@ function emptyModelHTML(m) {
     </div>`;
 }
 
+/* A Wave 2 model with no parts list (electric two- and three-wheelers, buggies,
+   Mazda Titan): the parts we quote and what to send. */
+function askViewHTML(m, what, serial) {
+  const txt = `Hi, I need a part for a ${eqModelName(m)}. Part: . Model and ${serial}: (photo of the old part attached)`;
+  return `<div class="empty emptymodel askview" style="grid-column:1/-1">
+      <h3>Ask for a price</h3>
+      <p>There is no published parts list for the ${esc(eqModelName(m))}, so we price each part by hand. The parts we quote most often:</p>
+      <ul class="asklist">${m.ask.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
+      <p class="askhint"><b>For a quote:</b> ${esc(m.ask.hint)}</p>
+      <a class="clearbtn" id="askEngine" href="${esc(waURL(txt))}" target="_blank" rel="noopener">Send the ${esc(what)} on WhatsApp</a>
+    </div>`;
+}
+
 /* ---------- Detail drawer: equipment part ---------- */
 function openEqDetail(p) {
   const v = VERT_BY_ID[p.vertical];
   const fitModels = p.fits.map(id => MODEL_BY_ID[id]).filter(Boolean);
+  const g = p.gen && GEN_BY_ID[p.gen];
   const fitBlock = `<div class="fitfull">${fitModels.map(m =>
-    `<span class="m"><b>${esc(eqModelName(m))}</b>${m.model_number ? " · " + esc(m.model_number) : ""}</span>`).join("")}</div>` +
+    `<span class="m"><b>${esc(eqModelName(m))}</b>${m.model_number ? " · " + esc(m.model_number) : ""}${g ? " · " + esc(g.name) : ""}</span>`).join("")}</div>` +
+    (g ? `<p class="hint"><b>Chassis:</b> ${esc(g.chassis.join(", "))}${p.fitText ? ` · <b>Fits:</b> ${esc(p.fitText)}` : ""}</p>` : "") +
     fitModels.filter(m => m.note).map(m =>
       `<p class="hint"><b>${esc(m.name)}:</b> ${esc(m.note)}</p>`).join("");
 
@@ -747,7 +867,9 @@ function openEqDetail(p) {
     <div class="dsec">
       <h4>Part number</h4>
       ${eqPlateHTML(p.oem)}
-      <p class="hint" style="margin-top:6px">${unverified(p)
+      <p class="hint" style="margin-top:6px">${unverified(p) && p.gen
+        ? `<span class="unver">Number to be confirmed — verify</span> This number is cited for this chassis but not yet confirmed against a published catalogue. Send us the chassis number and we confirm the fit before we order.`
+        : unverified(p)
         ? `<span class="unver">Number to be confirmed — verify</span> The source lists this number with a doubt. We confirm it before we order.`
         : fitToVerify(p)
         ? `<span class="unver">Number to be confirmed — verify</span> The fit on this engine is still to be confirmed. We check it before we order.`
@@ -888,6 +1010,8 @@ const cartLines = () => Object.entries(state.cart)
 
 /* "Honda WB30XT3 water pump (WB30XT3-DR)" — the machine an equipment line is for. */
 function machineLabel(p) {
+  /* a Wave 2 line is for one model and one generation */
+  if (p.gen && GEN_BY_ID[p.gen]) return `${eqModelName(MODEL_BY_ID[p.fits[0]])} ${GEN_BY_ID[p.gen].name}`;
   const pick = state.ctx[p.id] && MODEL_BY_ID[state.ctx[p.id]] ? [state.ctx[p.id]] : p.fits;
   const names = pick.slice(0, 2).map(id => {
     const m = MODEL_BY_ID[id];
@@ -1278,7 +1402,7 @@ function render() {
 
 /* ---------- Deep links: ?v=outboards&m=<model-id>&q=… ---------- */
 const BOOT_PARAMS = new URLSearchParams(location.search);
-let urlTouched = ["v", "m", "b", "q"].some(k => BOOT_PARAMS.has(k));
+let urlTouched = ["v", "m", "b", "g", "q"].some(k => BOOT_PARAMS.has(k));
 function syncURL() {
   if (!urlTouched && state.vertical === "bikes") return;   // the bike default never touches the URL
   urlTouched = true;
@@ -1286,6 +1410,7 @@ function syncURL() {
   if (state.vertical !== "bikes") ps.set("v", state.vertical);
   if (state.model) ps.set("m", state.model);
   else if (state.brand) ps.set("b", state.brand);
+  if (state.model && state.gen) ps.set("g", state.gen);
   if (state.q.trim() && BOOT_PARAMS.has("q")) ps.set("q", state.q.trim());
   for (const k of ["checkout", "api"]) if (BOOT_PARAMS.has(k)) ps.set(k, BOOT_PARAMS.get(k));
   const qs = ps.toString();
@@ -1294,7 +1419,7 @@ function syncURL() {
 
 function applyDeepLink() {
   const ps = BOOT_PARAMS;
-  const v = ps.get("v"), m = ps.get("m"), b = ps.get("b"), q = ps.get("q");
+  const v = ps.get("v"), m = ps.get("m"), b = ps.get("b"), g = ps.get("g"), q = ps.get("q");
   if (q) { state.q = q; $("#q").value = q; }
   const apply = () => {
     const model = m && MODEL_BY_ID[m];
@@ -1303,6 +1428,7 @@ function applyDeepLink() {
       if (!isBnfV(state.vertical)) state.vertical = model.vertical || "bikes";
       /* Diving picks a group directly; there is no make to show. */
       state.brand = isDiveV(state.vertical) ? null : model.brand; state.model = m;
+      if (g && GEN_BY_ID[g] && GEN_BY_ID[g].model === m) state.gen = g;
     } else if (b) state.brand = b;
     render();
   };
@@ -1317,16 +1443,27 @@ function chooseVertical(v) {
   if (!VERT_BY_ID[v]) return;
   if (v === state.vertical && vertReady(v)) return;
   state.vertical = v;
-  state.brand = state.model = state.cat = null;
+  state.brand = state.model = state.gen = state.cat = null;
   if (v !== "bikes") ensureFor(v);
   render();
+}
+
+/* An ask-for-price card (in a list or a search): open that model's page. */
+function pickModel(id) {
+  const m = MODEL_BY_ID[id];
+  if (!m) return;
+  state.vertical = m.vertical; state.brand = m.brand; state.model = id;
+  state.gen = state.cat = null; state.q = ""; $("#q").value = "";
+  ensureFor(m.vertical);
+  render();
+  $("#rTitle").scrollIntoView({ block: "start", behavior: "smooth" });
 }
 
 /* A BNF impeller tag on an engine part: open that impeller on the Impellers page. */
 function showImpeller(sku) {
   closeDrawers();
   state.vertical = "impellers";
-  state.brand = state.model = state.cat = null;
+  state.brand = state.model = state.gen = state.cat = null;
   state.q = sku; $("#q").value = sku;
   ensureFor("impellers");
   render();
@@ -1334,7 +1471,7 @@ function showImpeller(sku) {
 }
 
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-imp],[data-vertical],[data-brand],[data-model],[data-cat],[data-add],[data-detail],[data-q],[data-clear],[data-close]");
+  const t = e.target.closest("[data-imp],[data-vertical],[data-brand],[data-model],[data-gen],[data-pick],[data-cat],[data-add],[data-detail],[data-q],[data-clear],[data-close]");
   if (!t) return;
   if (t.dataset.imp) {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;   // new tab: let the link work
@@ -1346,10 +1483,15 @@ document.addEventListener("click", (e) => {
     chooseVertical(t.dataset.vertical);
   } else if (t.dataset.brand !== undefined) {
     state.brand = state.brand === t.dataset.brand ? null : t.dataset.brand;
-    state.model = null; render();
+    state.model = state.gen = null; render();
   } else if (t.dataset.model !== undefined) {
     state.model = state.model === t.dataset.model ? null : t.dataset.model;
+    state.gen = null; render();
+  } else if (t.dataset.gen !== undefined) {
+    state.gen = state.gen === t.dataset.gen ? null : t.dataset.gen;
     render();
+  } else if (t.dataset.pick !== undefined) {
+    pickModel(t.dataset.pick);
   } else if (t.dataset.cat !== undefined) {
     state.cat = t.dataset.cat || null; render();
   } else if (t.dataset.add) {
@@ -1359,7 +1501,7 @@ document.addEventListener("click", (e) => {
   } else if (t.dataset.q) {
     const [id, q] = t.dataset.q.split("|"); setQty(id, +q);
   } else if (t.dataset.clear) {
-    state.brand = state.model = state.cat = null; state.q = ""; $("#q").value = ""; render();
+    state.brand = state.model = state.gen = state.cat = null; state.q = ""; $("#q").value = ""; render();
   } else if (t.dataset.close !== undefined) {
     closeDrawers();
   }
@@ -1368,14 +1510,14 @@ document.addEventListener("click", (e) => {
 /* Phones have no "/" shortcut and less room: keep the search hint short. */
 if (matchMedia("(max-width: 640px)").matches) $("#q").placeholder = "Part number, model or what it does…";
 
-/* Typing a query pulls in the equipment catalogue, the belts / impellers and
-   the dive O-rings (debounced) so a part number like 6CE-WS24A-00, an engine
+/* Typing a query pulls in the equipment catalogue, the belts / impellers, the
+   dive O-rings and the Wave 2 vehicles (debounced) so a part number like 6CE-WS24A-00, an engine
    code like KTA19, a belt size like 8PK1440 or an O-ring like AS-014 is found
    from any page. */
 let eqSearchT;
 $("#q").addEventListener("input", (e) => {
   state.q = e.target.value; renderRail(); renderResults();
-  if (!(EQ.loaded && BN.loaded && DV.loaded) && state.q.trim().length >= 2) {
+  if (!(EQ.loaded && BN.loaded && DV.loaded && W2.loaded) && state.q.trim().length >= 2) {
     clearTimeout(eqSearchT);
     eqSearchT = setTimeout(() => loadAll().then(() => { renderRail(); renderResults(); }), 250);
   }
@@ -1398,7 +1540,7 @@ function syncAddressField() {
 $("#coDestination").addEventListener("change", syncAddressField);
 syncAddressField();
 $("#clearBtn").addEventListener("click", () => {
-  state.brand = state.model = state.cat = null; state.q = ""; $("#q").value = ""; render();
+  state.brand = state.model = state.gen = state.cat = null; state.q = ""; $("#q").value = ""; render();
 });
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeDrawers();

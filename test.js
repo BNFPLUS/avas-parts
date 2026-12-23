@@ -10,8 +10,8 @@ vm.runInContext(
 );
 const { MODELS, PARTS, CATS, ZONES, FAMILY, GROUP, BRANDS, SHOP } = ctx.__X;
 
-let fail = 0;
-const ok  = (c, m) => { if (!c) { fail++; console.log("  FAIL " + m); } };
+let fail = 0, pass = 0;
+const ok  = (c, m) => { if (!c) { fail++; console.log("  FAIL " + m); } else pass++; };
 const sec = (n) => console.log("\n" + n);
 
 sec("Dataset shape");
@@ -1001,6 +1001,191 @@ sec("Rendered-text guard still bites");
   fs.rmSync(tmp, { recursive: true, force: true });
 }
 
+sec("RTI 12438 Wave 2 vehicles (data-wave2.js)");
+{
+  const wsrc = fs.readFileSync("data-wave2.js", "utf8");
+  const wctx = { console };
+  vm.createContext(wctx);
+  vm.runInContext(wsrc + "\n;globalThis.__W = WAVE2;", wctx);
+  const W = wctx.__W, WP = W.parts, WM = W.models;
+  const S = JSON.parse(fs.readFileSync("src-data/wave2/catalogue.json", "utf8"));
+  const srcLines = S.models.flatMap(m => m.generations.flatMap((g, gi) => g.parts.map(p => ({ m, g, gi, p }))));
+  console.log(`  ${WM.length} models · ${WP.length} part lines · ${WP.filter(p => p.bnf).length} BNF-tagged`);
+
+  ok(WM.length === 52, `52 Wave 2 models / families (${WM.length})`);
+  ok(WM.filter(m => m.gens).length === 32 && WM.filter(m => m.ask).length === 20 && WM.every(m => !!m.gens !== !!m.ask),
+     "32 with a parts catalogue, 20 Ask for price, never both");
+  ok(WM.reduce((a, m) => a + (m.gens || []).length, 0) === 62, "62 generations / chassis groups");
+  ok(WP.length === 206 && WP.filter(p => p.v === 1).length === 178 && WP.filter(p => p.v === 0).length === 28, "206 part lines: 178 confirmed, 28 verify");
+  const byV = (v) => [WM.filter(m => m.vertical === v).length, WP.filter(p => p.vertical === v).length].join("/");
+  ok(byV("cars_vans") === "25/165" && byV("trucks") === "8/41" && byV("electric") === "19/0",
+     `models/parts per group: Cars & vans ${byV("cars_vans")}, Pick-ups, trucks & buses ${byV("trucks")}, Electric ${byV("electric")}`);
+  ok(W.verticals.map(v => v.name).join("|") === "Cars & vans|Pick-ups, trucks & buses|Electric bikes & three-wheelers", "three groups, named as approved");
+  ok(JSON.stringify(W.verticals.map(v => v.types)) === JSON.stringify([["Cars / jeeps", "Vans & ambulances"], ["Pick-ups", "Trucks / lorries", "Buses / minibuses"],
+     ["Electric two-wheelers", "Three-wheelers", "Buggies / golf carts"]]), "Step 2 headings cover the nine RTI categories");
+
+  /* every research line, in order, with its generation, fits text and verify flag */
+  const lineOk = srcLines.length === WP.length && srcLines.every(({ m, g, gi, p }, i) => {
+    const w = WP[i];
+    return w.oem === p.oem && w.name === p.name && w.fits.join() === m.id && w.gen === `${m.id}-g${gi + 1}` && w.fitText === p.fits &&
+      w.v === (p.verify ? 0 : 1) && w.tier === (p.verify ? "genuine-unverified" : "genuine");
+  });
+  ok(lineOk, "every source part line ships once, in order, with its OEM number, model, generation, fits text and verify flag");
+  ok(WM.filter(m => m.gens).every(m => { const s = S.models.find(x => x.id === m.id);
+    return m.gens.map(g => g.name + ":" + g.chassis.join()).join("|") === s.generations.map(g => g.name + ":" + g.chassis.join()).join("|"); }),
+     "every generation keeps its name and chassis codes");
+  const research = require("path").join(require("os").homedir(), "Claude/avas-rti-wave2-inputs/wave2-catalogue.json");
+  if (fs.existsSync(research)) {
+    const R = JSON.parse(fs.readFileSync(research, "utf8"));
+    const rl = R.models.flatMap(m => m.generations.flatMap(g => g.parts.map(p => [m.id, g.generation, p.oem, p.fits, p.verify, p.bnf.map(b => b.sku).join()].join("|"))));
+    const sl = srcLines.map(({ m, g, p }) => [m.id, g.name, p.oem, p.fits, p.verify, p.bnf.map(b => b.sku).join()].join("|"));
+    ok(JSON.stringify(rl) === JSON.stringify(sl), "src-data/wave2/catalogue.json matches the research package line for line (model, generation, OEM, fits, verify, BNF SKUs)");
+  } else console.log("  research package not on this machine; source-vs-research check skipped");
+
+  const verifyOnly = WM.filter(m => m.gens && WP.filter(p => p.fits[0] === m.id).every(p => p.tier === "genuine-unverified")).map(m => m.id).sort();
+  ok(verifyOnly.join() === "daihatsu-hijet-cargo,daihatsu-mira-es,isuzu-elf,mitsubishi-canter", `the 4 verify-only models keep their verify parts (${verifyOnly.join(", ")})`);
+  ok(WP.filter(p => p.fits[0] === "isuzu-elf").length === 1 && WP.filter(p => ["daihatsu-mira-es", "mitsubishi-canter"].includes(p.fits[0])).length === 4 &&
+     WP.filter(p => p.fits[0] === "daihatsu-hijet-cargo").length === 3, "verify-only models: Elf 1, Mira e:S 2, Canter 2, Hijet Cargo 3 parts");
+
+  /* no price, no source, no photo */
+  ok(WP.every(p => p.price === null && p.askPrice === true), "every Wave 2 part is price:null + askPrice:true (Ask for price)");
+  ok(!WP.some(p => Object.keys(p).some(k => /price_|cost|margin|^bin$|^rop$|qty|quantity|stock|img|source|url|evidence|^src$/i.test(k))), "no Wave 2 part carries price, cost, stock quantity, photo, source or evidence fields");
+  ok(!/price_mvr|price_note|"cost"|"margin"|evidence|Office stock|"source"|https?:|www\./i.test(wsrc), "data-wave2.js has no price field, cost, margin, evidence label, stock-file name or link");
+  const rawSrc = fs.readFileSync("src-data/wave2/catalogue.json", "utf8");
+  ok(!/"[^"]*(price|cost|margin|qty|quantity|evidence|source|bnf_review|url)[^"]*":/i.test(rawSrc) && !/Office stock|https?:/.test(rawSrc),
+     "src-data/wave2/catalogue.json is price-free with no evidence / source fields");
+  ok(WP.every(p => !p.img && !A.IMAGES[p.id] && A.artHTML(p) === ""), "Wave 2 parts have no photo and render no image area");
+
+  /* BNF PLUS tags */
+  const tagged = WP.filter(p => p.bnf);
+  const skus = [...new Set(tagged.flatMap(p => p.bnf.matches.map(x => x.sku)))].sort();
+  const WANT = "FIL1007 FIL1010 FIL1022 FIL1044 FIL1066 FIL1126 FIL1180 FIL1243 FIL1244 FIL1246 FIL1257 FIL1263 FIL1303 FIL1309 FIL1322 FIL1419 FIL1456 FIL1478 FIL1531 FIL1555 FIL1566 FIL1612 FIL1614 FIL1656 FIL1762 FIL1772 FIL1901 FIL2056 FIL2201 FIL2250".split(" ");
+  ok(tagged.length === 54 && skus.join() === WANT.join(), `54 part lines carry the 30 BNF PLUS filter SKUs (${tagged.length} lines, ${skus.length} SKUs)`);
+  ok(tagged.every(p => Object.keys(p.bnf).sort().join() === "avail,brand,kind,matches,pn,sku" && p.bnf.matches.every(x => Object.keys(x).sort().join() === "avail,brand,pn,sku") &&
+     p.bnf.matches.every(x => x.avail === "stock" || x.avail === "indent") && p.bnf.sku === p.bnf.matches[0].sku),
+     "BNF tags use the site's tag shape: SKU, brand, their number, In stock / Order in only");
+  ok(!/FIL2078|FIL1757|FIL1758/.test(wsrc + rawSrc), "the bnf_review matches (FIL2078, FIL1757, FIL1758) are not tagged and not shipped");
+  const ay = WP.filter(p => p.oem === "AY100-NS004"), cab = WP.filter(p => ["87139-28010", "87139-12010"].includes(p.oem));
+  ok(ay.length === 7 && cab.length === 2 && [...ay, ...cab].every(p => !p.bnf), "AY100-NS004 (7 lines) and cabin filters 87139-28010 / 87139-12010 carry no BNF tag");
+  const two = (oem) => (WP.find(p => p.oem === oem && p.bnf) || { bnf: { matches: [] } }).bnf.matches.map(x => x.sku).join();
+  ok(two("15613-E0080") === "FIL1456,FIL1303" && two("17801-54100") === "FIL1007,FIL1010", "lines with two BNF matches list both SKUs");
+  ok(WP.find(p => p.oem === "B6Y1-14-302A" && p.fitText === "DE3FS, DE5FS, DE3AS").bnf.sku === "FIL1309", "Mazda Demio DE oil filter B6Y1-14-302A is tagged FIL1309");
+
+  /* Ask for price */
+  const asks = WM.filter(m => m.ask);
+  ok(asks.every(m => m.ask.items.length >= 2 && /photo of the old part/.test(m.ask.hint) && /make, model/.test(m.ask.hint)), "every Ask-for-price model lists parts to quote and asks for the make, model and a photo of the old part");
+  ok(asks.filter(m => m.vertical === "electric").length === 19 && asks.filter(m => m.vertical === "electric").every(m => /frame\/serial number/.test(m.ask.hint)),
+     "the 19 electric two-wheeler / three-wheeler / buggy families are Ask for price and ask for the frame/serial number");
+  const titan = WM.find(m => m.id === "mazda-titan");
+  ok(titan && titan.ask && titan.vertical === "trucks" && /chassis number/.test(titan.ask.hint) && !WP.some(p => p.fits[0] === "mazda-titan"), "Mazda Titan is an Ask-for-price truck (chassis number), no parts");
+  const zw = WM.find(m => m.id === "zhiwalk-e2w");
+  ok(zw.ask.items.includes("Battery and charger") && zw.ask.items.includes("Tyres and tubes") && zw.ask.items.some(i => /Brake pads or brake shoes/.test(i)) &&
+     zw.ask.items.some(i => /Controller/.test(i)), "Zhiwalk quotes brake pads/shoes, tyres and tubes, battery and charger, controller");
+  const types = (t) => WM.filter(m => m.machine_type === t).length;
+  ok(types("Electric two-wheelers") === 8 && types("Three-wheelers") === 9 && types("Buggies / golf carts") === 2, "electric: 8 two-wheeler, 9 three-wheeler, 2 buggy families");
+  ok(WM.filter(m => (m.aka || []).includes("ambulance")).map(m => m.id).sort().join() === "toyota-hiace,toyota-liteace-cr,toyota-townace-s402", "Hiace, LiteAce/TownAce CR and S402 are findable as ambulances");
+
+  /* ids, categories */
+  ok(new Set(WP.map(p => p.id)).size === 206 && WP.every(p => /^w2-\d{4}$/.test(p.id)), "part ids w2-0001… are unique");
+  const wcats = new Set(W.cats.map(c => c.id));
+  ok(WP.every(p => wcats.has(p.cat)) && WM.every(m => !m.gens || m.gens.every(g => g.id.startsWith(m.id + "-g"))), "every part has a Wave 2 category; generation ids are model-id-gN");
+
+  /* reproducible */
+  const before = wsrc;
+  require("child_process").execFileSync("node", ["tools/build-wave2.js"], { stdio: "ignore" });
+  ok(fs.readFileSync("data-wave2.js", "utf8") === before, "tools/build-wave2.js reproduces data-wave2.js byte for byte");
+
+  /* wiring */
+  const vui = (app.match(/const VERTICALS_UI = \[([\s\S]*?)\];/) || [])[1] || "";
+  const order = [...vui.matchAll(/id: "([a-z_]+)"[^}]*row: "(fix|product)"/g)].filter(m => m[2] === "fix").map(m => m[1]);
+  ok(order.slice(0, 4).join() === "bikes,cars_vans,trucks,electric", `the three groups sit under "What are you fixing?" right after Bikes (${order.join(", ")})`);
+  ok(/id: "cars_vans"[^}]*w2: true/.test(vui) && /id: "trucks"[^}]*w2: true/.test(vui) && /id: "electric"[^}]*w2: true/.test(vui), "each Wave 2 chip is marked w2");
+  ok(app.includes('"data-wave2.js"') && !html.includes('src="data-wave2.js"') && /const loadAll = [^\n]*loadWave2\(\)/.test(app),
+     "data-wave2.js is lazy-loaded by app.js and part of loadAll() (home search finds it)");
+  ok(/\$\{wave2\}/.test(fs.readFileSync("build.js", "utf8")), "build.js inlines data-wave2.js into dist");
+  ok(html.includes('id="genRow"') && html.includes('id="genChips"') && /data-gen=/.test(app), "Step 3 (generation / chassis code) row is wired");
+
+  /* search: the site's own haystack code, run on the Wave 2 data */
+  const sctx = { console, VERT_BY_ID: Object.fromEntries(W.verticals.map(v => [v.id, v])),
+    CAT_BY_ID: Object.fromEntries(W.cats.map(c => [c.id, c])), MODEL_BY_ID: Object.fromEntries(WM.map(m => [m.id, m])),
+    GEN_BY_ID: Object.fromEntries(WM.flatMap(m => (m.gens || []).map(g => [g.id, g]))), isEq: (p) => !!p.vertical };
+  vm.createContext(sctx);
+  const grab = (re) => (app.match(re) || [""])[0];
+  vm.runInContext([grab(/const squash = [^\n]+/), grab(/function bnfText[\s\S]*?\n}\n/), grab(/function eqModelText[\s\S]*?\n}\n/),
+    grab(/function eqHaystack[\s\S]*?\n}\n/), grab(/function w2Haystack[\s\S]*?\n}\n/), grab(/const w2ModelHay = [^\n]+/),
+    "let state = { q: '' };", grab(/const qTerms = [^\n]+/), grab(/const termsMatch = [\s\S]*?;\n/),
+    "globalThis.__S = (q) => { state.q = q; const t = qTerms(); return W2P.filter(p => termsMatch(p, t)); };",
+    "globalThis.__M = (q) => { state.q = q; const t = qTerms(); return W2M.filter(m => m.ask && t.every(x => w2ModelHay(m).includes(x))); };"].join("\n"), sctx);
+  sctx.W2P = WP.map(p => ({ ...p, _h: sctx.w2Haystack(p) }));
+  sctx.W2M = WM;
+  vm.runInContext("var W2P = globalThis.W2P, W2M = globalThis.W2M;", sctx);
+  const find = (q) => sctx.__S(q);
+  ok(find("AY100-NS004").length === 7 && find("AY100NS004").length === 7 && find("ay100ns004").length === 7, "OEM AY100-NS004 is found with or without the dash (7 lines)");
+  ok(find("KDH200").length === 5 && find("KDH200").every(p => p.gen === "toyota-hiace-g1"), "chassis code KDH200 finds the 5 Hiace diesel parts");
+  ok(find("NCP131").length === 5 && find("Vitz").length === 21 && find("Hiace oil filter").length === 3, "NCP131 finds 5 parts, Vitz 21, \"Hiace oil filter\" 3");
+  ok(find("FIL1309").length === 2 && find("FIL2078").length === 0, "BNF SKU FIL1309 finds its lines; review-only FIL2078 finds nothing");
+  ok(find("ambulance").length === 24, `"ambulance" finds the Hiace and LiteAce / TownAce van parts (${find("ambulance").length})`);
+  const mfind = (q) => sctx.__M(q).map(m => m.id).sort().join();
+  ok(mfind("zhiwalk") === "zhiwalk-e2w,zhiwalk-tr11" && mfind("golf cart") === "lvtong-buggy,yamaha-golf" && mfind("titan") === "mazda-titan" && mfind("ZJ1") === "zhiwalk-e2w",
+     "Ask-for-price models are found by make, type, name and model code (Zhiwalk, golf cart, Titan, ZJ1)");
+}
+
+sec("Sidebar category rail: names only, no counts");
+{
+  const rail = (app.match(/function renderRail\(\) \{[\s\S]*?\n\}/) || [""])[0];
+  ok(rail && !/class="k"|base\.length|counts\[/.test(rail), "renderRail() renders no count span (.k) or number");
+  ok(/<span>All parts<\/span><\/button>/.test(rail) && /<span>\$\{esc\(c\.name\)\}<\/span><\/button>/.test(rail), "each rail button holds only the category name");
+  ok(!/\.catbtn \.k/.test(cssSrc), "the unused .catbtn .k rule is gone from styles.css");
+  ok(/EQ\.cats, BN\.cats, DV\.cats, W2\.cats/.test(rail), "the rail lists bike, equipment, belt/impeller, dive and Wave 2 categories");
+}
+
+sec("Zero drops against origin/site");
+{
+  const cp = require("child_process");
+  /* The site this branch was cut from (merge-base with origin/site): parts site
+     gains later are not drops made here. */
+  let show = null;
+  try {
+    const base = cp.execFileSync("git", ["merge-base", "HEAD", "origin/site"], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+    console.log(`  comparing with origin/site at the branch point ${base.slice(0, 7)}`);
+    show = (f) => cp.execFileSync("git", ["show", base + ":" + f], { encoding: "utf8", maxBuffer: 1 << 28 });
+  } catch { console.log("  origin/site not available; skipped"); }
+  if (show) {
+    const loadAll = (get) => {
+      const c = {}; vm.createContext(c);
+      vm.runInContext(get("data.js") + "\n;globalThis.__D = {MODELS, PARTS, CATS};", c);
+      for (const f of ["data-equip.js", "data-bnf.js", "data-dive.js"]) vm.runInContext(get(f), c);
+      vm.runInContext("globalThis.__O = {EQUIP, BNF, DIVE};", c);
+      const { D } = { D: c.__D }, { EQUIP, BNF, DIVE } = c.__O;
+      return { models: [...D.MODELS, ...EQUIP.models, ...BNF.groups, ...Object.values(BNF.models), ...DIVE.groups],
+        parts: [...D.PARTS, ...EQUIP.parts, ...BNF.parts, ...DIVE.parts],
+        cats: [...D.CATS, ...EQUIP.cats, ...BNF.cats, ...DIVE.cats], verticals: [...EQUIP.verticals, ...BNF.verticals, ...DIVE.verticals], links: BNF.links };
+    };
+    const O = loadAll(show), N = loadAll((f) => fs.readFileSync(f, "utf8"));
+    const nm = new Map(N.models.map(m => [m.id, m])), np = new Map(N.parts.map(p => [p.id, p]));
+    const lostM = O.models.filter(m => !nm.has(m.id)).map(m => m.id);
+    const KEYS = ["name", "oem", "cat", "tier", "v", "confirmed", "vertical", "sku", "price", "askPrice", "universal"];
+    const changed = [];
+    for (const p of O.parts) {
+      const q = np.get(p.id);
+      if (!q) { changed.push(p.id + " (gone)"); continue; }
+      if (KEYS.some(k => JSON.stringify(p[k]) !== JSON.stringify(q[k]))) changed.push(p.id + " (field)");
+      if ((p.fits || []).some(f => !(q.fits || []).includes(f))) changed.push(p.id + " (fit)");
+      if ((p.alts || []).some(a => !(q.alts || []).includes(a))) changed.push(p.id + " (alt)");
+      if (JSON.stringify(p.bnf || null) !== JSON.stringify(q.bnf || null)) changed.push(p.id + " (BNF tag)");
+      if (JSON.stringify(p.verifyFits || null) !== JSON.stringify(q.verifyFits || null)) changed.push(p.id + " (verifyFits)");
+    }
+    ok(!lostM.length, `every origin/site model is still here (${O.models.length}; lost: ${lostM.slice(0, 5).join(", ") || "none"})`);
+    ok(!changed.length, `every origin/site part keeps its name, number, category, fits, alts, verify flag and BNF tag (${O.parts.length}; changed: ${changed.slice(0, 5).join(", ") || "none"})`);
+    ok(O.cats.every(c => N.cats.some(x => x.id === c.id && x.name === c.name)) && O.verticals.every(v => N.verticals.some(x => x.id === v.id)), "every origin/site category and vertical is still here");
+    ok(JSON.stringify(O.links) === JSON.stringify(N.links), "impeller tags on engine parts unchanged");
+    const oApp = show("app.js");
+    const ids = (src) => [...((src.match(/const VERTICALS_UI = \[([\s\S]*?)\];/) || [])[1] || "").matchAll(/id: "([a-z_]+)"/g)].map(m => m[1]);
+    ok(ids(oApp).every(id => ids(app).includes(id)), "every origin/site category chip is still in VERTICALS_UI");
+    console.log(`  origin/site: ${O.models.length} models, ${O.parts.length} parts; now ${N.models.length + 52} models, ${N.parts.length + 206} parts with Wave 2`);
+  }
+}
+
 sec("No outside site or domain in rendered text");
 // Notes, names, notices, catalogue labels and UI copy must not name an outside
 // website (tools/rendered-text.js). Internal URL fields are not scanned.
@@ -1009,5 +1194,5 @@ ok(!domHits.length, "rendered text names an outside site: " +
   domHits.slice(0, 10).map(h => `${h.where} (${h.found.join(", ")})`).join("; "));
 console.log(`  ${domHits.length ? domHits.length + " hits" : "none"} (allowed: avas.parts, bearing.wiki, wa.me)`);
 
-console.log("\n" + (fail ? `${fail} check(s) FAILED` : "All checks passed"));
+console.log("\n" + (fail ? `${fail} check(s) FAILED, ${pass} passed` : `All checks passed (${pass})`));
 process.exit(fail ? 1 : 0);

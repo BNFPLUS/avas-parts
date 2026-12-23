@@ -218,7 +218,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
   background: var(--panel); color: var(--ink);
   border-left-color: var(--hot); font-weight: 600;
 }
-.catbtn .k { font-family: var(--f-mono); font-size: 11px; color: var(--ink-3); }
 
 /* ============ RESULT HEADER ============ */
 .rhead {
@@ -348,6 +347,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .implink { color: var(--sea); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .sizeline { font-family: var(--f-mono); font-size: 11px; color: var(--ink-2); }
 .useline { font-size: 12.5px; color: var(--ink); line-height: 1.35; }
+.genline { font-family: var(--f-mono); font-size: 11px; color: var(--ink-2); line-height: 1.35; overflow-wrap: anywhere; }
+.genline b { font-weight: 600; color: var(--ink); }
+.askcard .useline { color: var(--ink-2); }
 
 /* Diving: life-support safety note above the O-rings */
 .divenote {
@@ -420,6 +422,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .empty h3 { font-family: var(--f-disp); font-size: 19px; margin: 0 0 6px; color: var(--ink); }
 .empty p { margin: 0 0 14px; font-size: 14px; }
 .emptymodel p { max-width: 60ch; margin-left: auto; margin-right: auto; }
+.askview .asklist { list-style: none; padding: 0; margin: 0 auto 14px; max-width: 60ch; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.askview .asklist li { border: 1px solid var(--rule); border-radius: var(--r); padding: 4px 10px; font-size: 13px; color: var(--ink); background: var(--panel); }
 .emptymodel a.clearbtn { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; text-decoration: none; font-size: 12px; }
 
 /* ============ DRAWER (cart + detail) ============ */
@@ -601,7 +605,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
   }
   .catbtn { width: auto; flex-shrink: 0; white-space: nowrap; border-left: 0; border-bottom: 2px solid transparent; }
   .catbtn[aria-pressed="true"] { border-left: 0; border-bottom-color: var(--hot); }
-  .catbtn .k { display: none; }
   /* a tall order form must scroll, never push the send button off-screen */
   .dfoot { max-height: 70vh; max-height: 70dvh; overflow-y: auto; }
 }
