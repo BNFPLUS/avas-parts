@@ -1823,7 +1823,13 @@ document.addEventListener("change", (e) => {
 });
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeDrawers();
-  if (e.key === "/" && document.activeElement !== $("#q")) { e.preventDefault(); $("#q").focus(); }
+  if (e.key === "/" && document.activeElement !== $("#q")) {
+    e.preventDefault();
+    /* The search sits in the hero, not the sticky bar: bring it back into view first. */
+    const r = $("#q").getBoundingClientRect(), top = $(".bar").getBoundingClientRect().bottom;
+    if (r.top < top || r.bottom > innerHeight) $("#q").scrollIntoView({ block: "center" });
+    $("#q").focus({ preventScroll: true });
+  }
 });
 
 renderZones();

@@ -50,7 +50,14 @@ css = css
     `--f-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;`)
   .replace(
     /--f-dv: .*?;/,
-    `--f-dv: "MV Faseyha", "Faruma", "A_Faruma", var(--f-body);`);
+    `--f-dv: "Mv Suruhee", "MV Faseyha", "Faruma", "A_Faruma", var(--f-body);`);
+
+/* The official Dhivehi face travels inside the bundle as a data: URI. */
+const FONT = "fonts/MvSuruhee-Bold.ttf";
+const fontRef = `url("${FONT}")`;
+if (!css.includes(fontRef)) { console.error(`styles.css no longer references ${FONT}`); process.exit(1); }
+const fontURI = `url("data:font/ttf;base64,${fs.readFileSync(path.join(__dirname, FONT)).toString("base64")}")`;
+css = css.split(fontRef).join(fontURI);
 
 /* Strip the font CDN links and inline the assets.
    Replacements go through a function, never a string: `$$` and `$&` inside a
@@ -157,9 +164,13 @@ for (const [re, what] of COUNTER) {
 const qty = [...html.matchAll(/"stock":\s*(-?\d+(?:\.\d+)?)/g)].map(m => +m[1]).filter(n => n !== 0 && n !== 1);
 if (qty.length) fail(`dist ships exact stock quantities (${qty.slice(0, 5).join(", ")}); stock must be a 0/1 flag`);
 
-for (const marker of ["styles.css", "data.js", "images.js", "art.js", "app.js"]) {
+for (const marker of ["styles.css", "data.js", "images.js", "art.js", "app.js", FONT]) {
   if (html.includes(`"${marker}"`)) { console.error("Un-inlined asset: " + marker); process.exit(1); }
 }
+/* No url() in the inlined CSS may point anywhere but a data: URI. */
+const style0 = html.slice(html.indexOf("<style>"), html.indexOf("</style>"));
+const cssRefs = [...style0.matchAll(/url\(\s*["']?(?!data:)([^"')]+)/g)].map(m => m[1]);
+if (cssRefs.length) { console.error("Un-inlined CSS url(): " + cssRefs.join(", ")); process.exit(1); }
 
 /* The inlined script must still parse, and must match the source byte for byte
    in the places replacement-string escapes would have mangled. */

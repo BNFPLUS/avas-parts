@@ -236,6 +236,22 @@ sec("Shop view only: no Counter view, no source links");
 ok(!/modeSwitch|data-skin|>\s*(Shop|Counter)\s*</.test(html), "index.html has no Shop / Counter switch");
 ok(!/applySkin|state\.skin|avas\.skin|data-skin|staffbox/.test(app), "app.js has no skin switch or staffbox");
 const cssSrc = fs.readFileSync("styles.css", "utf8");
+{
+  const font = fs.existsSync("fonts/MvSuruhee-Bold.ttf") && fs.readFileSync("fonts/MvSuruhee-Bold.ttf");
+  ok(font && require("crypto").createHash("sha256").update(font).digest("hex") === "6bb3c7f3c0e8148c9e71aa003fd735bfe6f98d5ffc6d70515ee7de24f93e66e7", "fonts/MvSuruhee-Bold.ttf is the official Mv Suruhee Bold");
+  const face = (cssSrc.match(/@font-face\s*{[^}]*}/g) || []).find(f => /font-family:\s*"Mv Suruhee"/.test(f)) || "";
+  ok(/url\("fonts\/MvSuruhee-Bold\.ttf"\)/.test(face) && /font-weight:\s*700/.test(face) && /unicode-range:\s*U\+0780-07BF/.test(face), "styles.css declares @font-face Mv Suruhee (700, Thaana range)");
+  ok(/--f-dv:\s*"Mv Suruhee",/.test(cssSrc), "--f-dv puts Mv Suruhee first");
+  ok(/<p class="hero-dv" lang="dv" dir="rtl">ސީދާ ދިމާވާ ޕާޓް ހޯދާ\.<\/p>/.test(html), "hero carries the Dhivehi headline, lang=dv dir=rtl");
+  const head = html.slice(html.indexOf('<header class="bar">'), html.indexOf("</header>"));
+  ok(!/id="q"|searchwrap/.test(head) && html.indexOf('id="q"') > html.indexOf("hero-dv") && html.indexOf('id="q"') < html.indexOf('id="vertChips"'), "#q left the header and sits under the hero headline, above the pickers");
+  ok(!html.includes("Every scooter on these islands"), "the scooter intro stays removed");
+  const dist = fs.existsSync("dist/avas-parts.html") ? fs.readFileSync("dist/avas-parts.html", "utf8") : "";
+  const frag = fs.existsSync("dist/avas-parts.fragment.html") ? fs.readFileSync("dist/avas-parts.fragment.html", "utf8") : "";
+  const b64 = font && font.toString("base64");
+  ok([dist, frag].every(d => d.includes(`url("data:font/ttf;base64,${b64}")`) && !d.includes("fonts/MvSuruhee-Bold.ttf") && /--f-dv: "Mv Suruhee", "MV Faseyha"/.test(d)),
+     "dist bundle and fragment embed Mv Suruhee as a data: URI and put it first in --f-dv");
+}
 ok(!/data-skin|staffbox|\.mode\b/.test(cssSrc), "styles.css has no staff skin, staffbox or mode switch");
 ok(!/\bp\.(cost|bin|rop)\b|>(Cost|Margin|Bin|Re-order)</.test(app), "app.js reads or labels no cost / margin / bin / re-order");
 ok(!/sourceLinks|srclink|srclist|mnote-src|<h4>Source|No source link recorded/.test(app + cssSrc), "no Source box or source-link markup");
@@ -1132,6 +1148,8 @@ sec("Rendered-text guard still bites");
   ok(dsrc.includes("bnfplus.com") && renderedDomainHitsFn(tmp).some(h => /data-dive\.js/.test(h.where) && h.found.some(f => /bnfplus\.com/i.test(f))), "a forbidden domain in a dive O-ring note is caught");
   /* build.js refuses to bundle that tree */
   for (const f of ["build.js", "styles.css", "art.js", "images.js"]) fs.copyFileSync(f, path.join(tmp, f));
+  fs.mkdirSync(path.join(tmp, "fonts"));
+  fs.copyFileSync("fonts/MvSuruhee-Bold.ttf", path.join(tmp, "fonts", "MvSuruhee-Bold.ttf"));
   fs.mkdirSync(path.join(tmp, "tools"));
   for (const f of fs.readdirSync("tools")) fs.copyFileSync(path.join("tools", f), path.join(tmp, "tools", f));
   const run = require("child_process").spawnSync("node", ["build.js"], { cwd: tmp, encoding: "utf8" });

@@ -261,6 +261,53 @@ ok((await page.locator("#tAsk").textContent()).trim() === "2 items", "price-to-c
 await page.click('#cart [data-close]');
 await page.waitForTimeout(300);
 
+console.log("\nHero: Mv Suruhee, Dhivehi headline, search under the headline");
+ok(fs.existsSync(path.join(dir, "fonts", "MvSuruhee-Bold.ttf")) && fs.statSync(path.join(dir, "fonts", "MvSuruhee-Bold.ttf")).size === 46288, "fonts/MvSuruhee-Bold.ttf is in the repo (46,288 bytes)");
+for (const [w, h, scale] of [[1400, 900, 1], [390, 844, 2]]) {
+  const hp = await browser.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: scale, isMobile: w < 500, hasTouch: w < 500 });
+  await guard(hp);
+  await hp.goto(url);
+  await hp.waitForTimeout(500);
+  const f = await hp.evaluate(async () => {
+    await document.fonts.load('700 20px "Mv Suruhee"', "ސ");
+    await document.fonts.ready;
+    const faces = [...document.fonts].filter(x => x.family.replace(/"/g, "") === "Mv Suruhee");
+    const dv = document.querySelector(".hero-dv"), kdv = document.querySelector(".kicker .dv");
+    return {
+      faces: faces.length, loaded: faces.some(x => x.status === "loaded"), weight: faces[0] && faces[0].weight,
+      check: document.fonts.check('700 20px "Mv Suruhee"', "ސ"),
+      dvFamily: getComputedStyle(dv).fontFamily, dvWeight: getComputedStyle(dv).fontWeight, kWeight: getComputedStyle(kdv).fontWeight,
+      latin: [".hero h1", "#q", ".logo", "#cartOpen", ".kicker"].map(s => getComputedStyle(document.querySelector(s)).fontFamily),
+    };
+  });
+  ok(f.faces === 1 && f.loaded && f.check && f.weight === "700", `${w}px: @font-face "Mv Suruhee" (700) is present and loaded`);
+  ok(/^"?Mv Suruhee"?,/.test(f.dvFamily) && f.dvWeight === "700" && f.kWeight === "700", `${w}px: Thaana text uses Mv Suruhee at its only weight, 700 (${f.dvFamily.split(",")[0]} ${f.dvWeight})`);
+  ok(f.latin.every(ff => !/Suruhee|Thaana/.test(ff)), `${w}px: headline, search, logo, Cart and kicker keep the English fonts`);
+  const dvl = hp.locator(".hero .hero-dv");
+  ok(await dvl.isVisible() && (await dvl.textContent()).trim() === "ސީދާ ދިމާވާ ޕާޓް ހޯދާ." && await dvl.getAttribute("dir") === "rtl" && await dvl.getAttribute("lang") === "dv",
+     `${w}px: "ސީދާ ދިމާވާ ޕާޓް ހޯދާ." is visible in the hero, lang="dv" dir="rtl"`);
+  ok(await hp.evaluate(() => getComputedStyle(document.querySelector(".hero-dv")).direction) === "rtl", `${w}px: the Dhivehi line lays out right to left`);
+  const bx = async sel => hp.locator(sel).first().boundingBox();
+  const [h1, dvb, q, vrow, bar, logo, cart] = await Promise.all([".hero h1", ".hero-dv", "#q", ".vrow", "header.bar", ".logo", "#cartOpen"].map(bx));
+  ok(await hp.locator("header.bar #q, header.bar .searchwrap").count() === 0 && await hp.locator(".hero #q").count() === 1, `${w}px: #q is in the hero, not inside header.bar`);
+  ok(dvb.y >= h1.y + h1.height - 1 && q.y >= dvb.y + dvb.height - 1 && vrow.y >= q.y + q.height, `${w}px: order is headline → Dhivehi line → search → "What are you fixing?"`);
+  ok(Math.abs(dvb.x - h1.x) <= 2 && Math.abs(q.x - h1.x) <= 2, `${w}px: Dhivehi line and search share the headline's left edge`);
+  ok(q.height >= 48 && (w < 500 ? q.width >= w - 40 : q.width >= 600), `${w}px: search is prominent (${Math.round(q.width)}×${Math.round(q.height)})`);
+  ok(Math.abs((logo.y + logo.height / 2) - (cart.y + cart.height / 2)) < 6 && logo.x < 40 && cart.x + cart.width > w - 40 && cart.height >= 40 && bar.height <= 64,
+     `${w}px: header is one row, logo left and Cart right (${Math.round(bar.height)}px tall, Cart ${Math.round(cart.height)}px)`);
+  ok(await hp.evaluate(() => Math.max(document.documentElement.scrollWidth, document.body.scrollWidth) - document.documentElement.clientWidth) <= 1, `${w}px: no horizontal overflow`);
+  ok(!(await hp.locator("main").innerText()).includes("Every scooter on these islands"), `${w}px: the scooter intro paragraph stays removed`);
+  if (w > 500) {
+    await hp.mouse.wheel(0, 1600);
+    await hp.waitForTimeout(300);
+    await hp.keyboard.press("/");
+    await hp.waitForTimeout(300);
+    const qb = await bx("#q"), bb = await bx("header.bar");
+    ok(await hp.evaluate(() => document.activeElement.id) === "q" && qb.y >= bb.y + bb.height && qb.y + qb.height <= h, "\"/\" from far down the page scrolls the search back into view, clear of the sticky bar, and focuses it");
+  }
+  await hp.close();
+}
+
 console.log("\nShop view only");
 ok(await page.locator("#modeSwitch, [data-skin]").count() === 0, "no #modeSwitch and no data-skin buttons");
 ok(await page.locator("header.bar button", { hasText: /^\s*(Shop|Counter)\s*$/ }).count() === 0, "no Shop or Counter button in the header");
@@ -1740,7 +1787,7 @@ console.log("\nOnline checkout (flag on)");
   await pg.waitForTimeout(200);
   ok(net.turnstile === 1, "Turnstile script injected once when the form opens");
   ok(await pg.evaluate(() => window.__ts.render) === 1 && await pg.locator("#coTurnstile .ts-stub").count() === 1, "Turnstile widget rendered into the form");
-  ok((await pg.locator("#coSubmit").textContent()).includes("quote"), "submit reads as a quote request when ask-for-price lines are present");
+  ok((await pg.locator("#coSubmit").textContent()).trim() === "Send quote request", "submit reads \"Send quote request\" (not \"Cart\") when ask-for-price lines are present");
   await pg.screenshot({ path: path.join(shots, "10-checkout.png"), fullPage: false });
 
   console.log("\nCheckout validation");
@@ -1881,12 +1928,13 @@ async function mobileRun(width) {
   const tall = async (sel, min = 40) => { const b = await box(sel); return !!b && b.height >= min; };
 
   ok(await over() <= 1, `home: no horizontal overflow (${await over()}px)`);
-  const [logo, q, cart] = await Promise.all([".logo", "#q", "#cartOpen"].map(box));
-  ok([logo, q, cart].every(inView), "header: logo, search and Order all on screen");
+  const [logo, q, cart, h1] = await Promise.all([".logo", "#q", "#cartOpen", ".hero h1"].map(box));
+  ok([logo, q, cart].every(inView), "logo, Cart and the hero search all on screen");
   ok(await pg.locator("#modeSwitch, [data-skin], header.bar .mode").count() === 0 &&
      await pg.locator("header.bar button", { hasText: /^\s*(Shop|Counter)\s*$/ }).count() === 0, "header: no Shop / Counter switch");
-  ok(Math.abs(logo.y - cart.y) < 12 && q.y > cart.y, "header: logo and Order share the first row; search below");
-  ok(q.width >= width - 40 && q.height >= 44, `search is full width and 44px tall (${Math.round(q.width)}×${Math.round(q.height)})`);
+  ok(Math.abs((logo.y + logo.height / 2) - (cart.y + cart.height / 2)) < 6 && await pg.locator("header.bar #q").count() === 0 && q.y > h1.y + h1.height,
+     "header: logo and Cart share one row; search sits below the hero headline, outside the header");
+  ok(q.width >= width - 40 && q.height >= 44, `search is full width and 44px+ tall (${Math.round(q.width)}×${Math.round(q.height)})`);
   ok(await pg.locator("#q").evaluate(e => parseFloat(getComputedStyle(e).fontSize)) >= 16, "search text is 16px (no iOS zoom on focus)");
   ok(await tall("#cartOpen") && await tall("#vertChips .chip", 44) && await tall("#brandChips .chip", 44), "Order and picker chips are tappable (≥40/44px)");
   ok(await tall(".card .addbtn", 44), "Add button is 44px tall");
@@ -1938,7 +1986,7 @@ async function mobileRun(width) {
   await pg.waitForTimeout(250);
   ok((await pg.locator("#cartN").textContent()).trim() === "1", "Add works by tap");
   const cart2 = await box("#cartOpen");
-  ok(inView(cart2) && inView(await box(".logo")) && inView(await box("#q")), "header still fits with the cart count showing");
+  ok(inView(cart2) && inView(await box(".logo")) && cart2.height >= 40, "header still fits with the cart count showing");
   await pg.locator("#cartOpen").tap();
   await pg.waitForTimeout(450);
   const drawer = await box("#cart");

@@ -1,5 +1,17 @@
 /* avas.parts — parts-catalogue interface ("catalogue paper") */
 
+/* Official Dhivehi face. One weight (Bold); unicode-range keeps it on Thaana
+   (plus the Arabic comma, semicolon, question mark and ﷲ), so Latin text and
+   part numbers never fall into it. */
+@font-face {
+  font-family: "Mv Suruhee";
+  src: url("fonts/MvSuruhee-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0780-07BF, U+060C, U+061B, U+061F, U+FDF2;
+}
+
 :root {
   --ground:  #E9EAE4;
   --panel:   #F7F7F3;
@@ -21,7 +33,7 @@
   --f-disp: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
   --f-body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
   --f-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
-  --f-dv:   "Noto Sans Thaana", var(--f-body);
+  --f-dv:   "Mv Suruhee", "Noto Sans Thaana", var(--f-body);
 }
 
 * { box-sizing: border-box; }
@@ -45,7 +57,14 @@ body {
 
 button { font: inherit; color: inherit; cursor: pointer; }
 
-.dv { font-family: var(--f-dv); direction: rtl; unicode-bidi: isolate; }
+/* Thaana: Mv Suruhee ships Bold only, so every Dhivehi run asks for 700 and
+   never gets a synthetic bold; letter-spacing and caps from a parent (the
+   kicker) do not apply to Thaana. */
+.dv, [lang="dv"] {
+  font-family: var(--f-dv); font-weight: 700; font-synthesis: none;
+  letter-spacing: 0; text-transform: none;
+  direction: rtl; unicode-bidi: isolate;
+}
 
 /* ============ COMMAND BAR ============ */
 .bar {
@@ -66,32 +85,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .logo b { color: var(--hot); font-weight: 700; }
 .logo .dot { color: var(--ink-3); font-weight: 400; }
 
-.searchwrap { position: relative; flex: 1; min-width: 0; max-width: 620px; }
-
-.search {
-  width: 100%;
-  padding: 9px 12px 9px 34px;
-  font-family: var(--f-mono); font-size: 13.5px;
-  color: var(--ink);
-  background: var(--panel-2);
-  border: 1px solid var(--rule);
-  border-radius: var(--r);
-}
-.search::placeholder { color: var(--ink-3); }
-.search:focus { border-color: var(--hot); outline: none; }
-
-.searchwrap::before {
-  content: "▸"; position: absolute; left: 13px; top: 50%;
-  transform: translateY(-50%);
-  color: var(--hot); font-size: 12px; pointer-events: none;
-}
-
 .barspacer { flex: 1; }
 
 .cartbtn {
   display: flex; align-items: center; gap: 7px;
   border: 1px solid var(--rule); border-radius: var(--r);
-  background: var(--panel-2); padding: 7px 12px;
+  background: var(--panel-2); padding: 0 12px; min-height: 40px;
   font-family: var(--f-disp); font-size: 12px; font-weight: 600;
   letter-spacing: .06em; text-transform: uppercase;
   flex-shrink: 0;
@@ -128,12 +127,42 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .hero h1 em { font-style: normal; color: var(--hot); }
 
+/* Dhivehi line under the headline. width: fit-content keeps the block on the
+   headline's left edge while the text itself runs right to left. */
+.hero-dv {
+  width: fit-content; max-width: 100%;
+  margin: 6px 0 20px;
+  font-family: var(--f-dv); font-weight: 700;
+  font-size: clamp(19px, 2.3vw, 27px); line-height: 1.55;
+  color: var(--ink-2);
+}
+
+/* Search: the first thing under the headline */
+.searchwrap { position: relative; max-width: 760px; margin: 0 0 24px; }
+.search {
+  width: 100%; min-height: 52px;
+  padding: 12px 14px 12px 40px;
+  font-family: var(--f-mono); font-size: 15px;
+  color: var(--ink);
+  background: var(--panel-2);
+  border: 1px solid var(--rule); border-left: 3px solid var(--hot);
+  border-radius: var(--r);
+  box-shadow: var(--shadow);
+  scroll-margin-top: 90px;
+}
+.search::placeholder { color: var(--ink-3); }
+.search:focus { border-color: var(--hot); outline: none; box-shadow: 0 0 0 3px rgba(200,16,46,.14), var(--shadow); }
+.searchwrap::before {
+  content: "▸"; position: absolute; left: 17px; top: 50%;
+  transform: translateY(-50%);
+  color: var(--hot); font-size: 13px; pointer-events: none;
+}
+
 .hero p.lede {
-  margin: 0 0 22px; max-width: 54ch;
+  margin: -6px 0 22px; max-width: 54ch;
   color: var(--ink-2); font-size: 15.5px;
 }
 .hero p.lede:empty { display: none; }
-.hero h1:has(+ p.lede:empty) { margin-bottom: 22px; }
 
 /* Brand + model pickers */
 .pickrow { margin-bottom: 14px; }
@@ -637,20 +666,21 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .dfoot { max-height: 70vh; max-height: 70dvh; overflow-y: auto; }
 }
 @media (max-width: 640px) {
-  /* --- command bar: logo · order on one row, search full width below --- */
-  .bar { flex-wrap: wrap; gap: 8px; padding-top: 8px; padding-bottom: 8px; }
-  .logo { font-size: 19px; margin-right: auto; }
-  .searchwrap { order: 3; flex-basis: 100%; max-width: none; }
-  .search { min-height: 44px; font-size: 16px; padding-left: 32px; } /* 16px: no iOS zoom on focus */
-  .barspacer { display: none; }
+  /* --- command bar: logo left, Cart right --- */
+  .bar { gap: 8px; padding-top: 8px; padding-bottom: 8px; }
+  .logo { font-size: 19px; }
   .cartbtn { min-height: 40px; padding: 0 10px; letter-spacing: .04em; }
 
   /* --- hero --- */
   .hero { padding: 18px 0 12px; }
   .kicker { flex-wrap: wrap; gap: 4px 8px; letter-spacing: .1em; line-height: 1.5; }
   .kicker::after { display: none; }
+  .hero-dv { margin: 4px 0 16px; font-size: 20px; }
+  .searchwrap { max-width: none; margin-bottom: 20px; }
+  .search { min-height: 50px; font-size: 16px; padding-left: 34px; } /* 16px: no iOS zoom on focus */
+  .searchwrap::before { left: 14px; }
+  .search::placeholder { font-size: 14px; } /* the input stays 16px; the hint fits on one line */
   .hero p.lede { font-size: 15px; margin-bottom: 18px; }
-  .hero h1:has(+ p.lede:empty) { margin-bottom: 18px; }
 
   /* --- pickers: thumb-sized chips; categories scroll in one row --- */
   .vchips, #brandChips, #modelChips {
