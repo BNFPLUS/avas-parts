@@ -17,11 +17,13 @@
    - Reference prices and dated stock remarks in dealer notes are research,
      not customer text: tools/dealer-notes.js strips them from every note this
      tool writes, including rows merged on an earlier run.
-   - Parsun (marine) is not handled here: tools/build-equip.js reads it. */
+   - Parsun (marine) is not handled here: tools/build-equip.js reads it.
+   - RTI 12438 complete catalogues (src-data/data-rti-full.js, bike half) are
+     merged here too; the marine half goes through tools/build-equip.js. */
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
-const { cleanNote, cleanModelNote } = require("./dealer-notes");
+const { cleanNote, cleanModelNote, publicNote } = require("./dealer-notes");
 
 const root = path.join(__dirname, "..");
 const DATA = path.join(root, "data.js");
@@ -41,7 +43,8 @@ const uniq = (a) => [...new Set(a.filter(Boolean))];
 const addNote = (p, n) => {
   if (!n) return;
   const cur = (p.note || "").trim();
-  if (cur.includes(n)) return;
+  /* Notes are cleaned after merging, so compare against the cleaned form too. */
+  if (cur.includes(n) || cur.includes(publicNote(n))) return;
   p.note = cur ? `${cur}; ${n}` : n;
 };
 const byId = (id) => D.PARTS.find(p => p.id === id);
@@ -53,13 +56,39 @@ D.BRANDS = uniq([...D.BRANDS, ...DEALER_NEW_BRANDS]);
 
 /* B8R is the Aerox Alpha family code; lets the superseding belt number decode. */
 if (!D.FAMILY.B8R) D.FAMILY.B8R = "Yamaha Aerox Alpha 155";
+/* Yamaha Maldives 2026 range (NMAX Turbo, MX King, 125 scooters). */
+const NEW_FAMILY = {
+  B9Y: "Yamaha NMAX Turbo / Aerox Alpha Turbo",
+  "2PV": "Yamaha MX King 150",
+  "1PA": "Yamaha MX King / Jupiter MX rear brake",
+  "38B": "Yamaha oil filter (Jupiter MX / MX King / Exciter)",
+  B3Y: "Yamaha Fazzio / Grand Filano / Gear Ultima 125",
+  B8B: "Yamaha Fazzio / Grand Filano 125",
+  BEJ: "Yamaha Fazzio / Grand Filano CVT",
+  BKF: "Yamaha Fazzio 125",
+  B5D: "Yamaha Gear 125 / Freego",
+  "2PH": "Yamaha Gear / Freego 125",
+  "2BM": "Yamaha 125 scooter front brake",
+  BB9: "Yamaha Fino 125 (BB9)",
+  "5MX": "Yamaha Mio / Fino 115",
+};
+for (const [k, v] of Object.entries(NEW_FAMILY)) if (!D.FAMILY[k]) D.FAMILY[k] = v;
 
 /* ---------- Models ---------- */
 /* Dealer names repeat the make ("CFMoto 150SC"); the site prints make + name,
    so the make is dropped from the name. */
 const normName = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
 for (const m of DEALER_MODELS) {
-  if (D.MODELS.some(x => x.id === m.id)) continue;
+  /* A dealer model already in data.js follows the dealer file (renames such as
+     "Moove (Auto Care numbers)" -> "Moove 110"); fields the file dropped go. */
+  const at = D.MODELS.findIndex(x => x.id === m.id);
+  if (at >= 0) {
+    const name = m.name.startsWith(m.brand + " ") ? m.name.slice(m.brand.length + 1) : m.name;
+    const next = { ...m, name, note: cleanModelNote(m.note) };
+    if (JSON.stringify(next) !== JSON.stringify(D.MODELS[at])) log.push(`model updated: ${m.id}`);
+    D.MODELS[at] = next;
+    continue;
+  }
   const name = m.name.startsWith(m.brand + " ") ? m.name.slice(m.brand.length + 1) : m.name;
   const clash = D.MODELS.find(x => x.brand === m.brand && normName(x.name) === normName(name));
   if (clash) throw new Error(`model name clash: ${m.id} vs ${clash.id}`);
@@ -74,8 +103,10 @@ for (const m of D.MODELS) {
 /* Explicit merge targets that the plain number match would get wrong.
    d0094 (2DP-F5805-00 for Exciter 155) belongs on the Exciter front-pad row,
    where B63-F5805-00 is primary and 2DP-F5805-00 its alternate.
-   d0083 (B8R-E7641-00 belt) supersedes the existing B65-E7641-00 belt row p016. */
-const TARGET = { d0094: "p029", d0083: "p016" };
+   d0083 (B8R-E7641-00 belt) supersedes the existing B65-E7641-00 belt row p016.
+   d0106 / d0107 (NMAX Turbo tyre sizes) go on the existing tubeless 13-inch
+   rows, whose shop code carries a " TL" suffix the size alone does not match. */
+const TARGET = { d0094: "p029", d0083: "p016", d0106: "p083", d0107: "p084" };
 /* Tyres the dealer gives by size only: the size is the shop code, as for the
    existing tyre rows (OWN_SKU in app.js). */
 const tyreSize = (p) => (p.cat === "tyre" && !p.oem && (p.name.match(/\d+\/\d+-\d+/) || [])[0]) || null;
@@ -85,20 +116,71 @@ function mergeInto(t, d) {
   if (t.merged_from.includes(d.id)) return;
   t.merged_from.push(d.id);
   t.fits = uniq([...t.fits, ...d.fits]);
-  t.sources = uniq([...(t.sources || []), t.source_url, d.source_url, ...(d.sources || [])]);
+  t.alts = uniq([...(t.alts || []), ...(d.alts || [])]).filter(a => a !== t.oem);
+  /* Rows with no sources (RTI 12438, Yamaha Maldives) stay without a sources key. */
+  const srcs = uniq([...(t.sources || []), t.source_url, d.source_url, ...(d.sources || [])]);
+  if (srcs.length || t.sources) t.sources = srcs;
   if (!t.source_url) t.source_url = d.source_url;
   addNote(t, d.note);
   log.push(`merged ${d.id} (${d.oem}) into ${t.id}`);
 }
 
 for (const d of DEALER_PARTS) {
-  if (byId(d.id) || D.PARTS.some(p => (p.merged_from || []).includes(d.id))) continue;
+  /* A dealer row already in data.js follows the dealer file's v / confirmed and,
+     when nothing was merged onto it, its note (a catalogue can confirm a number
+     that was first seen on a retailer page). */
+  const own = byId(d.id);
+  if (own) {
+    if (own.v !== d.v || own.confirmed !== d.confirmed) log.push(`flags updated: ${d.id} confirmed=${d.confirmed}`);
+    own.v = d.v; own.confirmed = d.confirmed;
+    if (!(own.merged_from || []).some(id => !/^r\d{4}$/.test(id))) own.note = d.note;
+    continue;
+  }
+  if (D.PARTS.some(p => (p.merged_from || []).includes(d.id))) continue;
   const oem = d.oem || tyreSize(d);
   if (!oem) throw new Error("dealer part with no number: " + d.id);
   const target = TARGET[d.id] ? byId(TARGET[d.id]) : byOem(oem);
   if (target) { mergeInto(target, d); continue; }
   D.PARTS.push({ ...d, oem });
   log.push(`part added: ${d.id} ${oem}`);
+}
+
+/* ---------- RTI 12438 complete catalogues ---------- */
+/* src-data/data-rti-full.js (tools/gen-rti-full.js): one row per catalogue line.
+   A number already on a bike part (primary or alternate) adds the model to that
+   part's fits; its price, flags and note stay. Only a verify catalogue (GN125E),
+   or a catalogue line landing on a row still marked verify, adds its note, and
+   never to a dealer-file row (its note follows the dealer file). Rows sharing a number with each other become
+   one part. The diagram field stays in the source file: the site has no grouping
+   for it and it is never a customer note. */
+vm.runInContext(fs.readFileSync(path.join(root, "src-data/data-rti-full.js"), "utf8") +
+  "\n;globalThis.__F = RTI_FULL_PARTS;", ctx);
+const RTI_FULL = ctx.__F;
+const FULL_TAG = "rti-12438-full-2026";
+/* Dealer-file rows keep the dealer file's note (test.js checks they do not drift). */
+const DEALER_IDS = new Set(DEALER_PARTS.map(d => d.id));
+const oemIx = new Map(), altIx = new Map(), mergedIx = new Set();
+for (const p of D.PARTS) {
+  oemIx.set(p.oem, p);
+  for (const a of p.alts || []) if (!altIx.has(a)) altIx.set(a, p);
+  for (const id of p.merged_from || []) mergedIx.add(id);
+}
+for (const f of RTI_FULL) {
+  if (oemIx.has(f.oem) && oemIx.get(f.oem).id === f.id) continue;   // added on an earlier run
+  if (mergedIx.has(f.id)) continue;
+  const t = oemIx.get(f.oem) || altIx.get(f.oem);
+  const { diagram, ...row } = f;
+  if (!t) {
+    D.PARTS.push(row); oemIx.set(row.oem, row);
+    continue;
+  }
+  t.merged_from = t.merged_from || [];
+  t.merged_from.push(f.id); mergedIx.add(f.id);
+  t.fits = uniq([...t.fits, ...f.fits]);
+  if (t.added_by === FULL_TAG) {
+    addNote(t, f.note);
+    if (t.confirmed === "verify" && f.confirmed === "yes") t.confirmed = "yes";
+  } else if (!DEALER_IDS.has(t.id) && (f.confirmed === "verify" || t.confirmed === "verify")) addNote(t, f.note);
 }
 
 /* ---------- Aerox / Exciter fixes ---------- */
@@ -127,6 +209,13 @@ fpad.fits = uniq([...fpad.fits, "yamaha-exciter155-vva-b5v"]);
 addNote(fpad, "VERIFY: Webike lists 2DP-F5805-00 for Exciter T150/T155; B63-F5805-00 kept as primary");
 fpad.confirmed = "verify";
 
+/* ---------- RTI 12438 gaps: Fino 115 / 125 ---------- */
+/* The empty legacy model mio125 takes the Fino 115 / 125 rows (d02xx); its id
+   stays so old links keep working. */
+const fino = D.MODELS.find(m => m.id === "mio125");
+fino.name = "Fino 115 / 125";
+fino.status = "rti-12438-2026 preview: Fino 125 (BB9) owner's manual + public listings";
+
 /* ---------- Honda alternates (sources confirmed by the owner) ---------- */
 function addAlt(id, oem, alt, note, sources) {
   const p = byId(id);
@@ -148,6 +237,13 @@ addAlt("n0211", "40530-KPH-902", "40530-KPH-901",
 const dealerIds = new Set(DEALER_PARTS.map(d => d.id));
 for (const p of D.PARTS) {
   if (dealerIds.has(p.id) || (p.merged_from || []).some(id => dealerIds.has(id))) p.note = cleanNote(p.note);
+}
+
+/* The Moove 110 catalogue confirms the head gasket the Moove first got from a
+   retail listing (d0047), so that row's VERIFY remark goes. */
+const gasket = byId("n0367");
+if (gasket.merged_from.includes("d0259")) {
+  gasket.note = gasket.note.split("; ").filter(s => !/^VERIFY: Maldives retail listing$|^number as published by retailer|^catalogue: Maldives retailer listing$/.test(s)).join("; ");
 }
 
 /* ---------- Integrity before writing ---------- */
