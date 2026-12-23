@@ -247,7 +247,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
   background: var(--panel); color: var(--ink);
   border-left-color: var(--hot); font-weight: 600;
 }
-.catbtn .k { font-family: var(--f-mono); font-size: 11px; color: var(--ink-3); }
 
 /* ============ RESULT HEADER ============ */
 .rhead {
@@ -630,7 +629,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
   }
   .catbtn { width: auto; flex-shrink: 0; white-space: nowrap; border-left: 0; border-bottom: 2px solid transparent; }
   .catbtn[aria-pressed="true"] { border-left: 0; border-bottom-color: var(--hot); }
-  .catbtn .k { display: none; }
   /* a tall order form must scroll, never push the send button off-screen */
   .dfoot { max-height: 70vh; max-height: 70dvh; overflow-y: auto; }
 }
@@ -62203,10 +62201,10 @@ function renderRail() {
 
   $("#catWrap").innerHTML =
     `<button class="catbtn" data-cat="" aria-pressed="${!state.cat}">
-       <span>All parts</span><span class="k">${base.length}</span></button>` +
+       <span>All parts</span></button>` +
     CATS.concat(EQ.cats, BN.cats, DV.cats).filter(c => counts[c.id]).map(c =>
       `<button class="catbtn" data-cat="${c.id}" aria-pressed="${state.cat === c.id}">
-         <span>${esc(c.name)}</span><span class="k">${counts[c.id]}</span></button>`
+         <span>${esc(c.name)}</span></button>`
     ).join("");
 }
 

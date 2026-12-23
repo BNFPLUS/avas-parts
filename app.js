@@ -711,10 +711,10 @@ function renderRail() {
 
   $("#catWrap").innerHTML =
     `<button class="catbtn" data-cat="" aria-pressed="${!state.cat}">
-       <span>All parts</span><span class="k">${base.length}</span></button>` +
+       <span>All parts</span></button>` +
     CATS.concat(EQ.cats, BN.cats, DV.cats).filter(c => counts[c.id]).map(c =>
       `<button class="catbtn" data-cat="${c.id}" aria-pressed="${state.cat === c.id}">
-         <span>${esc(c.name)}</span><span class="k">${counts[c.id]}</span></button>`
+         <span>${esc(c.name)}</span></button>`
     ).join("");
 }
 

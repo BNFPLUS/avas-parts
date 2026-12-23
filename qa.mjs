@@ -335,6 +335,9 @@ for (const v of VERTS) {
   ok(brands > 0 && models > 0 && cards > 0, `${v}: make chips (${brands}), model chips (${models}), cards (${cards})`);
   ok(ask === cards && wrongV === 0, `${v}: every card is ask-for-price and from this category`);
   ok(rail >= 2, `${v}: category rail lists categories (${rail - 1})`);
+  ok(await page.locator("#catWrap .catbtn .k").count() === 0 &&
+     await page.locator("#catWrap .catbtn").evaluateAll(els => els.every(e => !/\d\s*$/.test(e.textContent.trim()))),
+     `${v}: sidebar category buttons show no count numbers`);
 }
 ok(equipReqs.length - reqsBefore === 1, `data-equip.js loaded once, on demand (${equipReqs.length - reqsBefore} request)`);
 
@@ -519,6 +522,9 @@ const apRail = await page.locator("#catWrap .catbtn").evaluateAll(els => els.map
 ok(apRail.length > 0 && apRail.every(c => c.startsWith("a_")) &&
    await page.evaluate((r) => r.every(c => EQ.parts.some(p => p.vertical === "appliances" && p.cat === c)), apRail),
    `appliances category rail lists only appliance categories with parts (${apRail.join(", ")})`);
+ok(await page.locator("#catWrap .catbtn .k").count() === 0 &&
+   await page.locator("#catWrap .catbtn").evaluateAll(els => els.length > 0 && els.every(e => !/\d\s*$/.test(e.textContent.trim()))),
+   "appliances: sidebar category buttons show no count numbers");
 await page.click('#brandChips [data-brand="Daikin"]');
 await page.waitForTimeout(150);
 await page.click('#modelChips [data-model="daikin-ftke-ftkf-split"]');
