@@ -17,7 +17,7 @@
     "SNE13",
     "FSNE13"
    ],
-   "note": "The E13 Note is sold in the Maldives mostly as the e-POWER hybrid. Only the cabin filter is confirmed from a published fitment table; oil and air filters for the E13 are ask-for-price until the chassis list is checked.",
+   "note": "The E13 Note is sold in the Maldives mostly as the e-POWER hybrid. Only the cabin filter is confirmed for the E13; oil and air filters for the E13 are ask for price, so confirm by chassis number.",
    "generations": [
     {
      "name": "E13 e-POWER (2020–)",
@@ -1493,7 +1493,7 @@
     "AT192",
     "NZT260"
    ],
-   "note": "Most registrations in this family are older Carina/Corona AT170 and AT192; no parts page was found for those, so they stay ask-for-price.",
+   "note": "Older Carina / Corona (AT170, AT192) parts are ask for price; send the chassis number.",
    "generations": [
     {
      "name": "NZT260 Premio / Allion (2007–)",
@@ -1777,7 +1777,7 @@
     "TRY230",
     "XZU605"
    ],
-   "note": "Hino Dutro shares the XZU/XZC platform with the Dyna; Dutro parts are listed only where the Dyna page applies, otherwise ask-for-price.",
+   "note": "The Hino Dutro shares its platform with the Dyna, but confirm Dutro parts by chassis number before ordering.",
    "generations": [
     {
      "name": "KDY220 / KDY231 (diesel)",
@@ -2129,7 +2129,7 @@
     "NHR69E",
     "NHR85A"
    ],
-   "note": "Isuzu publishes no public parts fiche for these trucks; confirm with the chassis number.",
+   "note": "Confirm the part by chassis number.",
    "generations": [
     {
      "name": "NJR85 / NKR85 / NHR85 (4JJ1)",
@@ -2326,7 +2326,7 @@
     "LHR85A",
     "LJR85A"
    ],
-   "note": "Later Titan trucks are Isuzu Elf based; no public parts fiche found. Ask for price with the chassis number.",
+   "note": "Later Titan trucks are based on the Isuzu Elf. Ask for price with the chassis number.",
    "consumables": [
     "Oil, fuel and air filters",
     "Brake shoes or pads",

@@ -41,6 +41,18 @@ const TITAN_ASK = {
   ask: "Send the make, model and chassis number (for example LHR85A), or a photo of the old part.",
 };
 
+/* Model notes in customer wording. The research package words some notes as
+   research notes; --import uses these instead. */
+const CUSTOMER_NOTES = {
+  "nissan-note-e13": "The E13 Note is sold in the Maldives mostly as the e-POWER hybrid. Only the cabin filter is confirmed for the E13; oil and air filters for the E13 are ask for price, so confirm by chassis number.",
+  "toyota-premio": "Older Carina / Corona (AT170, AT192) parts are ask for price; send the chassis number.",
+  "toyota-dyna": "The Hino Dutro shares its platform with the Dyna, but confirm Dutro parts by chassis number before ordering.",
+  "isuzu-elf": "Confirm the part by chassis number.",
+  "mazda-titan": "Later Titan trucks are based on the Isuzu Elf. Ask for price with the chassis number.",
+};
+/* Research-note wording that must never reach a customer. */
+const RESEARCH_NOTE = /fiche|parts page|page applies|no public|until the|was found|ask-for-price/i;
+
 /* ---------- --import: research package -> compact price-free source ---------- */
 function importPackage(file) {
   const R = JSON.parse(fs.readFileSync(file, "utf8"));
@@ -52,7 +64,7 @@ function importPackage(file) {
     };
     if (m.chassis_codes) out.chassis = m.chassis_codes;
     if (m.top_registered_model_strings) out.model_codes = [...new Set(m.top_registered_model_strings.map(x => cleanCode(x.model)).filter(Boolean))];
-    if (m.note) out.note = m.note;
+    if (CUSTOMER_NOTES[m.id] || m.note) out.note = CUSTOMER_NOTES[m.id] || m.note;
     if (m.common_consumables_ask) { out.consumables = m.common_consumables_ask; out.ask = m.order_hint; }
     if (m.id === "mazda-titan") Object.assign(out, TITAN_ASK);
     out.generations = (m.generations || []).map(g => ({
@@ -136,6 +148,7 @@ for (const m of S.models) {
   if (chassis.length) out.chassis = chassis;
   if (gens.length) out.gens = gens;
   if (aka.length) out.aka = aka;
+  if (m.note && RESEARCH_NOTE.test(m.note)) problems.push(`${m.id}: note reads like a research note: ${m.note}`);
   if (m.note) out.note = m.note;
   if (!hasGens) out.ask = { items: m.consumables, hint: m.ask };
   models.push(out);
