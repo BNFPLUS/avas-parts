@@ -739,7 +739,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   <div class="barspacer"></div>
 
   <button class="cartbtn" id="cartOpen">
-    Order <span class="n" id="cartN" data-empty="1">0</span>
+    Cart <span class="n" id="cartN" data-empty="1">0</span>
   </button>
 </header>
 
@@ -833,9 +833,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 <!-- ============ DRAWERS ============ -->
 <div class="scrim" id="scrim"></div>
 
-<aside class="drawer" id="cart" aria-label="Your order">
+<aside class="drawer" id="cart" aria-label="Cart">
   <div class="dhead">
-    <h3>Your order</h3>
+    <h3>Cart</h3>
     <button class="xbtn" data-close aria-label="Close">×</button>
   </div>
   <div class="dbody" id="cartBody"></div>
@@ -885,7 +885,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 <aside class="drawer" id="checkout" aria-label="Checkout">
   <div class="dhead">
-    <button class="backbtn" id="coBack" type="button">← Order</button>
+    <button class="backbtn" id="coBack" type="button">← Cart</button>
     <h3 id="coTitle">Checkout</h3>
     <button class="xbtn" data-close aria-label="Close">×</button>
   </div>
@@ -62632,7 +62632,7 @@ function openEqDetail(p) {
       ${priceHTML(p)}
       <p class="hint">${[askPriceHint(), esc(v ? v.name : ""), esc(CAT_BY_ID[p.cat] ? CAT_BY_ID[p.cat].name : "")].filter(Boolean).join(" · ")}</p>
     </div>
-    <button class="gobtn" data-add="${esc(p.id)}">Add to order</button>`;
+    <button class="gobtn" data-add="${esc(p.id)}">Add to cart</button>`;
 
   $("#detailTitle").textContent = p.name;
   openDrawer("#detail");
@@ -62683,7 +62683,7 @@ function openBnfDetail(p) {
       ${priceHTML(p)}
       <p class="hint">${[stockLine(p).replace(/<[^>]+>/g, "").replace("●", "").trim(), askPriceHint(), esc(v ? v.name : "")].filter(Boolean).join(" · ")}</p>
     </div>
-    <button class="gobtn" data-add="${esc(p.id)}">Add to order</button>`;
+    <button class="gobtn" data-add="${esc(p.id)}">Add to cart</button>`;
   $("#detailTitle").textContent = `${p.name}`;
   openDrawer("#detail");
 }
@@ -62747,7 +62747,7 @@ function openDetail(id) {
       ${priceHTML(p)}
       <p class="hint">${[stockLine(p).replace(/<[^>]+>/g, "").trim(), !hasPrice(p) ? askPriceHint() : "", esc(CAT_BY_ID[p.cat].name)].filter(Boolean).join(" · ")}</p>
     </div>
-    <button class="gobtn" data-add="${p.id}">Add to order</button>`;
+    <button class="gobtn" data-add="${p.id}">Add to cart</button>`;
 
   $("#detailTitle").textContent = p.name;
   openDrawer("#detail");

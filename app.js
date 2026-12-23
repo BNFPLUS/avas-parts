@@ -1129,7 +1129,7 @@ function openEqDetail(p) {
       ${priceHTML(p)}
       <p class="hint">${[askPriceHint(), esc(v ? v.name : ""), esc(CAT_BY_ID[p.cat] ? CAT_BY_ID[p.cat].name : "")].filter(Boolean).join(" · ")}</p>
     </div>
-    <button class="gobtn" data-add="${esc(p.id)}">Add to order</button>`;
+    <button class="gobtn" data-add="${esc(p.id)}">Add to cart</button>`;
 
   $("#detailTitle").textContent = p.name;
   openDrawer("#detail");
@@ -1180,7 +1180,7 @@ function openBnfDetail(p) {
       ${priceHTML(p)}
       <p class="hint">${[stockLine(p).replace(/<[^>]+>/g, "").replace("●", "").trim(), askPriceHint(), esc(v ? v.name : "")].filter(Boolean).join(" · ")}</p>
     </div>
-    <button class="gobtn" data-add="${esc(p.id)}">Add to order</button>`;
+    <button class="gobtn" data-add="${esc(p.id)}">Add to cart</button>`;
   $("#detailTitle").textContent = `${p.name}`;
   openDrawer("#detail");
 }
@@ -1244,7 +1244,7 @@ function openDetail(id) {
       ${priceHTML(p)}
       <p class="hint">${[stockLine(p).replace(/<[^>]+>/g, "").trim(), !hasPrice(p) ? askPriceHint() : "", esc(CAT_BY_ID[p.cat].name)].filter(Boolean).join(" · ")}</p>
     </div>
-    <button class="gobtn" data-add="${p.id}">Add to order</button>`;
+    <button class="gobtn" data-add="${p.id}">Add to cart</button>`;
 
   $("#detailTitle").textContent = p.name;
   openDrawer("#detail");

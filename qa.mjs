@@ -181,6 +181,8 @@ ok(dbody.includes("Fits these bikes"), "fitment list shown");
 await page.screenshot({ path: path.join(shots, "03-part-detail.png") });
 
 console.log("\nOrdering");
+ok((await page.locator("#cartOpen").textContent()).trim().startsWith("Cart"), "header button reads \"Cart\"");
+ok((await page.locator("#detailBody [data-add]").textContent()).trim() === "Add to cart", "part button reads \"Add to cart\"");
 await page.click('#detailBody [data-add]');
 await page.waitForTimeout(300);
 ok((await page.locator("#cartN").textContent()).trim() === "1", "priced part added to the order");
@@ -202,6 +204,7 @@ await page.waitForTimeout(300);
 await page.click("#cartOpen");
 await page.waitForTimeout(400);
 ok(await page.locator("#cart.on").isVisible(), "order drawer opens");
+ok((await page.locator("#cart .dhead h3").textContent()).trim() === "Cart" && await page.locator("#cart").getAttribute("aria-label") === "Cart", "drawer heading and label read \"Cart\"");
 ok(await page.evaluate(() => SHOP.onlineCheckout) === false, "flag forced off for the WhatsApp run");
 ok(await page.locator("#goBtn").isVisible() && !(await page.locator("#coOpen").isVisible()),
    "flag off: WhatsApp send button shown, no Checkout button");
@@ -1713,6 +1716,7 @@ console.log("\nOnline checkout (flag on)");
   await pg.click("#coOpen");
   await pg.waitForTimeout(400);
   ok(await pg.locator("#checkout.on").isVisible() && await pg.locator("#coForm").isVisible(), "checkout form opens from the cart");
+  ok((await pg.locator("#coBack").textContent()).trim() === "← Cart", "checkout back button reads \"← Cart\"");
   const formText = await pg.locator("#coForm").textContent();
   for (const t of ["Free delivery to Malé, Hulhumalé or Boats (harbour drop-off)", "Pay by bank transfer only", "Cash on delivery is not available",
                    "Bank transfer details to follow", "Items marked Ask for price make this a quote request"])
