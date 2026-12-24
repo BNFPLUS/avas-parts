@@ -60495,7 +60495,7 @@ const SHOP = {
  "tagline": "Bike, marine and machinery parts. Free delivery in Malé, Hulhumalé and to boats.",
  "whatsapp": "9600000",
  "email": "order@avas.parts",
- "hours": "Sat–Thu 09:00–18:00 · Fri 14:00–18:00",
+ "hours": "Sat–Thu 09:00–18:00 · Fri closed",
  "gstRate": 0.08,
  "onlineCheckout": true,
  "ordersApi": "https://api.avas.parts"

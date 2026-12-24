@@ -576,7 +576,7 @@ function ensureFor(v) {
 }
 
 /* ---------- Render: vertical picker + hero copy ---------- */
-const BIKE_COPY = { lede: $("#lede").innerHTML, step1: $("#step1Label").innerHTML, step2: $("#step2Label").innerHTML };
+const BIKE_COPY = { step1: $("#step1Label").innerHTML, step2: $("#step2Label").innerHTML };
 const BNF_COPY = {
   belts: {
     lede: "Belts from BNF PLUS stock, by section and length. Pick the type and the size, or type the number printed on the old belt: 8PK1440, 6PK 1230, A68, B87.",
@@ -615,31 +615,21 @@ function renderHero() {
   safety.hidden = !isDiveV(state.vertical);
   if (!safety.hidden && !safety.textContent) safety.innerHTML = `<b>Safety</b> ${esc(DIVE_SAFETY)}`;
   if (state.vertical === "bikes") {
-    if ($("#lede").innerHTML !== BIKE_COPY.lede) $("#lede").innerHTML = BIKE_COPY.lede;
     if ($("#step1Label").innerHTML !== BIKE_COPY.step1) $("#step1Label").innerHTML = BIKE_COPY.step1;
     if ($("#step2Label").innerHTML !== BIKE_COPY.step2) $("#step2Label").innerHTML = BIKE_COPY.step2;
     return;
   }
   if (v.cat) {
-    $("#lede").textContent = `${v.name} from BNF PLUS stock. ` +
-      `Pick the type, narrow it by size or brand, or filter by the number on the old part: ${v.hint}. ` +
-      (onlineCheckoutOn() ? "We confirm every price before you pay." : "Every price is confirmed on WhatsApp.");
     $("#step1Label").textContent = "Step 1 — pick the type";
     return;
   }
   const copy = BNF_COPY[state.vertical];
   if (copy) {
-    $("#lede").textContent = copy.lede + " " + (onlineCheckoutOn() ? "We confirm every price before you pay." : "Every price is confirmed on WhatsApp.");
     $("#step1Label").textContent = copy.step1;
     $("#step2Label").textContent = copy.step2;
     return;
   }
   if ($("#step1Label").innerHTML !== BIKE_COPY.step1) $("#step1Label").innerHTML = BIKE_COPY.step1;
-  $("#lede").textContent = (v.lede ? v.lede + " " :
-    `One wrong digit means the wrong part on the next boat. Pick the make and the ${v.pick}, ` +
-    `and we will show you the exact number from the maker's catalogue ` +
-    `and what to check before you order. `) +
-    (onlineCheckoutOn() ? `We confirm every price before you pay.` : `Every price is confirmed on WhatsApp.`);
   $("#step2Label").textContent = `Step 2 — pick the ${v.pick}`;
   if (v.types) $("#step2Label").insertAdjacentHTML("beforeend", ` <span style="color:var(--hot)">●</span> = common here`);
 }
@@ -1616,9 +1606,6 @@ function renderZones() {
   const fee = z => z.fee ? `MVR ${z.fee}` : "Free";
   $("#zone").innerHTML = ZONES.map(z =>
     `<option value="${z.id}">${esc(z.name)} — ${fee(z)}</option>`).join("");
-  $("#zoneList").innerHTML = onlineCheckoutOn()
-    ? DESTINATIONS.map(d => `<li class="zline"><span>${esc(d.label)}</span><span>Free</span></li>`).join("")
-    : ZONES.map(z => `<li class="zline"><span>${esc(z.name)}</span><span>${fee(z)}</span></li>`).join("");
 }
 
 /* ---------- Wire up ---------- */

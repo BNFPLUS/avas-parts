@@ -221,7 +221,7 @@ sec("Front-end wiring");
 const html = fs.readFileSync("index.html", "utf8");
 const app  = fs.readFileSync("app.js", "utf8");
 const needed = ["q","grid","catWrap","brandChips","modelChips","modelRow","cartOpen","cartN",
-  "cartBody","cartFoot","zone","zoneList","custName","custPhone","custIsland","custNote",
+  "cartBody","cartFoot","zone","custName","custPhone","custIsland","custNote",
   "tSub","tDel","tGst","tAll","tAskRow","tAsk","goBtn","scrim","toast","detailBody","detailTitle","rTitle",
   "rCount","clearBtn"];
 const missingIds = needed.filter(id => !html.includes(`id="${id}"`));

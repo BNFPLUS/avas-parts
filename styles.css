@@ -76,14 +76,22 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 
 .logo {
-  display: flex; align-items: baseline; gap: 2px;
+  display: flex; align-items: center; gap: 8px;
   font-family: var(--f-disp);
   font-weight: 700; font-size: 21px; letter-spacing: -.02em;
   text-decoration: none; color: var(--ink);
   white-space: nowrap;
 }
-.logo b { color: var(--hot); font-weight: 700; }
-.logo .dot { color: var(--ink-3); font-weight: 400; }
+.logo-en { display: inline-block; }
+.logo-en b { color: var(--hot); font-weight: 700; }
+.logo-en .dot { color: var(--ink-3); font-weight: 400; }
+.logo-sep { color: var(--ink-3); font-weight: 400; }
+.logo-dv {
+  font-family: var(--f-dv); font-weight: 700; font-synthesis: none;
+  font-size: .86em; line-height: 1.7; letter-spacing: 0; color: var(--ink);
+  overflow: visible; padding-top: .05em;
+}
+.logo-dv b { color: var(--hot); font-weight: 700; }
 
 .barspacer { flex: 1; }
 
@@ -156,7 +164,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   font-family: var(--f-mono); font-size: 15px;
   color: var(--ink);
   background: var(--panel-2);
-  border: 1px solid var(--rule); border-left: 3px solid var(--hot);
+  border: 1px solid var(--rule);
   border-radius: var(--r);
   box-shadow: var(--shadow);
   scroll-margin-top: 90px;
@@ -169,11 +177,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: var(--hot); font-size: 13px; pointer-events: none;
 }
 
-.hero p.lede {
-  margin: -6px 0 22px; max-width: 54ch;
-  color: var(--ink-2); font-size: 15.5px;
-}
-.hero p.lede:empty { display: none; }
 
 /* Brand + model pickers */
 .pickrow { margin-bottom: 14px; }
@@ -279,12 +282,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border: 0; background: transparent;
   padding: 6px 8px; border-radius: var(--r);
   font-size: 14px; color: var(--ink-2);
-  border-left: 2px solid transparent;
 }
 .catbtn:hover { background: var(--panel); color: var(--ink); }
 .catbtn[aria-pressed="true"] {
-  background: var(--panel); color: var(--ink);
-  border-left-color: var(--hot); font-weight: 600;
+  background: var(--ink); color: var(--ground); font-weight: 600;
 }
 
 /* ============ RESULT HEADER ============ */
@@ -395,7 +396,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .eqcard .unver + .serialnote { margin-top: -5px; }
 
 .mnote {
-  border: 1px solid var(--rule); border-left: 3px solid var(--sea);
+  border: 1px solid var(--rule);
   background: var(--panel); border-radius: var(--r);
   padding: 9px 12px; margin: -4px 0 14px; font-size: 13px; color: var(--ink-2);
   display: flex; flex-direction: column; gap: 5px;
@@ -421,7 +422,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* Diving: life-support safety note above the O-rings */
 .divenote {
-  border: 1px solid var(--rule); border-left: 3px solid var(--amber);
+  border: 1px solid var(--rule);
   background: var(--panel); border-radius: var(--r);
   padding: 9px 12px; margin: 4px 0 0; max-width: 72ch;
   font-size: 13px; line-height: 1.45; color: var(--ink);
@@ -633,7 +634,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .fitfull .m b { font-weight: 600; }
 .notebox {
-  border-left: 2px solid var(--sea); padding: 6px 0 6px 10px;
+  padding: 6px 0;
   font-size: 13.5px; color: var(--ink-2);
 }
 
@@ -642,17 +643,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-top: 1px solid var(--rule); background: var(--panel);
   padding: 30px clamp(12px,3vw,28px) 40px; margin-top: 20px;
 }
-.footin { max-width: 1360px; margin: 0 auto; display: grid; gap: 26px 48px; grid-template-columns: repeat(2, minmax(0, 320px)); }
+.footin { max-width: 1360px; margin: 0 auto; display: grid; gap: 26px 48px; grid-template-columns: minmax(0, 360px); }
 .foot h5 {
   font-family: var(--f-mono); font-size: 10px; letter-spacing: .14em;
   text-transform: uppercase; color: var(--ink-3); margin: 0 0 8px;
 }
-.foot p, .foot li { font-size: 13.5px; color: var(--ink-2); margin: 0 0 5px; }
-.foot ul { list-style: none; padding: 0; margin: 0; }
+.foot p { font-size: 13.5px; color: var(--ink-2); margin: 0 0 5px; }
 .foot a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); }
 .foot a:hover { color: var(--hot); border-color: var(--hot); }
-.zline { display: flex; justify-content: space-between; gap: 10px; font-family: var(--f-mono); font-size: 12px; }
-.zline span:last-child { color: var(--ink-3); white-space: nowrap; }
 
 .toast {
   position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px);
@@ -671,8 +669,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
     display: flex; gap: 5px; overflow-x: auto; padding-bottom: 6px;
     overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: thin;
   }
-  .catbtn { width: auto; flex-shrink: 0; white-space: nowrap; border-left: 0; border-bottom: 2px solid transparent; }
-  .catbtn[aria-pressed="true"] { border-left: 0; border-bottom-color: var(--hot); }
+  .catbtn { width: auto; flex-shrink: 0; white-space: nowrap; }
   /* a tall order form must scroll, never push the send button off-screen */
   .dfoot { max-height: 70vh; max-height: 70dvh; overflow-y: auto; }
 }
@@ -692,7 +689,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .search { min-height: 50px; font-size: 16px; padding-left: 34px; } /* 16px: no iOS zoom on focus */
   .searchwrap::before { left: 14px; }
   .search::placeholder { font-size: 14px; } /* the input stays 16px; the hint fits on one line */
-  .hero p.lede { font-size: 15px; margin-bottom: 18px; }
 
   /* --- pickers: thumb-sized chips; categories scroll in one row --- */
   .vchips, #brandChips, #modelChips {

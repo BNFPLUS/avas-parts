@@ -89,8 +89,7 @@ ok(await page.locator(".eqcard").count() === 0 && !(await page.locator("#rNote")
 ok(await page.locator(".card .art, .card .nophoto, .card svg[role=img], .card img").count() === 0, "photoless cards have no image area, icon, drawing or stock image");
 ok(!/No photo yet/i.test(await page.locator("#grid, .grid").first().textContent()), "no 'No photo yet' label on cards");
 ok(await page.locator(".card").evaluateAll(cs => cs.every(c => c.firstElementChild && c.firstElementChild.classList.contains("cardtop"))), "every bike card starts with its name row");
-ok(JSON.stringify(await page.locator("#zoneList li").allTextContents()) === JSON.stringify(["MaléFree", "HulhumaléFree", "Boats (harbour drop-off)Free"]),
-   "flag off: footer delivery list is the three free destinations too");
+ok(await page.locator("#zoneList").count() === 0 && !/Delivery/.test(await page.locator("footer.foot").textContent()), "flag off: the footer has no Delivery column");
 ok(!/every island|nationwide|inhabited island/i.test(await page.locator("body").textContent()), "no every-island / nationwide delivery claims on the page");
 await page.screenshot({ path: path.join(shots, "01-home.png"), fullPage: false });
 
@@ -277,7 +276,7 @@ for (const [w, h, scale] of [[1400, 900, 1], [768, 1000, 1], [390, 844, 2]]) {
       faces: faces.length, loaded: faces.some(x => x.status === "loaded"), weight: faces[0] && faces[0].weight,
       check: document.fonts.check('700 20px "Mv Suruhee"', "ސ"),
       dvFamily: getComputedStyle(dv).fontFamily, dvWeight: getComputedStyle(dv).fontWeight, kWeight: getComputedStyle(kdv).fontWeight,
-      latin: [".hero h1", "#q", ".logo", "#cartOpen", ".kicker"].map(s => getComputedStyle(document.querySelector(s)).fontFamily),
+      latin: [".hero h1", "#q", ".logo-en", "#cartOpen", ".kicker"].map(s => getComputedStyle(document.querySelector(s)).fontFamily),
     };
   });
   ok(f.faces === 1 && f.loaded && f.check && f.weight === "700", `${w}px: @font-face "Mv Suruhee" (700) is present and loaded`);
@@ -531,7 +530,7 @@ console.log("\nBack to bikes");
 await page.click('[data-vertical="bikes"]');
 await page.waitForTimeout(300);
 ok(await page.locator(".eqcard").count() === 0 && await page.locator(".card").count() === total, `bike catalogue restored (${total} cards)`);
-ok((await page.locator("#lede").textContent()).trim() === "" && !(await page.locator("#lede").isVisible()), "bike copy restored (empty, hidden lede)");
+ok(await page.locator("#lede, .hero p.lede").count() === 0, "bikes: no intro paragraph (#lede) is rendered");
 await page.click('[data-brand="Honda"]');
 await page.waitForTimeout(250);
 await page.click(`[data-model="${WAVE}"]`);
@@ -613,8 +612,8 @@ await page.waitForSelector("#brandChips [data-brand]", { timeout: 10000 });
 await page.waitForTimeout(150);
 ok((await page.locator("#brandChips [data-brand]").evaluateAll(els => els.map(e => e.dataset.brand))).join() === "Metabo,Makita,Bosch,LG,Daikin,Midea,Gree",
    "appliance make chips: Metabo, Makita, Bosch, LG, Daikin, Midea, Gree");
-ok((await page.locator("#step2Label").textContent()) === "Step 2 — pick the model" && /Power tools, washing machines/.test(await page.locator("#lede").textContent()),
-   "appliances: own lede and Step 2 label");
+ok((await page.locator("#step2Label").textContent()) === "Step 2 — pick the model" && await page.locator("#lede").count() === 0,
+   "appliances: own Step 2 label, no intro paragraph");
 const apRail = await page.locator("#catWrap .catbtn").evaluateAll(els => els.map(e => e.dataset.cat).filter(Boolean));
 ok(apRail.length > 0 && apRail.every(c => c.startsWith("a_")) &&
    await page.evaluate((r) => r.every(c => EQ.parts.some(p => p.vertical === "appliances" && p.cat === c)), apRail),
@@ -1521,7 +1520,7 @@ console.log("\nRTI 12438 Wave 2: Cars & vans, Pick-ups, trucks & buses, Electric
   ok(reqs.length === 1, "Cars & vans loads data-wave2.js once, on demand");
   ok(await pg.locator('#vertChips [data-vertical="cars_vans"][aria-pressed="true"]').count() === 1, "Cars & vans is pressed under What are you fixing?");
   ok((await pg.locator("#brandChips [data-brand]").allTextContents()).join() === "Daihatsu,Honda,Mazda,Mitsubishi,Nissan,Suzuki,Toyota", "Step 1 lists the car and van makes A–Z");
-  ok(/Most ambulances here are Hiace or LiteAce \/ TownAce vans/.test(await pg.locator("#lede").textContent()), "the Cars & vans intro says ambulances take the van parts");
+  ok(await pg.locator("#lede").count() === 0, "Cars & vans: no intro paragraph");
   ok(await pg.locator("#rTitle").textContent() === "Cars & vans · all parts" && await pg.locator(w2cards).count() === 165, "no make picked: all 165 car and van parts");
   await pg.click('#brandChips [data-brand="Toyota"]');
   await pg.waitForTimeout(200);
@@ -1611,7 +1610,7 @@ console.log("\nRTI 12438 Wave 2: Cars & vans, Pick-ups, trucks & buses, Electric
   await pg.waitForTimeout(150);
   ok(await pg.locator(".askcard").count() === 19 && await pg.locator(".card:not(.askcard)").count() === 0, "Electric: 19 Ask-for-price model cards, no part cards");
   ok(await pg.locator("#rCount").textContent() === "Models to quote", "the header reads Models to quote, with no number");
-  ok(/publish no parts lists/.test(await pg.locator("#lede").textContent()) && /photo of the old part or the frame number/.test(await pg.locator("#lede").textContent()), "the Electric intro asks for the model and a photo or frame number");
+  ok(await pg.locator("#lede").count() === 0, "Electric: no intro paragraph");
   await noPrice("Electric list");
   await pg.screenshot({ path: path.join(shots, "w2-02-electric.png") });
   await pg.click('#brandChips [data-brand="Zhiwalk"]');
@@ -1823,7 +1822,7 @@ console.log("\nOnline checkout (flag on)");
   ok(await pg.locator("#coAddress").getAttribute("placeholder") === "Vessel name and harbour" && (await pg.locator("#coAddressLabel").textContent()) === "Vessel and harbour", "Boats switches the address field to vessel name and harbour");
   await pg.selectOption("#coDestination", "Hulhumalé");
   ok(await pg.locator("#coAddress").getAttribute("placeholder") === "House or shop name, road", "switching back restores the house/shop placeholder");
-  ok(JSON.stringify(await pg.locator("#zoneList li").allTextContents()) === JSON.stringify(["MaléFree", "HulhumaléFree", "Boats (harbour drop-off)Free"]), "footer delivery list shows only the three free destinations");
+  ok(await pg.locator("#zoneList").count() === 0 && !/Delivery/.test(await pg.locator("footer.foot").textContent()), "footer has no Delivery column");
   const est = await pg.locator("#coTotals").textContent();
   const sub = pricedP.price * 2, gst = Math.round(sub * 0.08);
   ok(est.includes(`MVR ${sub.toLocaleString("en-US")}`) && est.includes(gst.toLocaleString("en-US")) && est.includes(`MVR ${(sub + gst).toLocaleString("en-US")} + quote`),
@@ -2095,7 +2094,7 @@ ok(net1.turnstile === 0 && net1.api.length === 0, "WhatsApp run made no Turnstil
      "Brands dropdown and other select options have no (N) suffix");
   ok(digitFree(await pg.locator("#rCount").textContent()), "result header #rCount shows no count");
   ok(digitFree(await pg.locator("#grid .morebtn").first().textContent()) && (await pg.locator("#grid .morebtn").first().textContent()).trim() === "Show more", "paging button is plain Show more");
-  ok(!/\d[\d,]* (filters|parts|O-rings|seals|bearings)\)/.test(await pg.locator("#lede").textContent()), "lede has no (N items) count");
+  ok(await pg.locator("#lede").count() === 0, "no #lede intro paragraph, so no (N items) count in it");
   await pg.click('[data-vertical="outboards"]');
   await pg.waitForSelector("#brandChips [data-brand]", { timeout: 10000 });
   await pg.locator("#brandChips [data-brand]").first().click();
@@ -2103,6 +2102,79 @@ ok(net1.turnstile === 0 && net1.api.length === 0, "WhatsApp run made no Turnstil
   const modelTxt = await pg.locator("#modelChips [data-model]").allTextContents();
   ok(modelTxt.length > 0 && modelTxt.every(t => !/\d+\s+(parts?|O-rings?)\b/.test(t)), "model chips show no 'N parts' counts");
   ok(await pg.locator("#cartN").count() === 1, "#cartN header cart badge still exists");
+  await pg.close();
+}
+
+
+/* ---- header logo (English + Dhivehi), accent borders, intro text, footer ---- */
+{
+  console.log("\nHeader logo, borders, no intro text, footer");
+  for (const w of [1400, 390, 360, 320]) {
+    const pg = await browser.newPage({ viewport: { width: w, height: 800 } });
+    await guard(pg);
+    await pg.goto(url); await pg.waitForTimeout(600);
+    const r = await pg.evaluate(() => {
+      const dv = document.querySelector(".logo .logo-dv"), b = dv.querySelector("b"), cs = getComputedStyle(dv);
+      const probe = document.createElement("i"); document.body.append(probe);
+      const col = c => { probe.style.color = c; return getComputedStyle(probe).color; };
+      const hot = col("var(--hot)"), ink = col("var(--ink)"); probe.remove();
+      const rng = document.createRange(); rng.setStart(dv.lastChild, 0); rng.setEnd(dv.lastChild, dv.lastChild.length);
+      const lk = document.querySelector(".logo").getBoundingClientRect(), ct = document.querySelector("#cartOpen").getBoundingClientRect();
+      const en = document.querySelector(".logo-en").getBoundingClientRect(), dvr = dv.getBoundingClientRect();
+      return {
+        vis: dv.offsetWidth > 0, text: dv.textContent.replace(/\s+/g, " ").trim(), fam: cs.fontFamily, wt: cs.fontWeight,
+        dir: dv.getAttribute("dir"), lang: dv.getAttribute("lang"), bCol: getComputedStyle(b).color, restCol: cs.color, hot, ink,
+        overlap: lk.right > ct.left && lk.left < ct.right && lk.bottom > ct.top && lk.top < ct.bottom, gap: ct.left - lk.right,
+        over: document.documentElement.scrollWidth - document.documentElement.clientWidth, vw: innerWidth,
+        oneRow: Math.abs((lk.top + lk.height / 2) - (ct.top + ct.height / 2)) < 6 && document.querySelector("header.bar").getBoundingClientRect().height <= 64,
+        center: Math.abs((en.top + en.height / 2) - (dvr.top + dvr.height / 2)),
+        ovf: cs.overflow, sepNoBar: !getComputedStyle(document.querySelector(".logo-sep")).borderLeftWidth.match(/[1-9]/),
+      };
+    });
+    ok(r.vis && r.text === "އަވަސް ޕާޓްސް", `${w}px: Dhivehi logo is visible with "އަވަސް ޕާޓްސް"`);
+    ok(/^"?Mv Suruhee"?,/.test(r.fam) && r.wt === "700" && r.dir === "rtl" && r.lang === "dv", `${w}px: Dhivehi logo uses Mv Suruhee 700, dir=rtl, lang=dv`);
+    ok(r.bCol === r.hot && r.restCol === r.ink, `${w}px: އަވަސް is --hot (${r.bCol}) and ޕާޓްސް is --ink (${r.restCol})`);
+    ok(r.ovf !== "hidden" && r.sepNoBar, `${w}px: Dhivehi span is not clipped and the separator is not a bar`);
+    ok(!r.overlap && r.gap >= 4, `${w}px: logo lockup does not overlap Cart (gap ${Math.round(r.gap)}px)`);
+    ok(r.over <= 0 && r.oneRow, `${w}px: header is one row, no horizontal overflow (${r.over}px)`);
+    ok(r.center < 8, `${w}px: English and Dhivehi logos share a centre line (${r.center.toFixed(1)}px off)`);
+    if (w === 1400) {
+      /* uniform borders: no thick colored left edge */
+      for (const sel of [".search", ".mnote", ".divenote"]) {
+        const u = await pg.evaluate(s => { const e = document.querySelector(s); e.hidden = false; const c = getComputedStyle(e);
+          return ["Top", "Right", "Bottom", "Left"].map(k => c["border" + k + "Width"] + "|" + c["border" + k + "Color"] + "|" + c["border" + k + "Style"]); }, sel);
+        ok(new Set(u).size === 1 && u[0].startsWith("1px"), `${sel}: 1px border, identical on all four sides`);
+      }
+      const nb = await pg.evaluate(() => { for (const s of [".notebox", ".catbtn"]) { const e = document.querySelector(s); if (e && parseFloat(getComputedStyle(e).borderLeftWidth) > 0) return s; } return ""; });
+      ok(nb === "", "notebox / catbtn have no left border");
+      /* footer */
+      const ft = await pg.evaluate(() => ({ txt: document.querySelector("footer.foot").innerText, cols: getComputedStyle(document.querySelector(".footin")).gridTemplateColumns.split(" ").length, h5: [...document.querySelectorAll(".foot h5")].map(h => h.textContent) }));
+      ok(ft.h5.join() === "avas.parts" && !/Delivery/.test(ft.txt) && ft.cols === 1, "footer: one column, no Delivery column");
+      ok(/Sat–Thu 09:00–18:00 · Fri closed/.test(ft.txt) && !/14:00/.test(ft.txt), "footer shows 'Fri closed'");
+    }
+    await pg.close();
+  }
+  /* no #lede on any vertical / category, and the search sits right above the picker */
+  const pg = await browser.newPage({ viewport: { width: 1400, height: 900 } });
+  await guard(pg);
+  await pg.goto(url); await pg.waitForTimeout(600);
+  const verts = await pg.locator(".vchip").evaluateAll(els => els.map(e => e.dataset.vertical));
+  for (const v of verts) {
+    await pg.click(`[data-vertical="${v}"]`); await pg.waitForTimeout(500);
+    const cats = await pg.locator("#catWrap .catbtn[data-cat]").evaluateAll(els => els.map(e => e.dataset.cat));
+    const bad = async () => pg.evaluate(() => !!document.querySelector("#lede, p.lede, .hero > p:not(.hero-dv):not(.divenote)"));
+    let none = !(await bad());
+    for (const c of cats.slice(0, 12)) { await pg.locator(`#catWrap .catbtn[data-cat="${c}"]`).click(); await pg.waitForTimeout(80); if (await bad()) none = false; }
+    ok(none, `${v}: no intro paragraph on the vertical or any of its ${cats.length} categories`);
+  }
+  await pg.click('[data-vertical="bikes"]'); await pg.waitForTimeout(300);
+  const gap = await pg.evaluate(() => { const a = document.querySelector(".searchwrap").getBoundingClientRect(), b = document.querySelector("#vertChips").closest(".pickrow, div").getBoundingClientRect(); return b.top - a.bottom; });
+  ok(gap >= 0 && gap < 60, `search bar sits right above the picker (${Math.round(gap)}px gap)`);
+  await pg.click('#catWrap .catbtn[data-cat="brake"]'); await pg.waitForTimeout(150);
+  const act = await pg.evaluate(() => { const e = document.querySelector('#catWrap .catbtn[aria-pressed="true"]'), c = getComputedStyle(e);
+    const p = document.createElement("i"); document.body.append(p); p.style.color = "var(--ink)"; const ink = getComputedStyle(p).color; p.remove();
+    return { bg: c.backgroundColor, ink, bl: c.borderLeftWidth }; });
+  ok(act.bg === act.ink && act.bl === "0px", "active sidebar row is a solid dark pill with no left stripe");
   await pg.close();
 }
 
