@@ -218,6 +218,10 @@ const RANGE_MODELS = [
   ["yanmar-2sm", "marine_diesel", "Yanmar", "2SM", 1.3, "L", 0],
   ["yanmar-3sm", "marine_diesel", "Yanmar", "3SM", 1.9, "L", 0],
 
+  /* Yanmar CXB series, asked for by power ("360 hp"): no parts list on the
+     site yet, so it is an ask-for-price entry. 7.413 L (Yanmar spec sheet). */
+  ["yanmar-6cxbm-gt", "marine_diesel", "Yanmar", "6CXBM-GT", 7.4, "L", 0, ["6CXBM", "6CXB", "CXB series"]],
+
   /* Yamaha WaveRunners on Alia with a 1.9L engine; the 1.8L parts are not
      re-pointed to them. */
   ["yamaha-waverunner-fx-1.9l-ho",        "jetski", "Yamaha", "WaveRunner FX Series 1900",     1898, "cc", 0, ["FX 1900", "FX 1.9L HO"]],

@@ -208,6 +208,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: var(--ink-3); margin-left: 5px;
 }
 .chip[aria-pressed="true"] .cc { color: var(--ground); opacity: .65; }
+/* A search across everything: Step 1 / Step 2 step aside, and the picked pill
+   drops to an outline because the results are no longer limited to it. */
+.hero.searching .steprow { display: none; }
+.hero.searching .vchip[aria-pressed="true"] { background: transparent; color: var(--ink); }
 
 .chip.hotpick { border-color: var(--hot); }
 .chip.hotpick::before {

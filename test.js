@@ -813,6 +813,79 @@ ok(app.includes('"data-bnf.js"') && !html.includes('src="data-bnf.js"'), "data-b
   ok(find("6HYM").sort().join() === "IMP1002,IMP1043", "search 6HYM finds the impellers matched to the Yanmar 6HYM");
 }
 
+sec("Plain-language search: power ratings, filler words, plurals");
+{
+  /* The app's own search code on the shipped engine + belt/impeller rows. */
+  const sctx = { console, isEq: (p) => !!p.vertical, bnfText: () => "",
+    VERT_BY_ID: Object.fromEntries(E.verticals.map(v => [v.id, v])),
+    CAT_BY_ID: Object.fromEntries(E.cats.concat(B.cats).map(c => [c.id, c])),
+    MODEL_BY_ID: Object.fromEntries([...E.models, ...B.groups, ...Object.values(B.models)].map(m => [m.id, m])) };
+  vm.createContext(sctx);
+  const grab = (re, what) => { const m = app.match(re); ok(m, `app.js defines ${what}`); return m ? m[0] : ""; };
+  vm.runInContext([grab(/const squash = [^\n]+/, "squash()"), grab(/function eqModelText[\s\S]*?\n}\n/, "eqModelText()"),
+    grab(/function eqHaystack[\s\S]*?\n}\n/, "eqHaystack()"), grab(/function bnfHaystack[\s\S]*?\n}\n/, "bnfHaystack()"),
+    grab(/const w2ModelHay = [^\n]+/, "w2ModelHay()"),
+    grab(/const termsMatch = [\s\S]*?;\n/, "termsMatch()"),
+    grab(/\/\* -{10} Plain-language search -{10}[\s\S]*?end plain-language search -{10} \*\//, "the plain-language search block"),
+    "var EQ = { loaded: true };",
+    "globalThis.__P = { planSearch, searchHits, hpModels, termsMatch, eqHaystack, bnfHaystack, EQ };"].join("\n"), sctx);
+  Object.assign(sctx, sctx.__P);
+  sctx.EQ.models = E.models; sctx.EQ.fitted = new Set(E.parts.flatMap(p => p.fits));
+  const PARTS_ALL = E.parts.map(p => ({ ...p, _h: sctx.eqHaystack(p) }))
+    .concat(B.parts.map(p => ({ ...p, _h: sctx.bnfHaystack(p) })));
+  const T = (q) => q.trim().toLowerCase().split(/\s+/);
+  const lit = (q) => PARTS_ALL.filter(p => sctx.termsMatch(p, T(q)));
+  const hits = (q) => sctx.searchHits(PARTS_ALL, T(q));
+  const plan = (q) => sctx.planSearch(T(q), sctx.hpModels(), lit(q).length);
+  const engines = (q) => { const pl = plan(q); return pl && pl.engines ? pl.engines.map(m => m.id).sort().join() : ""; };
+  const fitsOnly = (q, ids) => { const h = hits(q); return h.length > 0 && h.every(p => p.fits.some(id => ids.includes(id))); };
+  const named = (p, w) => p.name.toLowerCase().includes(w);
+
+  /* HP / kW normalisation */
+  for (const q of ["360hp", "360 hp", "360-hp", "360HP", "360bhp", "360ps", "360 PS"])
+    ok(plan(q) && plan(q).hp.join() === "360" && !plan(q).words.length, `"${q}" reads as 360 hp`);
+  ok(plan("485kw").kw.join() === "485" && plan("485 kw").kw.join() === "485" && engines("485kw") === "yanmar-6aym-wst", "485 kW finds the Yanmar 6AYM-WST");
+  /* filler words and plurals */
+  ok(plan("what are the filters for yanmar").words.join(" ") === "filter yanmar", "filler words drop, filters -> filter");
+  ok(["filters", "belts", "bearings", "seals", "impellers", "plugs", "pads", "gaskets", "anodes", "pumps"].every(w => plan(w).words.join() === w.slice(0, -1)) &&
+     plan("brushes").words.join() === "brush" && plan("o-rings").words.join() === "o-ring", "common plurals match the singular");
+  ok(plan("the") === null && plan("what") === null, "a query of only filler words is left as typed");
+  ok(plan("6hym") === null && plan("148633-35400") === null && plan("ncp131") === null && plan("25x52x15") === null && plan("8pk1440") === null && plan("a68") === null,
+     "part numbers, engine codes, sizes and chassis codes are not reinterpreted");
+  ok(plan("8pks") === null || plan("8pks").words.join() === "8pks", "a token with digits is never singularised");
+  ok(hits("yanmar filters").length >= lit("yanmar filter").length && lit("yanmar filter").every(p => hits("yanmar filters").includes(p)), "\"yanmar filters\" finds every \"yanmar filter\" part");
+
+  /* the three customer searches */
+  ok(engines("360hp yanmar what are the filters") === "yanmar-6cxbm-gt" && hits("360hp yanmar what are the filters").length === 0,
+     "\"360hp yanmar what are the filters\" points to the Yanmar 6CXBM-GT (no parts list: ask card, no invented parts)");
+  ok(engines("360hp filter") === "yanmar-6cxbm-gt", "\"360hp filter\" points to the Yanmar 6CXBM-GT");
+  const f619 = hits("619 filter yanmar");
+  ok(engines("619 filter yanmar") === "" && f619.length > 20 && f619.every(p => /yanmar/.test(p._h) && /filter/.test(p._h)) && named(f619[0], "filter"),
+     `"619 filter yanmar" (no 619 hp engine) falls back to Yanmar filters, filter names first (${f619.length})`);
+  const sm = E.models.find(m => m.id === "yanmar-6cxbm-gt");
+  ok(sm && sm.vertical === "marine_diesel" && sm.brand === "Yanmar" && !E.parts.some(p => p.fits.includes(sm.id)), "Yanmar 6CXBM-GT is listed under Marine diesel with no parts (ask for price)");
+  /* ratings -> the right engines' parts */
+  ok(engines("350hp yanmar") === "yanmar-6ha2m-wht" && fitsOnly("350hp yanmar", ["yanmar-6ha2m-wht"]), "\"350hp yanmar\" lists the 6HA2M-WHT parts");
+  ok(engines("405 hp yanmar") === "yanmar-6ha2m-wdt" && fitsOnly("405 hp yanmar", ["yanmar-6ha2m-wdt"]), "\"405 hp yanmar\" lists the 6HA2M-WDT parts");
+  ok(engines("659hp") === "yanmar-6aym-wst" && fitsOnly("659hp", ["yanmar-6aym-wst"]), "\"659hp\" lists the 6AYM-WST parts");
+  ok(engines("600hp yanmar filter") === "yanmar-6hym-wet" && fitsOnly("600hp yanmar filter", ["yanmar-6hym-wet"]) && named(hits("600hp yanmar filter")[0], "filter"), "\"600hp yanmar filter\" lists 6HYM-WET filters");
+  ok(!engines("350hp yanmar").includes("mercury"), "a make in the query keeps other makes' 350 hp engines out");
+  const y150 = hits("150hp yamaha filter");
+  ok(engines("150hp yamaha filter") === "yamaha-f150-f175-2.7-2.8l" && y150.length > 0 && y150.every(p => p.fits.includes("yamaha-f150-f175-2.7-2.8l") && /filter/.test(p._h)),
+     `"150hp yamaha filter" lists the F150 / F175 filters (${y150.length})`);
+  ok(engines("160 hp yamaha").includes("yamaha-f150-f175-2.7-2.8l"), "a rating inside a named range (150–175 hp) finds that engine");
+  ok(engines("829 yanmar filter") === "yanmar-6aym-wet" && fitsOnly("829 yanmar filter", ["yanmar-6aym-wet"]), "a bare 829 with a make and a part word reads as hp when nothing matches literally (6AYM-WET filters)");
+  ok(plan("150 yamaha filter") === null && lit("150 yamaha filter").length > 0, "a bare number that matches literally (\"150 yamaha filter\") is searched as typed");
+  ok(engines("999hp yanmar") === "" && hits("999hp") .length === 0, "an hp no engine has finds no engine parts");
+
+  /* literal searches stay as they were, literal matches first */
+  for (const q of ["6HYM", "148633-35400", "8PK1440", "125613-42762", "KTA19", "69J-13440-03-00"])
+    ok(hits(q).map(p => p.id).join() === lit(q).map(p => p.id).join() && lit(q).length > 0, `"${q}" returns exactly the literal results (${lit(q).length})`);
+  ok(hits("148633-35400").length === 1 && hits("148633-35400")[0].oem === "148633-35400", "148633-35400 finds that one filter");
+  const oilSeals = hits("show me oil seals"), litSeals = lit("oil seal");
+  ok(litSeals.every(p => oilSeals.includes(p)), "\"show me oil seals\" finds every \"oil seal\" result");
+}
+
 sec("Catalogue categories (data-bnf.js cv)");
 {
   const CV = Object.fromEntries((B.cv || []).map(c => [c.id, c]));
@@ -1105,13 +1178,14 @@ ok(!/price|cost|mvr/i.test(tagJSON), "no ported tag carries a price");
 ok(!PARTS.some(p => /^h3[45]\d\d$/.test(p.id)), "the 27 Honda fiche-only tags (h3442–h3522) are not imported");
 ok(/function refsHTML/.test(app) && /function bnfSummary/.test(app) && /bnfText\(p\.bnf\)/.test(app), "app.js renders and searches BNF tags (refsHTML / bnfSummary / haystack)");
 
-sec("Zero-parts rows: 47 of the 50 engine-range models (src-data/data-zero-parts.js)");
+sec("Zero-parts rows: 47 of the 51 engine-range models (src-data/data-zero-parts.js)");
 {
-  ok(rangeIds.size === 50 && zpFits.size === 47 && [...zpFits].every(id => rangeIds.has(id)) && ZP.length === 186 && ZP.reduce((a, r) => a + r.fits.length, 0) === 316,
-     `50 range models, 47 of them with zero-parts rows: 186 rows, 316 fits (${rangeIds.size}, ${zpFits.size}, ${ZP.length})`);
+  /* 51 = 50 + Yanmar 6CXBM-GT (360 hp, ask for price, no parts list) */
+  ok(rangeIds.size === 51 && zpFits.size === 47 && [...zpFits].every(id => rangeIds.has(id)) && ZP.length === 186 && ZP.reduce((a, r) => a + r.fits.length, 0) === 316,
+     `51 range models, 47 of them with zero-parts rows: 186 rows, 316 fits (${rangeIds.size}, ${zpFits.size}, ${ZP.length})`);
   const noParts = [...rangeIds].filter(id => !fitCount[id]);
-  ok(noParts.sort().join() === "yanmar-2sm,yanmar-2te,yanmar-3sm" && noParts.every(id => !zpFits.has(id)),
-     "every engine-range model with zero-parts rows has parts; only Yanmar 2SM / 2TE / 3SM (no published list, no rows) stay empty: " + noParts.join(", "));
+  ok(noParts.sort().join() === "yanmar-2sm,yanmar-2te,yanmar-3sm,yanmar-6cxbm-gt" && noParts.every(id => !zpFits.has(id)),
+     "every engine-range model with zero-parts rows has parts; only Yanmar 2SM / 2TE / 3SM / 6CXBM-GT (no published list, no rows) stay empty: " + noParts.join(", "));
   ok(ZP.every(r => E.parts.some(p => p.oem === r.oem && r.fits.every(f => p.fits.includes(f)))), "every zero-parts row and fit reaches the catalogue");
   const zpParts = E.parts.filter(isZp);
   ok(zpParts.length > 0 && zpParts.every(p => p.price === null && p.askPrice === true && p.tier === "genuine-unverified"),

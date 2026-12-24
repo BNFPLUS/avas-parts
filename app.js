@@ -253,6 +253,107 @@ const qTerms = () => { const q = state.q.trim().toLowerCase(); return q ? q.spli
 const termsMatch = (p, terms) => terms.every(t =>
   p._h.includes(t) || (isEq(p) && t.length > 2 && p._h.includes(squash(t))));
 
+/* ---------- Plain-language search ----------
+   "360hp yanmar what are the filters", "150 hp yamaha filter", "619 filter
+   yanmar": power ratings become an engine search, filler words drop out and
+   plurals match the singular. A query with none of these runs exactly as typed;
+   whatever the literal query finds always comes first. */
+/* Official ratings (metric hp = PS, and kW) from Yanmar spec sheets, searchable
+   only. Outboards take theirs from the name ("150–175 hp"); nothing is guessed. */
+const MODEL_HP = {
+  "yanmar-6aym-wst": [659], "yanmar-6aym-wet": [755, 829], "yanmar-6ch-hte3": [170, 190],
+  "yanmar-6ha2m-wht": [350, 278], "yanmar-6ha2m-wdt": [405], "yanmar-6hym-wet": [500, 600, 650, 700],
+  "yanmar-4ch": [78, 85], "yanmar-6cxbm-gt": [360, 400, 464, 509],
+};
+const MODEL_KW = {
+  "yanmar-6aym-wst": [485], "yanmar-6aym-wet": [555, 610], "yanmar-6ch-hte3": [125, 140],
+  "yanmar-6ha2m-wht": [257, 204], "yanmar-6ha2m-wdt": [298], "yanmar-6hym-wet": [368, 441, 478, 515],
+  "yanmar-4ch": [57.4, 62.5], "yanmar-6cxbm-gt": [265, 294, 341, 374],
+};
+const HP_UNIT = "hp|bhp|mhp|ps|horsepower|kw";
+const STOP_WORDS = new Set(("what are is the a an for of to in on my i need want find show me give list please pls " +
+  "fits fit fitting does do looking which have has got any some can you with and or").split(" "));
+/* filters -> filter, brushes -> brush, batteries -> batter(y|ies). Every result is
+   a prefix of the word, so a singular only ever widens the match. */
+function singular(w) {
+  if (w.length < 4 || !/^[a-z][a-z-]*s$/.test(w) || /(ss|us|is)$/.test(w)) return w;
+  if (/ies$/.test(w)) return w.length > 5 ? w.slice(0, -3) : w;
+  if (/(ch|sh|x)es$/.test(w)) return w.slice(0, -2);
+  return w.slice(0, -1);
+}
+/* [low, high] power ranges a model answers to. */
+function modelHP(m) {
+  if (MODEL_HP[m.id]) return MODEL_HP[m.id].map(v => [v, v]);
+  if (m.unit !== "hp") return [];
+  const r = String(m.name).match(/(\d+(?:\.\d+)?)(?:\s*[–-]\s*(\d+(?:\.\d+)?))?\s*hp\b/i);
+  if (r) return [[+r[1], +(r[2] || r[1])]];
+  return typeof m.size === "number" ? [[m.size, m.size]] : [];
+}
+const inRange = (v, [lo, hi]) => v >= lo - 0.5 && v <= hi + 0.5;
+/* Terms -> plan, or null when the query has nothing to reinterpret. models are
+   the engines that can carry a rating; litCount is what the literal query found. */
+function planSearch(terms, models, litCount) {
+  const hp = [], kw = [], toks = [];
+  let changed = false;
+  for (let i = 0; i < terms.length; i++) {
+    const t = terms[i].replace(/[?!,.]+$/, "");
+    if (t !== terms[i]) changed = true;
+    if (!t) continue;
+    let m = t.match(new RegExp(`^(\\d+(?:\\.\\d+)?)-?(${HP_UNIT})$`));
+    if (!m && /^\d+(\.\d+)?$/.test(t) && new RegExp(`^(${HP_UNIT})$`).test(terms[i + 1] || "")) { m = [t, t, terms[i + 1]]; i++; }
+    if (m) { (m[2] === "kw" ? kw : hp).push(+m[1]); changed = true; continue; }
+    toks.push(t);
+  }
+  const keep = toks.filter(t => !STOP_WORDS.has(t));
+  if (keep.length !== toks.length && (keep.length || hp.length || kw.length)) changed = true;
+  const words = (keep.length || hp.length || kw.length ? keep : toks).map(t => {
+    const s = /\d/.test(t) ? t : singular(t);
+    if (s !== t) changed = true;
+    return s;
+  });
+  const brands = new Set(models.map(m => m.brand.toLowerCase()));
+  const brandWords = words.filter(w => brands.has(w));
+  const nums = words.filter(w => /^\d{2,4}$/.test(w) && +w <= 3000);
+  /* a bare "619" with a make or a part word, when the literal query finds nothing */
+  const bare = !hp.length && !kw.length && nums.length && !litCount && words.length > nums.length;
+  const plan = { words, brandWords, hp: bare ? nums.map(Number) : hp, kw, engines: null, changed: changed || !!bare };
+  plan.typeWords = words.filter(w => !brands.has(w) && !(bare && nums.includes(w)));
+  if (plan.hp.length || kw.length) {
+    plan.engines = models.filter(m => (!brandWords.length || brandWords.includes(m.brand.toLowerCase())) &&
+      (plan.hp.some(v => modelHP(m).some(r => inRange(v, r))) || kw.some(v => (MODEL_KW[m.id] || []).some(k => Math.abs(k - v) <= 0.5))));
+    plan.exact = new Set(plan.engines.filter(m => plan.hp.some(v => modelHP(m).some(([lo, hi]) => Math.abs(v - lo) <= 0.5 || Math.abs(v - hi) <= 0.5)) ||
+      kw.length).map(m => m.id));
+  }
+  return plan.changed ? plan : null;
+}
+/* Parts a plan finds in P: the matched engines' parts (narrowed to the part words),
+   or the make + part words when no engine has the rating. */
+function planHits(plan, P) {
+  if (!plan.engines) return P.filter(p => termsMatch(p, plan.words));
+  const ids = new Set(plan.engines.map(m => m.id));
+  /* the part word in the part's own name first ("Oil filter" before a gasket
+     whose note mentions the filter), then parts for an exact rating */
+  const rank = (list, exact) => list.map((p, i) => [
+    (plan.typeWords.length && !plan.typeWords.every(w => p.name.toLowerCase().includes(w)) ? 2 : 0) +
+    (exact && !p.fits.some(id => exact.has(id)) ? 1 : 0), i, p]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
+  const hits = P.filter(p => p.fits && p.fits.some(id => ids.has(id)) && termsMatch(p, plan.typeWords));
+  if (hits.length) return rank(hits, plan.exact);
+  if (plan.engines.some(noParts) || !plan.brandWords.length) return [];
+  return rank(P.filter(p => termsMatch(p, plan.brandWords.concat(plan.typeWords))));
+}
+/* An engine or machine with no parts list on the site (ask for a price). */
+const noParts = (m) => !(EQ.fitted && EQ.fitted.has(m.id));
+const hpModels = () => (EQ.loaded ? EQ.models : []).filter(m => modelHP(m).length);
+/* The literal matches in P first, then anything the plain-language reading adds. */
+function searchHits(P, terms) {
+  const lit = P.filter(p => termsMatch(p, terms));
+  const plan = planSearch(terms, hpModels(), lit.length);
+  if (!plan) return lit;
+  const seen = new Set(lit);
+  return lit.concat(planHits(plan, P).filter(p => !seen.has(p)));
+}
+/* ---------- end plain-language search ---------- */
+
 /* A query with no make picked searches everything; once a make or model is
    picked, results stay inside that selection. */
 function inScope(p, terms) {
@@ -285,12 +386,8 @@ function pool() {
 function results() {
   const terms = qTerms();
   if (isCatV(state.vertical) && !terms.length) return BN.loaded ? catFilter(catItems(state.vertical)) : [];
-  return pool().filter(p => {
-    if (!inScope(p, terms)) return false;
-    if (state.cat && p.cat !== state.cat) return false;
-    if (terms.length && !termsMatch(p, terms)) return false;
-    return true;
-  });
+  const P = pool().filter(p => inScope(p, terms) && (!state.cat || p.cat === state.cat));
+  return terms.length ? searchHits(P, terms) : P;
 }
 
 /* ---------- Catalogue categories: filters, size drill-downs, paging ---------- */
@@ -444,6 +541,7 @@ function integrateEquip() {
   E.cats.forEach(c => { CAT_BY_ID[c.id] = c; });
   E.parts.forEach(p => { p._h = eqHaystack(p); PART_BY_ID[p.id] = p; });
   EQ.parts = E.parts; EQ.models = E.models; EQ.cats = E.cats;
+  EQ.fitted = new Set(E.parts.flatMap(p => p.fits));
   EQ.loaded = true; EQ.failed = false;
   linkBnf();
 }
@@ -738,7 +836,8 @@ function renderRail() {
   const norail = isCatV(state.vertical) && !terms.length;
   $(".work").classList.toggle("norail", norail);
   if (norail) { $("#catWrap").innerHTML = ""; return; }
-  const here = new Set(pool().filter(p => inScope(p, terms) && (!terms.length || termsMatch(p, terms))).map(p => p.cat));
+  const inside = pool().filter(p => inScope(p, terms));
+  const here = new Set((terms.length ? searchHits(inside, terms) : inside).map(p => p.cat));
 
   $("#catWrap").innerHTML =
     `<button class="catbtn" data-cat="" aria-pressed="${!state.cat}"><span>All parts</span></button>` +
@@ -893,13 +992,13 @@ function genLineHTML(p) {
    quote, and a button to the full Ask-for-price view. */
 function askCardHTML(m) {
   const v = VERT_BY_ID[m.vertical];
-  const items = m.ask.items.map(i => i.replace(/^./, c => c.toLowerCase())).join(", ");
+  const items = m.ask ? m.ask.items.map(i => i.replace(/^./, c => c.toLowerCase())).join(", ") : "";
   return `<article class="card eqcard askcard" data-vert="${esc(m.vertical)}" data-askmodel="${esc(m.id)}">
-    <div class="eqtag">${esc(v ? v.name : "")} · ${esc(m.machine_type || "")}</div>
+    <div class="eqtag">${esc([v ? v.name : "", m.machine_type || ""].filter(Boolean).join(" · "))}</div>
     <div class="cardtop">
       <h3 class="cardname">${esc(eqModelName(m))}</h3>
     </div>
-    <div class="useline">No parts list published. We quote ${esc(items)}.</div>
+    <div class="useline">${items ? `No parts list published. We quote ${esc(items)}.` : "No parts list on the site yet. Send the engine or serial number and the part you need, and we will find it and price it."}</div>
     <button class="moreb" data-pick="${esc(m.id)}">What to send for a quote →</button>
     <div class="cardfoot">
       <div>${priceHTML({ askPrice: true })}</div>
@@ -1023,7 +1122,7 @@ function renderResults() {
   if (state.q.trim()) title = `“${state.q.trim()}”`;
 
   $("#rTitle").textContent = title;
-  const asks = askModels();
+  const asks = askModels(r.length);
   $("#rCount").textContent = m && m.ask ? "Ask for price" : (asks.length ? "Models to quote" : "");
   $("#clearBtn").hidden = !(state.brand || state.model || state.gen || state.cat || state.q.trim());
   renderModelNote();
@@ -1048,18 +1147,31 @@ function renderResults() {
 
 /* Ask-for-price Wave 2 models shown as cards: a search that names them, or a
    Wave 2 category / make with no model picked. Never under a part category. */
-function askModels() {
-  if (!W2.loaded || state.cat || state.model) return [];
+function askModels(found) {
+  if (state.cat || state.model) return [];
   const terms = qTerms();
-  const asks = W2.models.filter(m => m.ask);
+  const asks = W2.loaded ? W2.models.filter(m => m.ask) : [];
   if (terms.length) {
     const global = !state.brand;
-    return asks.filter(m => (global || (m.vertical === state.vertical && m.brand === state.brand)) &&
+    const w2 = asks.filter(m => (global || (m.vertical === state.vertical && m.brand === state.brand)) &&
       terms.every(t => w2ModelHay(m).includes(t)));
+    return global ? w2.concat(eqAskModels(terms, found)) : w2;
   }
-  if (!isW2V(state.vertical)) return [];
+  if (!W2.loaded || !isW2V(state.vertical)) return [];
   return asks.filter(m => m.vertical === state.vertical && (!state.brand || m.brand === state.brand))
     .sort((a, b) => a.size - b.size);
+}
+
+/* Engines and machines with no parts list on the site, for a global search: the
+   ones a power rating points to ("360hp yanmar"), or, when no part matches, the
+   ones the query names ("6CXBM"). */
+function eqAskModels(terms, found) {
+  if (!EQ.loaded) return [];
+  const plan = planSearch(terms, hpModels(), found);
+  const byPower = plan && plan.engines ? plan.engines.filter(noParts) : [];
+  if (byPower.length || found) return byPower;
+  const words = plan && !plan.engines ? plan.words : terms;
+  return EQ.models.filter(m => noParts(m) && words.length && words.every(t => w2ModelHay(m).includes(t)));
 }
 
 /* An engine we sell for but have no confirmed parts list for: no invented
@@ -1637,8 +1749,14 @@ function renderZones() {
 }
 
 /* ---------- Wire up ---------- */
+/* A search across everything (no make picked) puts the results right under the
+   top pill rows: Step 1, Step 2 and the generation row step aside until the
+   search box is cleared. A search inside a picked make keeps its rows. */
+function syncSearching() {
+  $(".hero").classList.toggle("searching", !!state.q.trim() && !state.brand && !state.model);
+}
 function render() {
-  renderVerticals(); renderHero(); renderPickers();
+  renderVerticals(); renderHero(); renderPickers(); syncSearching();
   if (!vertReady(state.vertical)) { renderResults(); syncURL(); return; }
   renderRail(); renderResults(); syncURL();
 }
@@ -1778,7 +1896,7 @@ if (matchMedia("(max-width: 640px)").matches) $("#q").placeholder = "Part number
    from any page. */
 let eqSearchT;
 $("#q").addEventListener("input", (e) => {
-  state.q = e.target.value; state.limit = PAGE; renderRail(); renderResults();
+  state.q = e.target.value; state.limit = PAGE; syncSearching(); renderRail(); renderResults();
   if (!(EQ.loaded && BN.loaded && DV.loaded && W2.loaded) && state.q.trim().length >= 2) {
     clearTimeout(eqSearchT);
     eqSearchT = setTimeout(() => loadAll().then(() => { renderRail(); renderResults(); }), 250);

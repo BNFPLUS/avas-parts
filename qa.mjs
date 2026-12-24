@@ -662,8 +662,8 @@ ok(await page.locator(".card:has(.price .asklab)").count() === sp15Ids.length &&
 ok((await outsideLinks(page, "#grid")).length === 0 && (await outsideLinks(page, "#rNote")).length === 0,
    "SeaPro 15 parts carry no outside or source link");
 ok((await page.evaluate(() => EQ.models.filter(m => !EQ.parts.some(p => p.fits.includes(m.id))).map(m => m.id).sort())).join() ===
-   "cat-330-excavator,daikin-ftke-ftkf-split,gree-wall-split,kobelco-rk250,midea-xtreme-plus-split,nissan-forklift,xcmg-xe35u-xe38u,xcmg-xe60-excavator,yanmar-2sm,yanmar-2te,yanmar-3sm",
-   "only Yanmar 2SM / 2TE / 3SM (no published list), the 5 add-empty machines and the 3 split AC models ship as empty entries; the other 47 engine-range models have parts");
+   "cat-330-excavator,daikin-ftke-ftkf-split,gree-wall-split,kobelco-rk250,midea-xtreme-plus-split,nissan-forklift,xcmg-xe35u-xe38u,xcmg-xe60-excavator,yanmar-2sm,yanmar-2te,yanmar-3sm,yanmar-6cxbm-gt",
+   "only Yanmar 2SM / 2TE / 3SM / 6CXBM-GT (no published list), the 5 add-empty machines and the 3 split AC models ship as empty entries; the other 47 engine-range models have parts");
 await page.click('[data-vertical="outboards"]');
 await page.waitForTimeout(150);
 await page.click('#brandChips [data-brand="Yamaha"]');
@@ -2523,6 +2523,74 @@ console.log("\nDrop-downs: custom menu over the native selects");
   await pg.waitForTimeout(400);
   const coBox = await fieldMatch(pg);
   ok(coBox.same, `390px: destination trigger matches the name input (height ${coBox.a.h} vs ${coBox.b.h}, padding, border, radius, font, paper)`);
+  await pg.close();
+}
+
+/* Plain-language search from the top box: the customers' own words find parts or
+   an ask card, and a global search hides Step 1 / Step 2 until it is cleared. */
+{
+  const pg = await browser.newPage({ viewport: { width: 1400, height: 1000 } });
+  await guard(pg);
+  const errs = [];
+  pg.on("pageerror", e => errs.push(e.message));
+  await pg.goto(url);
+  const shotDir = "/tmp/ap25-shots";
+  fs.mkdirSync(shotDir, { recursive: true });
+  const search = async (q) => {
+    await pg.fill("#q", q);
+    await pg.waitForFunction(() => EQ.loaded && BN.loaded && DV.loaded && W2.loaded);
+    await pg.waitForTimeout(450);
+    return pg.evaluate(() => ({
+      empty: /Nothing matches that yet/.test(document.querySelector("#grid").textContent),
+      asks: [...document.querySelectorAll("#grid .askcard")].map(a => a.dataset.askmodel),
+      cards: document.querySelectorAll("#grid .card:not(.askcard)").length,
+      names: [...document.querySelectorAll("#grid .card:not(.askcard) .cardname")].slice(0, 6).map(n => n.textContent),
+      text: document.querySelector("#grid").textContent,
+    }));
+  };
+  const s1 = await search("360hp yanmar what are the filters");
+  ok(!s1.empty && s1.asks.includes("yanmar-6cxbm-gt") && /Yanmar 6CXBM-GT/.test(s1.text) && /Ask for price/.test(s1.text),
+     `"360hp yanmar what are the filters": Yanmar 6CXBM-GT ask card (${s1.asks.join(", ")}), not "Nothing matches that yet"`);
+  await pg.screenshot({ path: path.join(shotDir, "360hp-yanmar-what-are-the-filters.png") });
+  const s2 = await search("360hp filter");
+  ok(!s2.empty && s2.asks.includes("yanmar-6cxbm-gt"), `"360hp filter": Yanmar 6CXBM-GT ask card`);
+  await pg.screenshot({ path: path.join(shotDir, "360hp-filter.png") });
+  const s3 = await search("619 filter yanmar");
+  ok(!s3.empty && s3.cards > 0 && /filter/i.test(s3.names[0]), `"619 filter yanmar": Yanmar filters (${s3.cards} cards, first ${s3.names[0]})`);
+  await pg.screenshot({ path: path.join(shotDir, "619-filter-yanmar.png") });
+  /* the ask card opens the engine's ask-for-price view */
+  await search("360hp filter");
+  await pg.click('#grid .askcard [data-pick="yanmar-6cxbm-gt"]');
+  await pg.waitForTimeout(400);
+  ok(await pg.locator("#grid .emptymodel").count() === 1 && /Ask for a price/.test(await pg.locator("#grid").textContent()) &&
+     (await outsideLinks(pg, "#grid")).length === 0, "the 6CXBM-GT ask card opens its Ask for a price view (WhatsApp only, no outside link)");
+  await pg.click("#clearBtn");
+  const s4 = await search("150hp yamaha filter");
+  ok(!s4.empty && s4.cards > 0, `"150hp yamaha filter": ${s4.cards} parts`);
+  const s5 = await search("148633-35400");
+  ok(s5.cards >= 1 && /148633-35400/.test(s5.text), "part-number search 148633-35400 still finds the filter");
+
+  /* Oil seals picked, then a global search: Step 1 / Step 2 hide, and come back on clear */
+  await pg.fill("#q", "");
+  await pg.click('[data-vertical="oil_seals"]');
+  await pg.waitForSelector(".bnfcard");
+  const rows = () => pg.evaluate(() => ["#step1Row", "#facetRow", "#modelRow", "#genRow"].map(s => {
+    const el = document.querySelector(s); return !!el && getComputedStyle(el).display !== "none" && !el.hidden; }));
+  const before = await rows();
+  ok(before[0] && before[1], "Oil seals: Step 1 (type) and Step 2 (number, size or brand) rows show");
+  await search("619 filter yanmar");
+  const during = await rows();
+  const pill = await pg.evaluate(() => { const b = document.querySelector('[data-vertical="oil_seals"]'); return getComputedStyle(b).backgroundColor; });
+  ok(during.every(v => !v), "Oil seals + a global search: Step 1, Step 2 and generation rows are hidden");
+  ok(await pg.locator("#vertChips").isVisible() && await pg.locator("#prodChips").isVisible(), "the What are you fixing? and Browse by product rows stay");
+  ok(pill === "rgba(0, 0, 0, 0)", `the Oil seals pill drops to an outline while the search covers everything (${pill})`);
+  const top = await pg.evaluate(() => ({ grid: document.querySelector("#grid").getBoundingClientRect().top, prod: document.querySelector("#prodChips").getBoundingClientRect().bottom }));
+  ok(top.grid - top.prod < 260, `results sit right under the pill rows (${Math.round(top.grid - top.prod)}px)`);
+  await pg.fill("#q", "");
+  await pg.waitForTimeout(250);
+  const after = await rows();
+  ok(after[0] && after[1], "clearing the search brings Step 1 / Step 2 back");
+  ok(errs.length === 0, "plain-language search: no JS errors" + (errs.length ? " → " + errs.join(" | ") : ""));
   await pg.close();
 }
 
