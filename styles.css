@@ -324,11 +324,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
    fails to load) has no .art element at all, so the card starts at its name. */
 .art {
   height: 64px; margin: -3px -4px 2px;
-  background: var(--panel-2);
+  background: #fff;
   border: 1px solid var(--rule-2); border-radius: 2px;
   overflow: hidden;
 }
-.art img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* contain: the whole pack (bottle, tube, can) stays visible, never cropped */
+.art img { width: 100%; height: 100%; object-fit: contain; display: block; }
+/* catalogue product packs are small details on a white card: give them a little more room */
+.bnfcard .art { height: 92px; }
 
 .cardtop { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
 
@@ -716,6 +719,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .grid { grid-template-columns: 1fr; gap: 10px; }
   .card { padding: 12px 12px 11px; }
   .art { height: 56px; }
+  .bnfcard .art { height: 84px; }
   .cardname { font-size: 17px; }
   .decode { font-size: 12.5px; }
   .moreb { padding: 8px 0; margin: -6px 0; font-size: 12px; }

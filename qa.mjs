@@ -996,6 +996,28 @@ console.log("\nBNF PLUS catalogue categories");
     const askOk = await pg.locator(".card:has(.price .asklab)").count() === n && await pg.locator(".bnfcard .stockline", { hasText: /In stock|Order in/ }).count() === n;
     ok(await rc() === "" && c.startsWith(parseInt(txt.replace(/,/g, "")) + " ") && n === Math.min(60, parseInt(txt.replace(/,/g, ""))) && askOk, `${v}: ${c}; ${n} cards, all Ask for price + In stock / Order in`);
   }
+  // Sealants & adhesives: every product shows its verified photo, contained, loaded.
+  console.log("\nSealants & adhesives photos");
+  await pg.click('[data-vertical="sealants"]');
+  await pg.waitForSelector(".bnfcard");
+  while (await pg.locator("#grid .more [data-more]").count()) { await pg.click("#grid .more [data-more]"); await pg.waitForTimeout(100); }
+  ok(await pg.locator(".bnfcard").count() === 77, "Sealants & adhesives grid lists all 77 products");
+  ok(await pg.locator(".bnfcard:has(.art > img)").count() === 77, "all 77 sealant products show a photo");
+  await pg.evaluate(async () => { for (const y of Array.from({ length: 40 }, (_, i) => i)) { window.scrollTo(0, document.body.scrollHeight * y / 39); await new Promise(r => setTimeout(r, 60)); } });
+  await pg.waitForFunction(() => [...document.querySelectorAll("#grid .art img")].every(i => i.complete), null, { timeout: 15000 }).catch(() => {});
+  const sl = await pg.evaluate(() => [...document.querySelectorAll("#grid .bnfcard .art img")].map(i => ({ ok: i.complete && i.naturalWidth > 0, fit: getComputedStyle(i).objectFit, src: i.getAttribute("src") })));
+  ok(sl.length === 77 && sl.every(i => i.ok), `every sealant photo loads (naturalWidth > 0), no broken images (${sl.filter(i => !i.ok).length} broken)`);
+  ok(sl.every(i => /^img\/[a-z0-9]+\.webp$/.test(i.src)), "sealant photos use relative img/<id>.webp paths");
+  ok(sl.every(i => i.fit === "contain"), "product photos use object-fit: contain (no cropping)");
+  ok(await pg.locator("#grid .bnfcard .art").evaluateAll(a => a.every(e => { const r = e.getBoundingClientRect(); return r.height >= 56 && r.height <= 96; })), "sealant thumbs are modest (56-96px tall)");
+  await pg.evaluate(() => window.scrollTo(0, 0));
+  await pg.screenshot({ path: path.join(shots, "21b-sealants-photos.png") });
+  for (const v of ["bearings", "belts"]) {
+    await pg.click(`[data-vertical="${v}"]`);
+    await pg.waitForSelector(".bnfcard");
+    ok(await pg.locator(".card .art, .card img").count() === 0, `${v}: still no photo area`);
+  }
+
   await pg.click('[data-vertical="o_rings"]');
   await pg.click('[data-ft="X-rings"]');
   ok(await total() === 267 && await rc() === "", "O-rings › X-rings: 267 (PO 26-03)");

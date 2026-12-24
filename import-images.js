@@ -27,6 +27,17 @@ vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(__dirname, "data.js"), "utf8") + ";globalThis.__X={PARTS};", ctx);
 const { PARTS } = ctx.__X;
 
+/* Catalogue items (data-bnf.js "cv" blocks) are expanded at runtime by app.js
+   expandCatalogue(): id = sku.toLowerCase(). Mirror that here so photos named
+   after a catalogue SKU resolve to the runtime id. Row layout: sku, oem, ... */
+const CATALOGUE = [];
+try {
+  const c2 = { console };
+  vm.createContext(c2);
+  vm.runInContext(fs.readFileSync(path.join(__dirname, "data-bnf.js"), "utf8") + ";globalThis.__X={BNF};", c2);
+  for (const c of (c2.__X.BNF.cv || [])) for (const r of c.rows) CATALOGUE.push({ id: String(r[0]).toLowerCase(), oem: r[1] });
+} catch (e) { console.warn(`data-bnf.js not read (${e.message}); catalogue items skipped`); }
+
 const dir = path.join(__dirname, DIR);
 if (!fs.existsSync(dir)) {
   console.error(`No ${DIR}/ directory. Create it and put the images there.`);
@@ -40,15 +51,23 @@ for (const p of PARTS) {
   byKey.set(norm(p.id), p);
 }
 
+/* Catalogue items match on id (sku) only; the oem column is shared across SKUs.
+   A bike key always wins over a catalogue key. */
+const catKeys = new Map();
+for (const c of CATALOGUE) catKeys.set(norm(c.id), c);
+
 const files = fs.readdirSync(dir).filter(f => EXT.test(f));
 const map = {};
 const unmatched = [];
+const ambiguous = [];
 
 for (const f of files) {
   const stem = norm(f.replace(EXT, ""));
   const part = byKey.get(stem);
-  if (part) {
-    map[part.id] = `${DIR}/${f}`;
+  const hit = part || catKeys.get(stem);
+  if (hit) {
+    if (map[hit.id] && map[hit.id] !== `${DIR}/${f}`) ambiguous.push(`${f} and ${path.basename(map[hit.id])} both map to ${hit.id}`);
+    else map[hit.id] = `${DIR}/${f}`;
   } else {
     unmatched.push(f);
   }
@@ -68,7 +87,12 @@ fs.writeFileSync(
 const covered = Object.keys(map).length;
 console.log(`${files.length} image file(s) in ${DIR}/`);
 console.log(`${covered} matched to parts — written to images.js`);
-console.log(`${PARTS.length - covered} part(s) still without a photo`);
+console.log(`${PARTS.length - covered} bike part(s) still without a photo`);
+console.log(`${Object.keys(map).filter(id => catKeys.has(norm(id)) && !byKey.has(norm(id))).length} of ${CATALOGUE.length} catalogue item(s) have a photo`);
+if (ambiguous.length) {
+  console.log(`\n${ambiguous.length} ambiguous file(s) skipped:`);
+  ambiguous.forEach(a => console.log(`  ${a}`));
+}
 
 if (unmatched.length) {
   console.log(`\n${unmatched.length} file(s) matched no part number or id:`);
