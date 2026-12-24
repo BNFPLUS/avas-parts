@@ -61869,7 +61869,6 @@ function catFilter(items, skip) {
 const catFiltered = () => FKEYS.some(k => state.f[k]) || !!state.fq.trim();
 const countBy = (list, f) => list.reduce((o, p) => { const k = f(p); if (k !== "" && k != null) o[k] = (o[k] || 0) + 1; return o; }, {});
 const fmtNum = (n) => String(+n);
-const plural = (n, unit) => `${n.toLocaleString("en-US")} ${n === 1 ? unit : unit + "s"}`;
 
 /* The list the grid shows. A catalogue category, or a search that reaches the
    catalogue (thousands of seals and bearings), is paged; a search ranks the
@@ -61886,7 +61885,7 @@ function listing() {
   return { r, paged };
 }
 function moreHTML(left) {
-  return left > 0 ? `<div class="more"><button class="clearbtn morebtn" data-more="1">Show ${Math.min(PAGE, left)} more <span class="k">· ${left.toLocaleString("en-US")} left</span></button></div>` : "";
+  return left > 0 ? `<div class="more"><button class="clearbtn morebtn" data-more="1">Show more</button></div>` : "";
 }
 function gridHTML(r, paged) {
   if (!paged) return r.map(cardHTML).join("");
@@ -61899,12 +61898,7 @@ function showMore() {
   const more = $("#grid .more");
   if (more) more.remove();
   $("#grid").insertAdjacentHTML("beforeend", r.slice(from, state.limit).map(cardHTML).join("") + moreHTML(r.length - state.limit));
-  $("#rCount").textContent = countText(r.length, true);
-}
-function countText(n, paged) {
-  const v = VERT_BY_ID[state.vertical];
-  const unit = isBnfV(state.vertical) && !state.q.trim() ? v.unit : "part";
-  return plural(n, unit) + (paged && n > state.limit ? ` · showing ${state.limit.toLocaleString("en-US")}` : "");
+  $("#rCount").textContent = "";
 }
 
 /* Step 1: the category's types. Step 2: in-category filter, brand, material or
@@ -61912,9 +61906,8 @@ function countText(n, paged) {
 function renderCatPickers() {
   const c = CATV[state.vertical], items = catItems(state.vertical), f = state.f;
   const tc = countBy(catFilter(items, "t"), p => p.type);
-  const all = Object.values(tc).reduce((a, b) => a + b, 0);
-  $("#brandChips").innerHTML = `<button class="chip" data-ft="" aria-pressed="${!f.t}">All types<span class="cc">${all}</span></button>` +
-    c.types.map(t => `<button class="chip${tc[t] ? "" : " zero"}" data-ft="${esc(t)}" aria-pressed="${f.t === t}">${esc(t)}<span class="cc">${tc[t] || 0}</span></button>`).join("");
+    $("#brandChips").innerHTML = `<button class="chip" data-ft="" aria-pressed="${!f.t}">All types</button>` +
+    c.types.map(t => `<button class="chip${tc[t] ? "" : " zero"}" data-ft="${esc(t)}" aria-pressed="${f.t === t}">${esc(t)}</button>`).join("");
   $("#modelRow").hidden = true; $("#modelChips").innerHTML = "";
 
   const box = $("#facets");
@@ -61925,7 +61918,7 @@ function renderCatPickers() {
       c.facets.map(([k, label]) => k === "e"
         ? `<div class="fsel fgrp"><span>${esc(label)}</span><div class="fchips" role="group" aria-label="${esc(label)}" data-fchips="e"></div></div>`
         : `<label class="fsel"><span>${esc(label)}</span><select data-fk="${k}" aria-label="${esc(label)}"></select></label>`).join("") +
-      `<button type="button" class="chip fstock" data-fstock="1" aria-pressed="false">In stock only<span class="cc"></span></button>
+      `<button type="button" class="chip fstock" data-fstock="1" aria-pressed="false">In stock only</button>
        <button type="button" class="clearbtn fclear" data-fclear="1">Clear filters</button>`;
     box.dataset.v = c.id;
     $("#fq").value = state.fq;
@@ -61938,19 +61931,17 @@ function renderCatPickers() {
     if (f[k] && !counts[f[k]]) counts[f[k]] = 0;
     if (k === "e") {
       $('[data-fchips="e"]').innerHTML = c.ev.filter(Boolean).map(x =>
-        `<button type="button" class="chip${counts[x] ? "" : " zero"}" data-fe="${esc(x)}" aria-pressed="${f.e === x}">${esc(x)}<span class="cc">${counts[x] || 0}</span></button>`).join("");
+        `<button type="button" class="chip${counts[x] ? "" : " zero"}" data-fe="${esc(x)}" aria-pressed="${f.e === x}">${esc(x)}</button>`).join("");
       continue;
     }
     const keys = Object.keys(counts).sort(k === "b" ? (a, b) => a.localeCompare(b) : (a, b) => a - b);
     const sel = $(`select[data-fk="${k}"]`);
     sel.innerHTML = `<option value="">${k === "b" ? "All brands" : "Any"}</option>` +
-      keys.map(x => `<option value="${esc(x)}"${String(f[k] || "") === x ? " selected" : ""}>${esc(k === "b" ? x : fmtNum(x))} (${counts[x]})</option>`).join("");
+      keys.map(x => `<option value="${esc(x)}"${String(f[k] || "") === x ? " selected" : ""}>${esc(k === "b" ? x : fmtNum(x))}</option>`).join("");
     sel.closest(".fsel").classList.toggle("on", !!f[k]);
   }
-  const inStock = catFilter(items, "stock").filter(p => p.stock > 0).length;
   const st = $("[data-fstock]");
   st.setAttribute("aria-pressed", String(!!f.stock));
-  st.querySelector(".cc").textContent = inStock;
   $("[data-fclear]").hidden = !catFiltered();
 }
 function hideFacets() {
@@ -61970,7 +61961,7 @@ function renderCatResults() {
   const c = CATV[state.vertical], f = state.f;
   const bits = [f.t, f.b, f.e, ...["d1", "d2", "d3"].filter(k => f[k]).map(k => `${c.dims[+k[1] - 1].toLowerCase()} ${fmtNum(f[k])} mm`)].filter(Boolean);
   $("#rTitle").textContent = bits.length ? `${v.name} · ${bits.join(" · ")}` : `All ${v.name.toLowerCase()}`;
-  $("#rCount").textContent = countText(r.length, true);
+  $("#rCount").textContent = "";
   $("#clearBtn").hidden = !catFiltered();
   $("#rNote").hidden = true;
   if (!r.length) {
@@ -62176,8 +62167,7 @@ function renderHero() {
     return;
   }
   if (v.cat) {
-    const n = BN.loaded ? catItems(state.vertical).length : 0;
-    $("#lede").textContent = `${v.name} from BNF PLUS stock${n ? ` (${n.toLocaleString("en-US")} ${v.unit}s)` : ""}. ` +
+    $("#lede").textContent = `${v.name} from BNF PLUS stock. ` +
       `Pick the type, narrow it by size or brand, or filter by the number on the old part: ${v.hint}. ` +
       (onlineCheckoutOn() ? "We confirm every price before you pay." : "Every price is confirmed on WhatsApp.");
     $("#step1Label").textContent = "Step 1 — pick the type";
@@ -62221,9 +62211,8 @@ function renderEqPickers() {
   }
   /* Diving: the use groups are the only pick, straight away. */
   if (isDiveV(state.vertical)) {
-    const n = (id) => DV.parts.filter(p => p.grp === id).length;
     $("#brandChips").innerHTML = DV.groups.map(g =>
-      `<button class="chip" data-model="${esc(g.id)}" aria-pressed="${state.model === g.id}">${esc(g.name)}<span class="cc">${n(g.id)} O-ring${n(g.id) === 1 ? "" : "s"}</span></button>`
+      `<button class="chip" data-model="${esc(g.id)}" aria-pressed="${state.model === g.id}">${esc(g.name)}</button>`
     ).join("");
     wrap.hidden = true; $("#modelChips").innerHTML = "";
     return;
@@ -62242,13 +62231,10 @@ function renderEqPickers() {
   const list = state.brand ? models.filter(m => m.brand === state.brand) : [];
   if (!list.length) { wrap.hidden = true; $("#modelChips").innerHTML = ""; return; }
   wrap.hidden = false;
-  const count = {};
-  st.parts.forEach(p => { if (p.vertical === state.vertical) partModels(p).forEach(id => { count[id] = (count[id] || 0) + 1; }); });
-  const noun = (n) => bnf ? (n === 1 ? VERT_BY_ID[state.vertical].unit : VERT_BY_ID[state.vertical].unit + "s") : "parts";
   const types = VERT_BY_ID[state.vertical].types;
   /* Wave 2 models with no parts list say so instead of "0 parts". */
-  const cc = (m) => m.ask ? "ask for price" : `${count[m.id] || 0} ${noun(count[m.id] || 0)}`;
-  const chip = (m) => `<button class="chip${types && m.common ? " hotpick" : ""}" data-model="${esc(m.id)}" aria-pressed="${state.model === m.id}">${esc(m.name)}<span class="cc">${cc(m)}</span></button>`;
+  const cc = (m) => m.ask ? "ask for price" : "";
+  const chip = (m) => `<button class="chip${types && m.common ? " hotpick" : ""}" data-model="${esc(m.id)}" aria-pressed="${state.model === m.id}">${esc(m.name)}${cc(m) ? `<span class="cc">${cc(m)}</span>` : ""}</button>`;
   if (!types) { $("#modelChips").innerHTML = list.sort(byEngineSize).map(chip).join(""); return; }
   /* Heavy machinery: the make's machines under machine-type headings, in the
      vertical's type order; "common here" machines first within each type. */
@@ -62272,9 +62258,8 @@ function renderGens() {
   const row = $("#genRow"), m = state.model && MODEL_BY_ID[state.model];
   if (!isW2V(state.vertical) || !W2.loaded || !m || !m.gens) return hideGens();
   row.hidden = false;
-  const n = (id) => W2.parts.filter(p => p.gen === id).length;
   $("#genChips").innerHTML = m.gens.map(g =>
-    `<button class="chip" data-gen="${esc(g.id)}" aria-pressed="${state.gen === g.id}" title="${esc(g.chassis.join(", "))}">${esc(g.name)}<span class="cc">${n(g.id)} part${n(g.id) === 1 ? "" : "s"}</span></button>`
+    `<button class="chip" data-gen="${esc(g.id)}" aria-pressed="${state.gen === g.id}" title="${esc(g.chassis.join(", "))}">${esc(g.name)}</button>`
   ).join("");
 }
 
@@ -62357,9 +62342,7 @@ function bnfSummary(b) {
   if (b.sku) return `${esc(b.sku)} · ${esc(b.brand)} ${esc(b.pn)}${b.avail ? " · " + esc(availLabel(b.avail)) : ""}`;
   const ms = b.matches || [];
   const brands = [...new Set(ms.map(m => m.brand))];
-  const inStock = ms.filter(m => m.avail === "stock" || m.avail === "low").length;
-  return `${b.designation ? esc(b.designation) + " · " : ""}${ms.length} match${ms.length === 1 ? "" : "es"} · ${esc(brands.slice(0, 3).join(", "))}${brands.length > 3 ? ` +${brands.length - 3}` : ""}` +
-    (inStock ? ` · ${inStock} in stock` : "");
+  return `${b.designation ? esc(b.designation) + " · " : ""}Matches ${esc(brands.slice(0, 3).join(", "))}${brands.length > 3 ? " and more" : ""}`;
 }
 
 /* An impeller SKU linking to its card on the Impellers page (same site). */
@@ -62568,11 +62551,8 @@ function renderResults() {
   if (state.q.trim()) title = `“${state.q.trim()}”`;
 
   $("#rTitle").textContent = title;
-  const unit = bnfV && !state.q.trim() ? vu.unit : "part";
   const asks = askModels();
-  const partsText = paged ? countText(r.length, true) : `${r.length} ${r.length === 1 ? unit : unit + "s"}`;
-  $("#rCount").textContent = m && m.ask ? "Ask for price" : (r.length || !asks.length ? partsText : "") +
-    (asks.length ? `${r.length ? " · " : ""}${asks.length} model${asks.length === 1 ? "" : "s"} to quote` : "");
+  $("#rCount").textContent = m && m.ask ? "Ask for price" : (asks.length ? "Models to quote" : "");
   $("#clearBtn").hidden = !(state.brand || state.model || state.gen || state.cat || state.q.trim());
   renderModelNote();
 

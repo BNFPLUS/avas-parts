@@ -922,7 +922,7 @@ sec("BNF PLUS catalogue categories (data-bnf.js cv)");
   ok(run("filters", { t: "Oil" }, "lf3349").length > 0, "Filters: oil + LF3349 (cross-reference) finds a filter");
   ok(find("6204").filter(s => where[s] === "bearings").length >= 20 && find("BRG0136").join() === "BRG0136", "global search: 6204 finds the bearings; a stock no. finds one item");
   ok(find("35x72x10").length >= 1 && find("BS-112").some(s => where[s] === "o_rings") && find("1R-0762").some(s => where[s] === "filters"), "global search: 35x72x10, BS-112, 1R-0762");
-  ok(/Show 60 more/.test(S.moreHTML(3222)) && /3,222 left/.test(S.moreHTML(3222)) && S.moreHTML(0) === "" && /Show 5 more/.test(S.moreHTML(5)), "paging: Show 60 more (N left), nothing when all are shown");
+  ok(/Show more/.test(S.moreHTML(3222)) && !/\d/.test(S.moreHTML(3222).replace(/<[^>]*>/g, "")) && S.moreHTML(0) === "" && /Show more/.test(S.moreHTML(5)), "paging: plain Show more with no counts, nothing when all are shown");
   ok(/r\.slice\(0, state\.limit\)/.test(app) && /const PAGE = 60;/.test(app), "a paged list renders PAGE (60) cards at a time");
 }
 

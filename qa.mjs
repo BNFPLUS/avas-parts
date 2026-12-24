@@ -407,7 +407,7 @@ for (const v of VERTS) {
   const models = await page.locator("#modelChips [data-model]").count();
   /* skip empty engine entries (0 parts); none ship now, see the SeaPro 15 check below */
   const firstFull = await page.locator("#modelChips [data-model]").evaluateAll(els =>
-    els.findIndex(e => e.querySelector(".cc").textContent !== "0 parts"));
+    els.findIndex(e => !/ask for price/i.test((e.querySelector(".cc") || {}).textContent || "")));
   await page.locator("#modelChips [data-model]").nth(firstFull).click();
   await page.waitForTimeout(200);
   const cards = await page.locator(".card").count();
@@ -639,7 +639,7 @@ await page.waitForTimeout(250);
    #askEngine in app.js) is kept but no longer exercised here. */
 const sp15Count = await page.evaluate(() => EQ.parts.filter(p => p.fits.includes("mercury-seapro-15")).length);
 const sp15Ids = await cardIds();
-ok(sp15Count > 0 && await page.locator('#modelChips [data-model="mercury-seapro-15"] .cc').textContent() === `${sp15Count} parts` &&
+ok(sp15Count > 0 && await page.locator('#modelChips [data-model="mercury-seapro-15"] .cc').count() === 0 &&
    sp15Ids.length === sp15Count && await page.locator(".emptymodel").count() === 0,
    `SeaPro 15 chip and grid list its ${sp15Count} parts (no empty-engine panel)`);
 ok(await page.locator(".card:has(.price .asklab)").count() === sp15Ids.length &&
@@ -673,8 +673,8 @@ const m115Ids = await cardIds();
 const m115Misfit = await page.evaluate((ids) => ids.filter(id => !PART_BY_ID[id].fits.includes("mercury-115-fourstroke-efi")), m115Ids);
 ok(m115Ids.length === 58 && m115Misfit.length === 0 && (await page.locator("#rTitle").textContent()) === "Mercury FourStroke 2.1L 115 hp",
    `Outboards > Mercury > FourStroke 2.1L 115 hp lists its 58 parts (${m115Ids.length})`);
-ok(await page.locator('#modelChips [data-model="mercury-115-fourstroke-efi"]').textContent() === "FourStroke 2.1L 115 hp58 parts",
-   "Step 2 button reads FourStroke 2.1L 115 hp · 58 parts");
+ok(await page.locator('#modelChips [data-model="mercury-115-fourstroke-efi"]').textContent() === "FourStroke 2.1L 115 hp",
+   "Step 2 button reads just FourStroke 2.1L 115 hp (no parts count)");
 const m115Note = await page.locator("#rNote").textContent();
 ok(await page.locator("#rNote").isVisible() && /2B095049/.test(m115Note) && await page.locator("#rNote a").count() === 0,
    "115 model note names the serial range and has no link");
@@ -838,7 +838,7 @@ console.log("\nBelts");
   await pg.click('[data-vertical="belts"]');
   await pg.waitForSelector(".bnfcard", { timeout: 8000 });
   ok(reqs.join() === "data-bnf.js", `Belts loads only data-bnf.js (${reqs.join(", ")})`);
-  ok(await pg.locator(".card").count() === 551 && (await pg.locator("#rCount").textContent()) === "551 belts", "Belts lists 551 belts");
+  ok(await pg.locator(".card").count() === 551 && (await pg.locator("#rCount").textContent()) === "", "Belts lists 551 belts (no count text in the header)");
   ok(await pg.locator(".card:has(.price .asklab)").count() === 551, "every belt reads Ask for price");
   ok(await pg.locator(".card .art, .card img").count() === 0, "belt cards have no photo area");
   ok((await pg.locator("#brandChips").innerText()).split("\n").join("|") === "V-ribbed (PK)|Classical V|Raw edge & cogged|Timing & metric", "Step 1 lists the belt types, ribbed first");
@@ -874,7 +874,7 @@ console.log("\nBelts");
   console.log("\nImpellers");
   await pg.click('[data-vertical="impellers"]');
   await pg.waitForTimeout(400);
-  ok(await pg.locator(".card").count() === 63 && (await pg.locator("#rCount").textContent()) === "63 impellers", "Impellers lists 63 impellers");
+  ok(await pg.locator(".card").count() === 63 && (await pg.locator("#rCount").textContent()) === "", "Impellers lists 63 impellers (no count text in the header)");
   ok(await pg.locator(".card:has(.price .asklab)").count() === 63 && await pg.locator(".card .art, .card img").count() === 0, "every impeller: Ask for price, no photo");
   ok(await pg.evaluate(() => !BN.parts.some(p => p.vertical === "impellers" && p.sku === "IMP1080") && PART_BY_ID.imp1080.vertical === "other"),
      "IMP1080 (Sherwood G1010 pump) is not listed among impellers; it is under Other & accessories");
@@ -900,9 +900,10 @@ console.log("\nBNF PLUS catalogue categories");
   await pg.waitForSelector(".bnfcard", { timeout: 15000 });
   const loadMs = Date.now() - t0;
   ok(loadMs < 5000, `Bearings: data-bnf.js loaded and 60 cards drawn in ${loadMs} ms (file://)`);
-  const rc = async () => (await pg.locator("#rCount").textContent()).trim();
+  const rc = async () => (await pg.locator("#rCount").textContent()).trim();   // always "" now: no counts in result headers
+  const total = () => pg.evaluate(() => listing().r.length);
   const cards = () => pg.locator(".card").count();
-  ok(await rc() === "3,282 bearings · showing 60" && await cards() === 60, `Bearings: 3,282 bearings, 60 cards drawn (${await rc()})`);
+  ok(await rc() === "" && await total() === 3282 && await cards() === 60, "Bearings: 3,282 in the list, 60 cards drawn, no count text");
   ok(await pg.locator(".card:has(.price .asklab)").count() === 60 && await pg.locator(".bnfcard .stockline", { hasText: /In stock|Order in/ }).count() === 60,
      "every bearing card: Ask for price and In stock / Order in");
   ok(await pg.locator(".card .art, .card img").count() === 0 && !/\b(MVR|USD)\s*\d/.test(await pg.locator("#grid").innerText()), "no photo, no price on bearing cards");
@@ -912,9 +913,9 @@ console.log("\nBNF PLUS catalogue categories");
 
   // Size drill-down: bore 25 → OD 52 → width 15.
   await pg.selectOption('select[data-fk="d1"]', "25");
-  ok(await rc() === "193 bearings · showing 60" && pg.url().includes("v=bearings&d1=25"), `bore 25 mm: 193 bearings, ?v=bearings&d1=25 (${await rc()})`);
+  ok(await total() === 193 && await rc() === "" && pg.url().includes("v=bearings&d1=25"), "bore 25 mm: 193 bearings, ?v=bearings&d1=25");
   const odOpts = await pg.locator('select[data-fk="d2"] option').allTextContents();
-  ok(odOpts.length > 3 && odOpts.some(o => /^52 \(\d+\)$/.test(o)), "OD drop-down now lists only ODs with a 25 mm bore, with counts");
+  ok(odOpts.length > 3 && odOpts.some(o => o === "52") && odOpts.every(o => !/\(\d+\)/.test(o)), "OD drop-down now lists only ODs with a 25 mm bore, sizes only (no counts)");
   await pg.selectOption('select[data-fk="d2"]', "52");
   await pg.selectOption('select[data-fk="d3"]', "15");
   const want = await pg.evaluate(() => BN.parts.filter(p => p.vertical === "bearings" && p.d.join() === "25,52,15").length);
@@ -925,11 +926,11 @@ console.log("\nBNF PLUS catalogue categories");
   ok((await pg.locator(".bnfcard .plate .val").allTextContents()).every(t => /RS|DDU|LLU|NSE|RZ|LU|VV/i.test(t)), "Seal / shield: sealed only");
   await pg.screenshot({ path: path.join(shots, "20-bearings-drilldown.png") });
   await pg.click("[data-fclear]");
-  ok(await rc() === "3,282 bearings · showing 60" && !pg.url().includes("d1="), "Clear filters returns all 3,282 bearings");
+  ok(await total() === 3282 && !pg.url().includes("d1="), "Clear filters returns all 3,282 bearings");
 
   // Paging.
   await pg.click("[data-more]");
-  ok(await cards() === 120 && await rc() === "3,282 bearings · showing 120" && /3,162 left/.test(await pg.locator("[data-more]").textContent()), "Show 60 more: 120 cards, 3,162 left");
+  ok(await cards() === 120 && await rc() === "" && (await pg.locator("[data-more]").textContent()).trim() === "Show more", "Show more: 120 cards, plain button with no counts");
 
   // In-category filter keeps focus while typing.
   await pg.click('[data-ft="Tapered roller"]');
@@ -957,7 +958,7 @@ console.log("\nBNF PLUS catalogue categories");
   // Oil seals: search and filter.
   await pg.click('[data-vertical="oil_seals"]');
   await pg.waitForSelector(".bnfcard");
-  ok(await rc() === "4,699 seals · showing 60" && await pg.locator("#fq").inputValue() === "", "Oil seals: 4,699 seals (Office + PO 26-03); filters reset");
+  ok(await total() === 4699 && await pg.locator("#fq").inputValue() === "", "Oil seals: 4,699 seals (Office + PO 26-03); filters reset");
   await pg.fill("#fq", "35x72x10");
   const os = await pg.locator(".bnfcard .sizeline").allTextContents();
   ok(os.length > 0 && os.every(s => s === "35 × 72 × 10 mm"), `oil seals 35x72x10: ${os.length} seals, all 35 × 72 × 10 mm`);
@@ -977,13 +978,13 @@ console.log("\nBNF PLUS catalogue categories");
   for (const [v, txt] of Object.entries(TOTAL)) {
     await pg.click(`[data-vertical="${v}"]`);
     await pg.waitForSelector(".bnfcard");
-    const n = await cards(), c = await rc();
+    const n = await cards(), c = `${await total()} in list`;
     const askOk = await pg.locator(".card:has(.price .asklab)").count() === n && await pg.locator(".bnfcard .stockline", { hasText: /In stock|Order in/ }).count() === n;
-    ok(c.startsWith(txt) && n === Math.min(60, parseInt(txt.replace(/,/g, ""))) && askOk, `${v}: ${c}; ${n} cards, all Ask for price + In stock / Order in`);
+    ok(await rc() === "" && c.startsWith(parseInt(txt.replace(/,/g, "")) + " ") && n === Math.min(60, parseInt(txt.replace(/,/g, ""))) && askOk, `${v}: ${c}; ${n} cards, all Ask for price + In stock / Order in`);
   }
   await pg.click('[data-vertical="o_rings"]');
   await pg.click('[data-ft="X-rings"]');
-  ok(await rc() === "267 rings · showing 60", "O-rings › X-rings: 267 (PO 26-03)");
+  ok(await total() === 267 && await rc() === "", "O-rings › X-rings: 267 (PO 26-03)");
 
   // Deep link and global search.
   await pg.goto(url + "?v=bearings&t=Tapered%20roller&d1=25");
@@ -1000,7 +1001,7 @@ console.log("\nBNF PLUS catalogue categories");
   ok((await pg.locator(".card [data-detail]").first().getAttribute("data-detail")) === "xrn1064", "search by an X-ring stock no. puts it first");
   await pg.fill("#q", "seal");
   await pg.waitForTimeout(300);
-  ok(await cards() <= 61 && /showing 60/.test(await rc()) && await pg.locator("[data-more]").count() === 1, `a search that reaches thousands of seals is paged (${await rc()})`);
+  ok(await cards() <= 61 && await total() > 60 && await pg.locator("[data-more]").count() === 1, "a search that reaches thousands of seals is paged");
   await pg.close();
 
   // Mobile.
@@ -1063,7 +1064,7 @@ console.log("\nDiving");
   await pg.click('[data-vertical="diving"]');
   await pg.waitForSelector(".bnfcard", { timeout: 8000 });
   ok(reqs.join() === "data-dive.js", `Diving loads only data-dive.js (${reqs.join(", ")})`);
-  ok(await pg.locator(".card").count() === 12 && (await pg.locator("#rCount").textContent()) === "12 O-rings", "Diving lists 12 O-rings");
+  ok(await pg.locator(".card").count() === 12 && (await pg.locator("#rCount").textContent()) === "", "Diving lists 12 O-rings (no count text)");
   ok((await pg.locator("#rTitle").textContent()) === "FKM O-rings for diving" && pg.url().includes("v=diving"), "Diving heading and ?v=diving URL");
   const skus = await pg.locator(".card [data-detail]").evaluateAll(els => els.map(e => PART_BY_ID[e.dataset.detail].sku));
   ok(skus.join() === "ORN2706,ORN2708,ORN2700,ORN2703,ORN2698,ORN2702,ORN2695,ORN2696,ORN2697,ORN2699,ORN2692,ORN2694", `grouped by use, then dash (${skus.join(", ")})`);
@@ -1073,8 +1074,8 @@ console.log("\nDiving");
      "safety note is visible on the Diving section home");
   const nb = await note.boundingBox(), gb = await pg.locator("#grid").boundingBox();
   ok(nb && gb && nb.y < gb.y, "the safety note sits above the O-rings");
-  const groupChips = await pg.locator("#brandChips .chip").evaluateAll(els => els.map(e => e.firstChild.textContent + "/" + e.querySelector(".cc").textContent));
-  ok(groupChips.join("|") === "Tank neck/2 O-rings|DIN and yoke valve face/4 O-rings|Port plugs and hose ends/4 O-rings|Inflator and hose ends/2 O-rings" &&
+  const groupChips = await pg.locator("#brandChips .chip").evaluateAll(els => els.map(e => e.textContent));
+  ok(groupChips.join("|") === "Tank neck|DIN and yoke valve face|Port plugs and hose ends|Inflator and hose ends" &&
      !(await pg.locator("#modelRow").isVisible()), "the four use groups are the only pick, in order");
   ok(await pg.locator(".card:has(.price .asklab)").count() === 12 && await pg.locator(".bnfcard .stockline", { hasText: "Order in" }).count() === 12, "every O-ring: Ask for price, Order in");
   ok(await pg.locator(".card .art, .card img, .card .nophoto").count() === 0 && !/No photo yet/i.test(await pg.locator("#grid").innerText()), "no photo area and no 'No photo yet' box");
@@ -1206,7 +1207,7 @@ console.log("\nRTI 12438 complete catalogues: big model pages and search");
     const cards = await pg.locator(".card").count();
     const count = (await pg.locator("#rCount").textContent()).trim();
     timings.push(`${model} ${cards} cards ${ms} ms`);
-    ok(cards === n && count === `${n} parts` && (await misfits(model)).length === 0, `${model} renders its ${own} parts + universal ones (${cards}, "${count}")`);
+    ok(cards === n && count === "" && (await misfits(model)).length === 0, `${model} renders its ${own} parts + universal ones (${cards}, "${count}")`);
     ok(await pg.locator("#grid img").count() === 0, `${model}: no photos on the catalogue rows`);
   }
   ok((await outsideLinks(pg, "main")).length === 0, "no outside link on the big bike pages");
@@ -1237,7 +1238,7 @@ console.log("\nRTI 12438 complete catalogues: big model pages and search");
   await pick("#clearBtn").catch(() => {});
   await pg.waitForTimeout(350);
   const allN = await pg.evaluate(() => PARTS.length);
-  ok((await pg.locator("#rCount").textContent()).trim() === `${allN} parts` && await pg.locator(".card").count() === allN, `bikes "All parts" renders every bike part (${allN})`);
+  ok((await pg.locator("#rCount").textContent()).trim() === "" && await pg.locator(".card").count() === allN, `bikes "All parts" renders every bike part (${allN})`);
   /* marine: the two biggest engines and a number search */
   const tm = Date.now();
   await pg.goto(url + "?v=marine_diesel&m=yanmar-4ch");
@@ -1334,7 +1335,7 @@ console.log("\nHeavy machinery (RTI 12438): type headings, common here, new part
   ok(await pg.locator('#modelChips [data-model="kobelco-sk380xdlc-10"].hotpick').count() === 1, "SK380XDLC-10 carries the common-here mark");
   ok(await pg.locator("#modelChips .hotpick").count() === 8, "all 8 Kobelco machines are common here (RTI family >= 15)");
   ok(/common here/.test(await pg.locator("#step2Label").textContent()), "Step 2 label explains the ● common-here mark on Heavy machinery");
-  ok(await pg.locator('#modelChips [data-model="kobelco-rk250"] .cc').textContent() === "0 parts", "RK250 (no parts yet) shows 0 parts");
+  ok(!/\d\s*parts/.test(await pg.locator('#modelChips [data-model="kobelco-rk250"]').textContent()) && await pg.locator('#modelChips [data-model="kobelco-rk250"] .cc').count() === 0, "RK250 (no parts yet) shows no '0 parts' count");
   ok(!/\b97\b|\b560\b|RTI/.test(await pg.locator("#modelChips").textContent()), "the RTI count is not rendered");
   await pg.click('#brandChips [data-brand="Caterpillar"]');
   await pg.waitForTimeout(200);
@@ -1594,7 +1595,7 @@ console.log("\nRTI 12438 Wave 2: Cars & vans, Pick-ups, trucks & buses, Electric
   await pg.waitForSelector("#brandChips [data-brand]");
   await pg.waitForTimeout(150);
   ok(await pg.locator(".askcard").count() === 19 && await pg.locator(".card:not(.askcard)").count() === 0, "Electric: 19 Ask-for-price model cards, no part cards");
-  ok(await pg.locator("#rCount").textContent() === "19 models to quote", "the count reads 19 models to quote");
+  ok(await pg.locator("#rCount").textContent() === "Models to quote", "the header reads Models to quote, with no number");
   ok(/publish no parts lists/.test(await pg.locator("#lede").textContent()) && /photo of the old part or the frame number/.test(await pg.locator("#lede").textContent()), "the Electric intro asks for the model and a photo or frame number");
   await noPrice("Electric list");
   await pg.screenshot({ path: path.join(shots, "w2-02-electric.png") });
@@ -2057,6 +2058,38 @@ await mobileRun(360);
 await mobileRun(390);
 
 ok(net1.turnstile === 0 && net1.api.length === 0, "WhatsApp run made no Turnstile or API requests");
+
+/* Site-wide rule: no item count numbers on chips, dropdowns or result headers. */
+{
+  const pg = await browser.newPage({ viewport: { width: 1400, height: 1000 } });
+  await guard(pg, { checkoutOff: true });
+  const digitFree = (t) => !/\d/.test(t.replace(/\s+/g, " ").trim());
+  await pg.goto(url + "?v=filters");
+  await pg.waitForSelector("#brandChips .chip", { timeout: 10000 });
+  await pg.waitForSelector("#facets select[data-fk=b] option:nth-child(2)", { state: "attached", timeout: 10000 });
+  await pg.waitForTimeout(300);
+  const typeTxt = await pg.locator("#brandChips .chip").allTextContents();
+  ok(typeTxt.length > 2 && typeTxt[0].trim() === "All types" && typeTxt.every(digitFree) && await pg.locator("#brandChips .cc").count() === 0,
+     "type chips (All types, Oil, Fuel...) show no count numbers");
+  const facetTxt = await pg.locator("#facets .chip").allTextContents();
+  ok(facetTxt.some(t => /In stock only/.test(t)) && facetTxt.every(digitFree) && await pg.locator("#facets .cc").count() === 0,
+     "facet chips (incl. In stock only) show no count numbers");
+  const opts = await pg.locator("#facets select option").allTextContents();
+  const brandOpts = await pg.locator('#facets select[data-fk="b"] option').allTextContents();
+  ok(brandOpts.length > 2 && brandOpts[0] === "All brands" && !brandOpts.some(t => /\(\d+\)\s*$/.test(t)) && !opts.some(t => /\(\d+\)\s*$/.test(t)),
+     "Brands dropdown and other select options have no (N) suffix");
+  ok(digitFree(await pg.locator("#rCount").textContent()), "result header #rCount shows no count");
+  ok(digitFree(await pg.locator("#grid .morebtn").first().textContent()) && (await pg.locator("#grid .morebtn").first().textContent()).trim() === "Show more", "paging button is plain Show more");
+  ok(!/\d[\d,]* (filters|parts|O-rings|seals|bearings)\)/.test(await pg.locator("#lede").textContent()), "lede has no (N items) count");
+  await pg.click('[data-vertical="outboards"]');
+  await pg.waitForSelector("#brandChips [data-brand]", { timeout: 10000 });
+  await pg.locator("#brandChips [data-brand]").first().click();
+  await pg.waitForSelector("#modelChips [data-model]", { timeout: 10000 });
+  const modelTxt = await pg.locator("#modelChips [data-model]").allTextContents();
+  ok(modelTxt.length > 0 && modelTxt.every(t => !/\d+\s+(parts?|O-rings?)\b/.test(t)), "model chips show no 'N parts' counts");
+  ok(await pg.locator("#cartN").count() === 1, "#cartN header cart badge still exists");
+  await pg.close();
+}
 
 ok(errors.length === 0, "still no JS errors after the full run" + (errors.length ? " → " + errors.join(" | ") : ""));
 
