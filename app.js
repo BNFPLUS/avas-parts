@@ -20,7 +20,7 @@ const PART_BY_ID  = Object.fromEntries(PARTS.map(p => [p.id, p]));
    vehicles and machines; "product" (Browse by product) is for part types. A new
    product category is one more line with row: "product". ---------- */
 const VERTICALS_UI = [
-  { id: "bikes",         name: "Bikes",                  unit: "bike",    pick: "model",          row: "fix" },
+  { id: "bikes",         name: "Motorcycles",            unit: "bike",    pick: "model",          row: "fix" },
   { id: "cars_vans",     name: "Cars & vans",            unit: "vehicle", pick: "model",          row: "fix", w2: true,
     ask: ["chassis number", "chassis number"],
     lede: "Cars, jeeps, vans and ambulances. Pick the make, the model and the generation or chassis code, and we will show you the filter, spark plug, belt and brake pad numbers for it. Most ambulances here are Hiace or LiteAce / TownAce vans, so they take the van parts." },

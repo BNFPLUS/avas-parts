@@ -80,7 +80,7 @@ ok(diveReqs.length === 0, "data-dive.js is not requested on the default bike pag
 ok(w2Reqs.length === 0, "data-wave2.js is not requested on the default bike page");
 ok(!(await page.locator("#diveNote").isVisible()), "the diving safety note is not shown on the bike default");
 ok(await page.locator('#vertChips [data-vertical="bikes"][aria-pressed="true"]').count() === 1, "category picker shows Bikes selected by default");
-ok((await page.locator("#vertChips [data-vertical]").allTextContents()).join("|") === "Bikes|Cars & vans|Pick-ups, trucks & buses|Electric bikes & three-wheelers|Outboards|Marine diesel|Jet skis|Generators|Pumps & power products|Heavy machinery|Appliances & tools",
+ok((await page.locator("#vertChips [data-vertical]").allTextContents()).join("|") === "Motorcycles|Cars & vans|Pick-ups, trucks & buses|Electric bikes & three-wheelers|Outboards|Marine diesel|Jet skis|Generators|Pumps & power products|Heavy machinery|Appliances & tools",
    "What are you fixing? lists the 11 vehicle and machine categories: the three Wave 2 groups after Bikes, Appliances & tools after Heavy machinery");
 ok((await page.locator("#prodChips [data-vertical]").allTextContents()).join() ===
    "Bearings,Oil seals,O-rings & X-rings,Filters,Belts,Mechanical seals,Lubricants & greases,Retaining rings,Impellers,Sealants & adhesives,Tools,Other & accessories,Diving",
@@ -181,7 +181,7 @@ ok(dbody.includes("Fits these bikes"), "fitment list shown");
 await page.screenshot({ path: path.join(shots, "03-part-detail.png") });
 
 console.log("\nOrdering");
-ok((await page.locator("#cartOpen").textContent()).trim().startsWith("Cart"), "header button reads \"Cart\"");
+ok(await page.locator("#cartOpen").getAttribute("aria-label") === "Cart" && await page.locator("#cartOpen > svg[aria-hidden=\"true\"]").count() === 1 && !/Cart/i.test(await page.locator("#cartOpen").textContent()), "header button is a cart icon labelled \"Cart\" for screen readers, with no visible \"Cart\" text");
 ok((await page.locator("#detailBody [data-add]").textContent()).trim() === "Add to cart", "part button reads \"Add to cart\"");
 await page.click('#detailBody [data-add]');
 await page.waitForTimeout(300);

@@ -3,7 +3,7 @@
 const VERTICALS = [
  {
   "id": "bikes",
-  "name": "Bikes"
+  "name": "Motorcycles"
  },
  {
   "id": "outboards",

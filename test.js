@@ -227,8 +227,8 @@ const needed = ["q","grid","catWrap","brandChips","modelChips","modelRow","cartO
 const missingIds = needed.filter(id => !html.includes(`id="${id}"`));
 ok(!missingIds.length, "app.js references ids missing from index.html: " + missingIds.join(", "));
 console.log(`  ${needed.length - missingIds.length}/${needed.length} element ids present`);
-ok(/id="cartOpen">\s*Cart <span class="n" id="cartN"/.test(html) && html.includes('aria-label="Cart"') && html.includes("<h3>Cart</h3>") && html.includes(">← Cart</button>"),
-   "cart labels: header button, drawer label and heading, checkout back button all read \"Cart\"");
+ok(/id="cartOpen" aria-label="Cart">\s*<svg[^>]*aria-hidden="true"[^>]*>[\s\S]*?<\/svg>\s*<span class="n" id="cartN"/.test(html) && !/Cart/.test(html.match(/<button class="cartbtn" id="cartOpen"[^>]*>([\s\S]*?)<\/button>/)[1]) && html.includes('<aside class="drawer" id="cart" aria-label="Cart">') && html.includes("<h3>Cart</h3>") && html.includes(">← Cart</button>"),
+   "cart labels: header cart icon with aria-label \"Cart\" and no visible text; drawer label and heading, checkout back button read \"Cart\"");
 ok(!/Your order<\/h3>|aria-label="Your order"|← Order<|>\s*Order <span|Add to order|Request for quot/i.test(html + app) && (app.match(/>Add to cart<\/button>/g) || []).length === 3,
    "no Order / Your order / Add to order / Request for quotation labels; three \"Add to cart\" buttons");
 

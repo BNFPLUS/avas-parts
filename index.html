@@ -25,8 +25,9 @@
 
   <div class="barspacer"></div>
 
-  <button class="cartbtn" id="cartOpen">
-    Cart <span class="n" id="cartN" data-empty="1">0</span>
+  <button class="cartbtn" id="cartOpen" aria-label="Cart">
+    <svg class="carticon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.5 3.5h2.6l2.4 11.2a1.6 1.6 0 0 0 1.6 1.3h8.4a1.6 1.6 0 0 0 1.6-1.2l1.6-6.8H6.2"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17.5" cy="20" r="1.3"/></svg>
+    <span class="n" id="cartN" data-empty="1">0</span>
   </button>
 </header>
 
@@ -100,26 +101,13 @@
   <div class="footin">
     <div>
       <h5>avas.parts</h5>
-      <p>Parts for bikes, scooters, boats, engines and machinery in the Maldives. Order online and pay by bank transfer. Free delivery in Malé, Hulhumalé and to boats in harbour.</p>
+      <p>Spare parts across the Maldives.</p>
       <p><a href="mailto:order@avas.parts">order@avas.parts</a></p>
       <p>Sat–Thu 09:00–18:00 · Fri 14:00–18:00</p>
     </div>
     <div>
       <h5>Delivery</h5>
       <ul id="zoneList"></ul>
-    </div>
-    <div>
-      <h5>Reading a part number</h5>
-      <p>A Honda number splits into three blocks: <b>23100</b> is what the part is,
-         <b>K36</b> is the model family, and the last block is the revision.</p>
-      <p>Two parts that share the first two blocks almost always interchange. That is what
-         the finder checks for you.</p>
-    </div>
-    <div>
-      <h5>Before you order</h5>
-      <p>Numbers marked <span class="unver">verify</span> are cited by suppliers but not yet
-         confirmed against a published catalogue. Send us your frame number and we will
-         confirm the fit before we pick and pack.</p>
     </div>
   </div>
 </footer>

@@ -96,6 +96,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   flex-shrink: 0;
 }
 .cartbtn:hover { border-color: var(--hot); }
+.cartbtn .carticon { display: block; flex-shrink: 0; }
 .cartbtn .n {
   min-width: 19px; height: 19px; padding: 0 5px;
   display: grid; place-items: center;
@@ -631,7 +632,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-top: 1px solid var(--rule); background: var(--panel);
   padding: 30px clamp(12px,3vw,28px) 40px; margin-top: 20px;
 }
-.footin { max-width: 1360px; margin: 0 auto; display: grid; gap: 26px; grid-template-columns: repeat(auto-fit, minmax(210px,1fr)); }
+.footin { max-width: 1360px; margin: 0 auto; display: grid; gap: 26px 48px; grid-template-columns: repeat(2, minmax(0, 320px)); }
 .foot h5 {
   font-family: var(--f-mono); font-size: 10px; letter-spacing: .14em;
   text-transform: uppercase; color: var(--ink-3); margin: 0 0 8px;
@@ -735,7 +736,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
   /* --- footer + toast --- */
   .foot { padding: 24px 16px calc(32px + env(safe-area-inset-bottom)); }
-  .footin { gap: 20px; }
+  .footin { gap: 20px; grid-template-columns: 1fr; }
   /* top of the screen on phones, so it never covers Checkout / Place order */
   .toast {
     top: calc(10px + env(safe-area-inset-top)); bottom: auto; transform: translate(-50%, -20px);
