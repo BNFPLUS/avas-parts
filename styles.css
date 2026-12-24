@@ -456,7 +456,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .mnote-note { color: var(--ink); }
 
-/* BNF PLUS stock references: stock tags, impeller links, belt / impeller size */
+/* Stock references: stock tags, impeller links, belt / impeller size */
 .refs { display: flex; flex-direction: column; gap: 4px; }
 .bnfline { font-family: var(--f-mono); font-size: 10.5px; color: var(--ink-2); line-height: 1.35; overflow-wrap: anywhere; }
 .bnfline b { font-weight: 600; color: var(--sea); letter-spacing: .06em; text-transform: uppercase; font-size: 9.5px; margin-right: 3px; }

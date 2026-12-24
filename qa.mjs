@@ -84,7 +84,7 @@ ok((await page.locator("#vertChips [data-vertical]").allTextContents()).join("|"
    "What are you fixing? lists the 11 vehicle and machine categories: the three Wave 2 groups after Bikes, Appliances & tools after Heavy machinery");
 ok((await page.locator("#prodChips [data-vertical]").allTextContents()).join() ===
    "Bearings,Oil seals,O-rings & X-rings,Filters,Belts,Mechanical seals,Lubricants & greases,Retaining rings,Impellers,Sealants & adhesives,Tools,Other & accessories,Diving",
-   "Browse by product lists the 12 BNF PLUS categories and Diving");
+   "Browse by product lists the 12 catalogue categories and Diving");
 ok(await page.locator(".eqcard").count() === 0 && !(await page.locator("#rNote").isVisible()), "no equipment cards or model note on the bike default");
 ok(await page.locator(".card .art, .card .nophoto, .card svg[role=img], .card img").count() === 0, "photoless cards have no image area, icon, drawing or stock image");
 ok(!/No photo yet/i.test(await page.locator("#grid, .grid").first().textContent()), "no 'No photo yet' label on cards");
@@ -633,9 +633,9 @@ await page.waitForTimeout(150);
 await page.click('#modelChips [data-model="lg-f2y1-front-load"]');
 await page.waitForTimeout(250);
 const lgBearing = await page.evaluate(() => EQ.parts.find(p => p.oem === "MAP61913707").id);
-ok(/BNF PLUS stock/i.test(await page.locator(".card", { has: page.locator(`[data-detail="${lgBearing}"]`) }).innerText()) &&
+ok(/Stock no\./i.test(await page.locator(".card", { has: page.locator(`[data-detail="${lgBearing}"]`) }).innerText()) &&
    await page.locator(".card .price .asklab").count() === await page.locator(".card").count() && await page.locator(".card").count() === 3,
-   "LG drum bearing shows its BNF PLUS stock tag; every appliance card is ask-for-price");
+   "LG drum bearing shows its stock no. tag; every appliance card is ask-for-price");
 
 console.log("\nStep 2 engine order and engine-range models");
 await page.click('[data-vertical="outboards"]');
@@ -839,7 +839,7 @@ console.log("\nCategory buttons");
 }
 
 
-/* ================= Belts and impellers (BNF PLUS stock) ================= */
+/* ================= Belts and impellers (catalogue stock) ================= */
 console.log("\nBelts");
 {
   const pg = await browser.newPage({ viewport: { width: 1280, height: 900 } });
@@ -873,7 +873,7 @@ console.log("\nBelts");
   await pg.click(`[data-detail="${beltId}"]`);
   await pg.waitForTimeout(350);
   const bBody = await pg.locator("#detailBody").textContent();
-  ok(/Size & type/.test(bBody) && /BNF PLUS stock no\./.test(bBody) && /Ask for price/.test(bBody) && !/undefined|NaN|\bnull\b/.test(bBody) &&
+  ok(/Size & type/.test(bBody) && /stock no\./.test(bBody) && /Ask for price/.test(bBody) && !/undefined|NaN|\bnull\b/.test(bBody) &&
      (await outsideLinks(pg, "#detail")).length === 0 && !SOURCE_TEXT.test(bBody), "belt drawer: size, stock no., ask for price; no source, no outside link");
   await pg.click("#detailBody [data-add]");
   await pg.waitForTimeout(250);
@@ -881,7 +881,7 @@ console.log("\nBelts");
   await pg.click("#cartOpen");
   await pg.waitForTimeout(300);
   const bLine = await pg.locator("#cartBody .line").last().textContent();
-  ok(/BNF PLUS stock BLT/.test(bLine) && /price to confirm/.test(bLine) && !/For /.test(bLine), "belt cart line: stock no., price to confirm, no machine");
+  ok(/Stock no\. BLT/.test(bLine) && /price to confirm/.test(bLine) && !/For /.test(bLine), "belt cart line: stock no., price to confirm, no machine");
   await pg.click("#cart [data-close]");
   await pg.waitForTimeout(250);
 
@@ -901,8 +901,8 @@ console.log("\nBelts");
   await pg.close();
 }
 
-/* ================= BNF PLUS catalogue categories ================= */
-console.log("\nBNF PLUS catalogue categories");
+/* ================= Catalogue categories ================= */
+console.log("\nCatalogue categories");
 {
   const pg = await browser.newPage({ viewport: { width: 1360, height: 1000 } });
   pg.on("pageerror", e => errors.push("pageerror(cat): " + e.message));
@@ -958,7 +958,7 @@ console.log("\nBNF PLUS catalogue categories");
   await pg.click(`[data-detail="${bid}"]`);
   await pg.waitForTimeout(300);
   const dBody = await pg.locator("#detailBody").textContent();
-  ok(/bore/.test(dBody) && /od/.test(dBody) && /BNF PLUS stock no\./.test(dBody) && /Ask for price/.test(dBody) && !/undefined|NaN|\bnull\b/.test(dBody) &&
+  ok(/bore/.test(dBody) && /od/.test(dBody) && /stock no\./.test(dBody) && /Ask for price/.test(dBody) && !/undefined|NaN|\bnull\b/.test(dBody) &&
      (await outsideLinks(pg, "#detail")).length === 0, "bearing drawer: bore / OD / width, stock no., Ask for price; no outside link");
   await pg.click("#detailBody [data-add]");
   await pg.waitForTimeout(200);
@@ -966,7 +966,7 @@ console.log("\nBNF PLUS catalogue categories");
   await pg.click("#cartOpen");
   await pg.waitForTimeout(250);
   const cLine = await pg.locator("#cartBody .line").last().textContent();
-  ok(/BNF PLUS stock B/.test(cLine) && /price to confirm/.test(cLine), "bearing cart line: BNF PLUS stock no., price to confirm");
+  ok(/Stock no\. B/.test(cLine) && /price to confirm/.test(cLine), "bearing cart line: stock no., price to confirm");
   await pg.click("#cart [data-close]");
 
   // Oil seals: search and filter.
@@ -1088,7 +1088,7 @@ console.log("\nBelt and impeller search from the default page");
   await pg.close();
 }
 
-/* ================= Diving (FKM O-rings, BNF PLUS stock) ================= */
+/* ================= Diving (FKM O-rings, catalogue stock) ================= */
 console.log("\nDiving");
 {
   const pg = await browser.newPage({ viewport: { width: 1280, height: 900 } });
@@ -1131,7 +1131,7 @@ console.log("\nDiving");
   await pg.click('[data-detail="orn2708"]');
   await pg.waitForTimeout(300);
   const dBody = await pg.locator("#detailBody").textContent();
-  ok(/Size & type/.test(dBody) && /FKM \(Viton\)/.test(dBody) && /BNF PLUS stock no\./.test(dBody) && /ORN2708/.test(dBody) && /Ask for price/.test(dBody) &&
+  ok(/Size & type/.test(dBody) && /FKM \(Viton\)/.test(dBody) && /stock no\./.test(dBody) && /ORN2708/.test(dBody) && /Ask for price/.test(dBody) &&
      /certified technician/.test(dBody) && !/undefined|NaN|\bnull\b/.test(dBody) && (await outsideLinks(pg, "#detail")).length === 0 && !SOURCE_TEXT.test(dBody),
      "O-ring drawer: size, FKM, stock no., ask for price, safety line; no source or outside link");
   await pg.click("#detailBody [data-add]");
@@ -1140,7 +1140,7 @@ console.log("\nDiving");
   await pg.click("#cartOpen");
   await pg.waitForTimeout(300);
   const dLine = await pg.locator("#cartBody .line").last().textContent();
-  ok(/FKM O-ring AS568-214/.test(dLine) && /BNF PLUS stock ORN2708/.test(dLine) && /price to confirm/.test(dLine) && !/For /.test(dLine), "O-ring cart line: name, stock no., price to confirm");
+  ok(/FKM O-ring AS568-214/.test(dLine) && /Stock no\. ORN2708/.test(dLine) && /price to confirm/.test(dLine) && !/For /.test(dLine), "O-ring cart line: name, stock no., price to confirm");
   await pg.click("#cart [data-close]");
   await pg.goto(url + "?v=diving&m=dive-valve-face");
   await pg.waitForSelector(".bnfcard", { timeout: 8000 });
@@ -1308,7 +1308,7 @@ console.log("\nImpeller tags on engine parts");
   await pg.evaluate(() => renderResults());
   const card = pg.locator(".eqcard", { has: pg.locator('[data-detail="m01249"]') });
   const tagText = await card.locator(".refs").innerText();
-  ok(/BNF PLUS stock/i.test(tagText) && /IMP1043 · order in/.test(tagText) && /IMP1002 · in stock/.test(tagText), `Yanmar 125613-42762 shows both impellers honestly (${tagText.replace(/\n/g, " ")})`);
+  ok(/Stock no\./i.test(tagText) && /IMP1043 · order in/.test(tagText) && /IMP1002 · in stock/.test(tagText), `Yanmar 125613-42762 shows both impellers honestly (${tagText.replace(/\n/g, " ")})`);
   const hrefs = await card.locator(".implink").evaluateAll(els => els.map(a => a.getAttribute("href")));
   ok(hrefs.join() === "?v=impellers&q=IMP1043,?v=impellers&q=IMP1002", "the tags link to the Impellers listing (same site)");
   ok((await outsideLinks(pg, "main")).length === 0, "no outside link on the engine page");
@@ -1353,7 +1353,7 @@ console.log("\nImpeller tags on engine parts");
   await pg.goto(url);
   await pg.waitForTimeout(400);
   const bearing = pg.locator(".card", { has: pg.locator('[data-detail="n0117"]') });
-  ok(/BNF PLUS stock/i.test(await bearing.locator(".refs").innerText()) && !/MVR|price/i.test(await bearing.locator(".refs").innerText()), "bike bearing n0117 shows its BNF PLUS stock line, no price");
+  ok(/Stock no\./i.test(await bearing.locator(".refs").innerText()) && !/MVR|price/i.test(await bearing.locator(".refs").innerText()), "bike bearing n0117 shows its stock no. line, no price");
   await pg.close();
 }
 
@@ -1399,11 +1399,11 @@ console.log("\nHeavy machinery (RTI 12438): type headings, common here, new part
   await pg.waitForTimeout(300);
   ok(await pg.locator(".card").count() === 19, `Cat 336D lists 19 parts (${await pg.locator(".card").count()})`);
   const t0762 = await pg.locator(".eqcard", { has: pg.locator('[data-detail="hm063"]') }).locator(".refs").innerText();
-  ok(/BNF PLUS stock/i.test(t0762) && /FIL1405/.test(t0762) && !/MVR|price/i.test(t0762), `1R-0762 shows its BNF PLUS tag (${t0762.replace(/\n/g, " ")})`);
+  ok(/Stock no\./i.test(t0762) && /FIL1405/.test(t0762) && !/MVR|price/i.test(t0762), `1R-0762 shows its stock tag (${t0762.replace(/\n/g, " ")})`);
   /* 9, not 10: FIL2164 is the primary air filter 453-5509 only; the secondary 471-6955 (hm075) carries no tag. */
   ok(await pg.locator(".eqcard .refs").count() === 9 && await pg.locator('.eqcard:has([data-detail="hm075"]) .refs').count() === 0 &&
      /FIL2164/.test(await pg.locator('.eqcard:has([data-detail="hm074"]) .refs').innerText()),
-     `Cat 336D: BNF PLUS tags on ${await pg.locator(".eqcard .refs").count()} parts; FIL2164 on the primary air filter only`);
+     `Cat 336D: stock tags on ${await pg.locator(".eqcard .refs").count()} parts; FIL2164 on the primary air filter only`);
   await pg.click('[data-detail="m01281"]');
   await pg.waitForTimeout(300);
   const d326 = await pg.locator("#detailBody").textContent();
@@ -1577,7 +1577,7 @@ console.log("\nRTI 12438 Wave 2: Cars & vans, Pick-ups, trucks & buses, Electric
   ok(await pg.locator(w2cards).count() === 9 && await pg.locator(".card .unver").count() === 2, "Mazda Demio: 9 parts, the 2 verify parts carry the verify mark");
   const fil = pg.locator(".card", { hasText: "FIL1309" }).first();
   ok(/FIL1309 · OSK/.test(await fil.locator(".bnfline").textContent()) && /in stock|order in/.test(await fil.locator(".bnfline").textContent()),
-     "BNF PLUS stock tag shows the SKU, brand and In stock / Order in");
+     "stock tag shows the SKU, brand and In stock / Order in");
   ok(!/MVR|price|cost|qty|\b\d+ pcs/i.test(await pg.locator(".card .bnfline").allTextContents().then(t => t.join(" "))), "no price, cost or quantity in any stock tag");
   await pg.click('#brandChips [data-brand="Daihatsu"]');
   await pg.click('#modelChips [data-model="daihatsu-mira-es"]');
@@ -1721,7 +1721,7 @@ console.log("\nSidebar category rail: no count numbers");
   let catVs = 0;
   for (const v of ids) {
     await pg.click(`.vchip[data-vertical="${v}"]`);
-    /* A BNF PLUS catalogue category (bearings, oil seals, …) hides the rail until
+    /* A catalogue category (bearings, oil seals, …) hides the rail until
        someone searches inside it; search its first item's number to bring it up. */
     await pg.waitForFunction((v) => vertReady(v), v, { timeout: 15000 });
     if (await pg.evaluate((v) => isCatV(v), v)) {
@@ -1739,7 +1739,7 @@ console.log("\nSidebar category rail: no count numbers");
     if (await pg.inputValue("#q")) await pg.fill("#q", "");
   }
   ok(!bad.length && rows > ids.length, `no sidebar category row shows a count, in any of the ${ids.length} categories (${rows} rows)` + (bad.length ? " → " + bad.slice(0, 5).join("; ") : ""));
-  ok(ids.length === 24 && catVs === 10, `the rail check covered all 24 category chips: 11 vehicle/machine (with the 3 Wave 2 groups), the 12 BNF PLUS product categories (10 catalogue + belts and impellers) and Diving (${ids.length}, ${catVs} catalogue)`);
+  ok(ids.length === 24 && catVs === 10, `the rail check covered all 24 category chips: 11 vehicle/machine (with the 3 Wave 2 groups), the 12 catalogue product categories (10 catalogue + belts and impellers) and Diving (${ids.length}, ${catVs} catalogue)`);
   await pg.click('.vchip[data-vertical="bikes"]');
   await pg.fill("#q", "oil filter");
   await pg.waitForTimeout(800);
@@ -1795,7 +1795,7 @@ console.log("\nZero drops against origin/site (in the browser)");
         const dive = new Set(DV.parts.map(p => p.sku));
         return cvRows.filter(([sku, oem, v]) => !have.has(`${sku}|${oem}|${v}`) && !(v === "o_rings" && dive.has(sku))).map(x => x[0]); })(),
     }), { parts, models, verts, cvRows });
-    ok(cvRows.length > 10000 && !res.lostC.length, `every origin/site BNF PLUS catalogue item is on the page in its category (${cvRows.length}; lost ${res.lostC.slice(0, 5).join(", ") || "none"})`);
+    ok(cvRows.length > 10000 && !res.lostC.length, `every origin/site catalogue item is on the page in its category (${cvRows.length}; lost ${res.lostC.slice(0, 5).join(", ") || "none"})`);
     ok(!res.lostP.length, `the page still has every origin/site part with its number, fits, verify tier and BNF tag (${parts.length}; lost ${res.lostP.slice(0, 5).join(", ") || "none"})`);
     ok(!res.lostM.length && !res.lostV.length, `every origin/site model (${models.length}) and category chip (${verts.length}) is still on the page`);
     ok(res.w2.join() === "52,206", `plus the 52 Wave 2 models and 206 part lines (${res.w2.join(", ")})`);
@@ -2198,6 +2198,66 @@ ok(net1.turnstile === 0 && net1.api.length === 0, "WhatsApp run made no Turnstil
     const p = document.createElement("i"); document.body.append(p); p.style.color = "var(--ink)"; const ink = getComputedStyle(p).color; p.remove();
     return { bg: c.backgroundColor, ink, bl: c.borderLeftWidth }; });
   ok(act.bg === act.ink && act.bl === "0px", "active sidebar row is a solid dark pill with no left stripe");
+  await pg.close();
+}
+
+/* ================= No supplier name in the rendered page ================= */
+console.log("\nNo supplier name (bnf) in the rendered page");
+{
+  /* Visible text plus alt / title / aria-label / placeholder / meta content and
+     the document title. Class names, ids and data-* are not user-facing. */
+  const bnfOnPage = (pg) => pg.evaluate(() => {
+    const re = /(?<![a-z0-9])b[\s._+\-]{0,2}n[\s._+\-]{0,2}f/i, out = [];
+    const t = document.body.innerText;
+    const m = t.match(re);
+    if (m) out.push("text: " + t.slice(Math.max(0, m.index - 60), m.index + 60).replace(/\s+/g, " "));
+    if (re.test(document.title)) out.push("title: " + document.title);
+    for (const el of document.querySelectorAll("[alt], [title], [aria-label], [placeholder], meta[content]"))
+      for (const a of ["alt", "title", "aria-label", "placeholder", "content"]) {
+        const v = el.getAttribute(a);
+        if (v && re.test(v)) out.push(`${el.tagName.toLowerCase()}[${a}]: ${v.slice(0, 120)}`);
+      }
+    return out;
+  });
+  const pg = await browser.newPage({ viewport: { width: 1400, height: 1000 } });
+  await guard(pg);
+  const errs = [];
+  pg.on("pageerror", e => errs.push(e.message));
+  await pg.goto(url); await pg.waitForTimeout(600);
+  const found = [];
+  const check = async (where) => { for (const h of await bnfOnPage(pg)) found.push(`${where} → ${h}`); };
+  await check("home");
+  const verts = await pg.locator(".vchip").evaluateAll(els => els.map(e => e.dataset.vertical));
+  let drawers = 0, carted = 0;
+  for (const v of verts) {
+    await pg.click(`[data-vertical="${v}"]`);
+    await pg.waitForSelector("#grid .card [data-detail]", { timeout: 15000 }).catch(() => {});
+    await pg.waitForTimeout(250);
+    await check(v);
+    const cats = await pg.locator("#catWrap .catbtn[data-cat]").evaluateAll(els => els.map(e => e.dataset.cat));
+    for (const c of cats.slice(0, 4)) {
+      await pg.locator(`#catWrap .catbtn[data-cat="${c}"]`).click(); await pg.waitForTimeout(150);
+      await check(`${v} / ${c}`);
+    }
+    const id = await pg.locator("#grid .card [data-detail]").first().getAttribute("data-detail").catch(() => null);
+    if (!id) continue;
+    await pg.click(`#grid [data-detail="${id}"]`); await pg.waitForTimeout(300);
+    await check(`${v} detail ${id}`); drawers++;
+    if (await pg.locator("#detailBody [data-add]").count()) { await pg.click("#detailBody [data-add]"); await pg.waitForTimeout(150); carted++; }
+    await pg.click("#detail [data-close]"); await pg.waitForTimeout(200);
+  }
+  /* A part carrying a stock tag and an engine part with an impeller tag */
+  await pg.goto(url + "?v=impellers&q=IMP1043"); await pg.waitForTimeout(800);
+  await check("impeller IMP1043");
+  await pg.click("#cartOpen"); await pg.waitForTimeout(300);
+  await check("cart");
+  const cartText = await pg.locator("#cartBody").innerText();
+  await pg.click("#cart [data-close]").catch(() => {});
+  ok(verts.length >= 20 && drawers >= 20 && carted >= 10 && /Stock no\./i.test(cartText),
+     `walked ${verts.length} categories, ${drawers} detail drawers and a cart of ${carted} lines (cart shows "Stock no.")`);
+  ok(!found.length, "no bnf in visible text, alt / title / aria-label / placeholder or meta on any page, drawer or the cart" +
+     (found.length ? ": " + found.slice(0, 8).join(" | ") : ""));
+  ok(!errs.length, "no JS errors during the supplier-name walk" + (errs.length ? ": " + errs.join(" | ") : ""));
   await pg.close();
 }
 

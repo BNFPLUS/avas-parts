@@ -533,7 +533,7 @@ sec("Appliances & tools (src-data/data-appliances.js)");
      "the 3 split AC models stay in the picker with no parts");
   const bearing = apParts.find(p => p.oem === "211129-9");
   ok(bearing && bearing.bnf && bearing.bnf.kind === "bearing_confirmed" && bearing.bnf.designation === "6201" && bearing.bnf.matches.length === 20,
-     "a bearing part (Makita 211129-9, 6201) carries its BNF PLUS tag");
+     "a bearing part (Makita 211129-9, 6201) carries its stock tag");
   const seal = apParts.find(p => p.oem === "4036ER2004A");
   ok(seal && seal.bnf && seal.bnf.kind === "seal_size" && seal.bnf.matches.length === 1, "LG drum shaft seal 4036ER2004A carries a seal_size tag");
   ok(apParts.filter(p => p.bnf).length === 41 && apParts.filter(p => p.bnf).every(p => p.bnf.matches.every(m => m.sku && m.brand && m.pn && m.avail)),
@@ -747,7 +747,7 @@ console.log(`  ${PARTS.length + E.parts.length} part notes checked`);
 const { renderedDomainHits } = require("./tools/rendered-text");
 const renderedDomainHitsFn = renderedDomainHits;
 
-sec("Belts and impellers from BNF PLUS stock (data-bnf.js)");
+sec("Belts and impellers from catalogue stock (data-bnf.js)");
 const bctx = { console };
 vm.createContext(bctx);
 vm.runInContext(fs.readFileSync("data-bnf.js", "utf8") + "\n;globalThis.__B = BNF;", bctx);
@@ -813,7 +813,7 @@ ok(app.includes('"data-bnf.js"') && !html.includes('src="data-bnf.js"'), "data-b
   ok(find("6HYM").sort().join() === "IMP1002,IMP1043", "search 6HYM finds the impellers matched to the Yanmar 6HYM");
 }
 
-sec("BNF PLUS catalogue categories (data-bnf.js cv)");
+sec("Catalogue categories (data-bnf.js cv)");
 {
   const CV = Object.fromEntries((B.cv || []).map(c => [c.id, c]));
   const WANT = { bearings: 3282, oil_seals: 4699, o_rings: 1982, filters: 1280, mech_seals: 265, lubricants: 86,
@@ -824,7 +824,7 @@ sec("BNF PLUS catalogue categories (data-bnf.js cv)");
   for (const [id, n] of Object.entries(WANT))
     ok(CV[id] && CV[id].rows.length === n && csvRows(`src-data/bnf/${FILE[id]}.csv`) === n, `${id}: ${n} items, one per src-data/bnf/${FILE[id]}.csv row (${CV[id] ? CV[id].rows.length : 0})`);
   const total = Object.values(CV).reduce((a, c) => a + c.rows.length, 0) + BELTS.length + IMPS.length;
-  ok(total === 12382, `all BNF PLUS items listed once: 11,768 catalogue + 551 belts + 63 impellers = 12,382 (${total})`);
+  ok(total === 12382, `all catalogue items listed once: 11,768 catalogue + 551 belts + 63 impellers = 12,382 (${total})`);
 
   // Cleanup log: inputs, exclusions, re-files, PO 26-03 merge.
   const CL = JSON.parse(fs.readFileSync("src-data/bnf/cleanup.json", "utf8"));
@@ -930,7 +930,7 @@ sec("BNF PLUS catalogue categories (data-bnf.js cv)");
   ok(/r\.slice\(0, state\.limit\)/.test(app) && /const PAGE = 60;/.test(app), "a paged list renders PAGE (60) cards at a time");
 }
 
-sec("No BNF PLUS price anywhere (tracked files and dist)");
+sec("No catalogue price anywhere (tracked files and dist)");
 {
   const { execSync } = require("child_process");
   const tracked = execSync("git ls-files src-data/bnf data-bnf.js tools/prep-bnf-src.js tools/bnf-catalogue.js tools/build-bnf.js", { encoding: "utf8" }).trim().split("\n")
@@ -950,7 +950,7 @@ sec("No BNF PLUS price anywhere (tracked files and dist)");
     ok(!/Sale Price|Cost Price|Margin %|Purchase History|Qty On Hand/i.test(dist), "dist: no price or quantity column name");
   }
 }
-sec("Diving: FKM O-rings from BNF PLUS stock (data-dive.js)");
+sec("Diving: FKM O-rings from catalogue stock (data-dive.js)");
 {
   const dctx = { console };
   vm.createContext(dctx);
@@ -1050,7 +1050,7 @@ ok(JSON.stringify(B.links.md0218) === JSON.stringify(["IMP1008"]) && impBy.IMP10
 ok(IMPS.filter(p => p.fits.length).length === 7 && IMPS.filter(p => !p.fits.length).every(p => !p.xparts), "only matched impellers carry engines (no invented fitment)");
 ok(app.includes("?v=impellers&amp;q=") && !/href="https?:[^"]*imp/i.test(app), "the impeller tag links inside the site only");
 
-sec("BNF PLUS stock tags: 22 ported from preview-catalogue + 2 bike + 25 Heavy machinery + 8 RTI 12438 + 3 engine-range");
+sec("Stock tags: 22 ported from preview-catalogue + 2 bike + 25 Heavy machinery + 8 RTI 12438 + 3 engine-range");
 const TAGS = JSON.parse(fs.readFileSync("src-data/bnf/bnf-tags.json", "utf8"));
 const EQ_TAG_IDS = ["m00003", "m00014", "m00023", "m01279", "m01280", "m01300", "m01309", "m01310", "m01314", "m01316", "m01318",
   "m01320", "m01321", "m01325", "m01327", "m01329", "m01331", "m01332", "m01333", "m01334", "m01336", "m01339"];
@@ -1096,7 +1096,7 @@ const eTag = (oem) => (E.parts.find(p => p.oem === oem && p.vertical === "marine
 ok(eTag("41650-502330").sku === "FIL1137" && eTag("123240-55750").sku === "FIL1142" && eTag("127695-35150").sku === "FIL1259" &&
    eTag("104500-55710").sku === "FIL1551" && eTag("104500-55710").matches.some(m => m.sku === "FIL1992" && m.avail === "indent") &&
    eTag("25132-004300").sku === "BLT078" && eTag("25132-004000").sku === "BLT075" && eTag("25132-004000").avail === "indent",
-   "Yanmar filters and V-belts carry their BNF PLUS SKUs");
+   "Yanmar filters and V-belts carry their catalogue SKUs");
 const e2 = (oem) => E.parts.find(p => p.oem === oem && p.vertical === "marine_diesel") || {};
 ok(e2("42430-550060").bnf.sku === "FIL1367" && e2("42430-550060").bnf.brand === "SURE" && e2("120324-55760").bnf.sku === "FIL1200" && e2("120324-55760").bnf.avail === "indent" &&
    ["yanmar-4ch", "yanmar-2t"].every(m => e2("120324-55760").fits.includes(m)), "2T fuel element 42430-550060 → FIL1367; element 120324-55760 (4CH, 2T) → FIL1200");
@@ -1220,11 +1220,11 @@ sec("RTI 12438 Wave 2 vehicles (data-wave2.js)");
      "src-data/wave2/catalogue.json is price-free with no evidence / source fields");
   ok(WP.every(p => !p.img && !A.IMAGES[p.id] && A.artHTML(p) === ""), "Wave 2 parts have no photo and render no image area");
 
-  /* BNF PLUS tags */
+  /* catalogue tags */
   const tagged = WP.filter(p => p.bnf);
   const skus = [...new Set(tagged.flatMap(p => p.bnf.matches.map(x => x.sku)))].sort();
   const WANT = "FIL1007 FIL1010 FIL1022 FIL1044 FIL1066 FIL1126 FIL1180 FIL1243 FIL1244 FIL1246 FIL1257 FIL1263 FIL1303 FIL1309 FIL1322 FIL1419 FIL1456 FIL1478 FIL1531 FIL1555 FIL1566 FIL1612 FIL1614 FIL1656 FIL1762 FIL1772 FIL1901 FIL2056 FIL2201 FIL2250".split(" ");
-  ok(tagged.length === 54 && skus.join() === WANT.join(), `54 part lines carry the 30 BNF PLUS filter SKUs (${tagged.length} lines, ${skus.length} SKUs)`);
+  ok(tagged.length === 54 && skus.join() === WANT.join(), `54 part lines carry the 30 catalogue filter SKUs (${tagged.length} lines, ${skus.length} SKUs)`);
   ok(tagged.every(p => Object.keys(p.bnf).sort().join() === "avail,brand,kind,matches,pn,sku" && p.bnf.matches.every(x => Object.keys(x).sort().join() === "avail,brand,pn,sku") &&
      p.bnf.matches.every(x => x.avail === "stock" || x.avail === "indent") && p.bnf.sku === p.bnf.matches[0].sku),
      "BNF tags use the site's tag shape: SKU, brand, their number, In stock / Order in only");
@@ -1306,7 +1306,7 @@ sec("Sidebar category rail: names only, no counts");
 sec("Zero drops against origin/site");
 {
   const cp = require("child_process");
-  /* Current origin/site: everything live (BNF PLUS catalogue categories included)
+  /* Current origin/site: everything live (catalogue categories included)
      must still be here, unchanged, with Wave 2 on top. */
   let show = null;
   try {
@@ -1343,7 +1343,7 @@ sec("Zero drops against origin/site");
     ok(!changed.length, `every origin/site part keeps its name, number, category, fits, alts, verify flag and BNF tag (${O.parts.length}; changed: ${changed.slice(0, 5).join(", ") || "none"})`);
     ok(O.cats.every(c => N.cats.some(x => x.id === c.id && x.name === c.name)) && O.verticals.every(v => N.verticals.some(x => x.id === v.id)), "every origin/site category and vertical is still here");
     ok(JSON.stringify(O.links) === JSON.stringify(N.links), "impeller tags on engine parts unchanged");
-    /* BNF PLUS catalogue categories (bearings, oil seals, …): every block, its
+    /* Catalogue categories (bearings, oil seals, …): every block, its
        labels and every item row (stock no., number, sizes, stock flag) unchanged. */
     const ncv = new Map(N.cv.map(c => [c.id, c]));
     const cvBad = [];
@@ -1357,7 +1357,7 @@ sec("Zero drops against origin/site");
       cvRows += c.rows.length;
       if (lost.length) cvBad.push(`${c.id}: ${lost.length} rows (${lost.slice(0, 3).map(r => r[0]).join(", ")})`);
     }
-    ok(O.cv.length > 0 && !cvBad.length, `every origin/site BNF PLUS product category and item is unchanged (${O.cv.length} categories, ${cvRows} items; changed: ${cvBad.slice(0, 5).join("; ") || "none"})`);
+    ok(O.cv.length > 0 && !cvBad.length, `every origin/site catalogue product category and item is unchanged (${O.cv.length} categories, ${cvRows} items; changed: ${cvBad.slice(0, 5).join("; ") || "none"})`);
     const oApp = show("app.js");
     const ids = (src) => [...((src.match(/const VERTICALS_UI = \[([\s\S]*?)\];/) || [])[1] || "").matchAll(/id: "([a-z_]+)"/g)].map(m => m[1]);
     ok(ids(oApp).every(id => ids(app).includes(id)), "every origin/site category chip is still in VERTICALS_UI");
@@ -1372,6 +1372,52 @@ const domHits = renderedDomainHits(__dirname);
 ok(!domHits.length, "rendered text names an outside site: " +
   domHits.slice(0, 10).map(h => `${h.where} (${h.found.join(", ")})`).join("; "));
 console.log(`  ${domHits.length ? domHits.length + " hits" : "none"} (allowed: avas.parts, bearing.wiki, wa.me)`);
+
+sec("No supplier name (bnf) in rendered text or page source");
+// tools/rendered-text.js renderedBnfHits: data fields, app.js copy, index.html
+// and the built dist pages (markup, comments, CSS, inline script literals).
+{
+  const { renderedBnfHits } = require("./tools/rendered-text");
+  const os = require("os"), path = require("path");
+  const live = renderedBnfHits(__dirname);
+  ok(!live.length, "the current data, UI copy, index.html and dist name no supplier" +
+    (live.length ? ": " + live.slice(0, 5).map(h => `${h.where} (${h.found.join(", ")}: ${h.text})`).join("; ") : ""));
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "avas-bnf-"));
+  const FILES = ["data.js", "data-equip.js", "data-bnf.js", "data-dive.js", "data-wave2.js", "app.js", "index.html", "dist/avas-parts.html", "dist/avas-parts.fragment.html"];
+  fs.mkdirSync(path.join(tmp, "dist"));
+  const reset = () => FILES.forEach(f => fs.copyFileSync(f, path.join(tmp, f)));
+  reset();
+  ok(!renderedBnfHits(tmp).length, "the copied tree is clean (class names, keys, ids and the data-bnf.js filename are not hits)");
+  const plant = (f, from, to, where, what) => {
+    const src = fs.readFileSync(f, "utf8");
+    const out = src.replace(from, to);
+    fs.writeFileSync(path.join(tmp, f), out);
+    const hits = renderedBnfHits(tmp);
+    ok(out !== src && hits.some(h => h.where.startsWith(where)), `${what} is caught`);
+    reset();
+  };
+  plant("data-bnf.js", '"name":"Flexible impeller"', '"name":"Flexible impeller BNF PLUS"', "data-bnf.js parts", 'a planted "BNF PLUS" in an impeller name');
+  plant("data-bnf.js", '"MR 52 2RS"', '"MR 52 2RS bnfplus"', "data-bnf.js cv", "a planted bnfplus in a catalogue row");
+  plant("data.js", '"designation": "6201U"', '"designation": "6201U B.N.F"', "data.js", 'a planted "B.N.F" in a bike part stock tag (p.bnf)');
+  plant("app.js", "Every catalogue item: belts,", "Every BNF PLUS stock item: belts,", "app.js", 'a planted "BNF PLUS" in app.js UI copy');
+  plant("index.html", 'placeholder="Your name"', 'placeholder="Your BNF+ name"', "index.html", 'a planted "BNF+" in an index.html placeholder');
+  plant("dist/avas-parts.html", "</footer>", "<!-- BNF PLUS --></footer>", "dist/avas-parts.html", "a planted HTML comment in dist");
+  plant("dist/avas-parts.fragment.html", "<b>Stock no.</b>", "<b>BNF PLUS stock</b>", "dist/avas-parts.fragment.html", "a planted inline-script literal in the dist fragment");
+  plant("dist/avas-parts.html", "/* Stock references:", "/* BNF PLUS stock references:", "dist/avas-parts.html", "a planted CSS comment in dist");
+  /* build.js refuses to bundle a tree whose UI copy names the supplier */
+  for (const f of ["build.js", "styles.css", "art.js", "images.js"]) fs.copyFileSync(f, path.join(tmp, f));
+  fs.mkdirSync(path.join(tmp, "fonts"));
+  fs.copyFileSync("fonts/MvSuruhee-Bold.ttf", path.join(tmp, "fonts", "MvSuruhee-Bold.ttf"));
+  fs.mkdirSync(path.join(tmp, "tools"));
+  for (const f of fs.readdirSync("tools")) fs.copyFileSync(path.join("tools", f), path.join(tmp, "tools", f));
+  fs.writeFileSync(path.join(tmp, "app.js"), fs.readFileSync("app.js", "utf8").replace("Every catalogue item: belts,", "Every BNF PLUS stock item: belts,"));
+  const run = require("child_process").spawnSync("node", ["build.js"], { cwd: tmp, encoding: "utf8" });
+  ok(run.status !== 0 && /names the supplier/.test(run.stderr) && /app\.js/.test(run.stderr), "build.js fails when app.js names the supplier");
+  fs.copyFileSync("app.js", path.join(tmp, "app.js"));
+  const run2 = require("child_process").spawnSync("node", ["build.js"], { cwd: tmp, encoding: "utf8" });
+  ok(run2.status === 0 && !renderedBnfHits(tmp).length, "build.js passes on the clean copy" + (run2.status ? ": " + run2.stderr : ""));
+  fs.rmSync(tmp, { recursive: true, force: true });
+}
 
 console.log("\n" + (fail ? `${fail} check(s) FAILED, ${pass} passed` : `All checks passed (${pass})`));
 process.exit(fail ? 1 : 0);

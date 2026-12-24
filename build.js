@@ -23,10 +23,10 @@ const app  = read("app.js");
    app.js sees the EQUIP global and skips the request. */
 let equip = "";
 try { equip = read("data-equip.js"); } catch { console.warn("data-equip.js missing — run node tools/build-equip.js; bundling bikes only"); }
-/* BNF PLUS products (belts, impellers and the catalogue categories), lazy-loaded the same way. */
+/* Catalogue products (belts, impellers and the catalogue categories), lazy-loaded the same way. */
 let bnf = "";
 try { bnf = read("data-bnf.js"); } catch { console.warn("data-bnf.js missing — run node tools/build-bnf.js; bundling without belts and impellers"); }
-/* Diving (FKM O-rings, BNF PLUS stock), lazy-loaded the same way. */
+/* Diving (FKM O-rings, catalogue stock), lazy-loaded the same way. */
 let dive = "";
 try { dive = read("data-dive.js"); } catch { console.warn("data-dive.js missing — run node tools/build-dive.js; bundling without diving"); }
 /* RTI 12438 Wave 2 vehicles (cars, vans, trucks, electric), lazy-loaded the same way. */
@@ -78,7 +78,7 @@ if (external.length) {
 /* Links the UI renders at runtime never show up as static attributes, so the UI
    code itself is checked. Source / fiche / catalogue URLs may stay in the data
    files as strings; the UI must never read them. Allowed when rendered:
-   bearing.wiki, BNF PLUS references, the shop WhatsApp (wa.me), mailto:order@avas.parts,
+   bearing.wiki, stock references, the shop WhatsApp (wa.me), mailto:order@avas.parts,
    same-origin / relative links and Cloudflare Turnstile. */
 const fail = (msg) => { console.error(msg); process.exit(1); };
 const ui = { "index.html": read("index.html"), "app.js": app, "art.js": art };
@@ -117,9 +117,9 @@ const domHits = require("./tools/rendered-text").renderedDomainHits(__dirname);
 if (domHits.length) fail("rendered text names an outside site:\n  " +
   domHits.slice(0, 20).map(h => `${h.where}: ${h.found.join(", ")}`).join("\n  "));
 
-/* BNF PLUS prices are not public: no price field on a belt or impeller, no
+/* Catalogue prices are not public: no price field on a belt or impeller, no
    price_mvr anywhere in dist. */
-if (/price_mvr|price_note/i.test(html)) fail("dist contains a BNF price field (price_mvr / price_note)");
+if (/price_mvr|price_note/i.test(html)) fail("dist contains a catalogue price field (price_mvr / price_note)");
 if (bnf) {
   const B = new Function(bnf + "\nreturn BNF;")();
   const priced = B.parts.filter(p => p.price !== null || p.askPrice !== true || Object.keys(p).some(k => /price_|cost|bin|rop/i.test(k)));
@@ -181,10 +181,6 @@ for (const token of ["const $$", "const $ ", "$$(", "$("]) {
   if (!inlined.includes(token)) { console.error("Inlining mangled the source near: " + token); process.exit(1); }
 }
 
-fs.mkdirSync(path.join(__dirname, "dist"), { recursive: true });
-fs.writeFileSync(path.join(__dirname, "dist", "avas-parts.html"), html);
-console.log(`dist/avas-parts.html — ${(Buffer.byteLength(html) / 1024).toFixed(1)} KB, fully self-contained`);
-
 /* Second target: hosts that supply their own <!doctype>/<html>/<head>/<body>
    skeleton and want page content only, with <title> near the top. */
 const pick = (re) => { const m = html.match(re); return m ? m[0] : ""; };
@@ -198,5 +194,17 @@ for (const t of ["<!doctype", "<html", "<head>", "<body>"]) {
   if (frag.toLowerCase().includes(t)) { console.error("Fragment still contains " + t); process.exit(1); }
 }
 if (!title || !style || !frag.includes("<script>")) { console.error("Fragment is missing title, style or script"); process.exit(1); }
+
+/* The supplier is never named: no "bnf" in any spelling in rendered data, UI
+   copy, index.html, or anywhere in the page source (markup, comments, CSS and
+   inline script literals). Internal identifiers, keys and class names aside. */
+const bnfHits = require("./tools/rendered-text").renderedBnfHits(__dirname,
+  { "dist/avas-parts.html": html, "dist/avas-parts.fragment.html": frag });
+if (bnfHits.length) fail("rendered text or page source names the supplier (bnf):\n  " +
+  bnfHits.slice(0, 20).map(h => `${h.where}: ${h.found.join(", ")} — ${h.text}`).join("\n  "));
+
+fs.mkdirSync(path.join(__dirname, "dist"), { recursive: true });
+fs.writeFileSync(path.join(__dirname, "dist", "avas-parts.html"), html);
+console.log(`dist/avas-parts.html — ${(Buffer.byteLength(html) / 1024).toFixed(1)} KB, fully self-contained`);
 fs.writeFileSync(path.join(__dirname, "dist", "avas-parts.fragment.html"), frag);
 console.log(`dist/avas-parts.fragment.html — ${(Buffer.byteLength(frag) / 1024).toFixed(1)} KB, content only`);

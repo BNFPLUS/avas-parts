@@ -11,10 +11,10 @@ const PART_BY_ID  = Object.fromEntries(PARTS.map(p => [p.id, p]));
 
 /* ---------- Verticals: bikes live in data.js; everything else (outboards,
    marine diesel, jet skis, generators, pumps, machinery, appliances & tools) is in data-equip.js,
-   which is only fetched when someone asks for it. BNF PLUS products (bnf: true:
+   which is only fetched when someone asks for it. Catalogue products (bnf: true:
    belts, impellers and the catalogue categories, cat: true) are in data-bnf.js,
-   fetched the same way. Diving (FKM O-rings in scuba sizes, also BNF PLUS
-   stock) is in data-dive.js. Cars & vans, Pick-ups, trucks & buses and Electric
+   fetched the same way. Diving (FKM O-rings in scuba sizes, also
+   catalogue stock) is in data-dive.js. Cars & vans, Pick-ups, trucks & buses and Electric
    bikes & three-wheelers (RTI 12438 Wave 2, w2: true) are in data-wave2.js.
    row: the picker row the button sits in. "fix" (What are you fixing?) is for
    vehicles and machines; "product" (Browse by product) is for part types. A new
@@ -78,7 +78,7 @@ const isEq = (p) => !!p.vertical;
 const isBnfV = (v) => !!(VERT_BY_ID[v] && VERT_BY_ID[v].bnf);
 const isDiveV = (v) => !!(VERT_BY_ID[v] && VERT_BY_ID[v].dive);
 const isW2V = (v) => !!(VERT_BY_ID[v] && VERT_BY_ID[v].w2);
-const isBnf = (p) => !!p.sku;                 // a BNF PLUS stock row (belt, impeller, catalogue item or dive O-ring)
+const isBnf = (p) => !!p.sku;                 // a catalogue stock row (belt, impeller, catalogue item or dive O-ring)
 /* Catalogue categories (bearings, oil seals, …): type chips, size drill-downs,
    an in-category filter and pages of PAGE cards instead of Step 1 / Step 2. */
 const isCatV = (v) => !!(VERT_BY_ID[v] && VERT_BY_ID[v].cat);
@@ -187,12 +187,12 @@ function haystack(p) {
   ].join(" ").toLowerCase();
 }
 
-/* BNF PLUS stock tag numbers, so a BNF SKU, their number or a bearing
+/* Stock tag numbers, so a stock SKU, their number or a bearing
    designation ("6201") finds the part. Never a price. */
 function bnfText(b) {
   if (!b) return "";
   return [b.sku, b.brand, b.pn, b.pn ? squash(b.pn) : "", b.designation,
-    ...(b.matches || []).map(m => `${m.sku} ${m.brand} ${m.pn}`), "bnf plus stock"].filter(Boolean).join(" ");
+    ...(b.matches || []).map(m => `${m.sku} ${m.brand} ${m.pn}`)].filter(Boolean).join(" ");
 }
 PARTS.forEach(p => { p._h = haystack(p); });
 
@@ -229,7 +229,6 @@ function bnfHaystack(p) {
     g && !p.use ? `${g.name} ${g.title || ""}` : "",
     p.fits.map(id => MODEL_BY_ID[id] ? eqModelText(MODEL_BY_ID[id]) : "").join(" "),
     CAT_BY_ID[p.cat] ? CAT_BY_ID[p.cat].name : "", v ? v.name : "",
-    "bnf plus stock",
   ].join(" ").toLowerCase();
 }
 
@@ -466,7 +465,7 @@ function integrateBnf() {
   dedupeDive();
 }
 
-/* The scuba FKM O-rings are in BNF PLUS stock too, so the O-rings catalogue
+/* The scuba FKM O-rings are in the catalogue too, so the O-rings catalogue
    carries the same SKUs as Diving. Diving's card (use, material, group) wins;
    the plain catalogue duplicate is dropped from the list once both are loaded. */
 function dedupeDive() {
@@ -479,7 +478,7 @@ function dedupeDive() {
 
 /* Catalogue rows → part objects. Every item is ask-for-price (price:null,
    askPrice:true), no photo, no link; stock is the public 0/1 flag.
-   Row layout: tools/bnf-catalogue.js. */
+   Row layout: see the catalogue builder in tools/. */
 function expandCatalogue(B) {
   const out = [];
   for (const c of B.cv || []) {
@@ -529,7 +528,7 @@ function integrateWave2() {
   W2.loaded = true; W2.failed = false;
 }
 
-/* Engine parts whose number a BNF impeller cross-references get the impeller
+/* Engine parts whose number a catalogue impeller cross-references get the impeller
    SKUs (p.bnfImp), shown as a stock tag linking to the Impellers listing. */
 function linkBnf() {
   if (!BN.loaded) return;
@@ -537,7 +536,7 @@ function linkBnf() {
     const p = PART_BY_ID[id];
     if (!p || p.bnfImp) continue;
     p.bnfImp = skus;
-    p._h += " " + skus.join(" ").toLowerCase() + " bnf plus stock impeller";
+    p._h += " " + skus.join(" ").toLowerCase() + " impeller";
   }
 }
 
@@ -579,15 +578,15 @@ function ensureFor(v) {
 const BIKE_COPY = { step1: $("#step1Label").innerHTML, step2: $("#step2Label").innerHTML };
 const BNF_COPY = {
   belts: {
-    lede: "Belts from BNF PLUS stock, by section and length. Pick the type and the size, or type the number printed on the old belt: 8PK1440, 6PK 1230, A68, B87.",
+    lede: "Belts by section and length. Pick the type and the size, or type the number printed on the old belt: 8PK1440, 6PK 1230, A68, B87.",
     step1: "Step 1 — pick the belt type", step2: "Step 2 — pick the size",
   },
   impellers: {
-    lede: "Flexible impellers from BNF PLUS stock. Type the impeller number or the engine maker's number from the old part, such as 125613-42762 or 3897337. Where that number matches an engine part we list, the engine is shown.",
+    lede: "Flexible impellers. Type the impeller number or the engine maker's number from the old part, such as 125613-42762 or 3897337. Where that number matches an engine part we list, the engine is shown.",
     step1: "Step 1 — pick the engine make (matched impellers)", step2: "Step 2 — pick the engine",
   },
   diving: {
-    lede: "FKM (Viton) O-rings in standard scuba sizes, from BNF PLUS stock. Pick where the O-ring goes, or type the size: AS568-014, 014, 12.42x1.78.",
+    lede: "FKM (Viton) O-rings in standard scuba sizes. Pick where the O-ring goes, or type the size: AS568-014, 014, 12.42x1.78.",
     step1: "Pick where the O-ring goes", step2: "",
   },
 };
@@ -635,7 +634,7 @@ function renderHero() {
 }
 
 /* Step 2 entries for a vertical: engines / machines, belt groups, or the
-   engines BNF impellers cross-reference to. */
+   engines catalogue impellers cross-reference to. */
 function pickerModels(v) {
   if (isW2V(v)) return W2.models.filter(m => m.vertical === v);
   if (!isBnfV(v)) return EQ.models.filter(m => m.vertical === v);
@@ -775,8 +774,8 @@ function eqFlagsHTML(p) {
     (needsSerial(p) ? `<span class="serialnote">Check frame/serial number</span>` : "");
 }
 
-/* ---------- BNF PLUS stock references ----------
-   BNF PLUS prices are not public, so only the SKU, brand, their number and
+/* ---------- Stock references ----------
+   Catalogue prices are not public, so only the SKU, brand, their number and
    availability are shown; the part itself stays "Ask for price". */
 const AVAIL = { stock: "in stock", low: "in stock", indent: "order in" };
 const availLabel = (a) => AVAIL[a] || "";
@@ -798,8 +797,8 @@ function impRef(sku) {
 
 function refsHTML(p) {
   const lines = [];
-  if (p.bnf) lines.push(`<div class="bnfline"><b>BNF PLUS stock</b> ${bnfSummary(p.bnf)}</div>`);
-  if (p.bnfImp) lines.push(`<div class="bnfline"><b>BNF PLUS stock</b> Impeller ${p.bnfImp.map(impRef).join(", ")}</div>`);
+  if (p.bnf) lines.push(`<div class="bnfline"><b>Stock no.</b> ${bnfSummary(p.bnf)}</div>`);
+  if (p.bnfImp) lines.push(`<div class="bnfline"><b>Stock no.</b> Impeller ${p.bnfImp.map(impRef).join(", ")}</div>`);
   return lines.length ? `<div class="refs">${lines.join("")}</div>` : "";
 }
 
@@ -812,15 +811,15 @@ function refsDetailHTML(p) {
     const i = PART_BY_ID[sku.toLowerCase()];
     return `<div class="altrow"><span>${impRef(sku).replace(/ · [^<]*$/, "")}${i ? ` · ${esc(i.brand)} ${esc(i.oem)}` : ""}</span><span class="tag">${i ? esc(partAvail(i)) : ""}</span></div>`;
   }).join("");
-  /* filter_equiv: BNF PLUS lists the item against this number as a cross-
+  /* filter_equiv: the stock list has the item against this number as a cross-
      reference, not under the same number. More than one item: list them all. */
   const skuLabel = p.bnf && p.bnf.kind === "filter_equiv" ? "Cross-reference:" : "Same number:";
   const showRows = p.bnf && (!p.bnf.sku || ms.length > 1);
-  return `<div class="dsec"><h4>BNF PLUS stock</h4>
+  return `<div class="dsec"><h4>Stock no.</h4>
     ${p.bnf ? `<p class="hint"><b>${p.bnf.sku ? skuLabel : `For ${esc(p.bnf.designation || "")}:`}</b> ${p.bnf.sku ? bnfSummary(p.bnf) : `${ms.length} matching item${ms.length === 1 ? "" : "s"}`}</p>
       ${showRows ? `<div class="altlist">${rows}</div>${ms.length > 8 ? `<p class="hint">+${ms.length - 8} more matching items</p>` : ""}` : ""}` : ""}
     ${imps ? `<p class="hint"><b>Impellers that cross-reference this number:</b></p><div class="altlist">${imps}</div>` : ""}
-    <p class="hint">BNF PLUS prices are not public. ${askPriceHint()}.</p>
+    <p class="hint">Prices for these items are not shown online. ${askPriceHint()}.</p>
   </div>`;
 }
 
@@ -871,7 +870,7 @@ function bnfCardHTML(p) {
     ${p.size ? `<div class="sizeline">${esc(p.size)}</div>` : ""}
     ${p.use ? `<div class="useline">${esc(p.use)}</div>` : ""}
     ${fitNames ? `<div class="ribbon">${fitNames}</div>` : ""}
-    <div class="refs"><div class="bnfline"><b>BNF PLUS stock</b> ${esc(p.sku)}</div></div>
+    <div class="refs"><div class="bnfline"><b>Stock no.</b> ${esc(p.sku)}</div></div>
     <button class="moreb" data-detail="${esc(p.id)}">${detailLabel}</button>
     <div class="cardfoot">
       <div>
@@ -1008,7 +1007,7 @@ function renderResults() {
     $("#rNote").hidden = true;
     $("#catWrap").innerHTML = "";
     $("#grid").innerHTML = `<div class="empty" style="grid-column:1/-1"><h3>${failed ? "Could not load this catalogue" : "Loading the catalogue…"}</h3>
-      <p>${failed ? "Check your connection and pick the category again." : isDiveV(state.vertical) ? "FKM O-rings in standard scuba sizes." : isBnfV(state.vertical) ? "Every BNF PLUS stock item: belts, impellers, bearings, seals, filters and more." : isW2V(state.vertical) ? "Part numbers for every car, van, truck and electric vehicle we cover." : "Part numbers for every engine and machine we cover."}</p></div>`;
+      <p>${failed ? "Check your connection and pick the category again." : isDiveV(state.vertical) ? "FKM O-rings in standard scuba sizes." : isBnfV(state.vertical) ? "Every catalogue item: belts, impellers, bearings, seals, filters and more." : isW2V(state.vertical) ? "Part numbers for every car, van, truck and electric vehicle we cover." : "Part numbers for every engine and machine we cover."}</p></div>`;
     return;
   }
   if (isCatV(state.vertical) && !state.q.trim()) return renderCatResults();
@@ -1149,7 +1148,7 @@ function openBnfDetail(p) {
     row(eLabel ? eLabel.toLowerCase() : "", p.e),
     row("details", p.desc),
     row("brand", p.brand),
-    row("BNF PLUS stock no.", p.sku + (p.alt_sku ? " / " + p.alt_sku : "")),
+    row("stock no.", p.sku + (p.alt_sku ? " / " + p.alt_sku : "")),
   ].join("");
   let fitSec = "";
   if (p.vertical === "impellers") {
@@ -1168,7 +1167,7 @@ function openBnfDetail(p) {
     <div class="dsec">
       <h4>Part number</h4>
       ${eqPlateHTML(p.oem)}
-      <p class="hint" style="margin-top:6px">As printed on the BNF PLUS stock list.</p>
+      <p class="hint" style="margin-top:6px">As printed on our stock list.</p>
     </div>
     <div class="dsec"><h4>Size &amp; type</h4><div class="altlist">${facts}</div></div>
     ${isDiveV(p.vertical) ? `<div class="dsec"><p class="hint" style="margin:0">${esc(DIVE_SAFETY)}</p></div>` : ""}
@@ -1325,7 +1324,7 @@ function renderCart() {
       <div class="info">
         <div class="nm">${esc(p.name)}</div>
         <div class="pn">${esc(p.oem)}</div>
-        ${isBnf(p) ? `<div class="pn">BNF PLUS stock ${esc(p.sku)}</div>` : ""}
+        ${isBnf(p) ? `<div class="pn">Stock no. ${esc(p.sku)}</div>` : ""}
         ${isEq(p) && machineLabel(p) ? `<div class="pn">For ${esc(machineLabel(p))}</div>` : ""}
         <div class="qty">
           <button data-q="${p.id}|${q - 1}" aria-label="Fewer">−</button>
@@ -1360,7 +1359,7 @@ function orderText() {
     ...lines.map(({ p, q }) => hasPrice(p)
       ? `${q} × ${p.name}\n   ${p.oem} — MVR ${money(p.price * q)}`
       : isEq(p)
-        ? `${q} × ${p.name}\n   ${p.oem} — price to confirm` + (isBnf(p) ? `\n   BNF PLUS stock ${p.sku}` : "") +
+        ? `${q} × ${p.name}\n   ${p.oem} — price to confirm` + (isBnf(p) ? `\n   Stock no. ${p.sku}` : "") +
           (machineLabel(p) ? `\n   For: ${machineLabel(p)}` : "")
         : `${q} × ${p.name}\n   ${p.oem} — price to confirm`),
     "",
@@ -1715,7 +1714,7 @@ function pickModel(id) {
   $("#rTitle").scrollIntoView({ block: "start", behavior: "smooth" });
 }
 
-/* A BNF impeller tag on an engine part: open that impeller on the Impellers page. */
+/* An impeller stock tag on an engine part: open that impeller on the Impellers page. */
 function showImpeller(sku) {
   closeDrawers();
   state.vertical = "impellers";

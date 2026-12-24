@@ -67,44 +67,45 @@ function siteLabels(D, E) {
   return [...labels];
 }
 
-function scan(text, where, labelRe, hits) {
-  if (typeof text !== "string" || !text) return;
-  const found = [...text.matchAll(HOST)].map(m => m[0]).filter(h => !ALLOWED.test(h));
-  for (const m of text.matchAll(labelRe)) found.push(m[0]);
-  if (found.length) hits.push({ where, found: [...new Set(found)], text: text.slice(0, 200) });
+/* scan(text, where): the per-string check. walk / fields feed it every
+   rendered string of a value. */
+function walk(o, where, scan) {
+  if (typeof o === "string") scan(o, where);
+  else if (Array.isArray(o)) o.forEach((x, i) => walk(x, `${where}[${i}]`, scan));
+  else if (o && typeof o === "object") for (const k of Object.keys(o)) walk(o[k], `${where}.${k}`, scan);
 }
 
-function walk(o, where, labelRe, hits) {
-  if (typeof o === "string") scan(o, where, labelRe, hits);
-  else if (Array.isArray(o)) o.forEach((x, i) => walk(x, `${where}[${i}]`, labelRe, hits));
-  else if (o && typeof o === "object") for (const k of Object.keys(o)) walk(o[k], `${where}.${k}`, labelRe, hits);
-}
-
-function fields(o, where, labelRe, hits) {
-  for (const k of FIELDS) if (k in o) walk(o[k], `${where}.${k}`, labelRe, hits);
+function fields(o, where, scan) {
+  for (const k of FIELDS) if (k in o) walk(o[k], `${where}.${k}`, scan);
 }
 
 /* String and template-literal text of a JS source, without ${...} code.
    A small lexer: comments, regex literals and nested templates are skipped. */
-function jsLiterals(src) {
+function jsLiterals(src) { return jsTokens(src).filter(t => t.kind !== "comment").map(t => t.text); }
+
+/* Same lexer, every token: { kind: "string" | "template" | "comment", text,
+   key } — key: a quoted string used as an object key ("bnf": {...}). */
+function jsTokens(src) {
   const out = [], tpl = [];            // tpl: brace depth per open template
   let i = 0, prev = "(", braces = 0;
   const readStr = (q) => { let j = i + 1, t = "";
     while (j < src.length && src[j] !== q) { if (src[j] === "\\") t += src[j++]; t += src[j++]; }
-    out.push(t); i = j + 1; prev = "a"; };
+    const before = src.slice(Math.max(0, i - 40), i); i = j + 1; prev = "a";
+    /* key: followed by ":" and not the first branch of a ternary (? "a" : "b") */
+    out.push({ kind: "string", text: t, key: /^\s*:/.test(src.slice(i, i + 20)) && !/\?\s*$/.test(before) }); };
   const readTpl = () => { let t = "";
     while (i < src.length) {
       const c = src[i];
       if (c === "\\") { t += src[i] + src[i + 1]; i += 2; continue; }
-      if (c === "`") { i++; out.push(t); prev = "a"; return; }
-      if (c === "$" && src[i + 1] === "{") { out.push(t); i += 2; tpl.push(braces); braces = 0; prev = "("; return; }
+      if (c === "`") { i++; out.push({ kind: "template", text: t }); prev = "a"; return; }
+      if (c === "$" && src[i + 1] === "{") { out.push({ kind: "template", text: t }); i += 2; tpl.push(braces); braces = 0; prev = "("; return; }
       t += c; i++;
     }
-    out.push(t); };
+    out.push({ kind: "template", text: t }); };
   while (i < src.length) {
     const c = src[i], n = src[i + 1];
-    if (c === "/" && n === "/") { while (i < src.length && src[i] !== "\n") i++; continue; }
-    if (c === "/" && n === "*") { i = src.indexOf("*/", i + 2) + 2 || src.length; continue; }
+    if (c === "/" && n === "/") { const j = src.indexOf("\n", i); const e = j < 0 ? src.length : j; out.push({ kind: "comment", text: src.slice(i + 2, e) }); i = e; continue; }
+    if (c === "/" && n === "*") { const j = src.indexOf("*/", i + 2); const e = j < 0 ? src.length : j; out.push({ kind: "comment", text: src.slice(i + 2, e) }); i = e + 2; continue; }
     if (c === "'" || c === '"') { readStr(c); continue; }
     if (c === "`") { i++; readTpl(); continue; }
     if (c === "/" && /[(,=:[!&|?{};+\-*%<>~^]|^$/.test(prev)) {   // regex literal
@@ -136,57 +137,148 @@ function uiCopy(root) {
   return { "app.js": lits, "index.html": [html] };
 }
 
-function renderedDomainHits(root = path.join(__dirname, "..")) {
-  const { D, E, B, V, W } = load(root);
-  const labels = siteLabels(D, E).map(l => l.replace(/[-.]/g, "[-. ]?"));
-  const labelRe = new RegExp(`\\b(?:${labels.join("|")})\\b`, "gi");
-  const hits = [];
-  D.PARTS.forEach(p => fields(p, `data.js PARTS ${p.id}`, labelRe, hits));
-  D.MODELS.forEach(m => fields(m, `data.js MODELS ${m.id}`, labelRe, hits));
-  fields(D.SHOP, "data.js SHOP", labelRe, hits);
-  for (const k of ["CATS", "ZONES", "FAMILY", "GROUP"]) walk(D[k], `data.js ${k}`, labelRe, hits);
-  E.parts.forEach(p => fields(p, `data-equip.js parts ${p.id}`, labelRe, hits));
-  E.models.forEach(m => fields(m, `data-equip.js models ${m.id}`, labelRe, hits));
-  walk(E.verticals, "data-equip.js verticals", labelRe, hits);
-  walk(E.cats, "data-equip.js cats", labelRe, hits);
+/* Every rendered data string: scan(text, where). */
+function renderedData(root, scan, loaded = load(root)) {
+  const { D, E, B, V, W } = loaded;
+  D.PARTS.forEach(p => fields(p, `data.js PARTS ${p.id}`, scan));
+  D.MODELS.forEach(m => fields(m, `data.js MODELS ${m.id}`, scan));
+  fields(D.SHOP, "data.js SHOP", scan);
+  for (const k of ["CATS", "ZONES", "FAMILY", "GROUP"]) walk(D[k], `data.js ${k}`, scan);
+  E.parts.forEach(p => fields(p, `data-equip.js parts ${p.id}`, scan));
+  E.models.forEach(m => fields(m, `data-equip.js models ${m.id}`, scan));
+  walk(E.verticals, "data-equip.js verticals", scan);
+  walk(E.cats, "data-equip.js cats", scan);
   if (B) {
-    B.parts.forEach(p => fields(p, `data-bnf.js parts ${p.id}`, labelRe, hits));
-    B.parts.forEach(p => { if (p.bnf) walk(p.bnf, `data-bnf.js parts ${p.id}.bnf`, labelRe, hits); });
-    B.groups.forEach(g => walk(g, `data-bnf.js groups ${g.id}`, labelRe, hits));
-    Object.values(B.xparts).forEach(x => fields(x, `data-bnf.js xparts ${x.id}`, labelRe, hits));
-    walk(B.verticals, "data-bnf.js verticals", labelRe, hits);
-    walk(B.cats, "data-bnf.js cats", labelRe, hits);
+    B.parts.forEach(p => fields(p, `data-bnf.js parts ${p.id}`, scan));
+    B.parts.forEach(p => { if (p.bnf) walk(p.bnf, `data-bnf.js parts ${p.id}.bnf`, scan); });
+    B.groups.forEach(g => walk(g, `data-bnf.js groups ${g.id}`, scan));
+    Object.values(B.xparts).forEach(x => fields(x, `data-bnf.js xparts ${x.id}`, scan));
+    walk(B.verticals, "data-bnf.js verticals", scan);
+    walk(B.cats, "data-bnf.js cats", scan);
     /* Catalogue categories: names, types, titles, brands, facet values and every
        row's text (number, size, cross refs, description) are rendered. */
     for (const c of B.cv || []) {
-      for (const k of ["name", "unit", "types", "names", "brands", "ev", "dims", "facets"]) walk(c[k], `data-bnf.js cv ${c.id}.${k}`, labelRe, hits);
-      c.rows.forEach(r => walk(r.filter(x => typeof x === "string"), `data-bnf.js cv ${c.id} ${r[0]}`, labelRe, hits));
+      for (const k of ["name", "unit", "types", "names", "brands", "ev", "dims", "facets"]) walk(c[k], `data-bnf.js cv ${c.id}.${k}`, scan);
+      c.rows.forEach(r => walk(r.filter(x => typeof x === "string"), `data-bnf.js cv ${c.id} ${r[0]}`, scan));
     }
   }
   if (V) {
-    V.parts.forEach(p => fields(p, `data-dive.js parts ${p.id}`, labelRe, hits));
-    V.groups.forEach(g => walk(g, `data-dive.js groups ${g.id}`, labelRe, hits));
-    walk(V.verticals, "data-dive.js verticals", labelRe, hits);
-    walk(V.cats, "data-dive.js cats", labelRe, hits);
+    V.parts.forEach(p => fields(p, `data-dive.js parts ${p.id}`, scan));
+    V.groups.forEach(g => walk(g, `data-dive.js groups ${g.id}`, scan));
+    walk(V.verticals, "data-dive.js verticals", scan);
+    walk(V.cats, "data-dive.js cats", scan);
   }
   if (W) {
-    /* Wave 2: names, notes, generations, fits text, what we quote, BNF tags */
-    W.parts.forEach(p => { fields(p, `data-wave2.js parts ${p.id}`, labelRe, hits); if (p.bnf) walk(p.bnf, `data-wave2.js parts ${p.id}.bnf`, labelRe, hits); });
-    W.models.forEach(m => { fields(m, `data-wave2.js models ${m.id}`, labelRe, hits); walk(m.gens || [], `data-wave2.js models ${m.id}.gens`, labelRe, hits); walk(m.ask || {}, `data-wave2.js models ${m.id}.ask`, labelRe, hits); });
-    walk(W.verticals, "data-wave2.js verticals", labelRe, hits);
-    walk(W.cats, "data-wave2.js cats", labelRe, hits);
+    /* Wave 2: names, notes, generations, fits text, what we quote, stock tags */
+    W.parts.forEach(p => { fields(p, `data-wave2.js parts ${p.id}`, scan); if (p.bnf) walk(p.bnf, `data-wave2.js parts ${p.id}.bnf`, scan); });
+    W.models.forEach(m => { fields(m, `data-wave2.js models ${m.id}`, scan); walk(m.gens || [], `data-wave2.js models ${m.id}.gens`, scan); walk(m.ask || {}, `data-wave2.js models ${m.id}.ask`, scan); });
+    walk(W.verticals, "data-wave2.js verticals", scan);
+    walk(W.cats, "data-wave2.js cats", scan);
   }
-  /* BNF PLUS stock tags on site parts are rendered too. */
-  [...D.PARTS, ...E.parts].forEach(p => { if (p.bnf) walk(p.bnf, `${p.vertical ? "data-equip.js" : "data.js"} ${p.id}.bnf`, labelRe, hits); });
-  for (const [file, texts] of Object.entries(uiCopy(root))) texts.forEach(t => scan(t, file, labelRe, hits));
+  /* Stock tags (p.bnf) on site parts are rendered too. */
+  [...D.PARTS, ...E.parts].forEach(p => { if (p.bnf) walk(p.bnf, `${p.vertical ? "data-equip.js" : "data.js"} ${p.id}.bnf`, scan); });
+}
+
+function renderedDomainHits(root = path.join(__dirname, "..")) {
+  const loaded = load(root);
+  const labels = siteLabels(loaded.D, loaded.E).map(l => l.replace(/[-.]/g, "[-. ]?"));
+  const labelRe = new RegExp(`\\b(?:${labels.join("|")})\\b`, "gi");
+  const hits = [];
+  const scan = (text, where) => {
+    if (typeof text !== "string" || !text) return;
+    const found = [...text.matchAll(HOST)].map(m => m[0]).filter(h => !ALLOWED.test(h));
+    for (const m of text.matchAll(labelRe)) found.push(m[0]);
+    if (found.length) hits.push({ where, found: [...new Set(found)], text: text.slice(0, 200) });
+  };
+  renderedData(root, scan, loaded);
+  for (const [file, texts] of Object.entries(uiCopy(root))) texts.forEach(t => scan(t, file));
   return hits;
 }
 
-module.exports = { renderedDomainHits, jsLiterals };
+
+/* ---------- No supplier name in anything the site renders or ships ----------
+   A hit is "bnf" in any spelling: BNF, bnfplus, BNF PLUS, BNF+, B.N.F, b n f.
+   Internal names are kept and skipped: the BNF global, p.bnf / p.bnfImp and
+   other identifiers, object keys ("bnf": {...}), the bnf_* category ids,
+   class names (.bnfcard, .bnfline), id / data-* attribute values, the
+   data-bnf.js filename and build paths (tools/…, src-data/…) in comments. Font data: URIs are dropped before scanning.
+
+     renderedBnfHits(rootDir)          // data, app.js, index.html, dist/*.html
+     renderedBnfHits(rootDir, { "dist/avas-parts.html": html })  // in-memory dist */
+const BNF_RE = /(?<![a-z0-9])b[\s._+\-]{0,2}n[\s._+\-]{0,2}f/gi;
+const DATA_URI = /data:[\w\/+.-]+;base64,[A-Za-z0-9+\/=]+/g;
+const FILENAME = /\bdata-bnf\.js\b/g;
+const CLASS_SEL = /[.#][\w-]*bnf[\w-]*/gi;                       // .bnfcard, #x-bnf
+const ATTR_VAL = /\b(?:class|id|data-[\w-]+)\s*=\s*(?:"[^"]*"?|'[^']*'?)/gi;
+const CAT_ID = /\bbnf_[a-z_]+\b/g;
+/* Identifiers named in code comments: p.bnf, BNF.links, isBnfV, bnfImp, (bnf: true) */
+const CODE_ID = /[\w$]+\.bnf[\w$]*|\bBNF(?=\.[a-z])|\b[a-z][\w$]*Bnf[\w$]*|\bbnf[A-Z][\w$]*|\bBNF_[A-Z]+\b|\bbnf(?=\s*:)/g;
+
+function bnfFound(text) {
+  return [...String(text).matchAll(BNF_RE)].map(m => m[0]);
+}
+
+/* UI string / template text: markup tags and attribute values out. */
+function cleanUiText(t) {
+  return t.replace(FILENAME, "").replace(ATTR_VAL, "").replace(/<\/?[a-z][^>]*>?/gi, " ").replace(CLASS_SEL, "").replace(CAT_ID, "");
+}
+/* Comments may also name build files (tools/build-bnf.js, src-data/bnf/). */
+const SRC_PATH = /\b(?:tools|src-data)\/[\w.\/-]*/g;
+const cleanComment = (t) => t.replace(FILENAME, "").replace(SRC_PATH, "").replace(CODE_ID, "").replace(CAT_ID, "").replace(CLASS_SEL, "");
+
+/* Inline script: comments and non-key string / template literals. */
+function scriptTexts(src) {
+  return jsTokens(src).filter(t => !t.key).map(t => t.kind === "comment" ? cleanComment(t.text) : cleanUiText(t.text));
+}
+
+/* A whole HTML page: inline <style> (minus selectors), inline <script>
+   (comments + literals), and the rest of the markup (text, comments,
+   attributes other than class / id / data-*). */
+function htmlTexts(html) {
+  html = html.replace(DATA_URI, "");
+  const out = [];
+  html = html.replace(/<style\b[^>]*>([\s\S]*?)<\/style>/gi, (_, css) => { out.push(cleanComment(css.replace(CLASS_SEL, ""))); return " "; });
+  html = html.replace(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi, (_, attrs, js) => {
+    if (/\bsrc\s*=/.test(attrs)) { out.push(attrs.replace(/\bsrc\s*=\s*"[^"]*"/i, "")); return " "; }
+    out.push(...scriptTexts(js)); return " ";
+  });
+  out.push(html.replace(ATTR_VAL, "").replace(FILENAME, ""));
+  return out;
+}
+
+function renderedBnfHits(root = path.join(__dirname, ".."), dist = null) {
+  const hits = [];
+  const scan = (text, where) => {
+    if (typeof text !== "string" || !text) return;
+    const found = bnfFound(text);
+    if (found.length) {
+      const i = text.search(BNF_RE);
+      hits.push({ where, found: [...new Set(found)], text: text.slice(Math.max(0, i - 80), i + 120).replace(/\s+/g, " ").trim() });
+    }
+  };
+  renderedData(root, scan);
+  jsTokens(fs.readFileSync(path.join(root, "app.js"), "utf8"))
+    .filter(t => t.kind !== "comment").forEach(t => scan(cleanUiText(t.text), "app.js"));
+  htmlTexts(fs.readFileSync(path.join(root, "index.html"), "utf8")).forEach(t => scan(t, "index.html"));
+  if (!dist) {
+    dist = {};
+    for (const f of ["dist/avas-parts.html", "dist/avas-parts.fragment.html"]) {
+      const p = path.join(root, f);
+      if (fs.existsSync(p)) dist[f] = fs.readFileSync(p, "utf8");
+    }
+  }
+  for (const [f, html] of Object.entries(dist)) htmlTexts(html).forEach(t => scan(t, f));
+  return hits;
+}
+
+module.exports = { renderedDomainHits, renderedBnfHits, jsLiterals, jsTokens };
 
 if (require.main === module) {
   const hits = renderedDomainHits();
   for (const h of hits) console.log(`${h.where}: ${h.found.join(", ")}\n    ${h.text}`);
   console.log(hits.length ? `${hits.length} rendered field(s) name an outside site` : "no outside site or domain in rendered text");
-  process.exit(hits.length ? 1 : 0);
+  const bnf = renderedBnfHits();
+  for (const h of bnf) console.log(`${h.where}: ${h.found.join(", ")}\n    ${h.text}`);
+  console.log(bnf.length ? `${bnf.length} rendered text(s) name the supplier (bnf)` : "no supplier name (bnf) in rendered text or dist");
+  process.exit(hits.length || bnf.length ? 1 : 0);
 }
