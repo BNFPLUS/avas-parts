@@ -284,8 +284,8 @@ for (const [w, h, scale] of [[1400, 900, 1], [390, 844, 2]]) {
   ok(/^"?Mv Suruhee"?,/.test(f.dvFamily) && f.dvWeight === "700" && f.kWeight === "700", `${w}px: Thaana text uses Mv Suruhee at its only weight, 700 (${f.dvFamily.split(",")[0]} ${f.dvWeight})`);
   ok(f.latin.every(ff => !/Suruhee|Thaana/.test(ff)), `${w}px: headline, search, logo, Cart and kicker keep the English fonts`);
   const dvl = hp.locator(".hero .hero-dv");
-  ok(await dvl.isVisible() && (await dvl.textContent()).trim() === "ސީދާ ދިމާވާ ޕާޓް ހޯދާ." && await dvl.getAttribute("dir") === "rtl" && await dvl.getAttribute("lang") === "dv",
-     `${w}px: "ސީދާ ދިމާވާ ޕާޓް ހޯދާ." is visible in the hero, lang="dv" dir="rtl"`);
+  ok(await dvl.isVisible() && (await dvl.textContent()).trim() === "ސީދާ ދިމާވާ ޕާޓް ހޯދާ" && await dvl.getAttribute("dir") === "rtl" && await dvl.getAttribute("lang") === "dv",
+     `${w}px: "ސީދާ ދިމާވާ ޕާޓް ހޯދާ" is visible in the hero, lang="dv" dir="rtl"`);
   ok(await hp.evaluate(() => getComputedStyle(document.querySelector(".hero-dv")).direction) === "rtl", `${w}px: the Dhivehi line lays out right to left`);
   const bx = async sel => hp.locator(sel).first().boundingBox();
   const [h1, dvb, q, vrow, bar, logo, cart] = await Promise.all([".hero h1", ".hero-dv", "#q", ".vrow", "header.bar", ".logo", "#cartOpen"].map(bx));
