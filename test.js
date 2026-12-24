@@ -242,7 +242,8 @@ const cssSrc = fs.readFileSync("styles.css", "utf8");
   const face = (cssSrc.match(/@font-face\s*{[^}]*}/g) || []).find(f => /font-family:\s*"Mv Suruhee"/.test(f)) || "";
   ok(/url\("fonts\/MvSuruhee-Bold\.ttf"\)/.test(face) && /font-weight:\s*700/.test(face) && /unicode-range:\s*U\+0780-07BF/.test(face), "styles.css declares @font-face Mv Suruhee (700, Thaana range)");
   ok(/--f-dv:\s*"Mv Suruhee",/.test(cssSrc), "--f-dv puts Mv Suruhee first");
-  ok(/<p class="hero-dv" lang="dv" dir="rtl">ސީދާ ދިމާވާ ޕާޓް ހޯދާ<\/p>/.test(html), "hero carries the Dhivehi headline, lang=dv dir=rtl");
+  ok(/<div class="hero-heads">\s*<h1>Find the part that<br><em>actually fits<\/em><\/h1>\s*<p class="hero-dv" lang="dv" dir="rtl">ސީދާ ދިމާވާ<br><em>ޕާޓް ހޯދާ<\/em><\/p>\s*<\/div>/.test(html),
+     "hero-heads holds the English headline and the two-line Dhivehi headline (lang=dv dir=rtl, red second line, no period)");
   const head = html.slice(html.indexOf('<header class="bar">'), html.indexOf("</header>"));
   ok(!/id="q"|searchwrap/.test(head) && html.indexOf('id="q"') > html.indexOf("hero-dv") && html.indexOf('id="q"') < html.indexOf('id="vertChips"'), "#q left the header and sits under the hero headline, above the pickers");
   ok(!html.includes("Every scooter on these islands"), "the scooter intro stays removed");

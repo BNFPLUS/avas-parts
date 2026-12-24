@@ -284,14 +284,43 @@ for (const [w, h, scale] of [[1400, 900, 1], [390, 844, 2]]) {
   ok(/^"?Mv Suruhee"?,/.test(f.dvFamily) && f.dvWeight === "700" && f.kWeight === "700", `${w}px: Thaana text uses Mv Suruhee at its only weight, 700 (${f.dvFamily.split(",")[0]} ${f.dvWeight})`);
   ok(f.latin.every(ff => !/Suruhee|Thaana/.test(ff)), `${w}px: headline, search, logo, Cart and kicker keep the English fonts`);
   const dvl = hp.locator(".hero .hero-dv");
-  ok(await dvl.isVisible() && (await dvl.textContent()).trim() === "ސީދާ ދިމާވާ ޕާޓް ހޯދާ" && await dvl.getAttribute("dir") === "rtl" && await dvl.getAttribute("lang") === "dv",
+  ok(await dvl.isVisible() && (await dvl.innerText()).replace(/\s+/g, " ").trim() === "ސީދާ ދިމާވާ ޕާޓް ހޯދާ" && await dvl.getAttribute("dir") === "rtl" && await dvl.getAttribute("lang") === "dv",
      `${w}px: "ސީދާ ދިމާވާ ޕާޓް ހޯދާ" is visible in the hero, lang="dv" dir="rtl"`);
   ok(await hp.evaluate(() => getComputedStyle(document.querySelector(".hero-dv")).direction) === "rtl", `${w}px: the Dhivehi line lays out right to left`);
   const bx = async sel => hp.locator(sel).first().boundingBox();
   const [h1, dvb, q, vrow, bar, logo, cart] = await Promise.all([".hero h1", ".hero-dv", "#q", ".vrow", "header.bar", ".logo", "#cartOpen"].map(bx));
   ok(await hp.locator("header.bar #q, header.bar .searchwrap").count() === 0 && await hp.locator(".hero #q").count() === 1, `${w}px: #q is in the hero, not inside header.bar`);
-  ok(dvb.y >= h1.y + h1.height - 1 && q.y >= dvb.y + dvb.height - 1 && vrow.y >= q.y + q.height, `${w}px: order is headline → Dhivehi line → search → "What are you fixing?"`);
-  ok(Math.abs(dvb.x - h1.x) <= 2 && Math.abs(q.x - h1.x) <= 2, `${w}px: Dhivehi line and search share the headline's left edge`);
+  const hero = await bx(".hero");
+  const low = Math.max(h1.y + h1.height, dvb.y + dvb.height);
+  ok(q.y >= low - 1 && vrow.y >= q.y + q.height, `${w}px: order is headlines → search → "What are you fixing?"`);
+  ok(Math.abs(q.x - h1.x) <= 2, `${w}px: search shares the English headline's left edge`);
+  if (w > 640) {
+    ok(dvb.x >= h1.x + h1.width + 1 && Math.abs((dvb.x + dvb.width) - (hero.x + hero.width)) <= 2 && dvb.y < h1.y + h1.height && h1.y < dvb.y + dvb.height,
+       `${w}px: Dhivehi headline sits on the right, opposite the English one, no overlap (h1 ends ${Math.round(h1.x + h1.width)}, dv ${Math.round(dvb.x)}–${Math.round(dvb.x + dvb.width)}, hero right ${Math.round(hero.x + hero.width)})`);
+  } else {
+    ok(dvb.y >= h1.y + h1.height - 1 && Math.abs(dvb.x - h1.x) <= 2 && dvb.x + dvb.width <= hero.x + hero.width + 1,
+       `${w}px: headlines stack cleanly, Dhivehi under English on its left edge, no overlap`);
+  }
+  const st = await hp.evaluate(() => {
+    const cs = s => getComputedStyle(document.querySelector(s));
+    // Glyph ink per line (canvas metrics placed by half-leading), not the font's content area.
+    const dv = document.querySelector(".hero-dv"), d = cs(".hero-dv"), box = dv.getBoundingClientRect();
+    const c = document.createElement("canvas").getContext("2d");
+    c.font = `${d.fontWeight} ${d.fontSize} ${d.fontFamily}`;
+    const lh = parseFloat(d.lineHeight);
+    const ink = dv.innerText.split("\n").map((t, i) => {
+      const m = c.measureText(t);
+      const base = box.top + i * lh + (lh - m.fontBoundingBoxAscent - m.fontBoundingBoxDescent) / 2 + m.fontBoundingBoxAscent;
+      return { top: base - m.actualBoundingBoxAscent, bottom: base + m.actualBoundingBoxDescent };
+    });
+    return { h1: cs(".hero h1").fontSize, dv: d.fontSize, h1em: cs(".hero h1 em").color, dvem: cs(".hero-dv em").color,
+             h1c: cs(".hero h1").color, dvc: d.color, lines: ink.length,
+             clip: d.overflow !== "visible" || Math.abs(box.height - ink.length * lh) > 1 ||
+                   ink.some(k => k.top < box.top - 1 || k.bottom > box.bottom + 1) || ink[0].bottom >= ink[1].top };
+  });
+  ok(st.dv === st.h1, `${w}px: Dhivehi headline font-size equals the English headline (${st.dv} vs ${st.h1})`);
+  ok(st.dvem === st.h1em && st.dvc === st.h1c, `${w}px: Dhivehi headline colours match the English (top ${st.dvc}, bottom ${st.dvem})`);
+  ok(st.lines === 2 && !st.clip, `${w}px: Dhivehi headline is two lines whose glyph ink (diacritics included) stays inside its box without the lines touching`);
   ok(q.height >= 48 && (w < 500 ? q.width >= w - 40 : q.width >= 600), `${w}px: search is prominent (${Math.round(q.width)}×${Math.round(q.height)})`);
   ok(Math.abs((logo.y + logo.height / 2) - (cart.y + cart.height / 2)) < 6 && logo.x < 40 && cart.x + cart.width > w - 40 && cart.height >= 40 && bar.height <= 64,
      `${w}px: header is one row, logo left and Cart right (${Math.round(bar.height)}px tall, Cart ${Math.round(cart.height)}px)`);

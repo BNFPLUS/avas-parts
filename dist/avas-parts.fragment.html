@@ -131,15 +131,20 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .hero h1 em { font-style: normal; color: var(--hot); }
 
-/* Dhivehi line under the headline. width: fit-content keeps the block on the
-   headline's left edge while the text itself runs right to left. */
-.hero-dv {
-  width: fit-content; max-width: 100%;
-  margin: 6px 0 20px;
-  font-family: var(--f-dv); font-weight: 700;
-  font-size: clamp(19px, 2.3vw, 27px); line-height: 1.55;
-  color: var(--ink-2);
+/* English headline left, Dhivehi headline right, same size and colours.
+   Stacks under 640px (see the mobile block). */
+.hero-heads {
+  display: flex; justify-content: space-between; align-items: last baseline;
+  gap: 24px; margin: 0 0 20px;
 }
+.hero-heads h1 { margin: 0; }
+.hero-dv {
+  margin: 0; text-align: right;
+  font-family: var(--f-dv); font-weight: 700;
+  font-size: clamp(30px, 5.2vw, 54px); line-height: 1.25;
+  color: var(--ink);
+}
+.hero-dv em { font-style: normal; color: var(--hot); }
 
 /* Search: the first thing under the headline */
 .searchwrap { position: relative; max-width: 760px; margin: 0 0 24px; }
@@ -679,7 +684,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .hero { padding: 18px 0 12px; }
   .kicker { flex-wrap: wrap; gap: 4px 8px; letter-spacing: .1em; line-height: 1.5; }
   .kicker::after { display: none; }
-  .hero-dv { margin: 4px 0 16px; font-size: 20px; }
+  .hero-heads { flex-direction: column; align-items: flex-start; gap: 10px; margin-bottom: 18px; }
+  .hero-dv { text-align: left; }
   .searchwrap { max-width: none; margin-bottom: 20px; }
   .search { min-height: 50px; font-size: 16px; padding-left: 34px; } /* 16px: no iOS zoom on focus */
   .searchwrap::before { left: 14px; }
@@ -774,8 +780,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
   <!-- ============ HERO: the finder IS the hero ============ -->
   <section class="hero">
     <div class="kicker">Maldives · free delivery in Malé, Hulhumalé &amp; to boats · <span class="dv">އަވަސް</span></div>
-    <h1>Find the part that<br><em>actually fits</em></h1>
-    <p class="hero-dv" lang="dv" dir="rtl">ސީދާ ދިމާވާ ޕާޓް ހޯދާ</p>
+    <div class="hero-heads">
+      <h1>Find the part that<br><em>actually fits</em></h1>
+      <p class="hero-dv" lang="dv" dir="rtl">ސީދާ ދިމާވާ<br><em>ޕާޓް ހޯދާ</em></p>
+    </div>
 
     <div class="searchwrap">
       <input id="q" class="search" type="search" autocomplete="off"
