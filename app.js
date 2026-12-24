@@ -831,9 +831,38 @@ function bnfCardHTML(p) {
     const m = MODEL_BY_ID[id];
     return m ? `<span class="fitchip${state.model === id ? " on" : ""}">${esc(eqModelName(m))}</span>` : "";
   }).join("") + (p.fits.length > 4 ? `<span class="fitchip">+${p.fits.length - 4} more</span>` : "");
+  const art = artHTML(p);
+  const typeName = g ? g.name : p.type || (CAT_BY_ID[p.cat] ? CAT_BY_ID[p.cat].name : "");
+  const detailLabel = p.vertical === "impellers" ? "Cross-reference &amp; fitment →" : p.vertical === "filters" ? "Size &amp; cross-reference →" : "Size &amp; details →";
+  if (art) {
+    /* photo-backed card: full-bleed image stage, quiet eyebrow, mono metadata, one footer row */
+    return `<article class="card eqcard bnfcard" data-vert="${esc(p.vertical)}">
+    ${art}
+    <div class="bnfbody">
+      <div class="bnfeyebrow"><span class="eqtag">${esc(typeName || (v ? v.name : ""))}</span>${p.brand ? `<span class="bnfbrand">${esc(p.brand)}</span>` : ""}</div>
+      <h3 class="cardname">${esc(p.name)}</h3>
+      <dl class="bnfmeta">
+        <div><dt>Part no</dt><dd>${esc(p.oem)}</dd></div>
+        <div><dt>Stock</dt><dd>${esc(p.sku)}</dd></div>
+      </dl>
+      ${p.size ? `<div class="sizeline">${esc(p.size)}</div>` : ""}
+      ${p.use ? `<div class="useline">${esc(p.use)}</div>` : ""}
+      ${fitNames ? `<div class="ribbon">${fitNames}</div>` : ""}
+      <div class="cardfoot">
+        <div>
+          ${priceHTML(p)}
+          ${stockLine(p)}
+        </div>
+        <div class="footbtns">
+          <button class="detailb" data-detail="${esc(p.id)}" aria-label="Details for ${esc(p.name)}">Details</button>
+          <button class="addbtn" data-add="${esc(p.id)}">Add</button>
+        </div>
+      </div>
+    </div>
+  </article>`;
+  }
   return `<article class="card eqcard bnfcard" data-vert="${esc(p.vertical)}">
-    ${artHTML(p)}
-    <div class="eqtag">${esc(v ? v.name : "")} · ${esc(g ? g.name : p.type || (CAT_BY_ID[p.cat] ? CAT_BY_ID[p.cat].name : ""))}</div>
+    <div class="eqtag">${esc(v ? v.name : "")} · ${esc(typeName)}</div>
     <div class="cardtop">
       <h3 class="cardname">${esc(p.name)}</h3>
       ${p.brand ? `<span class="tier brand">${esc(p.brand)}</span>` : ""}
@@ -843,7 +872,7 @@ function bnfCardHTML(p) {
     ${p.use ? `<div class="useline">${esc(p.use)}</div>` : ""}
     ${fitNames ? `<div class="ribbon">${fitNames}</div>` : ""}
     <div class="refs"><div class="bnfline"><b>BNF PLUS stock</b> ${esc(p.sku)}</div></div>
-    <button class="moreb" data-detail="${esc(p.id)}">${p.vertical === "impellers" ? "Cross-reference &amp; fitment →" : p.vertical === "filters" ? "Size &amp; cross-reference →" : "Size &amp; details →"}</button>
+    <button class="moreb" data-detail="${esc(p.id)}">${detailLabel}</button>
     <div class="cardfoot">
       <div>
         ${priceHTML(p)}

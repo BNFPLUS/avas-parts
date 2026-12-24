@@ -331,7 +331,51 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* contain: the whole pack (bottle, tube, can) stays visible, never cropped */
 .art img { width: 100%; height: 100%; object-fit: contain; display: block; }
 /* catalogue product packs are small details on a white card: give them a little more room */
-.bnfcard .art { height: 92px; }
+
+/* ---- photo-backed catalogue cards: full-bleed white image stage ---- */
+.bnfbody { display: contents; }
+.bnfcard:has(> .art) { padding: 0; gap: 0; overflow: hidden; transition: border-color .14s, box-shadow .2s; }
+.bnfcard:has(> .art):hover { border-color: var(--ink-2); box-shadow: var(--shadow); }
+.bnfcard:has(> .art) > .art {
+  height: 182px; margin: 0; padding: 14px 18px; box-sizing: border-box;
+  background: #fff; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0;
+}
+.bnfcard:has(> .art) > .art img { transition: transform .2s ease; }
+.bnfcard:has(> .art):hover > .art img { transform: scale(1.03); }
+.bnfcard:has(> .art) > .bnfbody {
+  display: flex; flex-direction: column; gap: 8px; flex: 1;
+  padding: 13px 14px 14px;
+}
+.bnfeyebrow { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.bnfeyebrow .eqtag { margin: 0; min-width: 0; }
+.bnfbrand {
+  font-family: var(--f-mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--ink-2); white-space: nowrap; flex: none;
+}
+.bnfcard .bnfbody .cardname { font-size: 17px; line-height: 1.22; }
+.bnfmeta { margin: 0; display: flex; flex-direction: column; gap: 3px; font-family: var(--f-mono); font-size: 11.5px; line-height: 1.35; }
+.bnfmeta > div { display: flex; gap: 10px; align-items: baseline; }
+.bnfmeta dt { flex: 0 0 52px; font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.bnfmeta dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; user-select: text; }
+.bnfcard:has(> .art) .cardfoot { margin-top: auto; }
+/* multi-column: reserve two title lines so the meta rows line up across a row */
+@media (min-width: 641px) {
+  .bnfcard:has(> .art) .cardname { min-height: calc(2 * 1.22em); }
+  .bnfcard:has(> .art) .detailb { min-height: 40px; padding: 0 16px; font-size: 13.5px; }
+  .bnfcard:has(> .art) .addbtn { min-height: 40px; min-width: 68px; padding: 0 18px; }
+}
+.bnfbody .ribbon + .cardfoot, .bnfbody .useline + .cardfoot, .bnfbody .bnfmeta + .cardfoot { margin-top: auto; }
+.footbtns { display: flex; gap: 8px; align-items: center; }
+.detailb {
+  border: 1px solid var(--rule); background: transparent; color: var(--ink);
+  border-radius: var(--r); padding: 7px 12px;
+  font-family: var(--f-disp); font-size: 13px; font-weight: 500; letter-spacing: .03em;
+}
+.detailb:hover { border-color: var(--ink); }
+@media (prefers-reduced-motion: reduce) {
+  .bnfcard:has(> .art) > .art img { transition: none; }
+  .bnfcard:has(> .art):hover > .art img { transform: none; }
+}
 
 .cardtop { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
 
@@ -719,7 +763,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .grid { grid-template-columns: 1fr; gap: 10px; }
   .card { padding: 12px 12px 11px; }
   .art { height: 56px; }
-  .bnfcard .art { height: 84px; }
+  .bnfcard:has(> .art) > .art { height: 172px; }
+  .bnfcard:has(> .art) > .bnfbody { padding: 12px 12px 12px; }
+  .detailb { min-height: 44px; padding: 0 14px; font-size: 14px; }
   .cardname { font-size: 17px; }
   .decode { font-size: 12.5px; }
   .moreb { padding: 8px 0; margin: -6px 0; font-size: 12px; }

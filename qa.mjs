@@ -1009,7 +1009,8 @@ console.log("\nBNF PLUS catalogue categories");
   ok(sl.length === 77 && sl.every(i => i.ok), `every sealant photo loads (naturalWidth > 0), no broken images (${sl.filter(i => !i.ok).length} broken)`);
   ok(sl.every(i => /^img\/[a-z0-9]+\.webp$/.test(i.src)), "sealant photos use relative img/<id>.webp paths");
   ok(sl.every(i => i.fit === "contain"), "product photos use object-fit: contain (no cropping)");
-  ok(await pg.locator("#grid .bnfcard .art").evaluateAll(a => a.every(e => { const r = e.getBoundingClientRect(); return r.height >= 56 && r.height <= 96; })), "sealant thumbs are modest (56-96px tall)");
+  ok(await pg.locator("#grid .bnfcard .art").evaluateAll(a => a.every(e => { const r = e.getBoundingClientRect(); return r.height >= 160 && r.height <= 190; })), "sealant image stage is 160-190px tall");
+  ok(await pg.locator("#grid .bnfcard .art").evaluateAll(a => a.every(e => { const r = e.getBoundingClientRect(), c = e.parentElement.getBoundingClientRect(); return Math.abs(r.left - c.left) <= 2 && Math.abs(r.right - c.right) <= 2 && Math.abs(r.top - c.top) <= 2; })), "image stage is flush with the card top, left and right edges");
   await pg.evaluate(() => window.scrollTo(0, 0));
   await pg.screenshot({ path: path.join(shots, "21b-sealants-photos.png") });
   for (const v of ["bearings", "belts"]) {
