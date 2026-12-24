@@ -119,26 +119,31 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .kicker::after { content:""; flex:1; height:1px; background: var(--rule); }
 
+.hero { --hero-fs: clamp(30px, 5.2vw, 54px); }
 .hero h1 {
   font-family: var(--f-disp);
-  font-size: clamp(30px, 5.2vw, 54px);
+  font-size: var(--hero-fs);
   line-height: .98; letter-spacing: -.025em;
   font-weight: 700; margin: 0 0 8px;
   text-transform: uppercase;
 }
 .hero h1 em { font-style: normal; color: var(--hot); }
 
-/* English headline left, Dhivehi headline right, same size and colours.
-   Stacks under 640px (see the mobile block). */
+/* English headline left, Dhivehi headline right, same colours, lined up
+   line by line. Every number is a multiple of --hero-fs, so the match holds
+   at any width: at .717 of the English size with a 1.511 line pitch, the
+   Thaana ink (fili included) spans the same height as the English caps and
+   each line shares its English partner's centre; the -.196em top margin
+   puts the first fili row on the cap line. Stacks under 640px. */
 .hero-heads {
-  display: flex; justify-content: space-between; align-items: last baseline;
+  display: flex; justify-content: space-between; align-items: flex-start;
   gap: 24px; margin: 0 0 20px;
 }
 .hero-heads h1 { margin: 0; }
 .hero-dv {
-  margin: 0; text-align: right;
+  margin: -.196em 0 0; text-align: right;
   font-family: var(--f-dv); font-weight: 700;
-  font-size: clamp(30px, 5.2vw, 54px); line-height: 1.25;
+  font-size: calc(var(--hero-fs) * .717); line-height: 1.511;
   color: var(--ink);
 }
 .hero-dv em { font-style: normal; color: var(--hot); }
@@ -682,7 +687,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .kicker { flex-wrap: wrap; gap: 4px 8px; letter-spacing: .1em; line-height: 1.5; }
   .kicker::after { display: none; }
   .hero-heads { flex-direction: column; align-items: flex-start; gap: 10px; margin-bottom: 18px; }
-  .hero-dv { text-align: left; }
+  .hero-dv { margin: 0; text-align: left; font-size: calc(var(--hero-fs) * .8); line-height: 1.4; }
   .searchwrap { max-width: none; margin-bottom: 20px; }
   .search { min-height: 50px; font-size: 16px; padding-left: 34px; } /* 16px: no iOS zoom on focus */
   .searchwrap::before { left: 14px; }

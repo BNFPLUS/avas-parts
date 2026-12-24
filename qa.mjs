@@ -263,7 +263,7 @@ await page.waitForTimeout(300);
 
 console.log("\nHero: Mv Suruhee, Dhivehi headline, search under the headline");
 ok(fs.existsSync(path.join(dir, "fonts", "MvSuruhee-Bold.ttf")) && fs.statSync(path.join(dir, "fonts", "MvSuruhee-Bold.ttf")).size === 46288, "fonts/MvSuruhee-Bold.ttf is in the repo (46,288 bytes)");
-for (const [w, h, scale] of [[1400, 900, 1], [390, 844, 2]]) {
+for (const [w, h, scale] of [[1400, 900, 1], [768, 1000, 1], [390, 844, 2]]) {
   const hp = await browser.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: scale, isMobile: w < 500, hasTouch: w < 500 });
   await guard(hp);
   await hp.goto(url);
@@ -304,21 +304,36 @@ for (const [w, h, scale] of [[1400, 900, 1], [390, 844, 2]]) {
   const st = await hp.evaluate(() => {
     const cs = s => getComputedStyle(document.querySelector(s));
     // Glyph ink per line (canvas metrics placed by half-leading), not the font's content area.
-    const dv = document.querySelector(".hero-dv"), d = cs(".hero-dv"), box = dv.getBoundingClientRect();
-    const c = document.createElement("canvas").getContext("2d");
-    c.font = `${d.fontWeight} ${d.fontSize} ${d.fontFamily}`;
-    const lh = parseFloat(d.lineHeight);
-    const ink = dv.innerText.split("\n").map((t, i) => {
-      const m = c.measureText(t);
-      const base = box.top + i * lh + (lh - m.fontBoundingBoxAscent - m.fontBoundingBoxDescent) / 2 + m.fontBoundingBoxAscent;
-      return { top: base - m.actualBoundingBoxAscent, bottom: base + m.actualBoundingBoxDescent };
-    });
+    const inkOf = sel => {
+      const el = document.querySelector(sel), d = getComputedStyle(el), box = el.getBoundingClientRect();
+      const c = document.createElement("canvas").getContext("2d");
+      c.font = `${d.fontWeight} ${d.fontSize} ${d.fontFamily}`;
+      const lh = parseFloat(d.lineHeight);
+      const ink = el.innerText.split("\n").map((t, i) => {
+        const m = c.measureText(d.textTransform === "uppercase" ? t.toUpperCase() : t);
+        const base = box.top + i * lh + (lh - m.fontBoundingBoxAscent - m.fontBoundingBoxDescent) / 2 + m.fontBoundingBoxAscent;
+        const top = base - m.actualBoundingBoxAscent, bottom = base + m.actualBoundingBoxDescent;
+        return { top, bottom, mid: (top + bottom) / 2 };
+      });
+      return { ink, lh, box, d };
+    };
+    const en = inkOf(".hero h1"), dv = inkOf(".hero-dv"), { box, lh, d } = dv;
     return { h1: cs(".hero h1").fontSize, dv: d.fontSize, h1em: cs(".hero h1 em").color, dvem: cs(".hero-dv em").color,
-             h1c: cs(".hero h1").color, dvc: d.color, lines: ink.length,
-             clip: d.overflow !== "visible" || Math.abs(box.height - ink.length * lh) > 1 ||
-                   ink.some(k => k.top < box.top - 1 || k.bottom > box.bottom + 1) || ink[0].bottom >= ink[1].top };
+             h1c: cs(".hero h1").color, dvc: d.color, lines: dv.ink.length, enLines: en.ink.length, en: en.ink, dvInk: dv.ink,
+             clip: d.overflow !== "visible" || Math.abs(box.height - dv.ink.length * lh) > 1 ||
+                   dv.ink.some(k => k.top < box.top - 1 || k.bottom > box.bottom + 1) || dv.ink[0].bottom >= dv.ink[1].top };
   });
-  ok(st.dv === st.h1, `${w}px: Dhivehi headline font-size equals the English headline (${st.dv} vs ${st.h1})`);
+  const r1 = n => n.toFixed(1);
+  if (w > 640) {
+    const [e1, e2] = st.en, [d1, d2] = st.dvInk;
+    ok(st.enLines === 2 && Math.abs(d1.top - e1.top) <= 3 && Math.abs(d2.bottom - e2.bottom) <= 3,
+       `${w}px: the Dhivehi block's glyph ink spans the English block's (tops ${r1(d1.top)} vs ${r1(e1.top)}, bottoms ${r1(d2.bottom)} vs ${r1(e2.bottom)})`);
+    ok(Math.abs(d1.mid - e1.mid) <= 3 && Math.abs(d2.mid - e2.mid) <= 3,
+       `${w}px: each Dhivehi line shares its English line's centre (line 1 ${r1(d1.mid)} vs ${r1(e1.mid)}, line 2 ${r1(d2.mid)} vs ${r1(e2.mid)})`);
+    ok(parseFloat(st.dv) < parseFloat(st.h1), `${w}px: Dhivehi is set smaller than the English to match its cap height (${st.dv} vs ${st.h1})`);
+  } else {
+    ok(parseFloat(st.dv) >= 20 && parseFloat(st.dv) <= parseFloat(st.h1), `${w}px: stacked Dhivehi stays readable and no larger than the English (${st.dv} vs ${st.h1})`);
+  }
   ok(st.dvem === st.h1em && st.dvc === st.h1c, `${w}px: Dhivehi headline colours match the English (top ${st.dvc}, bottom ${st.dvem})`);
   ok(st.lines === 2 && !st.clip, `${w}px: Dhivehi headline is two lines whose glyph ink (diacritics included) stays inside its box without the lines touching`);
   ok(q.height >= 48 && (w < 500 ? q.width >= w - 40 : q.width >= 600), `${w}px: search is prominent (${Math.round(q.width)}×${Math.round(q.height)})`);
