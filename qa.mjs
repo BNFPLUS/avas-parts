@@ -2054,7 +2054,7 @@ async function mobileRun(width) {
   ok((await pg.locator("#cartN").textContent()).trim() === "1", "Add works by tap");
   const cart2 = await box("#cartOpen");
   ok(inView(cart2) && inView(await box(".logo")) && cart2.height >= 40, "header still fits with the cart count showing");
-  await pg.locator("#cartOpen").tap();
+  await pg.locator("#cartOpen").click();
   await pg.waitForTimeout(450);
   const drawer = await box("#cart");
   ok(drawer && Math.round(drawer.width) === width && drawer.x === 0, "order drawer is full width");
@@ -2258,6 +2258,271 @@ console.log("\nNo supplier name (bnf) in the rendered page");
   ok(!found.length, "no bnf in visible text, alt / title / aria-label / placeholder or meta on any page, drawer or the cart" +
      (found.length ? ": " + found.slice(0, 8).join(" | ") : ""));
   ok(!errs.length, "no JS errors during the supplier-name walk" + (errs.length ? ": " + errs.join(" | ") : ""));
+  await pg.close();
+}
+
+/* ================= Drop-downs: paper menu over the native selects ================= */
+/* Box of the checkout destination trigger next to the name input it sits beside. */
+const fieldMatch = (pg) => pg.evaluate(() => {
+  const get = (e) => { const c = getComputedStyle(e); return { h: e.getBoundingClientRect().height, pad: c.padding, b: c.border, rad: c.borderRadius, font: c.font, bg: c.backgroundColor }; };
+  const a = get(document.querySelector(".field:has(#coDestination) .dd-btn")), b = get(document.querySelector("#coName"));
+  return { a, b, same: JSON.stringify(a) === JSON.stringify(b) };
+});
+/* Scroll the Brand trigger to a fraction of the viewport height, open it, and report where the menu went. */
+async function brandMenuAt(pg, frac, tap = false) {
+  await pg.evaluate((f) => { const t = document.querySelector('.fsel:has(select[data-fk="b"]) .dd-btn'); scrollBy(0, t.getBoundingClientRect().top - f * innerHeight); }, frac);
+  await pg.waitForTimeout(150);
+  const sel = '.fsel:has(select[data-fk="b"]) .dd-btn';
+  if (tap) await pg.tap(sel); else await pg.click(sel);
+  await pg.waitForTimeout(150);
+  const g = await pg.evaluate((s) => {
+    const t = document.querySelector(s).getBoundingClientRect(), m = document.querySelector(".dd-menu"), r = m.getBoundingClientRect();
+    return { tTop: t.top, tBot: t.bottom, mTop: r.top, mBot: r.bottom, h: r.height, up: m.classList.contains("up"), vh: innerHeight };
+  }, sel);
+  await pg.keyboard.press("Escape");
+  await pg.waitForTimeout(100);
+  return g;
+}
+console.log("\nDrop-downs: custom menu over the native selects");
+{
+  const pg = await browser.newPage({ viewport: { width: 1400, height: 1000 } });
+  await guard(pg, { checkoutOff: true });
+  pg.on("pageerror", e => errors.push("pageerror(dd): " + e.message));
+  await pg.goto(url + "?v=bearings");
+  await pg.waitForSelector("#facets .dd-btn", { timeout: 15000 });
+  await pg.waitForTimeout(300);
+  const trig = (k) => pg.locator(`.fsel:has(select[data-fk="${k}"]) .dd-btn`);
+  const menu = pg.locator(".dd-menu");
+  const shown = () => menu.locator('[role="option"]:visible');
+  const focusIs = (sel) => pg.evaluate(s => !!document.activeElement && document.activeElement.matches(s), sel);
+  const bt = trig("b");
+  ok(await bt.getAttribute("aria-haspopup") === "listbox" && await bt.getAttribute("aria-expanded") === "false" && (await bt.innerText()).trim() === "All brands" && await menu.count() === 0,
+     "Brand trigger: a collapsed listbox button that reads All brands");
+  const geo = await pg.evaluate(() => {
+    const s = document.querySelector('select[data-fk="b"]'), b = s.closest(".dd").querySelector(".dd-btn"), q = document.querySelector("#fq");
+    const r = e => { const x = e.getBoundingClientRect(); return [x.top, x.height, x.left, x.width].map(Math.round).join(); };
+    const c = getComputedStyle(b);
+    return { sel: r(s), btn: r(b), fqTop: Math.round(q.getBoundingClientRect().top), fqH: q.getBoundingClientRect().height, h: b.getBoundingClientRect().height,
+      top: Math.round(b.getBoundingClientRect().top), border: c.borderTopWidth, radius: c.borderTopLeftRadius, font: c.fontSize, op: getComputedStyle(s).opacity,
+      pe: getComputedStyle(s).pointerEvents, tab: s.tabIndex, svg: !!b.querySelector("svg.dd-chev"), name: b.getAttribute("aria-labelledby").split(" ").map(id => document.getElementById(id).textContent).join(" ") };
+  });
+  ok(geo.h === 36 && geo.fqH === 36 && geo.top === geo.fqTop && geo.border === "1px" && geo.radius === "3px" && geo.font === "14px" && geo.svg,
+     `closed trigger lines up with the filter box: 36px, same top, 1px rule, 3px radius, 14px text, drawn chevron (${geo.h}px, top ${geo.top}/${geo.fqTop})`);
+  ok(geo.sel === geo.btn && geo.op === "0" && geo.pe === "none" && geo.tab === -1, "native select stays in the DOM over the trigger: same box, transparent, no pointer or tab stop");
+  ok(geo.name === "Brand All brands", `trigger is named by its label and value ("${geo.name}")`);
+  await pg.focus('select[data-fk="b"]');
+  ok(await focusIs(".dd-btn") && await menu.count() === 0, "focusing the native select lands on the trigger and opens no picker");
+
+  await bt.click();
+  await pg.waitForTimeout(100);
+  ok(await menu.count() === 1 && await menu.locator('[role="listbox"]').count() === 1 && await menu.locator('[role="option"]').count() > 10 && await bt.getAttribute("aria-expanded") === "true",
+     "clicking the Brand trigger opens the custom listbox with its options");
+  const mb = await menu.boundingBox(), tb = await bt.boundingBox();
+  ok(mb.y >= tb.y + tb.height && mb.y - (tb.y + tb.height) <= 8 && mb.width >= tb.width - 0.5 && mb.height <= 322,
+     "menu drops below the trigger, at least as wide, at most ~320px tall");
+  ok(await pg.evaluate(() => getComputedStyle(document.querySelector(".dd-menu")).position) === "fixed" && await pg.evaluate(() => document.querySelector(".dd-menu").parentElement === document.body),
+     "menu is fixed and appended to <body>");
+  const optTxt = (await menu.locator('[role="option"]').allTextContents()).map(t => t.trim());
+  const brands = await pg.locator('select[data-fk="b"] option').allTextContents();
+  ok(JSON.stringify(optTxt) === JSON.stringify(brands.map(t => t.trim())) && optTxt.every(t => !/\(\d+\)\s*$/.test(t)), `menu lists exactly the select's ${brands.length} options, none with a (N) count`);
+  ok((await menu.locator('[role="option"][aria-selected="true"]').allTextContents()).map(t => t.trim()).join() === "All brands" &&
+     await menu.locator('[aria-selected="true"] .dd-check').isVisible() && await menu.locator('[aria-selected="false"] .dd-check:visible').count() === 0,
+     "the selected row (All brands) carries the check mark; no other row does");
+  const stripe = await menu.locator('[role="option"]').first().evaluate(e => getComputedStyle(e).borderLeftWidth);
+  ok(stripe === "0px", "option rows have no left accent border");
+  ok(await menu.locator(".dd-search input").count() === 1 && await focusIs(".dd-search input") && await menu.locator(".dd-search input").getAttribute("placeholder") === "Type to filter…",
+     "21 brands: a Type to filter… box at the top, focused on desktop");
+  const pick = brands.find(t => /^[A-Z]{3,}$/.test(t)) || brands[1];
+  await pg.keyboard.type(pick.toLowerCase());
+  const hits = (await shown().allTextContents()).map(t => t.trim());
+  ok(hits.length >= 1 && hits.every(t => t.toLowerCase().includes(pick.toLowerCase())), `typing "${pick.toLowerCase()}" leaves only matching brands (${hits.join(", ")})`);
+  await pg.keyboard.type("zzqq");
+  ok(await shown().count() === 0 && await menu.locator(".dd-empty").isVisible() && (await menu.locator(".dd-empty").innerText()).trim() === "No matches", "no hit: a quiet No matches row");
+  for (let i = 0; i < 4; i++) await pg.keyboard.press("Backspace");
+  await shown().filter({ hasText: new RegExp(`^\\s*${pick}\\s*$`) }).click();
+  await pg.waitForTimeout(300);
+  ok(await menu.count() === 0 && await pg.locator('select[data-fk="b"]').inputValue() === pick && pg.url().includes("br=" + encodeURIComponent(pick)),
+     `picking ${pick} closes the menu, sets the select and the URL`);
+  const tiers = await pg.locator(".bnfcard .tier").allTextContents();
+  ok(tiers.length > 0 && tiers.every(t => t === pick) && (await trig("b").innerText()).trim() === pick && await pg.locator(`.fsel.on:has(select[data-fk="b"])`).count() === 1,
+     `results filter to ${pick}; trigger reads ${pick} and shows the active state`);
+  ok(await focusIs(`.fsel:has(select[data-fk="b"]) .dd-btn`), "focus returns to the trigger after a pick");
+
+  // Keyboard: open with ArrowDown, move, Enter selects.
+  const w = trig("d3");
+  await w.focus();
+  await pg.keyboard.press("ArrowDown");
+  await pg.waitForTimeout(100);
+  const wOpts = await pg.locator('select[data-fk="d3"] option').evaluateAll(os => os.map(o => [o.value, o.textContent]));
+  ok(await menu.count() === 1 && await menu.locator(".dd-opt.on").innerText().then(t => t.trim()) === "Any", "ArrowDown on the trigger opens the menu on the current value");
+  const ad = await pg.evaluate(() => document.activeElement.getAttribute("aria-activedescendant"));
+  ok(!!ad && await pg.evaluate(id => document.getElementById(id).classList.contains("on"), ad), "aria-activedescendant points at the highlighted row");
+  await pg.keyboard.press("ArrowDown");
+  await pg.keyboard.press("ArrowDown");
+  await pg.keyboard.press("ArrowUp");
+  await pg.keyboard.press("Enter");
+  await pg.waitForTimeout(300);
+  ok(await menu.count() === 0 && await pg.locator('select[data-fk="d3"]').inputValue() === wOpts[1][0] && pg.url().includes("d3=" + wOpts[1][0]) && (await w.innerText()).trim() === wOpts[1][1],
+     `keyboard: Down, Down, Up, Enter picks width ${wOpts[1][1]}`);
+  await w.focus();
+  await pg.keyboard.press("Enter");
+  await pg.keyboard.press("End");
+  ok(await menu.locator(".dd-opt.on").innerText().then(t => t.trim()) === wOpts[wOpts.length - 1][1], "End jumps to the last option");
+  await pg.keyboard.press("Escape");
+  ok(await menu.count() === 0 && await focusIs(`.fsel:has(select[data-fk="d3"]) .dd-btn`) && await pg.locator('select[data-fk="d3"]').inputValue() === wOpts[1][0],
+     "Escape closes the menu, keeps the value and returns focus to the trigger");
+  await w.focus();
+  await pg.keyboard.press(" ");
+  await pg.keyboard.press("Tab");
+  ok(await menu.count() === 0, "Tab closes an open menu");
+
+  // Label click opens it; outside click closes it.
+  await pg.click('.fsel:has(select[data-fk="d2"]) > span');
+  ok(await menu.count() === 1, "clicking the drop-down's label opens its menu");
+  await pg.click("#rTitle");
+  ok(await menu.count() === 0, "a click outside closes the menu");
+
+  // Sync with selectOption, select.value and Clear filters.
+  await pg.click("[data-fclear]");
+  await pg.waitForTimeout(300);
+  await pg.selectOption('select[data-fk="d1"]', "25");
+  await pg.waitForTimeout(200);
+  ok((await trig("d1").innerText()).trim() === "25", "selectOption on the native select updates the trigger");
+  const d2 = await pg.evaluate(() => { const s = document.querySelector('select[data-fk="d2"]'); s.value = s.options[2].value; return s.options[2].textContent; });
+  ok((await trig("d2").innerText()).trim() === d2, `setting select.value in script updates the trigger (${d2})`);
+  await trig("d2").click();
+  ok((await menu.locator('[aria-selected="true"]').innerText()).trim() === d2, "and the menu marks that value selected");
+  await pg.keyboard.press("Escape");
+  await pg.click("[data-fclear]");
+  await pg.waitForTimeout(300);
+  const after = await pg.locator("#facets .dd-btn").evaluateAll(bs => bs.map(b => b.innerText.trim()));
+  ok(after.join("|") === "All brands|Any|Any|Any" && await pg.locator(".fsel.on").count() === 0, `Clear filters resets every trigger (${after.join(", ")})`);
+
+  // Bore: a long list with the filter box.
+  await trig("d1").click();
+  const nBore = await menu.locator('[role="option"]').count();
+  await pg.keyboard.type("12");
+  const bore = (await shown().allTextContents()).map(t => t.trim());
+  ok(nBore > 100 && bore.length > 0 && bore.length < nBore && bore.every(t => t.includes("12")), `Bore mm: ${nBore} options, typing 12 narrows to ${bore.length}`);
+  await pg.keyboard.press("Enter");
+  await pg.waitForTimeout(300);
+  ok(await pg.locator('select[data-fk="d1"]').inputValue() === bore[0] && pg.url().includes("d1=" + bore[0]), `Enter picks the first match (${bore[0]})`);
+  await pg.close();
+}
+
+/* The Brand menu opens below its trigger like a native select, even with the trigger low in the viewport. */
+{
+  const pg = await browser.newPage({ viewport: { width: 1400, height: 900 } });
+  await guard(pg, { checkoutOff: true });
+  pg.on("pageerror", e => errors.push("pageerror(dd-below): " + e.message));
+  await pg.goto(url + "?v=bearings");
+  await pg.waitForSelector("#facets .dd-btn", { timeout: 15000 });
+  await pg.waitForTimeout(300);
+  for (const f of [0.5, 0.72]) {
+    const g = await brandMenuAt(pg, f);
+    ok(!g.up && g.mTop >= g.tBot && g.mTop - g.tBot <= 8 && g.mBot <= g.vh - 7 && g.h >= 119,
+       `1400x900, trigger at ${Math.round(g.tTop)}px (${f * 100}%): Brand menu opens below it (${Math.round(g.mTop)}–${Math.round(g.mBot)}px, ${Math.round(g.h)}px tall, inside the viewport)`);
+  }
+  await pg.close();
+}
+
+/* Checkout destination drop-down: opens over the drawer, Escape closes only the menu. */
+{
+  const pg = await browser.newPage({ viewport: { width: 1400, height: 900 } });
+  await guard(pg);
+  pg.on("pageerror", e => errors.push("pageerror(dd-co): " + e.message));
+  await pg.goto(url);
+  await pg.waitForTimeout(600);
+  await pg.evaluate(() => { localStorage.removeItem("avas.cart"); localStorage.removeItem("avas.cartctx"); });
+  await pg.reload();
+  await pg.waitForTimeout(600);
+  await pg.click(".card [data-add]");
+  await pg.click("#cartOpen");
+  await pg.waitForTimeout(300);
+  await pg.click("#coOpen");
+  await pg.waitForTimeout(400);
+  const dt = pg.locator(".field:has(#coDestination) .dd-btn");
+  const menu = pg.locator(".dd-menu");
+  ok((await dt.innerText()).trim() === "Choose destination", "checkout destination trigger reads Choose destination");
+  const coBox = await fieldMatch(pg);
+  ok(coBox.same, `1400px: destination trigger matches the name input (height ${coBox.a.h} vs ${coBox.b.h}, padding, border, radius, font, paper)`);
+  await dt.click();
+  await pg.waitForTimeout(100);
+  const top = await pg.evaluate(() => { const m = document.querySelector(".dd-menu").getBoundingClientRect(); const e = document.elementFromPoint(m.left + m.width / 2, m.top + m.height / 2); return !!e.closest(".dd-menu"); });
+  ok(await menu.count() === 1 && top && await menu.locator(".dd-search").count() === 0, "destination menu opens on top of the checkout drawer (no filter box for four options)");
+  const db = await menu.boundingBox(), tb2 = await dt.boundingBox();
+  ok(db.y >= tb2.y + tb2.height && db.x >= 0 && db.x + db.width <= 1400, "destination menu drops below its trigger, inside the viewport");
+  await pg.keyboard.press("Escape");
+  ok(await menu.count() === 0 && await pg.locator("#checkout.on").isVisible() && await pg.evaluate(() => document.activeElement.matches(".field .dd-btn")),
+     "Escape closes only the menu: the checkout drawer stays open and focus is on the trigger");
+  await dt.click();
+  await menu.locator('[role="option"]', { hasText: "Hulhumalé" }).click();
+  ok(await pg.locator("#coDestination").inputValue() === "Hulhumalé" && (await dt.innerText()).trim() === "Hulhumalé", "clicking Hulhumalé sets #coDestination");
+  await dt.focus();
+  await pg.keyboard.press("Enter");
+  await pg.keyboard.press("b");
+  await pg.keyboard.press("Enter");
+  ok(await pg.locator("#coDestination").inputValue() === "Boats" && (await pg.locator("#coAddressLabel").textContent()) === "Vessel and harbour", "typeahead b + Enter picks Boats and the change handler swaps the address field");
+  await pg.selectOption("#coDestination", "");
+  await pg.fill("#coName", "Aishath Shifa");
+  await pg.fill("#coPhone", "7712345");
+  await pg.click("#coSubmit");
+  await pg.waitForTimeout(200);
+  ok(await pg.evaluate(() => document.activeElement.matches(".field .dd-btn")) && await dt.getAttribute("aria-invalid") === "true",
+     "missing destination: validation focus lands on the visible trigger, marked invalid");
+  await pg.close();
+}
+
+/* 390px: thumb-sized triggers and rows, no keyboard jump, no sideways overflow. */
+{
+  const mp = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  await guard(mp, { checkoutOff: true });
+  mp.on("pageerror", e => errors.push("pageerror(dd-m): " + e.message));
+  await mp.goto(url + "?v=bearings");
+  await mp.waitForSelector("#facets .dd-btn", { timeout: 15000 });
+  await mp.waitForTimeout(300);
+  const hs = await mp.locator("#facets .dd-btn").evaluateAll(bs => bs.map(b => [b.getBoundingClientRect().height, getComputedStyle(b).fontSize]));
+  ok(hs.length === 4 && hs.every(([h, f]) => h >= 44 && f === "16px"), `390px: every filter trigger is >= 44px with 16px text (${hs.map(x => x[0]).join(", ")})`);
+  const bw = await mp.locator('.fsel:has(select[data-fk="b"]) .dd-btn').boundingBox(), fq = await mp.locator("#fq").boundingBox();
+  ok(Math.abs(bw.width - fq.width) <= 1, "390px: Brand trigger runs full width");
+  await mp.locator('.fsel:has(select[data-fk="d1"])').scrollIntoViewIfNeeded();
+  await mp.evaluate(() => scrollBy(0, document.querySelector('.fsel:has([data-fk="d1"])').getBoundingClientRect().top - 120));
+  await mp.tap('.fsel:has(select[data-fk="d1"]) .dd-btn');
+  await mp.waitForTimeout(150);
+  const m = await mp.evaluate(() => {
+    const menu = document.querySelector(".dd-menu"), r = menu.getBoundingClientRect();
+    const rows = [...menu.querySelectorAll('[role="option"]')].slice(0, 6).map(o => o.getBoundingClientRect().height);
+    return { left: r.left, right: r.right, rows, search: !!menu.querySelector(".dd-search input"), focused: document.activeElement.matches(".dd-search input"),
+      over: document.documentElement.scrollWidth - document.documentElement.clientWidth };
+  });
+  ok(m.rows.length && m.rows.every(h => h >= 44), `390px: menu rows are >= 44px (${m.rows.join(", ")})`);
+  ok(m.left >= 0 && m.right <= 390 && m.over <= 1, "390px: menu stays inside the viewport, no sideways overflow");
+  ok(m.search && !m.focused, "390px: long list has a filter box that is not auto-focused (no keyboard jump)");
+  await mp.tap('.dd-menu [role="option"]:nth-child(3)');
+  await mp.waitForTimeout(250);
+  ok(await mp.locator(".dd-menu").count() === 0 && await mp.locator('select[data-fk="d1"]').inputValue() !== "", "390px: tapping a row picks it");
+  const chipH = await mp.evaluate(() => ({ stock: document.querySelector(".facets .fstock").getBoundingClientRect().height,
+    seal: [...document.querySelectorAll('[data-fchips="e"] .chip')].map(c => c.getBoundingClientRect().height) }));
+  ok(chipH.seal.length > 0 && chipH.seal.every(h => h === chipH.stock) && chipH.stock >= 44,
+     `390px: "In stock only" is as tall as the seal chips (${chipH.stock}px vs ${[...new Set(chipH.seal)].join(", ")}px)`);
+  for (const f of [0.5, 0.72]) {
+    const g = await brandMenuAt(mp, f, true);
+    ok(!g.up && g.mTop >= g.tBot && g.mTop - g.tBot <= 8 && g.mBot <= g.vh - 7 && g.h >= 119,
+       `390x844, trigger at ${Math.round(g.tTop)}px (${f * 100}%): Brand menu opens below it (${Math.round(g.mTop)}–${Math.round(g.mBot)}px, ${Math.round(g.h)}px tall, inside the viewport)`);
+  }
+  await mp.close();
+}
+
+/* 390px checkout: the destination trigger is the same box as the name input. */
+{
+  const { pg } = await checkoutPage();
+  await pg.locator(".card [data-add]").first().click();
+  await pg.locator("#cartOpen").click();
+  await pg.waitForTimeout(300);
+  await pg.locator("#coOpen").click();
+  await pg.waitForTimeout(400);
+  const coBox = await fieldMatch(pg);
+  ok(coBox.same, `390px: destination trigger matches the name input (height ${coBox.a.h} vs ${coBox.b.h}, padding, border, radius, font, paper)`);
   await pg.close();
 }
 

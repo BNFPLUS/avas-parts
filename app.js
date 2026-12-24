@@ -1834,3 +1834,284 @@ renderCart();
 applyDeepLink();
 /* An order saved with equipment lines needs the equipment catalogue to show them. */
 if (Object.keys(state.cart).some(id => !PART_BY_ID[id])) loadAll().then(renderCart);
+
+/* ---------- Drop-downs: a paper menu over every native <select> ----------
+   The native select stays in the DOM with its id, name, options and listeners,
+   laid transparently over a trigger button so it keeps the same box; it never
+   takes pointer or keyboard focus, so the OS picker never opens. Picking an
+   option sets the select's value and fires bubbling input + change, so every
+   existing listener runs as before. Without this script the selects still work. */
+const DD = (() => {
+  const SEARCH_MIN = 9;   // more than 8 options gets a filter box
+  const CHEV = `<svg class="dd-chev" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  const CHECK = `<svg class="dd-check" viewBox="0 0 14 14" width="14" height="14" aria-hidden="true" focusable="false"><path d="M3 7.4 5.8 10 11 4.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  const narrow = matchMedia("(max-width: 640px)");
+  const coarse = matchMedia("(pointer: coarse)");
+  const valueDesc = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, "value");
+  const indexDesc = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, "selectedIndex");
+  let uid = 0, open = null;   // open: { sel, btn, menu, list, input, items, active }
+
+  function labelText(sel) {
+    if (sel.getAttribute("aria-label")) return sel.getAttribute("aria-label");
+    const l = sel.labels && sel.labels[0];
+    if (!l) return "";
+    if (!l.contains(sel)) return l.textContent.trim();
+    const s = l.querySelector(":scope > span");
+    return s ? s.textContent.trim() : "";
+  }
+  const optText = (o) => (o.label || o.textContent).trim();
+
+  function enhance(sel) {
+    if (sel.dataset.dd || sel.multiple || sel.size > 1) return;
+    const id = "dd" + (++uid);
+    sel.dataset.dd = id;
+    const wrap = document.createElement("span");
+    wrap.className = "dd";
+    wrap.innerHTML = `<span class="dd-sr" id="${id}-l"></span><button type="button" class="dd-btn" id="${id}-b" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="${id}-l ${id}-v"><span class="dd-val"><span class="dd-txt" id="${id}-v"></span><span class="dd-size" aria-hidden="true"></span></span>${CHEV}</button>`;
+    sel.before(wrap);
+    wrap.append(sel);
+    sel.tabIndex = -1;
+    sel.setAttribute("aria-hidden", "true");
+    const btn = wrap.querySelector(".dd-btn");
+    sel._dd = { wrap, btn };
+    /* select.value = x and selectedIndex = n fire no event: keep the trigger in step. */
+    Object.defineProperty(sel, "value", { configurable: true, get() { return valueDesc.get.call(this); }, set(v) { valueDesc.set.call(this, v); sync(this); } });
+    Object.defineProperty(sel, "selectedIndex", { configurable: true, get() { return indexDesc.get.call(this); }, set(v) { indexDesc.set.call(this, v); sync(this); } });
+    sel.addEventListener("change", () => sync(sel));
+    sel.addEventListener("input", () => sync(sel));
+    /* label clicks, form validation and scripts that focus the select land on the trigger */
+    sel.addEventListener("focus", () => btn.focus());
+    sel.addEventListener("mousedown", (e) => { e.preventDefault(); btn.focus(); toggle(sel); });
+    sel.addEventListener("keydown", (e) => e.preventDefault());
+    sel.form && sel.form.addEventListener("reset", () => setTimeout(() => sync(sel)));
+    new MutationObserver(() => sync(sel)).observe(sel, { childList: true, subtree: true, characterData: true, attributes: true,
+      attributeFilter: ["disabled", "hidden", "selected", "label", "aria-invalid", "aria-label", "required"] });
+    btn.addEventListener("click", () => toggle(sel));
+    btn.addEventListener("keydown", (e) => {
+      if (["ArrowDown", "ArrowUp", "Enter", " "].includes(e.key) && open?.sel !== sel) {
+        e.preventDefault(); openMenu(sel, e.key === "ArrowUp" ? "last" : "selected", true);
+      }
+    });
+    sync(sel);
+  }
+
+  function sync(sel) {
+    const d = sel._dd;
+    if (!d) return;
+    const o = sel.options[indexDesc.get.call(sel)];
+    d.wrap.querySelector(".dd-txt").textContent = o ? optText(o) : "";
+    d.wrap.querySelector(".dd-sr").textContent = labelText(sel);
+    /* reserve the widest option's width, as a native select does, so the trigger never jumps */
+    let wide = "";
+    for (const x of sel.options) if (optText(x).length > wide.length) wide = optText(x);
+    d.wrap.querySelector(".dd-size").textContent = wide;
+    d.btn.disabled = sel.disabled;
+    d.wrap.hidden = sel.hidden;
+    const inv = sel.getAttribute("aria-invalid");
+    if (inv) d.btn.setAttribute("aria-invalid", inv); else d.btn.removeAttribute("aria-invalid");
+    d.btn.classList.toggle("dd-ph", !sel.value && sel.required);
+    if (open?.sel === sel) {
+      if (sel.disabled || !sel.isConnected) close(false);
+      else { buildItems(); filter(); }
+    }
+  }
+
+  function toggle(sel) { open?.sel === sel ? close(true) : openMenu(sel, "selected", false); }
+
+  function openMenu(sel, start, fromKey) {
+    if (sel.disabled) return;
+    close(false);
+    const d = sel._dd, id = sel.dataset.dd;
+    const many = sel.options.length >= SEARCH_MIN;
+    const menu = document.createElement("div");
+    menu.className = "dd-menu" + (many ? " has-search" : "");
+    menu.innerHTML = (many ? `<div class="dd-search"><svg viewBox="0 0 14 14" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="4.25" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m9.2 9.2 3 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><input type="text" role="combobox" aria-autocomplete="list" aria-expanded="true" aria-controls="${id}-list" aria-label="Filter ${esc(labelText(sel).toLowerCase() || "options")}" placeholder="Type to filter…" autocomplete="off" spellcheck="false" enterkeyhint="done"></div>` : "") +
+      `<ul class="dd-list" id="${id}-list" role="listbox" tabindex="-1" aria-labelledby="${id}-l"></ul><div class="dd-empty" hidden>No matches</div>`;
+    document.body.append(menu);
+    open = { sel, btn: d.btn, menu, list: menu.querySelector(".dd-list"), input: menu.querySelector(".dd-search input"), items: [], active: -1, typed: "", typedT: 0 };
+    buildItems();
+    d.btn.setAttribute("aria-expanded", "true");
+    d.btn.setAttribute("aria-controls", id + "-list");
+    d.wrap.classList.add("open");
+    position();
+    const vis = visible();
+    const cur = vis.find(it => it.opt.selected && !it.opt.disabled);
+    setActive(start === "last" ? vis.filter(it => !it.opt.disabled).pop() : cur || vis.find(it => !it.opt.disabled), "center");
+    /* desktop: straight into the filter box; touch screens: no keyboard jump until the box is tapped */
+    if (open.input && !(coarse.matches || narrow.matches)) open.input.focus({ preventScroll: true });
+    else open.list.focus({ preventScroll: true });
+    menu.addEventListener("keydown", onKey);
+    menu.addEventListener("mousedown", (e) => { if (e.target !== open?.input) e.preventDefault(); });
+    menu.addEventListener("click", (e) => {
+      const li = e.target.closest(".dd-opt");
+      if (li && !li.hasAttribute("aria-disabled")) choose(open.items.find(it => it.li === li));
+    });
+    menu.addEventListener("pointermove", (e) => {
+      const li = e.target.closest(".dd-opt");
+      if (li && !li.hasAttribute("aria-disabled") && open.items[open.active]?.li !== li) setActive(open.items.find(it => it.li === li), null);
+    });
+    open.input?.addEventListener("input", () => { filter(); setActive(visible().find(it => !it.opt.disabled), "start"); });
+  }
+
+  function buildItems() {
+    const o = open, id = o.sel.dataset.dd, prev = o.items[o.active]?.opt;
+    o.items = [...o.sel.options].filter(x => !x.hidden).map((opt, i) => {
+      const li = document.createElement("li");
+      li.className = "dd-opt";
+      li.id = `${id}-o${i}`;
+      li.setAttribute("role", "option");
+      li.setAttribute("aria-selected", String(opt.selected));
+      if (opt.disabled) li.setAttribute("aria-disabled", "true");
+      li.innerHTML = `<span class="dd-otxt"></span>${CHECK}`;
+      li.firstChild.textContent = optText(opt);
+      return { opt, li, text: optText(opt).toLowerCase() };
+    });
+    o.list.replaceChildren(...o.items.map(it => it.li));
+    o.active = prev ? o.items.findIndex(it => it.opt === prev) : -1;
+    if (o.active >= 0) o.items[o.active].li.classList.add("on");
+  }
+  const visible = () => open.items.filter(it => !it.li.hidden);
+
+  function filter() {
+    const q = (open.input?.value || "").trim().toLowerCase();
+    for (const it of open.items) it.li.hidden = !!q && !it.text.includes(q);
+    const none = !visible().length;
+    open.menu.querySelector(".dd-empty").hidden = !none;
+    open.list.hidden = none;
+    if (open.items[open.active]?.li.hidden) setActive(null);
+    position();
+  }
+
+  function setActive(it, scroll) {
+    const o = open;
+    o.items[o.active]?.li.classList.remove("on");
+    o.active = it ? o.items.indexOf(it) : -1;
+    const tgt = o.input || o.list;
+    if (it) {
+      it.li.classList.add("on");
+      tgt.setAttribute("aria-activedescendant", it.li.id);
+      if (o.input) o.list.removeAttribute("aria-activedescendant");
+      if (scroll) {
+        const L = o.list, top = it.li.offsetTop, h = it.li.offsetHeight;
+        if (scroll === "center") L.scrollTop = top - (L.clientHeight - h) / 2;
+        else if (scroll === "start") L.scrollTop = 0;
+        else if (top < L.scrollTop) L.scrollTop = top;
+        else if (top + h > L.scrollTop + L.clientHeight) L.scrollTop = top + h - L.clientHeight;
+      }
+    } else tgt.removeAttribute("aria-activedescendant");
+  }
+
+  function move(step) {
+    const vis = visible().filter(it => !it.opt.disabled);
+    if (!vis.length) return;
+    const i = vis.indexOf(open.items[open.active]);
+    setActive(vis[i < 0 ? (step > 0 ? 0 : vis.length - 1) : Math.max(0, Math.min(vis.length - 1, i + step))], "nearest");
+  }
+
+  function onKey(e) {
+    /* the page's own shortcuts ("/" focuses the search, Escape closes drawers) stay out of an open menu */
+    e.stopPropagation();
+    const o = open;
+    if (!o) return;
+    const page = Math.max(1, Math.floor(o.list.clientHeight / (o.items[0]?.li.offsetHeight || 36)) - 1);
+    switch (e.key) {
+      case "ArrowDown": e.preventDefault(); move(1); return;
+      case "ArrowUp": e.preventDefault(); move(-1); return;
+      case "PageDown": e.preventDefault(); move(page); return;
+      case "PageUp": e.preventDefault(); move(-page); return;
+      case "Home": case "End":
+        if (o.input && document.activeElement === o.input && o.input.value) return;   // caret keys inside the filter text
+        e.preventDefault(); { const v = visible().filter(it => !it.opt.disabled); setActive(e.key === "Home" ? v[0] : v[v.length - 1], "nearest"); } return;
+      case "Enter": e.preventDefault(); if (o.items[o.active]) choose(o.items[o.active]); return;
+      case "Escape": e.preventDefault(); close(true); return;
+      case "Tab": close(false); o.btn.focus(); return;   // Tab moves on from the trigger
+      case " ":
+        if (document.activeElement !== o.input) { e.preventDefault(); if (o.items[o.active]) choose(o.items[o.active]); }
+        return;
+    }
+    if (document.activeElement !== o.input && e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      if (o.input) { o.input.focus(); return; }   // typing on the list goes into the filter box
+      const now = Date.now();
+      o.typed = (now - o.typedT < 700 ? o.typed : "") + e.key.toLowerCase();
+      o.typedT = now;
+      const vis = visible().filter(it => !it.opt.disabled);
+      const from = Math.max(0, vis.indexOf(o.items[o.active]) + (o.typed.length === 1 ? 1 : 0));
+      const hit = [...vis.slice(from), ...vis.slice(0, from)].find(it => it.text.startsWith(o.typed));
+      if (hit) setActive(hit, "nearest");
+    }
+  }
+
+  function choose(it) {
+    if (!it || it.opt.disabled) return;
+    const sel = open.sel, changed = !it.opt.selected;
+    close(true);
+    if (!changed) return;
+    valueDesc.set.call(sel, it.opt.value);
+    sync(sel);
+    sel.dispatchEvent(new Event("input", { bubbles: true }));
+    sel.dispatchEvent(new Event("change", { bubbles: true }));
+  }
+
+  function close(refocus) {
+    const o = open;
+    if (!o) return;
+    open = null;
+    o.menu.remove();
+    o.btn.setAttribute("aria-expanded", "false");
+    o.btn.removeAttribute("aria-controls");
+    o.sel._dd.wrap.classList.remove("open");
+    if (refocus && o.btn.isConnected) o.btn.focus({ preventScroll: true });
+  }
+
+  function position() {
+    const o = open;
+    if (!o) return;
+    const r = o.btn.getBoundingClientRect(), vw = document.documentElement.clientWidth;
+    const vh = window.visualViewport ? visualViewport.height : innerHeight;
+    if (!o.btn.isConnected || r.bottom < 0 || r.top > vh || (!r.width && !r.height)) { close(false); return; }
+    const m = o.menu, gap = 4, edge = 8;
+    const minW = Math.max(r.width, narrow.matches ? 200 : 160), maxW = Math.min(narrow.matches ? vw - 2 * edge : 360, vw - 2 * edge);
+    m.style.minWidth = Math.min(minW, maxW) + "px";
+    m.style.maxWidth = maxW + "px";
+    m.style.maxHeight = "";
+    const below = vh - r.bottom - gap - edge, above = r.top - gap - edge;
+    /* Open below like a native select; flip above only when the space below
+       cannot fit even a short list and there is more room above. */
+    const natural = Math.min(m.scrollHeight, 320);
+    const up = below < Math.min(natural, 150) && above > below;
+    const room = Math.min(vh - 2 * edge, Math.max(120, Math.min(320, up ? above : below)));
+    m.style.maxHeight = room + "px";
+    const h = Math.min(m.offsetHeight, room);
+    const top = up ? r.top - gap - h : r.bottom + gap;
+    m.style.top = Math.max(edge, Math.min(top, vh - edge - h)) + "px";
+    m.classList.toggle("up", up);
+    const w = m.offsetWidth;
+    m.style.left = Math.max(edge, Math.min(r.left, vw - edge - w)) + "px";
+  }
+
+  function scan(root) {
+    if (root.matches?.("select")) enhance(root);
+    root.querySelectorAll?.("select:not([data-dd])").forEach(enhance);
+  }
+
+  document.addEventListener("pointerdown", (e) => {
+    if (open && !open.menu.contains(e.target) && !open.sel._dd.wrap.contains(e.target)) close(false);
+  }, true);
+  /* Escape on an open menu closes the menu only, never the cart or checkout drawer under it */
+  window.addEventListener("keydown", (e) => {
+    if (open && e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); close(true); }
+  }, true);
+  document.addEventListener("scroll", (e) => { if (open && !open.menu.contains(e.target)) position(); }, true);
+  window.addEventListener("resize", () => position());
+  window.visualViewport?.addEventListener("resize", () => position());
+
+  let queued = false;
+  new MutationObserver((recs) => {
+    if (queued) return;
+    if (!recs.some(r => [...r.addedNodes].some(n => n.nodeType === 1 && (n.nodeName === "SELECT" || n.querySelector?.("select:not([data-dd])"))))) return;
+    queued = true;
+    queueMicrotask(() => { queued = false; scan(document.body); });
+  }).observe(document.body, { childList: true, subtree: true });
+  scan(document.body);
+  return { scan, close };
+})();
